@@ -1,0 +1,3527 @@
+{
+ "chapter": "09",
+ "title": "Artificial Intelligence and Neural Networks",
+ "subchapters": {
+  "9.1": "Introduction to AI and Intelligent Agents",
+  "9.2": "Problem Solving and Searching Techniques",
+  "9.3": "Knowledge Representation",
+  "9.4": "Expert System and Natural Language Processing",
+  "9.5": "Machine Learning",
+  "9.6": "Neural Networks"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "9.1",
+   "q": "Who is known as the father (inventor) of Artificial Intelligence?",
+   "opts": {
+    "a": "Charles Babbage",
+    "b": "John McCarthy",
+    "c": "Alan Turing",
+    "d": "Andrew Ng"
+   },
+   "ans": "b",
+   "exp": "John McCarthy coined the term \"Artificial Intelligence\" at the 1956 Dartmouth Conference; Turing proposed the Turing Test but did not coin the term.",
+   "tick": "b",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "9.1",
+   "q": "What is meant by Artificial Intelligence?",
+   "opts": {
+    "a": "A field aiming to make humans more intelligent",
+    "b": "A field aiming to improve security",
+    "c": "A field aiming to mine data",
+    "d": "A field aiming to develop intelligent machines"
+   },
+   "ans": "d",
+   "exp": "AI is the study and design of machines and programs that behave intelligently.",
+   "tick": "d",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "9.1",
+   "q": "Which of the following is considered a branch of Artificial Intelligence?",
+   "opts": {
+    "a": "Cyber forensics",
+    "b": "Machine learning",
+    "c": "Network design",
+    "d": "Full-stack development"
+   },
+   "ans": "b",
+   "exp": "Machine learning is a core subfield of AI that lets systems improve with experience.",
+   "tick": "b",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "9.1",
+   "q": "A machine that can change its course of action based on the external environment without any external help is called ____.",
+   "opts": {
+    "a": "Intelligent",
+    "b": "Mobile",
+    "c": "Both A and B",
+    "d": "None of the above"
+   },
+   "ans": "a",
+   "exp": "Adapting behaviour autonomously to the environment is the hallmark of intelligence; mobility is unrelated.",
+   "tick": "a",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "9.1",
+   "q": "According to the source material, what is the main aim of Artificial Intelligence as a science?",
+   "opts": {
+    "a": "To solve real-world issues",
+    "b": "To explain different sorts of intelligence",
+    "c": "To solve artificial problems",
+    "d": "To obtain information about scientific causes"
+   },
+   "ans": "b",
+   "exp": "As a scientific discipline AI aims to understand and explain various kinds of intelligence (and build systems that exhibit it); this is the key given in the source.",
+   "tick": "b",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "9.1",
+   "q": "Artificial Intelligence processes are classified into ____ categories (sensing, reasoning, acting).",
+   "opts": {
+    "a": "2",
+    "b": "5",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "c",
+   "exp": "The three process categories are sensing, reasoning and acting.",
+   "tick": "c",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "9.1",
+   "q": "____ is the most commonly used language for AI today.",
+   "opts": {
+    "a": "Lisp",
+    "b": "Python",
+    "c": "PHP",
+    "d": "Java"
+   },
+   "ans": "b",
+   "exp": "Python dominates modern AI and ML because of libraries such as TensorFlow, PyTorch and scikit-learn; LISP was the historical AI language.",
+   "tick": "b",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "9.1",
+   "q": "Which of the following is NOT an application of AI?",
+   "opts": {
+    "a": "Database Management System",
+    "b": "Digital assistants",
+    "c": "Natural language processing",
+    "d": "Computer vision"
+   },
+   "ans": "a",
+   "exp": "A DBMS stores and retrieves data by explicit queries without learning or reasoning.",
+   "tick": "a",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "9.1",
+   "q": "Which of the following is a type of AI agent?",
+   "opts": {
+    "a": "Simple reflex agent",
+    "b": "Learning agent",
+    "c": "Goal-based agent",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "Simple reflex, model-based, goal-based, utility-based and learning agents are the standard agent types.",
+   "tick": "d",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "9.1",
+   "q": "____ is a component of AI.",
+   "opts": {
+    "a": "Training",
+    "b": "Designing",
+    "c": "Learning",
+    "d": "Puzzling"
+   },
+   "ans": "c",
+   "exp": "Learning (along with reasoning, problem solving, perception and language) is a core component of AI.",
+   "tick": "c",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "9.1",
+   "q": "Which test was originally called \"the Imitation Game\"?",
+   "opts": {
+    "a": "The Turing Test",
+    "b": "LISP",
+    "c": "The Halting Problem",
+    "d": "None of the above"
+   },
+   "ans": "a",
+   "exp": "Turing's 1950 paper described the Imitation Game, now known as the Turing Test.",
+   "tick": "a",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "9.1",
+   "q": "How many types of observability are usually distinguished for task environments?",
+   "opts": {
+    "a": "4",
+    "b": "3",
+    "c": "2",
+    "d": "0"
+   },
+   "ans": "c",
+   "exp": "Environments are fully observable or partially observable (unobservable is treated as an extreme case of partial).",
+   "tick": "c",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "9.1",
+   "q": "Which of the following are examples of intelligent agents?",
+   "opts": {
+    "a": "Human",
+    "b": "Autonomous spacecraft",
+    "c": "Robot",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "Anything that perceives through sensors and acts through actuators is an agent; humans, robots and spacecraft all qualify.",
+   "tick": "d",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "9.1",
+   "q": "Which type of environment is considered \"strategic\" when only the actions of other agents introduce uncertainty?",
+   "opts": {
+    "a": "Partial",
+    "b": "Stochastic",
+    "c": "Deterministic",
+    "d": "Rational"
+   },
+   "ans": "c",
+   "exp": "A strategic environment is deterministic except for the actions of other agents (e.g. chess against an opponent).",
+   "tick": "c",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "9.1",
+   "q": "LISP was created by?",
+   "opts": {
+    "a": "John McCarthy",
+    "b": "Marvin Minsky",
+    "c": "Alan Turing",
+    "d": "Allen Newell and Herbert Simon"
+   },
+   "ans": "a",
+   "exp": "McCarthy designed LISP in 1958 at MIT; Newell and Simon wrote Logic Theorist and GPS.",
+   "tick": "a",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "9.1",
+   "q": "The performance of an agent can be improved by ____.",
+   "opts": {
+    "a": "Learning",
+    "b": "Observing",
+    "c": "Perceiving",
+    "d": "None of the mentioned"
+   },
+   "ans": "a",
+   "exp": "A learning agent improves its performance element using feedback from the critic.",
+   "tick": "a",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "9.1",
+   "q": "The action of a simple reflex agent completely depends upon ____.",
+   "opts": {
+    "a": "Perception history",
+    "b": "Current perception",
+    "c": "Learning theory",
+    "d": "Utility functions"
+   },
+   "ans": "b",
+   "exp": "Simple reflex agents use condition-action rules on the current percept only and keep no history.",
+   "tick": "b",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "9.1",
+   "q": "Which of the following tasks is still considered a hard open challenge for AI rather than a solved problem?",
+   "opts": {
+    "a": "Robust, human-level understanding of natural language in all contexts",
+    "b": "Sorting a list of numbers",
+    "c": "Storing records in a relational database",
+    "d": "Computing a payroll"
+   },
+   "ans": "a",
+   "exp": "Fully robust language understanding (common sense, pragmatics) remains open; the others are conventional, non-AI programming tasks.",
+   "tick": "a",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "9.1",
+   "q": "The PEAS description of a task environment stands for ____.",
+   "opts": {
+    "a": "Percept, Environment, Action, State",
+    "b": "Performance measure, Environment, Actuators, Sensors",
+    "c": "Planning, Execution, Analysis, Search",
+    "d": "Performance, Effectors, Agents, Search"
+   },
+   "ans": "b",
+   "exp": "PEAS specifies Performance measure, Environment, Actuators and Sensors when designing an agent.",
+   "tick": "b",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "9.1",
+   "q": "Which equation correctly describes an agent?",
+   "opts": {
+    "a": "Agent = Sensors + Actuators",
+    "b": "Agent = Architecture + Program",
+    "c": "Agent = Percept + Action",
+    "d": "Agent = Knowledge + Inference"
+   },
+   "ans": "b",
+   "exp": "The agent program runs on a physical architecture (computing device with sensors and actuators).",
+   "tick": "b",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "9.1",
+   "q": "Which statement about rationality is TRUE?",
+   "opts": {
+    "a": "A rational agent is omniscient",
+    "b": "A rational agent always knows the actual outcome of its actions",
+    "c": "A rational agent maximizes expected performance given its percepts and knowledge",
+    "d": "A rational agent never needs to gather information"
+   },
+   "ans": "c",
+   "exp": "Rationality maximizes expected (not actual) performance; omniscience is impossible in practice.",
+   "tick": "c",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "9.1",
+   "q": "Which agent maintains an internal state to handle partially observable environments?",
+   "opts": {
+    "a": "Simple reflex agent",
+    "b": "Model-based reflex agent",
+    "c": "Table-driven agent",
+    "d": "Random agent"
+   },
+   "ans": "b",
+   "exp": "A model-based agent tracks aspects of the world it cannot currently see using an internal model.",
+   "tick": "b",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "9.1",
+   "q": "Which agent chooses actions by maximizing expected \"happiness\" measured by a function over states?",
+   "opts": {
+    "a": "Goal-based agent",
+    "b": "Simple reflex agent",
+    "c": "Utility-based agent",
+    "d": "Model-based agent"
+   },
+   "ans": "c",
+   "exp": "The utility function maps states to real numbers so that trade-offs among goals can be made.",
+   "tick": "c",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "9.1",
+   "q": "In a learning agent, which component provides feedback on how well the agent is doing?",
+   "opts": {
+    "a": "Performance element",
+    "b": "Problem generator",
+    "c": "Learning element",
+    "d": "Critic"
+   },
+   "ans": "d",
+   "exp": "The critic compares behaviour to a performance standard and passes feedback to the learning element.",
+   "tick": "d",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "9.1",
+   "q": "In a learning agent, which component suggests exploratory actions that lead to new and informative experiences?",
+   "opts": {
+    "a": "Problem generator",
+    "b": "Critic",
+    "c": "Performance element",
+    "d": "Sensor"
+   },
+   "ans": "a",
+   "exp": "The problem generator proposes exploratory actions that may be suboptimal now but improve learning.",
+   "tick": "a",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "9.1",
+   "q": "Taxi driving is an example of which kind of environment?",
+   "opts": {
+    "a": "Fully observable, deterministic, static",
+    "b": "Partially observable, stochastic, dynamic, continuous",
+    "c": "Fully observable, episodic, discrete",
+    "d": "Partially observable, deterministic, static"
+   },
+   "ans": "b",
+   "exp": "A taxi cannot see everything, outcomes are uncertain, the world changes while it thinks and speeds/angles are continuous.",
+   "tick": "b",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "9.1",
+   "q": "A crossword puzzle environment is best described as ____.",
+   "opts": {
+    "a": "Static and single-agent",
+    "b": "Dynamic and multi-agent",
+    "c": "Stochastic and continuous",
+    "d": "Partially observable and dynamic"
+   },
+   "ans": "a",
+   "exp": "The puzzle does not change while solving and only one agent acts; it is also fully observable and discrete.",
+   "tick": "a",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "9.1",
+   "q": "An environment in which the agent's current decision does not affect future decisions is called ____.",
+   "opts": {
+    "a": "Sequential",
+    "b": "Episodic",
+    "c": "Dynamic",
+    "d": "Continuous"
+   },
+   "ans": "b",
+   "exp": "In episodic environments each episode is independent, e.g. inspecting parts on an assembly line.",
+   "tick": "b",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "9.1",
+   "q": "Chess played with a clock is classified as ____ with respect to time.",
+   "opts": {
+    "a": "Static",
+    "b": "Dynamic",
+    "c": "Semi-dynamic",
+    "d": "Continuous"
+   },
+   "ans": "c",
+   "exp": "The board does not change while thinking but the performance score (time) does, so it is semi-dynamic.",
+   "tick": "c",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "9.1",
+   "q": "The Turing Test is associated with which approach to AI?",
+   "opts": {
+    "a": "Thinking humanly",
+    "b": "Thinking rationally",
+    "c": "Acting humanly",
+    "d": "Acting rationally"
+   },
+   "ans": "c",
+   "exp": "The Turing Test checks whether a machine's behaviour is indistinguishable from a human's, i.e. acting humanly.",
+   "tick": "c",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "9.1",
+   "q": "The term \"Artificial Intelligence\" was coined in which year?",
+   "opts": {
+    "a": "1943",
+    "b": "1950",
+    "c": "1956",
+    "d": "1969"
+   },
+   "ans": "c",
+   "exp": "It was coined at the Dartmouth Summer Research Project in 1956; 1943 is the McCulloch-Pitts neuron and 1950 Turing's paper.",
+   "tick": "c",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "9.1",
+   "q": "Which of the following is a softbot (software agent) sensor?",
+   "opts": {
+    "a": "Camera",
+    "b": "Keystrokes and file contents",
+    "c": "Infrared range finder",
+    "d": "Motor"
+   },
+   "ans": "b",
+   "exp": "Software agents perceive digital inputs such as keystrokes, files and network packets.",
+   "tick": "b",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "9.1",
+   "q": "Which property must hold for a simple reflex agent to always act correctly?",
+   "opts": {
+    "a": "The environment is fully observable",
+    "b": "The environment is multi-agent",
+    "c": "The environment is continuous",
+    "d": "The environment is stochastic"
+   },
+   "ans": "a",
+   "exp": "Without memory the agent can only decide correctly when the current percept reveals the whole relevant state.",
+   "tick": "a",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "9.1",
+   "q": "A web crawler that searches for pages matching a query is best classified as a ____.",
+   "opts": {
+    "a": "Simple reflex agent",
+    "b": "Goal-based agent",
+    "c": "Table-driven agent",
+    "d": "Random agent"
+   },
+   "ans": "b",
+   "exp": "It searches the web with a goal (finding relevant pages); the source labels it an intelligent goal-based agent.",
+   "tick": "b",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "9.2",
+   "q": "A search algorithm takes ____ as an input and returns ____ as an output.",
+   "opts": {
+    "a": "Input, output",
+    "b": "Parameters, sequence of actions",
+    "c": "Solution, problem",
+    "d": "Problem, solution"
+   },
+   "ans": "d",
+   "exp": "The search algorithm receives a formulated problem and returns a solution in the form of an action sequence.",
+   "tick": "d",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "9.2",
+   "q": "The process of removing detail from a given state representation is called ____.",
+   "opts": {
+    "a": "Abstraction",
+    "b": "Extraction",
+    "c": "Information retrieval",
+    "d": "Mining of data"
+   },
+   "ans": "a",
+   "exp": "Abstraction keeps only the details relevant to solving the problem.",
+   "tick": "a",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "9.2",
+   "q": "The ____ is a touring problem in which each city must be visited exactly once, with the aim of finding the shortest tour.",
+   "opts": {
+    "a": "Shortest path between a source and a destination",
+    "b": "Travelling Salesman Problem",
+    "c": "Map colouring problem",
+    "d": "Depth-first traversal of a map graph"
+   },
+   "ans": "b",
+   "exp": "TSP requires visiting every city exactly once and returning, with minimum total distance.",
+   "tick": "b",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "9.2",
+   "q": "Which of the following is used to measure the performance of a problem-solving (search) algorithm?",
+   "opts": {
+    "a": "Completeness",
+    "b": "Optimality",
+    "c": "Time and space complexity",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Search strategies are evaluated on completeness, optimality, time complexity and space complexity.",
+   "tick": "d",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "9.2",
+   "q": "A production rule consists of ____.",
+   "opts": {
+    "a": "Only a set of facts",
+    "b": "An arbitrary representation of the problem",
+    "c": "A sequence of machine instructions",
+    "d": "A condition (IF part) and an action (THEN part)"
+   },
+   "ans": "d",
+   "exp": "A production is a condition-action pair; when the condition matches working memory the rule is triggered, and it fires when its action executes.",
+   "tick": "d",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "9.2",
+   "q": "Which search method takes the least memory?",
+   "opts": {
+    "a": "Depth-first search",
+    "b": "Breadth-first search",
+    "c": "Uniform-cost search",
+    "d": "A* search"
+   },
+   "ans": "a",
+   "exp": "DFS stores only the current path and unexpanded siblings, O(bm), whereas BFS, UCS and A* keep exponentially many nodes.",
+   "tick": "a",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "9.2",
+   "q": "A* algorithm is based on ____.",
+   "opts": {
+    "a": "Breadth-first search",
+    "b": "Depth-first search",
+    "c": "Best-first search",
+    "d": "Hill climbing"
+   },
+   "ans": "c",
+   "exp": "A* is a best-first search that orders the fringe by f(n) = g(n) + h(n).",
+   "tick": "c",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "9.2",
+   "q": "A search strategy that uses problem-specific knowledge is known as ____.",
+   "opts": {
+    "a": "Informed search",
+    "b": "Best-first search",
+    "c": "Heuristic search",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Informed search, heuristic search and best-first search all use domain knowledge through a heuristic function.",
+   "tick": "d",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "9.2",
+   "q": "Best-first search can be implemented using which data structure?",
+   "opts": {
+    "a": "Queue",
+    "b": "Stack",
+    "c": "Priority queue",
+    "d": "Circular queue"
+   },
+   "ans": "c",
+   "exp": "The node with the best evaluation value must be removed first, which a priority queue provides.",
+   "tick": "c",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "9.2",
+   "q": "The heuristic function h(n) is ____.",
+   "opts": {
+    "a": "Lowest path cost",
+    "b": "Cheapest path from root to goal node",
+    "c": "Estimated cost of the cheapest path from node n to the goal node",
+    "d": "Average path cost"
+   },
+   "ans": "c",
+   "exp": "h(n) estimates the remaining cost from the current node to the nearest goal; h(goal) = 0.",
+   "tick": "c",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "9.2",
+   "q": "What is the evaluation function in the A* approach?",
+   "opts": {
+    "a": "Heuristic function only",
+    "b": "Path cost from start node to current node only",
+    "c": "Path cost from start node to current node + heuristic cost",
+    "d": "Average of path cost and heuristic cost"
+   },
+   "ans": "c",
+   "exp": "A* uses f(n) = g(n) + h(n), combining the cost so far with the estimated cost to go.",
+   "tick": "c",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "9.2",
+   "q": "Which search strategy is also called blind search?",
+   "opts": {
+    "a": "Uninformed search",
+    "b": "Informed search",
+    "c": "Simple reflex search",
+    "d": "All of the mentioned"
+   },
+   "ans": "a",
+   "exp": "Uninformed search has no information beyond the problem definition, hence \"blind\".",
+   "tick": "a",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "9.2",
+   "q": "Which search is implemented with an empty first-in-first-out queue?",
+   "opts": {
+    "a": "Depth-first search",
+    "b": "Breadth-first search",
+    "c": "Bidirectional search",
+    "d": "None of the mentioned"
+   },
+   "ans": "b",
+   "exp": "BFS adds children at the back of a FIFO queue so shallower nodes are expanded first.",
+   "tick": "b",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "9.2",
+   "q": "When is breadth-first search optimal?",
+   "opts": {
+    "a": "When there are fewer nodes",
+    "b": "When all step costs are equal",
+    "c": "When all step costs are unequal",
+    "d": "None of the mentioned"
+   },
+   "ans": "b",
+   "exp": "BFS finds the shallowest goal, which is the cheapest only when every step has the same cost.",
+   "tick": "b",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "9.2",
+   "q": "What is the space complexity of depth-first search?",
+   "opts": {
+    "a": "O(b)",
+    "b": "O(b^{d})",
+    "c": "O(m)",
+    "d": "O(bm)"
+   },
+   "ans": "d",
+   "exp": "DFS stores a single path of length m plus up to b siblings per level, giving O(bm).",
+   "tick": "d",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "9.2",
+   "q": "How many components does a well-defined problem consist of?",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "d",
+   "exp": "Initial state, successor function (actions), goal test and path cost.",
+   "tick": "d",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "9.2",
+   "q": "Which search implements a stack for storing the states?",
+   "opts": {
+    "a": "Depth-first search",
+    "b": "Uniform-cost search",
+    "c": "Breadth-first search",
+    "d": "A* search"
+   },
+   "ans": "a",
+   "exp": "DFS uses LIFO order so the most recently generated (deepest) node is expanded first.",
+   "tick": "a",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "9.2",
+   "q": "____ is a loop that continually moves in the direction of increasing value, that is, uphill.",
+   "opts": {
+    "a": "Up-hill search",
+    "b": "Hill climbing",
+    "c": "Hill algorithm",
+    "d": "Reverse-down-hill search"
+   },
+   "ans": "b",
+   "exp": "Hill climbing always moves to a better neighbour until it reaches a peak.",
+   "tick": "b",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "9.2",
+   "q": "When will the hill-climbing algorithm terminate?",
+   "opts": {
+    "a": "When a fixed stopping criterion is met",
+    "b": "Only when the global maximum is achieved",
+    "c": "When no neighbour has a higher value",
+    "d": "After exploring all states"
+   },
+   "ans": "c",
+   "exp": "Hill climbing stops at a peak where no neighbour is better, which may be only a local maximum.",
+   "tick": "c",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "9.2",
+   "q": "Hill climbing is sometimes called ____ because it grabs a good neighbour state without thinking ahead.",
+   "opts": {
+    "a": "Needy local search",
+    "b": "Heuristic local search",
+    "c": "Greedy local search",
+    "d": "Optimal local search"
+   },
+   "ans": "c",
+   "exp": "It greedily picks the immediately best neighbour without lookahead.",
+   "tick": "c",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "9.2",
+   "q": "Which of the following problems can be modelled as a CSP?",
+   "opts": {
+    "a": "8-puzzle problem",
+    "b": "8-queens problem",
+    "c": "Map colouring problem",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Each can be expressed with variables, domains and constraints, though 8-queens and map colouring are the textbook CSPs.",
+   "tick": "d",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "9.2",
+   "q": "The term ____ is used for a depth-first search that chooses values for one variable at a time and returns when a variable has no legal values left.",
+   "opts": {
+    "a": "Forward search",
+    "b": "Reverse-down-hill search",
+    "c": "Hill climbing",
+    "d": "Backtracking search"
+   },
+   "ans": "d",
+   "exp": "Backtracking search is the basic uninformed algorithm for CSPs.",
+   "tick": "d",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "9.2",
+   "q": "Preparing a timetable/schedule for a class of students is what type of problem?",
+   "opts": {
+    "a": "Search problem",
+    "b": "Backtrack problem",
+    "c": "Constraint satisfaction problem",
+    "d": "Planning problem"
+   },
+   "ans": "c",
+   "exp": "Scheduling assigns time slots (values) to classes (variables) subject to clash constraints.",
+   "tick": "c",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "9.2",
+   "q": "Which search algorithm is generally used for CSPs?",
+   "opts": {
+    "a": "Breadth-first search",
+    "b": "Depth-first search",
+    "c": "Hill-climbing search",
+    "d": "None of the mentioned"
+   },
+   "ans": "b",
+   "exp": "Backtracking, a form of DFS, is the standard CSP search because all solutions lie at depth n.",
+   "tick": "b",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "9.2",
+   "q": "The initial state and the legal moves for each side define the ____ for the game.",
+   "opts": {
+    "a": "Game tree",
+    "b": "Search tree",
+    "c": "State space search",
+    "d": "Forest"
+   },
+   "ans": "a",
+   "exp": "The game tree has the initial position as root and legal moves of alternating players as edges.",
+   "tick": "a",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "9.2",
+   "q": "The general algorithm applied on a game tree for making a win/lose decision is ____.",
+   "opts": {
+    "a": "DFS/BFS search algorithms",
+    "b": "Heuristic search algorithms",
+    "c": "Greedy search algorithms",
+    "d": "MIN/MAX algorithms"
+   },
+   "ans": "d",
+   "exp": "Minimax backs up utility values from terminal states assuming both players play optimally.",
+   "tick": "d",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "9.2",
+   "q": "What is the complexity of the minimax algorithm?",
+   "opts": {
+    "a": "Same as DFS: time O(b^{m}), space O(bm)",
+    "b": "Same as BFS: time and space O(b^{d})",
+    "c": "Time O(bm), space O(b^{m})",
+    "d": "Time O(log b), space O(1)"
+   },
+   "ans": "a",
+   "exp": "Minimax is a complete depth-first exploration of the game tree.",
+   "tick": "a",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "9.2",
+   "q": "Which search gives the same result as minimax but eliminates branches that cannot influence the final decision?",
+   "opts": {
+    "a": "Depth-first search",
+    "b": "Breadth-first search",
+    "c": "Alpha-beta pruning",
+    "d": "None of the mentioned"
+   },
+   "ans": "c",
+   "exp": "Alpha-beta prunes subtrees whose values cannot affect the root decision.",
+   "tick": "c",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "9.2",
+   "q": "In alpha-beta pruning, which values are associated with alpha and beta?",
+   "opts": {
+    "a": "Alpha with MAX only",
+    "b": "Beta with MIN only",
+    "c": "Beta with MAX",
+    "d": "Alpha = best value for MAX and Beta = best value for MIN"
+   },
+   "ans": "d",
+   "exp": "Alpha is the highest value found so far for MAX (lower bound) and beta the lowest so far for MIN (upper bound).",
+   "tick": "d",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "9.2",
+   "q": "Which statement about alpha-beta pruning is TRUE?",
+   "opts": {
+    "a": "It may return a different move from minimax",
+    "b": "It always explores every node of the tree",
+    "c": "It reduces the number of nodes evaluated in the search tree",
+    "d": "It requires more memory than minimax"
+   },
+   "ans": "c",
+   "exp": "Alpha-beta returns the same move as minimax but evaluates fewer nodes; memory use is the same O(bm).",
+   "tick": "c",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "9.2",
+   "q": "In A* search a node n has path cost g(n) = 5 and heuristic h(n) = 3. Its evaluation value f(n) is:",
+   "opts": {
+    "a": "2",
+    "b": "8",
+    "c": "15",
+    "d": "5"
+   },
+   "ans": "b",
+   "exp": "f(n) = g(n) + h(n) = 5 + 3 = 8.",
+   "tick": "b",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "9.2",
+   "q": "In a tree, S has children A and B; A has children C and D; B has children E and G. In what order does BFS expand the nodes until goal G is selected?",
+   "opts": {
+    "a": "S, A, C, D, B, E, G",
+    "b": "S, B, G",
+    "c": "S, A, B, C, D, E, G",
+    "d": "S, A, B, G"
+   },
+   "ans": "c",
+   "exp": "BFS expands level by level: S, then A and B, then C, D, E, G. DFS would give S, A, C, D, B, E, G.",
+   "tick": "c",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "9.2",
+   "q": "A MAX root has three MIN children whose leaves are (3, 12, 8), (2, 4, 6) and (14, 5, 2). What is the minimax value of the root?",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "12",
+    "d": "14"
+   },
+   "ans": "b",
+   "exp": "MIN values are 3, 2 and 2; MAX takes max(3, 2, 2) = 3.",
+   "tick": "b",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "9.2",
+   "q": "For the same tree with alpha-beta pruning (left-to-right order), how many leaves are pruned?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "4"
+   },
+   "ans": "c",
+   "exp": "After the first MIN node gives α = 3, the second MIN node's first leaf 2 ≤ α causes leaves 4 and 6 to be pruned; the third MIN node finds 2 only at its last leaf.",
+   "tick": "c",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "9.2",
+   "q": "In simulated annealing a move worsens the evaluation by ΔE = 2 at temperature T = 10. The approximate acceptance probability is:",
+   "opts": {
+    "a": "0.14",
+    "b": "0.20",
+    "c": "0.82",
+    "d": "1.00"
+   },
+   "ans": "c",
+   "exp": "P = e^{−ΔE/T} = e^{−0.2} ≈ 0.819.",
+   "tick": "c",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "9.2",
+   "q": "A heuristic h is admissible if ____.",
+   "opts": {
+    "a": "h(n) ≥ h*(n) for all n",
+    "b": "h(n) ≤ h*(n) for all n, i.e. it never overestimates",
+    "c": "h(n) = 0 for all n except the goal",
+    "d": "h(n) increases along every path"
+   },
+   "ans": "b",
+   "exp": "An admissible heuristic never overestimates the true cost h*(n); this guarantees A* optimality on trees.",
+   "tick": "b",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "9.2",
+   "q": "Greedy best-first search expands the node with the smallest ____.",
+   "opts": {
+    "a": "g(n)",
+    "b": "depth",
+    "c": "g(n) + h(n)",
+    "d": "h(n)"
+   },
+   "ans": "d",
+   "exp": "Greedy search uses f(n) = h(n) only, so it is fast but neither optimal nor complete in general.",
+   "tick": "d",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "9.2",
+   "q": "With perfect move ordering, the time complexity of alpha-beta search is:",
+   "opts": {
+    "a": "O(b^{m/2})",
+    "b": "O(b^{m})",
+    "c": "O(bm)",
+    "d": "O(m^{b})"
+   },
+   "ans": "a",
+   "exp": "Perfect ordering reduces the effective branching factor to √b, allowing about twice the depth of plain minimax.",
+   "tick": "a",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "9.2",
+   "q": "Which assignment (row of the queen in columns 1 to 4) is a valid solution of the 4-queens problem?",
+   "opts": {
+    "a": "(1, 2, 3, 4)",
+    "b": "(2, 4, 1, 3)",
+    "c": "(1, 3, 2, 4)",
+    "d": "(4, 3, 2, 1)"
+   },
+   "ans": "b",
+   "exp": "In (2, 4, 1, 3) all rows differ and for every pair |Q_{i} − Q_{j}| ≠ |i − j|; the others share diagonals.",
+   "tick": "b",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "9.2",
+   "q": "What is the chromatic number of a cycle graph with 5 vertices (C_{5})?",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "ans": "b",
+   "exp": "Odd cycles are not bipartite, so 2 colours are insufficient; 3 colours suffice.",
+   "tick": "b",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "9.3",
+   "q": "Knowledge and reasoning play a crucial role in dealing with a ____ environment.",
+   "opts": {
+    "a": "Completely observable",
+    "b": "Partially observable",
+    "c": "Neither completely nor partially observable",
+    "d": "Only completely and partially observable"
+   },
+   "ans": "b",
+   "exp": "When the agent cannot see the whole state, it must infer hidden aspects from its knowledge base.",
+   "tick": "b",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "9.3",
+   "q": "Statement I: A knowledge base (KB) consists of a set of sentences. Statement II: Inference is deriving new sentences from the KB. Choose the correct option.",
+   "opts": {
+    "a": "I is true, II is true",
+    "b": "I is false, II is false",
+    "c": "I is true, II is false",
+    "d": "I is false, II is true"
+   },
+   "ans": "a",
+   "exp": "A KB is a set of sentences in a KR language, and inference derives new sentences from them.",
+   "tick": "a",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "9.3",
+   "q": "The Wumpus World is a classic problem that best exemplifies ____.",
+   "opts": {
+    "a": "A single-player game",
+    "b": "A two-player game",
+    "c": "Reasoning with knowledge",
+    "d": "A knowledge-free game"
+   },
+   "ans": "c",
+   "exp": "The Wumpus World is used to illustrate a knowledge-based agent reasoning with logic in a partially observable world.",
+   "tick": "c",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "9.3",
+   "q": "α ⊨ β (α entails β) if and only if, in every model in which α is ____, β is also ____.",
+   "opts": {
+    "a": "True, true",
+    "b": "True, false",
+    "c": "False, true",
+    "d": "False, false"
+   },
+   "ans": "a",
+   "exp": "Entailment means β is true wherever α is true.",
+   "tick": "a",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "9.3",
+   "q": "Which of the following is NOT a logical connective in first-order logic?",
+   "opts": {
+    "a": "∧ (and)",
+    "b": "↔ (iff)",
+    "c": "∀ (for all)",
+    "d": "¬ (not)"
+   },
+   "ans": "c",
+   "exp": "∀ is a quantifier; ∧, ∨, ¬, → and ↔ are the connectives.",
+   "tick": "c",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "9.3",
+   "q": "An inference algorithm is complete if ____.",
+   "opts": {
+    "a": "It can derive any sentence at all",
+    "b": "It never derives a false sentence",
+    "c": "It is truth-preserving",
+    "d": "It can derive any sentence that is entailed"
+   },
+   "ans": "d",
+   "exp": "Completeness means every entailed sentence can be derived; truth preservation is soundness.",
+   "tick": "d",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "9.3",
+   "q": "Which of the following could be a universal instantiation of ∀x King(x) ∧ Greedy(x) → Evil(x)?",
+   "opts": {
+    "a": "King(John) ∧ Greedy(John) → Evil(John)",
+    "b": "King(y) ∧ Greedy(y) → Evil(y)",
+    "c": "King(Richard) ∧ Greedy(Richard) → Evil(Richard)",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "UI may substitute any term (ground term or variable renaming) for the universally quantified variable.",
+   "tick": "d",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "9.3",
+   "q": "Lifted inference rules require finding substitutions that make different logical expressions look identical. This process is called ____.",
+   "opts": {
+    "a": "Existential instantiation",
+    "b": "Universal instantiation",
+    "c": "Unification",
+    "d": "Modus Ponens"
+   },
+   "ans": "c",
+   "exp": "Unification finds the substitution θ that makes two expressions identical, as needed by Generalized Modus Ponens.",
+   "tick": "c",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "9.3",
+   "q": "Which of the following is NOT a style (strategy) of inference but rather a single inference rule?",
+   "opts": {
+    "a": "Forward chaining",
+    "b": "Backward chaining",
+    "c": "Resolution refutation",
+    "d": "Modus Ponens"
+   },
+   "ans": "d",
+   "exp": "Forward chaining, backward chaining and resolution refutation are inference procedures; Modus Ponens is a rule they use.",
+   "tick": "d",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "9.3",
+   "q": "Which of the following is a correct existential instantiation of ∃x Crown(x) ∧ OnHead(x, Johnny)?",
+   "opts": {
+    "a": "Crown(C_{1}) ∧ OnHead(C_{1}, Johnny), where C_{1} is a new constant",
+    "b": "Crown(y) ∧ OnHead(y, y, x)",
+    "c": "Crown(Johnny) ∧ OnHead(Johnny, Johnny)",
+    "d": "∀x Crown(x) ∧ OnHead(x, Johnny)"
+   },
+   "ans": "a",
+   "exp": "EI replaces the variable by a fresh Skolem constant not already in the KB; the source's \"Crown(John)\" is acceptable only if John is a new symbol.",
+   "tick": "a",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "9.3",
+   "q": "Translate into FOL: \"For every a, if a is a PhD student, then a has a master's degree.\"",
+   "opts": {
+    "a": "∀a PhD(a) → Master(a)",
+    "b": "∃a PhD(a) → Master(a)",
+    "c": "∀a PhD(a) ∧ Master(a)",
+    "d": "∃a PhD(a) ∧ Master(a)"
+   },
+   "ans": "a",
+   "exp": "A universal statement about a class uses ∀ with implication.",
+   "tick": "a",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "9.3",
+   "q": "Translate into FOL: \"Some students like AI.\"",
+   "opts": {
+    "a": "∀x Student(x) → Likes(x, AI)",
+    "b": "∃x Student(x) → Likes(x, AI)",
+    "c": "∃x Student(x) ∧ Likes(x, AI)",
+    "d": "∀x Student(x) ∧ Likes(x, AI)"
+   },
+   "ans": "c",
+   "exp": "Existential statements pair ∃ with ∧; ∃ with → would be true trivially for any non-student.",
+   "tick": "c",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "9.3",
+   "q": "\"Not all birds can fly\" is equivalent to ____.",
+   "opts": {
+    "a": "∃x Bird(x) ∧ ¬Fly(x)",
+    "b": "∀x Bird(x) → ¬Fly(x)",
+    "c": "¬∃x Bird(x) ∧ Fly(x)",
+    "d": "∀x ¬Bird(x) ∨ Fly(x)"
+   },
+   "ans": "a",
+   "exp": "¬∀x (Bird(x) → Fly(x)) ≡ ∃x ¬(¬Bird(x) ∨ Fly(x)) ≡ ∃x Bird(x) ∧ ¬Fly(x).",
+   "tick": "a",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "9.3",
+   "q": "The graph used to represent a semantic network is a ____.",
+   "opts": {
+    "a": "Undirected graph",
+    "b": "Directed graph",
+    "c": "Directed acyclic graph (DAG)",
+    "d": "Directed complete graph"
+   },
+   "ans": "b",
+   "exp": "Links such as is-a have direction and labels; cycles are allowed, so it is a general directed graph.",
+   "tick": "b",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "9.3",
+   "q": "In a semantic net, the nodes represent ____ and the links represent ____.",
+   "opts": {
+    "a": "Relationships, objects",
+    "b": "Rules, facts",
+    "c": "Memory addresses, data",
+    "d": "Objects or concepts, relationships between them"
+   },
+   "ans": "d",
+   "exp": "Nodes stand for objects/concepts and labelled arcs for relations such as is-a or has-part.",
+   "tick": "d",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "9.3",
+   "q": "What is a frame in artificial intelligence?",
+   "opts": {
+    "a": "A structure for representing stereotyped situations or objects",
+    "b": "A method to capture sequences of machine instructions",
+    "c": "A graphical user interface element",
+    "d": "A type of data array used in deep learning"
+   },
+   "ans": "a",
+   "exp": "Minsky's frames are record-like structures describing stereotyped objects or situations.",
+   "tick": "a",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "9.3",
+   "q": "In frame-based systems, a \"slot\" refers to ____.",
+   "opts": {
+    "a": "A method to process images",
+    "b": "An attribute that holds a value, default or attached procedure",
+    "c": "A memory space for images",
+    "d": "A rule-based inference mechanism"
+   },
+   "ans": "b",
+   "exp": "Slots are the attributes of a frame; their facets hold values, defaults, ranges and demons.",
+   "tick": "b",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "9.3",
+   "q": "Which of the following is a proposition?",
+   "opts": {
+    "a": "Close the door.",
+    "b": "Is it hot outside?",
+    "c": "x is less than 2.",
+    "d": "12 + 9 = 3 − 2."
+   },
+   "ans": "d",
+   "exp": "\"12 + 9 = 3 − 2\" is a declarative statement with a definite truth value (false); commands, questions and open sentences are not propositions.",
+   "tick": "d",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "9.3",
+   "q": "Which statement about the resolution rule is TRUE?",
+   "opts": {
+    "a": "It can only be applied to conjunctions",
+    "b": "It needs two clauses with identical literals",
+    "c": "It derives a new clause by eliminating a pair of complementary literals",
+    "d": "It is used exclusively in predicate logic"
+   },
+   "ans": "c",
+   "exp": "From (P ∨ Q) and (¬P ∨ R), resolution derives (Q ∨ R) by cancelling P and ¬P.",
+   "tick": "c",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "9.3",
+   "q": "To prove a statement P by resolution refutation, what must be done?",
+   "opts": {
+    "a": "Add P to the premises and derive a contradiction",
+    "b": "Show that P is a tautology by truth table",
+    "c": "Use only positive clauses to derive P",
+    "d": "Add ¬P to the premises and derive the empty clause"
+   },
+   "ans": "d",
+   "exp": "Refutation assumes the negation of the goal; deriving a contradiction shows the goal is entailed.",
+   "tick": "d",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "9.3",
+   "q": "In inference using resolution, what is the purpose of resolution?",
+   "opts": {
+    "a": "To find a contradiction",
+    "b": "To translate natural language into logic",
+    "c": "To compare two knowledge bases",
+    "d": "To rank rules by priority"
+   },
+   "ans": "a",
+   "exp": "Resolution refutation repeatedly resolves clauses until the empty clause (contradiction) appears.",
+   "tick": "a",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "9.3",
+   "q": "Which form represents a conjunction of disjunctions of literals?",
+   "opts": {
+    "a": "Conjunctive Normal Form (CNF)",
+    "b": "Disjunctive Normal Form (DNF)",
+    "c": "Prenex Normal Form",
+    "d": "Horn form only"
+   },
+   "ans": "a",
+   "exp": "CNF is an AND of clauses where each clause is an OR of literals; DNF is the reverse.",
+   "tick": "a",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "9.3",
+   "q": "Which of the following is an example of a contradiction?",
+   "opts": {
+    "a": "p ∧ ¬p",
+    "b": "p ∨ ¬p",
+    "c": "p → p",
+    "d": "p ↔ p"
+   },
+   "ans": "a",
+   "exp": "p ∧ ¬p is false for every truth assignment; the other three are tautologies.",
+   "tick": "a",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "9.3",
+   "q": "The contrapositive of the statement \"If p, then q\" is:",
+   "opts": {
+    "a": "If q, then p",
+    "b": "If ¬p, then ¬q",
+    "c": "If ¬q, then ¬p",
+    "d": "If p, then ¬q"
+   },
+   "ans": "c",
+   "exp": "The contrapositive ¬q → ¬p is logically equivalent to p → q; A is the converse and B the inverse.",
+   "tick": "c",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "9.3",
+   "q": "P → Q is logically equivalent to ____.",
+   "opts": {
+    "a": "P ∨ ¬Q",
+    "b": "¬P ∨ Q",
+    "c": "¬P ∧ Q",
+    "d": "Q → P"
+   },
+   "ans": "b",
+   "exp": "Implication is false only when P is true and Q false, which is exactly when ¬P ∨ Q is false.",
+   "tick": "b",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "9.3",
+   "q": "In first-order predicate logic, what does a predicate represent?",
+   "opts": {
+    "a": "A constant value",
+    "b": "A quantifier",
+    "c": "A logical connective",
+    "d": "A relationship or property of objects"
+   },
+   "ans": "d",
+   "exp": "Predicates such as Man(x) or Loves(x, y) describe properties or relations and return true/false.",
+   "tick": "d",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "9.3",
+   "q": "What does the existential quantifier (∃) mean?",
+   "opts": {
+    "a": "At least one object satisfies the predicate",
+    "b": "Every object satisfies the predicate",
+    "c": "The predicate is always true",
+    "d": "The predicate is always false"
+   },
+   "ans": "a",
+   "exp": "∃x P(x) is true if P holds for at least one object in the domain.",
+   "tick": "a",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "9.3",
+   "q": "What is unification in predicate logic?",
+   "opts": {
+    "a": "Checking whether two sentences are identical",
+    "b": "Combining two logical models",
+    "c": "Making two expressions identical by finding a substitution",
+    "d": "A type of variable used in logic programming"
+   },
+   "ans": "c",
+   "exp": "For example Knows(John, x) and Knows(y, Mother(y)) unify with θ = {y/John, x/Mother(John)}.",
+   "tick": "c",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "9.3",
+   "q": "What is the most general unifier of P(x, f(y)) and P(a, f(b))?",
+   "opts": {
+    "a": "{x/a, y/b}",
+    "b": "{x/b, y/a}",
+    "c": "{a/x, b/y}",
+    "d": "They cannot be unified"
+   },
+   "ans": "a",
+   "exp": "Matching argument by argument gives x = a and f(y) = f(b), so y = b.",
+   "tick": "a",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "9.3",
+   "q": "Forward chaining is best described as ____.",
+   "opts": {
+    "a": "Goal-driven reasoning",
+    "b": "Data-driven reasoning",
+    "c": "Random reasoning",
+    "d": "Reasoning by analogy"
+   },
+   "ans": "b",
+   "exp": "Forward chaining starts from known facts and fires rules to derive new facts; backward chaining is goal-driven.",
+   "tick": "b",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "9.3",
+   "q": "Which reasoning strategy is used by Prolog and diagnostic systems like MYCIN?",
+   "opts": {
+    "a": "Forward chaining",
+    "b": "Means-ends analysis",
+    "c": "Hill climbing",
+    "d": "Backward chaining"
+   },
+   "ans": "d",
+   "exp": "They start from a hypothesis/query and work backward to find supporting facts.",
+   "tick": "d",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "9.3",
+   "q": "What is the primary assumption made by the Naive Bayes classifier regarding features?",
+   "opts": {
+    "a": "Features are conditionally independent given the class label",
+    "b": "Features are dependent on each other",
+    "c": "Features have a normal distribution",
+    "d": "Features are uniformly distributed"
+   },
+   "ans": "a",
+   "exp": "This \"naive\" independence assumption lets the likelihood factor into a product of per-feature terms.",
+   "tick": "a",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "9.3",
+   "q": "In a Bayesian network, what does each node represent?",
+   "opts": {
+    "a": "A random variable",
+    "b": "A deterministic function",
+    "c": "A fixed value",
+    "d": "An observation only"
+   },
+   "ans": "a",
+   "exp": "Nodes are random variables (discrete or continuous) and arcs represent direct dependencies.",
+   "tick": "a",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "9.3",
+   "q": "What is the purpose of conditional probability tables (CPTs) in a Bayesian network?",
+   "opts": {
+    "a": "To store only prior probabilities",
+    "b": "To define the probabilistic relationship between each node and its parents",
+    "c": "To list all variables",
+    "d": "To represent the overall network topology"
+   },
+   "ans": "b",
+   "exp": "Each CPT gives P(X | Parents(X)); together they define the full joint distribution.",
+   "tick": "b",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "9.3",
+   "q": "When using Naive Bayes for classification, what type of probability does it compute to make predictions?",
+   "opts": {
+    "a": "Joint probability",
+    "b": "Marginal probability",
+    "c": "Posterior probability",
+    "d": "Prior probability"
+   },
+   "ans": "c",
+   "exp": "It picks the class with the highest posterior P(class | features).",
+   "tick": "c",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "9.3",
+   "q": "What does inference in a belief network typically involve?",
+   "opts": {
+    "a": "Summing all possible outcomes blindly",
+    "b": "Listing every joint probability for all variables",
+    "c": "Updating beliefs based on new evidence",
+    "d": "Finding deterministic relationships"
+   },
+   "ans": "c",
+   "exp": "Inference computes posterior probabilities of query variables given observed evidence.",
+   "tick": "c",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "9.3",
+   "q": "Bayes' rule is used to calculate ____.",
+   "opts": {
+    "a": "The probability of an event based on prior knowledge and evidence",
+    "b": "The shortest path in a graph",
+    "c": "The average of a dataset",
+    "d": "The derivative of a function"
+   },
+   "ans": "a",
+   "exp": "P(A | B) = P(B | A) P(A) / P(B) updates a prior belief with evidence.",
+   "tick": "a",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "9.3",
+   "q": "A disease has prevalence 1%. A test has P(+ | D) = 0.9 and P(+ | ¬D) = 0.05. What is P(D | +) approximately?",
+   "opts": {
+    "a": "0.90",
+    "b": "0.50",
+    "c": "0.15",
+    "d": "0.01"
+   },
+   "ans": "c",
+   "exp": "P(+) = 0.009 + 0.0495 = 0.0585; P(D | +) = 0.009 / 0.0585 ≈ 0.154.",
+   "tick": "c",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "9.3",
+   "q": "In a Bayesian network, a Boolean node with 3 Boolean parents needs how many rows in its CPT?",
+   "opts": {
+    "a": "3",
+    "b": "6",
+    "c": "8",
+    "d": "9"
+   },
+   "ans": "c",
+   "exp": "One row per combination of parent values: 2^{3} = 8.",
+   "tick": "c",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "9.3",
+   "q": "In the burglar-alarm network, P(S | A) = 0.75, P(D | A) = 0.91, P(A | ¬B, ¬E) = 0.001, P(¬B) = 0.998, P(¬E) = 0.999. What is P(S, D, A, ¬B, ¬E)?",
+   "opts": {
+    "a": "0.00068",
+    "b": "0.0068",
+    "c": "0.068",
+    "d": "0.68"
+   },
+   "ans": "a",
+   "exp": "0.75 × 0.91 × 0.001 × 0.998 × 0.999 ≈ 0.00068045, using the chain rule of the network.",
+   "tick": "a",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "9.4",
+   "q": "What is an expert system?",
+   "opts": {
+    "a": "A general-purpose system for automating tasks",
+    "b": "A system that mimics general human intelligence",
+    "c": "A system that mimics human experts in specific domains",
+    "d": "A system that handles only mathematical problems"
+   },
+   "ans": "c",
+   "exp": "Expert systems emulate the decision-making of a human expert within a narrow domain.",
+   "tick": "c",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "9.4",
+   "q": "Which component of an expert system is responsible for drawing inferences?",
+   "opts": {
+    "a": "User interface",
+    "b": "Inference engine",
+    "c": "Knowledge base",
+    "d": "Database"
+   },
+   "ans": "b",
+   "exp": "The inference engine applies rules from the knowledge base to the facts to reach conclusions.",
+   "tick": "b",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "9.4",
+   "q": "Which of the following is a characteristic of expert systems?",
+   "opts": {
+    "a": "Self-learning from raw data",
+    "b": "General-purpose problem solving",
+    "c": "Domain-specific knowledge",
+    "d": "No user interaction"
+   },
+   "ans": "c",
+   "exp": "An ES works in a narrow domain with specialized knowledge; it is not general-purpose.",
+   "tick": "c",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "9.4",
+   "q": "Which of the following is NOT a component of an expert system?",
+   "opts": {
+    "a": "Knowledge base",
+    "b": "Inference engine",
+    "c": "User interface",
+    "d": "Hardware interface"
+   },
+   "ans": "d",
+   "exp": "Standard components are the knowledge base, inference engine, user interface, working memory and explanation facility.",
+   "tick": "d",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "9.4",
+   "q": "What does the knowledge base of an expert system contain?",
+   "opts": {
+    "a": "Algorithms and compiled procedures",
+    "b": "Factual and heuristic knowledge",
+    "c": "Source code of the shell",
+    "d": "User queries"
+   },
+   "ans": "b",
+   "exp": "The KB stores domain facts plus heuristic rules of thumb obtained from experts.",
+   "tick": "b",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "9.4",
+   "q": "What is knowledge acquisition in the context of expert systems?",
+   "opts": {
+    "a": "Extracting knowledge from experts and storing it in the system",
+    "b": "Solving problems using the expert system",
+    "c": "Acquiring data from sensors",
+    "d": "Learning through machine learning algorithms"
+   },
+   "ans": "a",
+   "exp": "Knowledge acquisition transfers expertise from human experts and documents into the knowledge base.",
+   "tick": "a",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "9.4",
+   "q": "Which method is most commonly used for knowledge acquisition?",
+   "opts": {
+    "a": "Decision trees",
+    "b": "Neural networks",
+    "c": "Data mining",
+    "d": "Interviewing human experts"
+   },
+   "ans": "d",
+   "exp": "Knowledge engineers mainly interview and observe domain experts.",
+   "tick": "d",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "9.4",
+   "q": "Which statement about declarative knowledge is TRUE?",
+   "opts": {
+    "a": "It focuses on \"how to do\" something",
+    "b": "It is difficult to update",
+    "c": "It focuses on \"what is\" knowledge (facts)",
+    "d": "It is used only for dynamic processing"
+   },
+   "ans": "c",
+   "exp": "Declarative knowledge states facts; procedural knowledge describes how to do things.",
+   "tick": "c",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "9.4",
+   "q": "Procedural knowledge refers to:",
+   "opts": {
+    "a": "Factual information",
+    "b": "Instructions on how to perform tasks",
+    "c": "Hypothetical information",
+    "d": "Sensory inputs"
+   },
+   "ans": "b",
+   "exp": "Procedural knowledge is \"how-to\" knowledge such as methods and procedures.",
+   "tick": "b",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "9.4",
+   "q": "What is a major challenge in developing expert systems?",
+   "opts": {
+    "a": "Building the user interface",
+    "b": "Implementing sorting algorithms",
+    "c": "Handling input/output",
+    "d": "Acquiring domain-specific knowledge"
+   },
+   "ans": "d",
+   "exp": "The knowledge acquisition bottleneck is the hardest part of building an ES.",
+   "tick": "d",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "9.4",
+   "q": "The process of encoding an expert's knowledge into a computer system is known as:",
+   "opts": {
+    "a": "Programming",
+    "b": "System development",
+    "c": "Knowledge engineering",
+    "d": "Testing"
+   },
+   "ans": "c",
+   "exp": "Knowledge engineering, done by a knowledge engineer, builds the knowledge base of an ES.",
+   "tick": "c",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "9.4",
+   "q": "Which is the correct order of the stages of expert system development?",
+   "opts": {
+    "a": "Identification, Conceptualization, Formalization, Implementation, Testing",
+    "b": "Conceptualization, Identification, Implementation, Formalization, Testing",
+    "c": "Identification, Formalization, Conceptualization, Testing, Implementation",
+    "d": "Formalization, Identification, Conceptualization, Implementation, Testing"
+   },
+   "ans": "a",
+   "exp": "The problem is first identified, then conceptualized, formalized into AI techniques, implemented as a prototype and tested.",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "9.4",
+   "q": "In which stage of expert system development is the problem connected to AI techniques such as knowledge representation and search strategy?",
+   "opts": {
+    "a": "Identification",
+    "b": "Conceptualization",
+    "c": "Formalization",
+    "d": "Testing"
+   },
+   "ans": "c",
+   "exp": "Formalization maps the conceptual model onto representation schemes, inference methods and tools.",
+   "tick": "c",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "9.4",
+   "q": "Which component of an expert system tells the user how a conclusion was reached and why a question is asked?",
+   "opts": {
+    "a": "Working memory",
+    "b": "Explanation facility",
+    "c": "Knowledge acquisition facility",
+    "d": "Shell compiler"
+   },
+   "ans": "b",
+   "exp": "The explanation facility answers \"how\" and \"why\" questions, building user trust.",
+   "tick": "b",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "9.4",
+   "q": "An expert system shell is ____.",
+   "opts": {
+    "a": "An expert system with an empty knowledge base, providing inference engine and interface",
+    "b": "The hardware enclosure of an expert system",
+    "c": "A database of expert opinions",
+    "d": "The command-line interpreter of the OS"
+   },
+   "ans": "a",
+   "exp": "Shells such as EMYCIN and CLIPS let developers add only domain knowledge.",
+   "tick": "a",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "9.4",
+   "q": "MYCIN was an expert system used for ____.",
+   "opts": {
+    "a": "Configuring computer systems",
+    "b": "Diagnosing bacterial infections and recommending antibiotics",
+    "c": "Mineral exploration",
+    "d": "Determining molecular structure"
+   },
+   "ans": "b",
+   "exp": "MYCIN (Stanford) used backward chaining with certainty factors for blood infections; XCON configured VAX systems, PROSPECTOR did mineral exploration and DENDRAL chemistry.",
+   "tick": "b",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "9.4",
+   "q": "What does NLP stand for?",
+   "opts": {
+    "a": "Neuro-Learning Processing",
+    "b": "Natural Learning Procedures",
+    "c": "Non-Linear Processing",
+    "d": "Natural Language Processing"
+   },
+   "ans": "d",
+   "exp": "NLP is the AI field concerned with processing and understanding human (natural) language.",
+   "tick": "d",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "9.4",
+   "q": "In NLP, what is tokenization?",
+   "opts": {
+    "a": "Splitting text into words (tokens)",
+    "b": "Merging different sentences",
+    "c": "Translating words into codes",
+    "d": "Classifying documents"
+   },
+   "ans": "a",
+   "exp": "Tokenization breaks text into sentences and words; it is part of lexical analysis.",
+   "tick": "a",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "9.4",
+   "q": "Which of the following best describes Natural Language Understanding (NLU)?",
+   "opts": {
+    "a": "Generating human-like responses",
+    "b": "Producing speech from text",
+    "c": "Translating languages word by word",
+    "d": "Understanding and deriving meaning from text"
+   },
+   "ans": "d",
+   "exp": "NLU maps natural-language input into a meaningful internal representation.",
+   "tick": "d",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "9.4",
+   "q": "Natural Language Generation (NLG) involves:",
+   "opts": {
+    "a": "Translating text into another language",
+    "b": "Generating coherent sentences from structured data or internal representation",
+    "c": "Parsing sentences into parts of speech",
+    "d": "Tokenizing sentences"
+   },
+   "ans": "b",
+   "exp": "NLG performs text planning, sentence planning and text realization to produce language.",
+   "tick": "b",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "9.4",
+   "q": "What is the first step in Natural Language Processing?",
+   "opts": {
+    "a": "Semantic analysis",
+    "b": "Syntactic analysis",
+    "c": "Tokenization (lexical analysis)",
+    "d": "Pragmatic analysis"
+   },
+   "ans": "c",
+   "exp": "Text must first be split into words and sentences before parsing or meaning extraction.",
+   "tick": "c",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "9.4",
+   "q": "Which step in NLP parses sentences to check grammatical correctness?",
+   "opts": {
+    "a": "Tokenization",
+    "b": "Semantic analysis",
+    "c": "Syntactic analysis",
+    "d": "Pragmatic analysis"
+   },
+   "ans": "c",
+   "exp": "Syntactic analysis (parsing) rejects ungrammatical sentences like \"The school goes to boy\".",
+   "tick": "c",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "9.4",
+   "q": "The sentence \"hot ice-cream\" is grammatically correct but is rejected during ____ analysis.",
+   "opts": {
+    "a": "Lexical",
+    "b": "Syntactic",
+    "c": "Semantic",
+    "d": "Discourse"
+   },
+   "ans": "c",
+   "exp": "Semantic analysis checks meaningfulness, so contradictory phrases are rejected there.",
+   "tick": "c",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "9.4",
+   "q": "\"Rima went to Gauri. She said, 'I am tired.'\" The uncertainty about who is tired is an example of ____ ambiguity.",
+   "opts": {
+    "a": "Lexical",
+    "b": "Syntactic",
+    "c": "Referential",
+    "d": "Phonetic"
+   },
+   "ans": "c",
+   "exp": "Referential (anaphoric) ambiguity arises when a pronoun could refer to more than one entity.",
+   "tick": "c",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "9.4",
+   "q": "Treating the word \"board\" as either a noun or a verb is an example of ____ ambiguity.",
+   "opts": {
+    "a": "Lexical",
+    "b": "Syntactic",
+    "c": "Referential",
+    "d": "Pragmatic"
+   },
+   "ans": "a",
+   "exp": "Lexical ambiguity occurs at the word level.",
+   "tick": "a",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "9.4",
+   "q": "In which phase of NLP is \"Can you pass the salt?\" interpreted as a request rather than a question about ability?",
+   "opts": {
+    "a": "Lexical analysis",
+    "b": "Syntactic analysis",
+    "c": "Discourse integration",
+    "d": "Pragmatic analysis"
+   },
+   "ans": "d",
+   "exp": "Pragmatic analysis uses context and real-world knowledge to determine what was actually meant.",
+   "tick": "d",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "9.4",
+   "q": "Which of the following is an application of NLP?",
+   "opts": {
+    "a": "Speech recognition systems",
+    "b": "Game physics engines",
+    "c": "Computer-aided design",
+    "d": "Image compression"
+   },
+   "ans": "a",
+   "exp": "Speech recognition converts spoken language to text, a core NLP application.",
+   "tick": "a",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "9.4",
+   "q": "Which of these systems is a practical use of NLP?",
+   "opts": {
+    "a": "Optical character recognition hardware",
+    "b": "Self-driving car steering",
+    "c": "Chatbots",
+    "d": "Network firewalls"
+   },
+   "ans": "c",
+   "exp": "Chatbots must understand user utterances and generate natural replies.",
+   "tick": "c",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "9.4",
+   "q": "One major challenge in NLP is dealing with:",
+   "opts": {
+    "a": "Syntax errors in compilers",
+    "b": "Ambiguity in human language",
+    "c": "Memory management",
+    "d": "Algorithm design"
+   },
+   "ans": "b",
+   "exp": "Words, structures and references in natural language often have multiple interpretations.",
+   "tick": "b",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "9.4",
+   "q": "Which of the following is a linguistic challenge in NLP?",
+   "opts": {
+    "a": "Parsing complexity",
+    "b": "Converting text to speech",
+    "c": "Training new language models on GPUs",
+    "d": "Data encryption"
+   },
+   "ans": "a",
+   "exp": "Natural language grammars are large and ambiguous, making parsing linguistically complex.",
+   "tick": "a",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "9.4",
+   "q": "What is the primary goal of machine vision?",
+   "opts": {
+    "a": "Image enhancement only",
+    "b": "Understanding and interpreting visual information",
+    "c": "Creating 3D animations",
+    "d": "Improving image quality for printing"
+   },
+   "ans": "b",
+   "exp": "Machine vision lets machines analyze images to inspect, recognize and guide actions.",
+   "tick": "b",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "9.4",
+   "q": "Which of the following is an essential function of a machine vision system?",
+   "opts": {
+    "a": "Image compression",
+    "b": "Text generation",
+    "c": "Audio processing",
+    "d": "Object recognition"
+   },
+   "ans": "d",
+   "exp": "Recognizing and measuring objects in images is central to machine-vision inspection and guidance.",
+   "tick": "d",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "9.4",
+   "q": "Which is the correct sequence of stages in machine vision?",
+   "opts": {
+    "a": "Image acquisition → Processing → Analysis",
+    "b": "Processing → Image acquisition → Analysis",
+    "c": "Image acquisition → Analysis → Processing",
+    "d": "Processing → Analysis → Image acquisition"
+   },
+   "ans": "a",
+   "exp": "An image must be captured, then pre-processed, then segmented and analyzed for a decision.",
+   "tick": "a",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "9.4",
+   "q": "Image segmentation in machine vision refers to:",
+   "opts": {
+    "a": "Enhancing the image",
+    "b": "Dividing the image into meaningful parts or objects",
+    "c": "Increasing image resolution",
+    "d": "Converting images to grayscale"
+   },
+   "ans": "b",
+   "exp": "Segmentation separates objects or regions of interest from the background.",
+   "tick": "b",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "9.4",
+   "q": "Which device in a machine vision system converts analog pixel intensities into digital form?",
+   "opts": {
+    "a": "DSP",
+    "b": "ADC",
+    "c": "Actuator",
+    "d": "Synchronizing sensor"
+   },
+   "ans": "b",
+   "exp": "An analog-to-digital converter digitizes the image before digital signal processing.",
+   "tick": "b",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "9.4",
+   "q": "Which of the following are the primary components of a robot?",
+   "opts": {
+    "a": "Software algorithms only",
+    "b": "Sensor, actuator and controller",
+    "c": "Input/output devices only",
+    "d": "Data warehouse"
+   },
+   "ans": "b",
+   "exp": "A robot senses with sensors, decides with a controller and acts with actuators.",
+   "tick": "b",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "9.4",
+   "q": "What is the primary purpose of a sensor in a robot?",
+   "opts": {
+    "a": "To control movement",
+    "b": "To perform computations",
+    "c": "To detect environmental changes",
+    "d": "To power the robot"
+   },
+   "ans": "c",
+   "exp": "Sensors perceive the environment; actuators move and controllers compute.",
+   "tick": "c",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "9.4",
+   "q": "What is a manipulator in robotics?",
+   "opts": {
+    "a": "A mechanical arm that can move objects",
+    "b": "A control unit for decision-making",
+    "c": "A sensor for detecting motion",
+    "d": "A processing unit"
+   },
+   "ans": "a",
+   "exp": "A manipulator is an arm of links and joints ending in an end effector such as a gripper.",
+   "tick": "a",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "9.4",
+   "q": "In robotics, the control system responsible for directing the robot's behaviour is called the:",
+   "opts": {
+    "a": "Transmitter",
+    "b": "Actuator",
+    "c": "Controller",
+    "d": "Encoder"
+   },
+   "ans": "c",
+   "exp": "The controller processes sensor input and commands the actuators.",
+   "tick": "c",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "9.4",
+   "q": "Which of the following is a common practical challenge in robotics?",
+   "opts": {
+    "a": "Too many cheap sensors",
+    "b": "Excess computing power",
+    "c": "Lack of programming languages",
+    "d": "Efficient power management"
+   },
+   "ans": "d",
+   "exp": "Mobile robots are limited by battery capacity, so managing power efficiently is a key challenge.",
+   "tick": "d",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "9.5",
+   "q": "What is machine learning?",
+   "opts": {
+    "a": "The selective acquisition of knowledge through manual programs",
+    "b": "The selective acquisition of knowledge through computer programs",
+    "c": "The autonomous acquisition of knowledge through the use of computer programs",
+    "d": "The autonomous acquisition of knowledge through manual programs"
+   },
+   "ans": "c",
+   "exp": "ML systems acquire knowledge automatically from data and experience via programs.",
+   "tick": "c",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "9.5",
+   "q": "Which of the following is NOT a supervised machine learning algorithm?",
+   "opts": {
+    "a": "K-means",
+    "b": "Naive Bayes",
+    "c": "SVM for classification",
+    "d": "Decision tree"
+   },
+   "ans": "a",
+   "exp": "K-means is an unsupervised clustering algorithm; the others need labelled data.",
+   "tick": "a",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "9.5",
+   "q": "Which algorithm is NOT appropriate for a binary classification problem as it predicts a continuous value?",
+   "opts": {
+    "a": "K-nearest neighbours",
+    "b": "Decision tree",
+    "c": "Random forest",
+    "d": "Linear regression"
+   },
+   "ans": "d",
+   "exp": "Linear regression outputs real numbers; for binary classes logistic regression, trees, KNN or random forests are used.",
+   "tick": "d",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "9.5",
+   "q": "What is the key difference between supervised and unsupervised learning?",
+   "opts": {
+    "a": "Supervised learning requires labelled data, while unsupervised learning does not",
+    "b": "Supervised learning is used only for regression",
+    "c": "Unsupervised learning is always more accurate",
+    "d": "Unsupervised learning needs a reward signal"
+   },
+   "ans": "a",
+   "exp": "The presence of labelled outputs is what defines supervised learning.",
+   "tick": "a",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "9.5",
+   "q": "Which of the following is a generative model in machine learning?",
+   "opts": {
+    "a": "Support vector machine",
+    "b": "Linear regression",
+    "c": "Logistic regression",
+    "d": "Naive Bayes"
+   },
+   "ans": "d",
+   "exp": "Naive Bayes models P(X | C) and P(C), i.e. how data is generated; SVM and logistic regression are discriminative.",
+   "tick": "d",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "9.5",
+   "q": "An AI car decreases its speed based on its distance from the car in front. Which algorithm best fits this?",
+   "opts": {
+    "a": "Naive Bayes",
+    "b": "Decision tree",
+    "c": "Linear regression",
+    "d": "Logistic regression"
+   },
+   "ans": "c",
+   "exp": "Speed is a continuous output that varies with distance, a regression problem.",
+   "tick": "c",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "9.5",
+   "q": "Which statement about the Naive Bayes classifier is NOT true?",
+   "opts": {
+    "a": "It cannot be used for binary or multi-class classification",
+    "b": "It is a popular choice for text classification",
+    "c": "It performs well in multi-class prediction",
+    "d": "It is fast and easy to use for prediction"
+   },
+   "ans": "a",
+   "exp": "Naive Bayes handles both binary and multi-class problems, so statement A is false.",
+   "tick": "a",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "9.5",
+   "q": "What is the assumption of the Naive Bayes classifier?",
+   "opts": {
+    "a": "Features are completely dependent on each other",
+    "b": "Each input variable is dependent and the model is not generative",
+    "c": "Input attributes are independent of each other (given the class) and the model is generative",
+    "d": "Data dimensions are dependent and the model is generative"
+   },
+   "ans": "c",
+   "exp": "Naive Bayes assumes conditional independence of features and is a generative model.",
+   "tick": "c",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "9.5",
+   "q": "Which of the following terms is NOT used in Bayes' theorem?",
+   "opts": {
+    "a": "Unlikelihood",
+    "b": "Prior",
+    "c": "Posterior",
+    "d": "Evidence"
+   },
+   "ans": "a",
+   "exp": "Bayes' theorem uses prior, likelihood, evidence and posterior.",
+   "tick": "a",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "9.5",
+   "q": "In which case does the Naive Bayes algorithm not work well?",
+   "opts": {
+    "a": "When fast prediction is required",
+    "b": "When the naive assumption holds true",
+    "c": "When there is the zero-frequency problem",
+    "d": "When there is multi-class prediction"
+   },
+   "ans": "c",
+   "exp": "A feature value unseen in training gets probability 0 and nullifies the product unless Laplace smoothing is used.",
+   "tick": "c",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "9.5",
+   "q": "Box 1 contains 3 white and 2 red balls; box 2 contains 5 white and 4 red balls. A box is chosen at random and a white ball is drawn. What is the probability that it came from box 2?",
+   "opts": {
+    "a": "53/50",
+    "b": "50/104",
+    "c": "54/104",
+    "d": "54/44"
+   },
+   "ans": "b",
+   "exp": "P(B2 | W) = (½·5/9) / (½·3/5 + ½·5/9) = 25/52 = 50/104.",
+   "tick": "b",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "9.5",
+   "q": "Which application is NOT a typical example of the Naive Bayes algorithm?",
+   "opts": {
+    "a": "Spam filtering",
+    "b": "Text classification",
+    "c": "Stock market forecasting",
+    "d": "Sentiment analysis"
+   },
+   "ans": "c",
+   "exp": "Stock forecasting is a sequential regression problem; Naive Bayes suits text classification tasks.",
+   "tick": "c",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "9.5",
+   "q": "A dataset has 9 positive and 5 negative examples. Its entropy is approximately:",
+   "opts": {
+    "a": "0.459",
+    "b": "0.940",
+    "c": "1.000",
+    "d": "0.643"
+   },
+   "ans": "b",
+   "exp": "−(9/14)log_{2}(9/14) − (5/14)log_{2}(5/14) ≈ 0.410 + 0.530 = 0.940.",
+   "tick": "b",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "9.5",
+   "q": "What is the entropy of a set containing 8 positive and 8 negative examples?",
+   "opts": {
+    "a": "0",
+    "b": "0.5",
+    "c": "1",
+    "d": "2"
+   },
+   "ans": "c",
+   "exp": "An equal two-class split has maximum entropy: −0.5log_{2}0.5 × 2 = 1.",
+   "tick": "c",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "9.5",
+   "q": "What is the Gini index of a node containing 6 examples of class A and 4 of class B?",
+   "opts": {
+    "a": "0.24",
+    "b": "0.48",
+    "c": "0.52",
+    "d": "0.60"
+   },
+   "ans": "b",
+   "exp": "Gini = 1 − (0.6^{2} + 0.4^{2}) = 1 − 0.52 = 0.48.",
+   "tick": "b",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "9.5",
+   "q": "What is a decision tree primarily used for?",
+   "opts": {
+    "a": "Data storage",
+    "b": "Classification and regression tasks",
+    "c": "Data visualization only",
+    "d": "Clustering data"
+   },
+   "ans": "b",
+   "exp": "Decision trees are supervised models for both classification and regression.",
+   "tick": "b",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "9.5",
+   "q": "In a decision tree, what does each internal node represent?",
+   "opts": {
+    "a": "A final output or class label",
+    "b": "A random sample of data",
+    "c": "The entire dataset",
+    "d": "A feature test or decision rule"
+   },
+   "ans": "d",
+   "exp": "Internal nodes test an attribute; leaves hold class labels and the root represents the full dataset.",
+   "tick": "d",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "9.5",
+   "q": "Which criteria are commonly used to determine the best split at a decision-tree node?",
+   "opts": {
+    "a": "Mean squared error (for regression trees)",
+    "b": "Gini index",
+    "c": "Entropy / information gain",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "Classification trees use entropy/information gain or Gini; regression trees use MSE reduction.",
+   "tick": "d",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "9.5",
+   "q": "What is the purpose of pruning in decision trees?",
+   "opts": {
+    "a": "To reduce overfitting by removing unnecessary branches",
+    "b": "To increase the depth of the tree",
+    "c": "To improve accuracy on the training data",
+    "d": "To convert categorical data into numerical data"
+   },
+   "ans": "a",
+   "exp": "Pruning sacrifices some training accuracy to generalize better on unseen data.",
+   "tick": "a",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "9.5",
+   "q": "Which of the following is a disadvantage of decision trees?",
+   "opts": {
+    "a": "They are easy to interpret",
+    "b": "They handle both categorical and numerical data",
+    "c": "They are prone to overfitting, especially when deep",
+    "d": "They can be visualized easily"
+   },
+   "ans": "c",
+   "exp": "Deep trees memorize noise in training data; the other options are advantages.",
+   "tick": "c",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "9.5",
+   "q": "What does a leaf node in a decision tree represent?",
+   "opts": {
+    "a": "A feature used for splitting",
+    "b": "A decision point",
+    "c": "An input variable",
+    "d": "The final output or class label"
+   },
+   "ans": "d",
+   "exp": "Leaves are terminal nodes holding the prediction after all tests along the path.",
+   "tick": "d",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "9.5",
+   "q": "Which algorithm is classically used to build decision trees using information gain?",
+   "opts": {
+    "a": "K-means clustering",
+    "b": "ID3 (Iterative Dichotomiser 3)",
+    "c": "Linear regression",
+    "d": "Principal component analysis"
+   },
+   "ans": "b",
+   "exp": "Quinlan's ID3 chooses the attribute with the highest information gain at each node.",
+   "tick": "b",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "9.5",
+   "q": "What is \"information gain\" in the context of decision trees?",
+   "opts": {
+    "a": "The reduction in entropy after a dataset is split on a feature",
+    "b": "The total number of features",
+    "c": "The training accuracy",
+    "d": "The number of leaf nodes"
+   },
+   "ans": "a",
+   "exp": "Gain(S, A) = Entropy(S) − weighted entropy of the subsets after splitting on A.",
+   "tick": "a",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "9.5",
+   "q": "Which technique improves the performance of decision trees?",
+   "opts": {
+    "a": "Adding features without pruning",
+    "b": "Reducing the size of training data",
+    "c": "Ignoring missing values completely",
+    "d": "Ensemble methods such as random forests or boosting"
+   },
+   "ans": "d",
+   "exp": "Ensembles average or sequentially correct many trees, reducing variance and bias.",
+   "tick": "d",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "9.5",
+   "q": "What is the main purpose of fuzzy learning?",
+   "opts": {
+    "a": "To manage uncertainty and imprecision in data",
+    "b": "To handle precise data",
+    "c": "To perform arithmetic calculations",
+    "d": "To categorize data into binary classes only"
+   },
+   "ans": "a",
+   "exp": "Fuzzy learning uses degrees of membership to cope with vague or ambiguous information.",
+   "tick": "a",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "9.5",
+   "q": "Which component of a fuzzy inference system converts crisp inputs into fuzzy values?",
+   "opts": {
+    "a": "Defuzzifier",
+    "b": "Inference engine",
+    "c": "Fuzzifier",
+    "d": "Aggregator"
+   },
+   "ans": "c",
+   "exp": "The fuzzifier maps crisp inputs to membership degrees in fuzzy sets.",
+   "tick": "c",
+   "practice_book_no": 180
+  },
+  {
+   "n": 181,
+   "sub": "9.5",
+   "q": "In a fuzzy inference system, what does the inference engine do?",
+   "opts": {
+    "a": "Converts fuzzy outputs to crisp values",
+    "b": "Applies fuzzy rules to derive conclusions",
+    "c": "Draws membership functions",
+    "d": "Collects input data"
+   },
+   "ans": "b",
+   "exp": "The inference engine evaluates IF-THEN fuzzy rules using the fuzzified inputs.",
+   "tick": "b",
+   "practice_book_no": 181
+  },
+  {
+   "n": 182,
+   "sub": "9.5",
+   "q": "What is the output of the fuzzification process?",
+   "opts": {
+    "a": "Crisp values",
+    "b": "Decision rules",
+    "c": "Membership function shapes",
+    "d": "Fuzzy sets (membership degrees)"
+   },
+   "ans": "d",
+   "exp": "Fuzzification yields degrees of membership of the input in each fuzzy set.",
+   "tick": "d",
+   "practice_book_no": 182
+  },
+  {
+   "n": 183,
+   "sub": "9.5",
+   "q": "Which of the following is a characteristic of the Mamdani method?",
+   "opts": {
+    "a": "It produces fuzzy-set outputs that need defuzzification",
+    "b": "It uses linear functions for output",
+    "c": "It is computationally lighter than Sugeno",
+    "d": "It requires no defuzzification step"
+   },
+   "ans": "a",
+   "exp": "Mamdani rule consequents are fuzzy sets, aggregated and then defuzzified (e.g. centroid).",
+   "tick": "a",
+   "practice_book_no": 183
+  },
+  {
+   "n": 184,
+   "sub": "9.5",
+   "q": "What does defuzzification achieve in a fuzzy inference system?",
+   "opts": {
+    "a": "Converts crisp inputs into fuzzy sets",
+    "b": "Combines multiple fuzzy rules",
+    "c": "Produces a single crisp output from fuzzy results",
+    "d": "Evaluates rule strengths"
+   },
+   "ans": "c",
+   "exp": "Defuzzification turns the aggregated fuzzy set into one actionable number.",
+   "tick": "c",
+   "practice_book_no": 184
+  },
+  {
+   "n": 185,
+   "sub": "9.5",
+   "q": "Which fuzzy inference method uses linear functions (or constants) of the inputs as rule outputs?",
+   "opts": {
+    "a": "Mamdani method",
+    "b": "Sugeno method",
+    "c": "Zadeh method",
+    "d": "Tsukamoto method"
+   },
+   "ans": "b",
+   "exp": "Sugeno (Takagi-Sugeno-Kang) consequents are of the form z = ax + by + c, combined by weighted average.",
+   "tick": "b",
+   "practice_book_no": 185
+  },
+  {
+   "n": 186,
+   "sub": "9.5",
+   "q": "Which method is more suitable for applications requiring quick computation and direct crisp outputs?",
+   "opts": {
+    "a": "Mamdani method",
+    "b": "Fuzzy rule-based expert system",
+    "c": "Zadeh method",
+    "d": "Sugeno method"
+   },
+   "ans": "d",
+   "exp": "Sugeno avoids computing a full output fuzzy set and uses a cheap weighted average.",
+   "tick": "d",
+   "practice_book_no": 186
+  },
+  {
+   "n": 187,
+   "sub": "9.5",
+   "q": "If μ_{A}(x) = 0.7 and μ_{B}(x) = 0.4, what are μ_{A∩B}(x) and μ_{A}_{∪}_{B}(x) using standard fuzzy operators?",
+   "opts": {
+    "a": "0.28 and 1.1",
+    "b": "0.7 and 0.4",
+    "c": "0.3 and 0.6",
+    "d": "0.4 and 0.7"
+   },
+   "ans": "d",
+   "exp": "Zadeh intersection is min(0.7, 0.4) = 0.4 and union is max(0.7, 0.4) = 0.7.",
+   "tick": "d",
+   "practice_book_no": 187
+  },
+  {
+   "n": 188,
+   "sub": "9.5",
+   "q": "A discrete fuzzy output has μ(10) = 0.2, μ(20) = 0.6, μ(30) = 0.4. The centroid (centre of gravity) defuzzified value is approximately:",
+   "opts": {
+    "a": "20.0",
+    "b": "21.7",
+    "c": "26.0",
+    "d": "30.0"
+   },
+   "ans": "b",
+   "exp": "z* = (10×0.2 + 20×0.6 + 30×0.4)/(0.2 + 0.6 + 0.4) = 26/1.2 ≈ 21.7.",
+   "tick": "b",
+   "practice_book_no": 188
+  },
+  {
+   "n": 189,
+   "sub": "9.5",
+   "q": "Which of the following operations is NOT typically performed in a genetic algorithm?",
+   "opts": {
+    "a": "Selection",
+    "b": "Crossover",
+    "c": "Mutation",
+    "d": "Normalization"
+   },
+   "ans": "d",
+   "exp": "The GA cycle is selection, crossover and mutation guided by fitness; normalization is a data pre-processing step.",
+   "tick": "d",
+   "practice_book_no": 189
+  },
+  {
+   "n": 190,
+   "sub": "9.5",
+   "q": "What is the role of the fitness function in a genetic algorithm?",
+   "opts": {
+    "a": "To measure the quality of solutions",
+    "b": "To generate random solutions",
+    "c": "To swap genes between parents",
+    "d": "To mutate chromosomes"
+   },
+   "ans": "a",
+   "exp": "Fitness scores determine which chromosomes are more likely to be selected as parents.",
+   "tick": "a",
+   "practice_book_no": 190
+  },
+  {
+   "n": 191,
+   "sub": "9.5",
+   "q": "Which crossover technique exchanges segments between two parent chromosomes at several cut points?",
+   "opts": {
+    "a": "Single-point crossover",
+    "b": "Arithmetic crossover",
+    "c": "Multipoint (k-point) crossover",
+    "d": "Uniform crossover"
+   },
+   "ans": "c",
+   "exp": "k-point crossover uses k cut points; uniform crossover decides gene by gene, and single-point uses one cut.",
+   "tick": "c",
+   "practice_book_no": 191
+  },
+  {
+   "n": 192,
+   "sub": "9.5",
+   "q": "What happens during mutation in a genetic algorithm?",
+   "opts": {
+    "a": "Random changes are made to genes of an individual's chromosome",
+    "b": "Two parent solutions are combined",
+    "c": "The best solution is selected for the next generation",
+    "d": "All individuals are replaced with new random solutions"
+   },
+   "ans": "a",
+   "exp": "Mutation flips or alters genes at random to maintain diversity.",
+   "tick": "a",
+   "practice_book_no": 192
+  },
+  {
+   "n": 193,
+   "sub": "9.5",
+   "q": "Which best describes \"elitism\" in genetic algorithms?",
+   "opts": {
+    "a": "Randomly selecting individuals for reproduction",
+    "b": "Mutating all individuals in the population",
+    "c": "Carrying the best individuals unchanged into the next generation",
+    "d": "Eliminating all weak individuals at once"
+   },
+   "ans": "c",
+   "exp": "Elitism guarantees that the best solutions found so far are never lost.",
+   "tick": "c",
+   "practice_book_no": 193
+  },
+  {
+   "n": 194,
+   "sub": "9.5",
+   "q": "Four chromosomes have fitness 169, 576, 64 and 361. In roulette-wheel selection, the probability of choosing the chromosome with fitness 576 is about:",
+   "opts": {
+    "a": "0.25",
+    "b": "0.31",
+    "c": "0.58",
+    "d": "0.49"
+   },
+   "ans": "d",
+   "exp": "Total fitness = 1170, so P = 576/1170 ≈ 0.49.",
+   "tick": "d",
+   "practice_book_no": 194
+  },
+  {
+   "n": 195,
+   "sub": "9.6",
+   "q": "What is the primary function of biological neural networks?",
+   "opts": {
+    "a": "Data storage only",
+    "b": "Data compression",
+    "c": "Image recognition only",
+    "d": "Information processing and transmission"
+   },
+   "ans": "d",
+   "exp": "Neurons collect, process and transmit electrical signals; this is the basis of brain information processing.",
+   "tick": "d",
+   "practice_book_no": 195
+  },
+  {
+   "n": 196,
+   "sub": "9.6",
+   "q": "Which of the following best describes an artificial neural network (ANN)?",
+   "opts": {
+    "a": "A collection of biological neurons",
+    "b": "A type of spreadsheet software",
+    "c": "A hardware device for storing information",
+    "d": "A computational model inspired by biological neural networks"
+   },
+   "ans": "d",
+   "exp": "An ANN is an information-processing paradigm of interconnected artificial neurons modelled on the brain.",
+   "tick": "d",
+   "practice_book_no": 196
+  },
+  {
+   "n": 197,
+   "sub": "9.6",
+   "q": "What does the McCulloch-Pitts neuron model represent?",
+   "opts": {
+    "a": "A simple computational model for binary threshold decisions",
+    "b": "A detailed biological neuron",
+    "c": "An advanced deep-learning architecture",
+    "d": "A learning algorithm"
+   },
+   "ans": "a",
+   "exp": "The 1943 McCulloch-Pitts unit outputs 1 when the weighted sum of binary inputs reaches a threshold; it does not learn.",
+   "tick": "a",
+   "practice_book_no": 197
+  },
+  {
+   "n": 198,
+   "sub": "9.6",
+   "q": "In an ANN, what does the activation function do?",
+   "opts": {
+    "a": "Determines the input to the network",
+    "b": "Produces the output of the neuron from its net input",
+    "c": "Adjusts the weights of connections",
+    "d": "Initializes the network"
+   },
+   "ans": "b",
+   "exp": "The activation function maps the weighted sum (net input) to the neuron's output.",
+   "tick": "b",
+   "practice_book_no": 198
+  },
+  {
+   "n": 199,
+   "sub": "9.6",
+   "q": "Which activation function is commonly used at the output for binary classification?",
+   "opts": {
+    "a": "ReLU",
+    "b": "Softmax",
+    "c": "Sigmoid",
+    "d": "Linear"
+   },
+   "ans": "c",
+   "exp": "Sigmoid outputs a value in (0, 1) interpretable as the probability of the positive class.",
+   "tick": "c",
+   "practice_book_no": 199
+  },
+  {
+   "n": 200,
+   "sub": "9.6",
+   "q": "What is a key characteristic of feedforward neural networks?",
+   "opts": {
+    "a": "They have feedback loops",
+    "b": "They use recurrent connections",
+    "c": "They process sequences with memory",
+    "d": "Information flows in one direction only"
+   },
+   "ans": "d",
+   "exp": "In feedforward networks signals go from input to hidden to output without cycles.",
+   "tick": "d",
+   "practice_book_no": 200
+  },
+  {
+   "n": 201,
+   "sub": "9.6",
+   "q": "What type of neural network is a perceptron?",
+   "opts": {
+    "a": "Multilayer feedforward network",
+    "b": "Convolutional network",
+    "c": "Recurrent network",
+    "d": "Single-layer feedforward network"
+   },
+   "ans": "d",
+   "exp": "Rosenblatt's perceptron has a single layer of adjustable weights connecting inputs to output.",
+   "tick": "d",
+   "practice_book_no": 201
+  },
+  {
+   "n": 202,
+   "sub": "9.6",
+   "q": "What does the learning rate control in an ANN?",
+   "opts": {
+    "a": "The size of each weight update during training",
+    "b": "The number of hidden layers",
+    "c": "The size of the input data",
+    "d": "The type of activation function"
+   },
+   "ans": "a",
+   "exp": "The learning rate scales the gradient (or error) to set the step size of weight changes.",
+   "tick": "a",
+   "practice_book_no": 202
+  },
+  {
+   "n": 203,
+   "sub": "9.6",
+   "q": "Which optimization method is most commonly used to minimize the loss in neural networks?",
+   "opts": {
+    "a": "Gradient descent (including stochastic gradient descent)",
+    "b": "Genetic algorithm",
+    "c": "Simulated annealing",
+    "d": "Particle swarm optimization"
+   },
+   "ans": "a",
+   "exp": "Backpropagation computes gradients and gradient descent (often SGD or Adam) uses them to update weights.",
+   "tick": "a",
+   "practice_book_no": 203
+  },
+  {
+   "n": 204,
+   "sub": "9.6",
+   "q": "The delta rule is primarily associated with which type of learning?",
+   "opts": {
+    "a": "Unsupervised learning",
+    "b": "Reinforcement learning",
+    "c": "Supervised learning",
+    "d": "Semi-supervised learning"
+   },
+   "ans": "c",
+   "exp": "The delta rule needs a target output to compute the error (t − y).",
+   "tick": "c",
+   "practice_book_no": 204
+  },
+  {
+   "n": 205,
+   "sub": "9.6",
+   "q": "Hebbian learning is often summarized by which phrase?",
+   "opts": {
+    "a": "\"Cells that fire together, wire together.\"",
+    "b": "\"Learning from mistakes.\"",
+    "c": "\"Less is more.\"",
+    "d": "\"Practice makes perfect.\""
+   },
+   "ans": "a",
+   "exp": "Simultaneous activation of two neurons strengthens the connection between them.",
+   "tick": "a",
+   "practice_book_no": 205
+  },
+  {
+   "n": 206,
+   "sub": "9.6",
+   "q": "In Hebbian learning, what happens when two connected neurons are activated simultaneously?",
+   "opts": {
+    "a": "Their connection weakens",
+    "b": "No change occurs",
+    "c": "They become unresponsive",
+    "d": "Their connection strengthens"
+   },
+   "ans": "d",
+   "exp": "Δw = η x y is positive when both activations are positive, so the weight increases.",
+   "tick": "d",
+   "practice_book_no": 206
+  },
+  {
+   "n": 207,
+   "sub": "9.6",
+   "q": "What is one limitation of using pure Hebbian learning in neural networks?",
+   "opts": {
+    "a": "It requires labelled data",
+    "b": "It cannot handle any weights",
+    "c": "It does not account for inhibitory signals and weights can grow without bound",
+    "d": "It can only be applied to convolutional networks"
+   },
+   "ans": "c",
+   "exp": "Plain Hebbian learning only reinforces co-activity; it lacks a mechanism for weakening or bounding weights.",
+   "tick": "c",
+   "practice_book_no": 207
+  },
+  {
+   "n": 208,
+   "sub": "9.6",
+   "q": "What is the primary purpose of the Adaline network?",
+   "opts": {
+    "a": "To classify images with convolution",
+    "b": "To perform linear regression or binary classification",
+    "c": "To generate new data samples",
+    "d": "To store associative memories"
+   },
+   "ans": "b",
+   "exp": "Adaline is a single linear unit trained with the LMS rule for regression or (thresholded) binary classification.",
+   "tick": "b",
+   "practice_book_no": 208
+  },
+  {
+   "n": 209,
+   "sub": "9.6",
+   "q": "In an Adaline network, what type of activation function is used during learning?",
+   "opts": {
+    "a": "Step function",
+    "b": "Sigmoid function",
+    "c": "Tanh function",
+    "d": "Linear function"
+   },
+   "ans": "d",
+   "exp": "Adaline computes the error on the linear net output, which makes the error surface differentiable.",
+   "tick": "d",
+   "practice_book_no": 209
+  },
+  {
+   "n": 210,
+   "sub": "9.6",
+   "q": "How does an Adaline network differ from a perceptron?",
+   "opts": {
+    "a": "Adaline uses linear activation in learning while the perceptron uses a step activation",
+    "b": "Adaline cannot learn from errors while the perceptron can",
+    "c": "Adaline has more layers than the perceptron",
+    "d": "Adaline needs far more computing resources"
+   },
+   "ans": "a",
+   "exp": "Both are single-layer; Adaline applies the delta rule to the linear output, the perceptron rule uses the thresholded output.",
+   "tick": "a",
+   "practice_book_no": 210
+  },
+  {
+   "n": 211,
+   "sub": "9.6",
+   "q": "Which architecture has multiple layers and can learn complex non-linear patterns?",
+   "opts": {
+    "a": "Single-layer perceptron",
+    "b": "Adaline",
+    "c": "Multilayer perceptron (MLP)",
+    "d": "McCulloch-Pitts neuron"
+   },
+   "ans": "c",
+   "exp": "Hidden layers with non-linear activations let an MLP represent non-linear decision boundaries.",
+   "tick": "c",
+   "practice_book_no": 211
+  },
+  {
+   "n": 212,
+   "sub": "9.6",
+   "q": "What is backpropagation primarily used for in neural networks?",
+   "opts": {
+    "a": "Data pre-processing",
+    "b": "Model evaluation",
+    "c": "Feature extraction only",
+    "d": "Weight adjustment during training"
+   },
+   "ans": "d",
+   "exp": "Backpropagation computes the error gradient for every weight so that weights can be updated.",
+   "tick": "d",
+   "practice_book_no": 212
+  },
+  {
+   "n": 213,
+   "sub": "9.6",
+   "q": "In backpropagation, in which direction do error gradients flow during weight updates?",
+   "opts": {
+    "a": "From output to input",
+    "b": "From input to output",
+    "c": "Randomly through the network",
+    "d": "Only through hidden layers"
+   },
+   "ans": "a",
+   "exp": "The error is computed at the output and propagated backward layer by layer using the chain rule.",
+   "tick": "a",
+   "practice_book_no": 213
+  },
+  {
+   "n": 214,
+   "sub": "9.6",
+   "q": "What does backpropagation use to update weights in a neural network?",
+   "opts": {
+    "a": "Forward-pass errors only",
+    "b": "Hebbian learning",
+    "c": "Gradient descent",
+    "d": "Genetic algorithms"
+   },
+   "ans": "c",
+   "exp": "The gradients from backpropagation are applied by gradient descent: w ← w − η∂E/∂w.",
+   "tick": "c",
+   "practice_book_no": 214
+  },
+  {
+   "n": 215,
+   "sub": "9.6",
+   "q": "In a Hopfield network, what type of memory is exhibited?",
+   "opts": {
+    "a": "Associative (content-addressable) memory",
+    "b": "Short-term memory only",
+    "c": "Procedural memory",
+    "d": "Read-only memory"
+   },
+   "ans": "a",
+   "exp": "A Hopfield net recalls a complete stored pattern from a partial or noisy version of it.",
+   "tick": "a",
+   "practice_book_no": 215
+  },
+  {
+   "n": 216,
+   "sub": "9.6",
+   "q": "Which property must the weights of a discrete Hopfield network satisfy?",
+   "opts": {
+    "a": "w_{ij} = −w_{ji} and w_{ii} = 1",
+    "b": "w_{ij} = w_{ji} and w_{ii} = 0",
+    "c": "All weights are positive",
+    "d": "Weights are random and asymmetric"
+   },
+   "ans": "b",
+   "exp": "Symmetric weights with no self-connections guarantee that the energy function decreases and the network converges.",
+   "tick": "b",
+   "practice_book_no": 216
+  },
+  {
+   "n": 217,
+   "sub": "9.6",
+   "q": "Which type of neural network is characterized by feedback connections (loops)?",
+   "opts": {
+    "a": "Feedforward neural network",
+    "b": "Convolutional neural network",
+    "c": "Recurrent neural network",
+    "d": "Single-layer perceptron"
+   },
+   "ans": "c",
+   "exp": "RNNs and Hopfield networks feed outputs back as inputs, giving them memory.",
+   "tick": "c",
+   "practice_book_no": 217
+  },
+  {
+   "n": 218,
+   "sub": "9.6",
+   "q": "What distinguishes recurrent neural networks from feedforward networks?",
+   "opts": {
+    "a": "RNNs have no hidden layers",
+    "b": "RNNs do not use weights",
+    "c": "RNNs are always simpler",
+    "d": "RNNs can maintain memory across time steps"
+   },
+   "ans": "d",
+   "exp": "The recurrent connections carry a hidden state from one time step to the next, suiting sequences and time series.",
+   "tick": "d",
+   "practice_book_no": 218
+  },
+  {
+   "n": 219,
+   "sub": "9.6",
+   "q": "What does the term \"overfitting\" refer to?",
+   "opts": {
+    "a": "A model performs well on training data but poorly on unseen data",
+    "b": "A model performs poorly on both training and test data",
+    "c": "A model learns too quickly",
+    "d": "A model has too few parameters"
+   },
+   "ans": "a",
+   "exp": "An overfitted model memorizes noise in the training data and fails to generalize; option B describes underfitting.",
+   "tick": "a",
+   "practice_book_no": 219
+  },
+  {
+   "n": 220,
+   "sub": "9.6",
+   "q": "Which technique helps prevent overfitting in deep learning models?",
+   "opts": {
+    "a": "Increasing model complexity",
+    "b": "Decreasing dataset size",
+    "c": "Removing the validation set",
+    "d": "Regularization techniques such as L2 penalty and dropout"
+   },
+   "ans": "d",
+   "exp": "Regularization, dropout, early stopping and more data all limit overfitting.",
+   "tick": "d",
+   "practice_book_no": 220
+  },
+  {
+   "n": 221,
+   "sub": "9.6",
+   "q": "Which activation function allows non-linear transformations and helps prevent vanishing gradients in deep networks?",
+   "opts": {
+    "a": "Sigmoid",
+    "b": "Tanh",
+    "c": "ReLU (Rectified Linear Unit)",
+    "d": "Step"
+   },
+   "ans": "c",
+   "exp": "ReLU has gradient 1 for positive inputs, so gradients do not shrink through many layers as with sigmoid or tanh.",
+   "tick": "c",
+   "practice_book_no": 221
+  },
+  {
+   "n": 222,
+   "sub": "9.6",
+   "q": "Which activation function outputs values between −1 and +1?",
+   "opts": {
+    "a": "Sigmoid",
+    "b": "ReLU",
+    "c": "Tanh",
+    "d": "Softmax"
+   },
+   "ans": "c",
+   "exp": "tanh ranges over (−1, +1) and is zero-centred; sigmoid ranges over (0, 1).",
+   "tick": "c",
+   "practice_book_no": 222
+  },
+  {
+   "n": 223,
+   "sub": "9.6",
+   "q": "When using gradient descent, what happens if the learning rate is set too high?",
+   "opts": {
+    "a": "The model may oscillate or diverge",
+    "b": "The model converges quickly to the optimum",
+    "c": "The training becomes slower",
+    "d": "The model always finds the global minimum"
+   },
+   "ans": "a",
+   "exp": "Large steps overshoot the minimum, causing oscillation or divergence; a very small rate causes slow training.",
+   "tick": "a",
+   "practice_book_no": 223
+  },
+  {
+   "n": 224,
+   "sub": "9.6",
+   "q": "What type of problem can a single-layer perceptron solve?",
+   "opts": {
+    "a": "Non-linear problems such as XOR",
+    "b": "Linearly separable problems",
+    "c": "Time-series forecasting",
+    "d": "Complex image recognition"
+   },
+   "ans": "b",
+   "exp": "A perceptron draws a single hyperplane, so it can only separate linearly separable classes.",
+   "tick": "b",
+   "practice_book_no": 224
+  },
+  {
+   "n": 225,
+   "sub": "9.6",
+   "q": "Which neural network architecture is specifically designed for image processing?",
+   "opts": {
+    "a": "Radial basis function network",
+    "b": "Hopfield network",
+    "c": "Multilayer perceptron",
+    "d": "Convolutional neural network (CNN)"
+   },
+   "ans": "d",
+   "exp": "CNNs use convolutional filters with shared weights and pooling to detect spatial features.",
+   "tick": "d",
+   "practice_book_no": 225
+  },
+  {
+   "n": 226,
+   "sub": "9.6",
+   "q": "How do convolutional layers differ from fully connected layers?",
+   "opts": {
+    "a": "Convolutional layers connect every neuron to every other neuron",
+    "b": "Convolutional layers cannot learn features",
+    "c": "Fully connected layers are used only for images",
+    "d": "Convolutional layers apply filters to detect local features while reducing parameters"
+   },
+   "ans": "d",
+   "exp": "Convolutions use small shared-weight filters over local regions instead of full connectivity.",
+   "tick": "d",
+   "practice_book_no": 226
+  },
+  {
+   "n": 227,
+   "sub": "9.6",
+   "q": "A perceptron has w_{1} = 0.2, w_{2} = 0.4, b = −0.3, η = 0.2 and outputs 1 if net ≥ 0. For input (0, 1) with target 0, what are the new w_{2} and b?",
+   "opts": {
+    "a": "w_{2} = 0.6, b = −0.1",
+    "b": "w_{2} = 0.4, b = −0.3",
+    "c": "w_{2} = 0.2, b = −0.5",
+    "d": "w_{2} = 0.2, b = −0.3"
+   },
+   "ans": "c",
+   "exp": "net = 0.4 − 0.3 = 0.1, so y = 1 and t − y = −1; w_{2} = 0.4 + 0.2(−1)(1) = 0.2 and b = −0.3 − 0.2 = −0.5.",
+   "tick": "c",
+   "practice_book_no": 227
+  },
+  {
+   "n": 228,
+   "sub": "9.6",
+   "q": "A McCulloch-Pitts neuron with two inputs and both weights equal to 1 implements an AND gate when the threshold is:",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "3"
+   },
+   "ans": "c",
+   "exp": "Only input (1, 1) gives a sum of 2; with threshold 1 the neuron would act as OR.",
+   "tick": "c",
+   "practice_book_no": 228
+  },
+  {
+   "n": 229,
+   "sub": "9.6",
+   "q": "Why can a single-layer perceptron NOT learn the XOR function?",
+   "opts": {
+    "a": "XOR is not linearly separable",
+    "b": "XOR has too many inputs",
+    "c": "The learning rate is always too small",
+    "d": "XOR needs a linear activation"
+   },
+   "ans": "a",
+   "exp": "No straight line separates (0,1), (1,0) from (0,0), (1,1); a hidden layer (e.g. OR and NAND units feeding AND) is needed.",
+   "tick": "a",
+   "practice_book_no": 229
+  },
+  {
+   "n": 230,
+   "sub": "9.6",
+   "q": "What is the output of a sigmoid neuron whose net input is 0?",
+   "opts": {
+    "a": "0",
+    "b": "0.5",
+    "c": "1",
+    "d": "−1"
+   },
+   "ans": "b",
+   "exp": "σ(0) = 1/(1 + e^{0}) = 1/2.",
+   "tick": "b",
+   "practice_book_no": 230
+  },
+  {
+   "n": 231,
+   "sub": "9.6",
+   "q": "Using Hebbian learning Δw = η x y with η = 0.5, x = 1 and y = 1, an initial weight of 0.3 becomes:",
+   "opts": {
+    "a": "0.8",
+    "b": "0.3",
+    "c": "0.5",
+    "d": "1.3"
+   },
+   "ans": "a",
+   "exp": "Δw = 0.5 × 1 × 1 = 0.5, so w = 0.3 + 0.5 = 0.8.",
+   "tick": "a",
+   "practice_book_no": 231
+  },
+  {
+   "n": 232,
+   "sub": "9.6",
+   "q": "An Adaline has w = (0.2, 0.4), b = 0, input x = (1, 0.5), target t = 1 and α = 0.1. After one delta-rule update, w_{1} becomes:",
+   "opts": {
+    "a": "0.20",
+    "b": "0.24",
+    "c": "0.32",
+    "d": "0.26"
+   },
+   "ans": "d",
+   "exp": "y = 0.2 + 0.2 = 0.4, error = 0.6, Δw_{1} = 0.1 × 0.6 × 1 = 0.06, so w_{1} = 0.26.",
+   "tick": "d",
+   "practice_book_no": 232
+  },
+  {
+   "n": 233,
+   "sub": "9.6",
+   "q": "Which layer in a neural network performs feature extraction from the inputs?",
+   "opts": {
+    "a": "Input layer",
+    "b": "Hidden layer",
+    "c": "Output layer",
+    "d": "Bias layer"
+   },
+   "ans": "b",
+   "exp": "Hidden layers transform raw inputs into intermediate representations (features) used by the output layer.",
+   "tick": "b",
+   "practice_book_no": 233
+  },
+  {
+   "n": 234,
+   "sub": "9.6",
+   "q": "What role does the bias play in an artificial neuron?",
+   "opts": {
+    "a": "It shifts the activation threshold independently of the inputs",
+    "b": "It prevents overfitting",
+    "c": "It increases computational complexity only",
+    "d": "It acts as an additional input layer"
+   },
+   "ans": "a",
+   "exp": "The bias moves the decision boundary away from the origin, setting the threshold at which the unit fires.",
+   "tick": "a",
+   "practice_book_no": 234
+  }
+ ],
+ "file": "Chapter_09_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_09_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_09_MCQ_Without_Answers.pdf"
+}

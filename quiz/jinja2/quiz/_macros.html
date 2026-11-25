@@ -1,0 +1,59 @@
+{# Practice-mode question: click an option to check it immediately. #}
+{% macro practice_question(q, num, show_source=False) %}
+<div class="question practice" data-answer="{{ q.answer }}" id="q{{ q.pk }}">
+  <div class="q-head">
+    <span>Q{{ num }}{% if q.origin == 'generated' %} <span class="badge new">new</span>{% endif %}</span>
+    {% if show_source %}<span>{{ q.subchapter.chapter.title }} · {{ q.subchapter.code }}</span>{% endif %}
+  </div>
+  <div class="q-text">{{ q.text|rich }}</div>
+  <ul class="options">
+    {% for letter, opt in q.options %}
+    <li class="option" data-letter="{{ letter }}"><span class="letter">{{ letter }}</span><span>{{ opt|rich }}</span></li>
+    {% endfor %}
+  </ul>
+  <div class="actions small" style="margin-top:.6rem">
+    <button type="button" class="btn-link reveal">Show answer</button>
+    <span class="verdict"></span>
+  </div>
+  <div class="explain" hidden>
+    <strong>Answer: {{ q.answer }}</strong>{% if q.explanation %} — {{ q.explanation|rich }}{% endif %}
+  </div>
+</div>
+{% endmacro %}
+
+{% macro practice_script() %}
+<script>
+document.querySelectorAll('.question.practice').forEach(function (box) {
+  var answer = box.dataset.answer;
+  function reveal(chosen) {
+    if (box.classList.contains('locked')) return;
+    box.classList.add('locked');
+    box.querySelectorAll('.option').forEach(function (o) {
+      if (o.dataset.letter === answer) o.classList.add('correct');
+      else if (o.dataset.letter === chosen) o.classList.add('wrong');
+    });
+    var v = box.querySelector('.verdict');
+    if (chosen) {
+      v.textContent = chosen === answer ? 'Correct' : 'Wrong';
+      v.classList.add(chosen === answer ? 'good' : 'bad');
+    }
+    box.querySelector('.explain').hidden = false;
+    box.querySelector('.reveal').hidden = true;
+  }
+  box.querySelectorAll('.option').forEach(function (o) {
+    o.addEventListener('click', function () { reveal(o.dataset.letter); });
+  });
+  box.querySelector('.reveal').addEventListener('click', function () { reveal(null); });
+});
+</script>
+{% endmacro %}
+
+{% macro pager(page, extra='') %}
+{% if page.paginator.num_pages > 1 %}
+<div class="pager">
+  {% if page.has_previous() %}<a class="btn secondary" href="?page={{ page.previous_page_number() }}{{ extra }}">← Previous</a>{% endif %}
+  <span class="muted">Page {{ page.number }} of {{ page.paginator.num_pages }}</span>
+  {% if page.has_next() %}<a class="btn secondary" href="?page={{ page.next_page_number() }}{{ extra }}">Next →</a>{% endif %}
+</div>
+{% endif %}
+{% endmacro %}

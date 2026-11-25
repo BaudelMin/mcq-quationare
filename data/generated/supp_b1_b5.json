@@ -1,0 +1,967 @@
+{
+ "code": "S1",
+ "title": "NTC Supplement: Signals, Communication, Architecture & Cloud",
+ "source": "Generated from NTC Syllabus Gap Supplement B1–B5",
+ "questions": [
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "A discrete-time sinusoid cos(ω0·n) is periodic only if:",
+   "opts": {
+    "a": "ω0/2π is a rational number",
+    "b": "ω0 is an integer",
+    "c": "ω0 is less than π",
+    "d": "ω0/2π is an irrational number"
+   },
+   "ans": "a",
+   "exp": "Unlike continuous sinusoids, cos(ω0n) repeats only when ω0/2π is a ratio of integers."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "For the sinc function defined as sinc(x) = sin(πx)/(πx), the value of sinc(0) is:",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "π",
+    "d": "Infinite"
+   },
+   "ans": "b",
+   "exp": "sinc(0) = 1 (limit of sin(πx)/(πx)), and its zeros occur at non-zero integer values of x."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "Which of the following systems is time-variant?",
+   "opts": {
+    "a": "y(t) = 2x(t)",
+    "b": "y(t) = x(2t)",
+    "c": "y(t) = x(t - 1)",
+    "d": "y(t) = 5x(t)"
+   },
+   "ans": "b",
+   "exp": "Time scaling x(2t) means a shifted input does not give an equally shifted output, so the system is time-variant."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "The linear convolution of a 5-point sequence with a 3-point sequence produces a sequence of length:",
+   "opts": {
+    "a": "8",
+    "b": "7",
+    "c": "15",
+    "d": "5"
+   },
+   "ans": "b",
+   "exp": "Length of linear convolution = N1 + N2 - 1 = 5 + 3 - 1 = 7."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "A discrete-time LTI system is causal if its impulse response satisfies:",
+   "opts": {
+    "a": "Σ|h[n]| < ∞",
+    "b": "h[n] = 0 for n > 0",
+    "c": "h[n] = 0 for n < 0",
+    "d": "h[n] has finite length"
+   },
+   "ans": "c",
+   "exp": "Causality means output depends only on present and past inputs, i.e. h[n] = 0 for n < 0; Σ|h[n]| < ∞ is the BIBO stability condition."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "The Fourier series of a periodic even function contains:",
+   "opts": {
+    "a": "Only sine terms",
+    "b": "Only odd harmonics",
+    "c": "Only even harmonics",
+    "d": "Only cosine terms (and a dc term), with bn = 0"
+   },
+   "ans": "d",
+   "exp": "Even functions give bn = 0, so only cosine terms remain; odd functions give only sine terms, and half-wave symmetry gives only odd harmonics."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "The Gibbs phenomenon in Fourier series refers to:",
+   "opts": {
+    "a": "About 9% overshoot that vanishes as the number of terms tends to infinity",
+    "b": "Spectral overlap caused by sampling below the Nyquist rate",
+    "c": "About 9% overshoot near a discontinuity that does not shrink as more terms are added",
+    "d": "Ripple caused by coefficient quantisation in digital filters"
+   },
+   "ans": "c",
+   "exp": "The Gibbs overshoot of roughly 9% at a discontinuity persists regardless of how many harmonics are included."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "The Hilbert transform shifts every frequency component of a signal by:",
+   "opts": {
+    "a": "+180°",
+    "b": "0°",
+    "c": "-90°",
+    "d": "-45°"
+   },
+   "ans": "c",
+   "exp": "The Hilbert transform has H(f) = -j sgn(f), a -90° phase shift (cos → sin); it is used for analytic signals and SSB."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "A signal band-limited to 4 kHz must be sampled at a minimum rate (Nyquist rate) of:",
+   "opts": {
+    "a": "4 kHz",
+    "b": "2 kHz",
+    "c": "8 kHz",
+    "d": "16 kHz"
+   },
+   "ans": "c",
+   "exp": "Nyquist rate = 2fm = 2 × 4 kHz = 8 kHz; sampling below this causes aliasing."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "The region of convergence (ROC) of the Z-transform of the right-sided sequence aⁿu[n] is:",
+   "opts": {
+    "a": "|z| > |a|",
+    "b": "|z| < |a|",
+    "c": "The entire z-plane",
+    "d": "|z| < 1"
+   },
+   "ans": "a",
+   "exp": "aⁿu[n] ↔ 1/(1 - az⁻¹) with ROC |z| > |a|; right-sided sequences have ROC outside a circle."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "How many complex multiplications does a radix-2 FFT need for N = 8 points?",
+   "opts": {
+    "a": "64",
+    "b": "24",
+    "c": "8",
+    "d": "12"
+   },
+   "ans": "d",
+   "exp": "Radix-2 FFT needs (N/2)log2N = 4 × 3 = 12 multiplications, compared with N² = 64 for a direct DFT."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "For the 4-point sequence x[n] = {1, 2, 3, 4}, the DFT value X[2] is:",
+   "opts": {
+    "a": "10",
+    "b": "2",
+    "c": "-2 + 2j",
+    "d": "-2"
+   },
+   "ans": "d",
+   "exp": "X[N/2] is the alternating sum: 1 - 2 + 3 - 4 = -2 (X[0] = 10 is the plain sum)."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "Which statement is true of FIR filters compared with IIR filters?",
+   "opts": {
+    "a": "They are always stable and can have exactly linear phase",
+    "b": "They need a lower order than IIR filters for the same specification",
+    "c": "They are normally designed from Butterworth or Chebyshev analog prototypes",
+    "d": "Their impulse response is infinite because they use feedback"
+   },
+   "ans": "a",
+   "exp": "FIR filters have poles only at z = 0 (always stable) and achieve linear phase with symmetric coefficients, but need higher order than IIR."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "Which statement about the bilinear transform method of IIR filter design is correct?",
+   "opts": {
+    "a": "It suffers aliasing, so it is used only for low-pass and band-pass filters",
+    "b": "It maps frequency linearly, so no pre-warping is needed",
+    "c": "It sets h[n] = T·ha(nT) by sampling the analog impulse response",
+    "d": "It causes no aliasing but warps frequency, so critical frequencies must be pre-warped"
+   },
+   "ans": "d",
+   "exp": "The bilinear transform maps the whole jΩ axis onto the unit circle (no aliasing) but non-linearly, hence pre-warping Ω = (2/T)tan(ω/2)."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "Which transform is applied on 8×8 pixel blocks in JPEG image compression?",
+   "opts": {
+    "a": "2-D discrete Fourier transform (DFT)",
+    "b": "2-D discrete cosine transform (DCT)",
+    "c": "Hilbert transform",
+    "d": "Z-transform"
+   },
+   "ans": "b",
+   "exp": "JPEG applies the 2-D DCT to 8×8 blocks; MPEG/H.264 use motion-compensated DCT."
+  },
+  {
+   "sub": "B1. Signals, Systems and Digital Signal Processing",
+   "q": "Which special addressing mode do digital signal processors provide specifically to support FFT computation?",
+   "opts": {
+    "a": "Bit-reversed addressing",
+    "b": "Circular buffer addressing",
+    "c": "Immediate addressing",
+    "d": "Page-relative addressing"
+   },
+   "ans": "a",
+   "exp": "DSPs provide bit-reversed addressing for FFT reordering, while circular buffer addressing serves delay lines."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "Using the Shannon-Hartley law, what is the capacity of a channel with bandwidth 1 kHz and S/N = 15 (linear)?",
+   "opts": {
+    "a": "15 kbps",
+    "b": "16 kbps",
+    "c": "2 kbps",
+    "d": "4 kbps"
+   },
+   "ans": "d",
+   "exp": "C = B log2(1 + S/N) = 1000 × log2(16) = 4000 bit/s."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "What is the entropy of a source that emits 8 equiprobable symbols?",
+   "opts": {
+    "a": "3 bits/symbol",
+    "b": "8 bits/symbol",
+    "c": "1 bit/symbol",
+    "d": "2 bits/symbol"
+   },
+   "ans": "a",
+   "exp": "For M equiprobable symbols entropy is maximum at log2M = log2 8 = 3 bits/symbol."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "An amplifier has a noise figure F = 2 (linear). With T0 = 290 K, its equivalent noise temperature is:",
+   "opts": {
+    "a": "580 K",
+    "b": "145 K",
+    "c": "290 K",
+    "d": "0 K"
+   },
+   "ans": "c",
+   "exp": "Te = (F - 1)T0 = (2 - 1) × 290 = 290 K."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "The maximum transmission efficiency of conventional DSB-FC AM (at m = 1) is:",
+   "opts": {
+    "a": "50%",
+    "b": "66.7%",
+    "c": "100%",
+    "d": "33.3%"
+   },
+   "ans": "d",
+   "exp": "η = m²/(2 + m²); at m = 1 this gives 1/3 ≈ 33.3%."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "An AM transmitter has a carrier power of 100 W and is modulated with m = 1. The total transmitted power is:",
+   "opts": {
+    "a": "200 W",
+    "b": "125 W",
+    "c": "100 W",
+    "d": "150 W"
+   },
+   "ans": "d",
+   "exp": "Pt = Pc(1 + m²/2) = 100 × 1.5 = 150 W."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "Using Carson's rule, the bandwidth of commercial FM with Δf = 75 kHz and fm = 15 kHz is:",
+   "opts": {
+    "a": "90 kHz",
+    "b": "150 kHz",
+    "c": "180 kHz",
+    "d": "30 kHz"
+   },
+   "ans": "c",
+   "exp": "B = 2(Δf + fm) = 2(75 + 15) = 180 kHz, within the 200 kHz channel."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "In FM broadcasting, pre-emphasis at the transmitter is used to:",
+   "opts": {
+    "a": "Reduce the carrier frequency deviation to save bandwidth",
+    "b": "Boost high audio frequencies so that SNR at high frequencies is improved after de-emphasis",
+    "c": "Attenuate low audio frequencies to remove hum",
+    "d": "Increase carrier power to extend coverage"
+   },
+   "ans": "b",
+   "exp": "Pre-emphasis (τ = 75 μs) boosts high audio frequencies at the transmitter; de-emphasis at the receiver restores them and improves high-frequency SNR."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "An AM superheterodyne receiver with IF = 455 kHz is tuned to 1000 kHz. The image frequency is:",
+   "opts": {
+    "a": "1455 kHz",
+    "b": "545 kHz",
+    "c": "2000 kHz",
+    "d": "1910 kHz"
+   },
+   "ans": "d",
+   "exp": "Image frequency fsi = fs + 2fIF = 1000 + 910 = 1910 kHz."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "A PLL frequency synthesiser uses a ÷N divider with N = 10 and a reference of 100 kHz. The output frequency is:",
+   "opts": {
+    "a": "10 kHz",
+    "b": "110 kHz",
+    "c": "1 MHz",
+    "d": "100 kHz"
+   },
+   "ans": "c",
+   "exp": "fout = N × fref = 10 × 100 kHz = 1 MHz."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "In uniform PCM quantisation, each additional bit per sample improves the SQNR by approximately:",
+   "opts": {
+    "a": "6 dB",
+    "b": "3 dB",
+    "c": "1.76 dB",
+    "d": "12 dB"
+   },
+   "ans": "a",
+   "exp": "SQNR = 1.76 + 6.02n dB, so each extra bit adds about 6 dB."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "Which companding law, with parameter A = 87.6, is used in Europe, ITU networks and Nepal?",
+   "opts": {
+    "a": "A-law",
+    "b": "μ-law",
+    "c": "Delta-law",
+    "d": "Linear law"
+   },
+   "ans": "a",
+   "exp": "A-law (A = 87.6) is used in Europe/ITU/Nepal; μ-law (μ = 255) is used in North America and Japan."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "Slope overload in delta modulation occurs when:",
+   "opts": {
+    "a": "The step size is too small to follow a rapidly changing input",
+    "b": "The step size is too large for a slowly varying input",
+    "c": "The sampling rate is far above the Nyquist rate",
+    "d": "More than one bit is used per sample"
+   },
+   "ans": "a",
+   "exp": "Slope overload results from too small a step; too large a step causes granular noise. Adaptive DM addresses both."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "Which line code is used on E1/E2/E3 (ITU) systems, replacing four consecutive zeros with 000V or B00V?",
+   "opts": {
+    "a": "B8ZS",
+    "b": "Manchester",
+    "c": "HDB3",
+    "d": "NRZ-L"
+   },
+   "ans": "c",
+   "exp": "HDB3 is AMI with substitution of 4 consecutive zeros, used on E-carrier systems; B8ZS (8 zeros) is used on T1."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "Compared with BPSK, QPSK offers:",
+   "opts": {
+    "a": "Better BER performance with the same bandwidth",
+    "b": "The same BER performance with half the bandwidth",
+    "c": "Constant envelope with no phase transitions",
+    "d": "Twice the bandwidth but lower BER"
+   },
+   "ans": "b",
+   "exp": "QPSK carries 2 bits per symbol, giving the same BER as BPSK while needing half the bandwidth."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "A block code has minimum Hamming distance dmin = 5. How many errors can it correct?",
+   "opts": {
+    "a": "4",
+    "b": "2",
+    "c": "5",
+    "d": "1"
+   },
+   "ans": "b",
+   "exp": "It corrects ⌊(dmin - 1)/2⌋ = ⌊4/2⌋ = 2 errors (and detects dmin - 1 = 4)."
+  },
+  {
+   "sub": "B2. Analog and Digital Communication",
+   "q": "A DSSS system uses a chip rate of 1 Mchip/s for data at 10 kbps. Its processing gain (ratio) is:",
+   "opts": {
+    "a": "10",
+    "b": "100",
+    "c": "1000",
+    "d": "0.01"
+   },
+   "ans": "b",
+   "exp": "Processing gain Gp = chip rate / bit rate = 1,000,000 / 10,000 = 100."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "Under the ITU-T E.164 numbering plan, an international telephone number can have a maximum of:",
+   "opts": {
+    "a": "15 digits",
+    "b": "12 digits",
+    "c": "10 digits",
+    "d": "20 digits"
+   },
+   "ans": "a",
+   "exp": "E.164 numbers (country code + national destination code + subscriber number) are limited to 15 digits."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "A transmission line has a reflection coefficient magnitude |Γ| = 0.5. The VSWR is:",
+   "opts": {
+    "a": "3",
+    "b": "2",
+    "c": "1.5",
+    "d": "0.33"
+   },
+   "ans": "a",
+   "exp": "VSWR = (1 + |Γ|)/(1 - |Γ|) = 1.5/0.5 = 3."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "A quarter-wave line of Z0 = 50 Ω is terminated in ZL = 100 Ω. Its input impedance is:",
+   "opts": {
+    "a": "50 Ω",
+    "b": "25 Ω",
+    "c": "100 Ω",
+    "d": "200 Ω"
+   },
+   "ans": "b",
+   "exp": "For a quarter-wave transformer Zin = Z0²/ZL = 2500/100 = 25 Ω."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "A trunk group carries 120 calls per hour with a mean holding time of 3 minutes. The traffic intensity is:",
+   "opts": {
+    "a": "6 Erlang",
+    "b": "2 Erlang",
+    "c": "40 Erlang",
+    "d": "360 Erlang"
+   },
+   "ans": "a",
+   "exp": "A = λh = (120/60 calls per minute) × 3 min = 6 E."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "In the X.25 protocol, the link layer protocol is:",
+   "opts": {
+    "a": "LAPD",
+    "b": "X.21",
+    "c": "LAPB",
+    "d": "Q.931"
+   },
+   "ans": "c",
+   "exp": "X.25 has three layers: physical (X.21), link (LAPB) and packet; LAPD and Q.931 belong to ISDN."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "The bit rate of an ISDN Basic Rate Interface (2B + D), excluding framing, is:",
+   "opts": {
+    "a": "128 kbps",
+    "b": "2.048 Mbps",
+    "c": "64 kbps",
+    "d": "144 kbps"
+   },
+   "ans": "d",
+   "exp": "BRI = 2 × 64 + 16 = 144 kbps (192 kbps with framing)."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "An ATM cell consists of:",
+   "opts": {
+    "a": "48 bytes: a 5-byte header and a 43-byte payload",
+    "b": "53 bytes: a 5-byte header and a 48-byte payload",
+    "c": "64 bytes: a 4-byte header and a 60-byte payload",
+    "d": "53 bytes: a 3-byte header and a 50-byte payload"
+   },
+   "ans": "b",
+   "exp": "ATM uses fixed 53-byte cells with a 5-byte header (VPI/VCI) and 48-byte payload."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "The bit rate of the SDH STM-1 signal is:",
+   "opts": {
+    "a": "51.84 Mbps",
+    "b": "622.08 Mbps",
+    "c": "155.52 Mbps",
+    "d": "2.048 Mbps"
+   },
+   "ans": "c",
+   "exp": "STM-1 (equivalent to SONET OC-3) is a 9 × 270-byte frame every 125 μs, i.e. 155.52 Mbps; STM-4 is 622.08 Mbps."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "In MPLS, the label added by the ingress LER is:",
+   "opts": {
+    "a": "32 bits long",
+    "b": "20 bits long",
+    "c": "12 bits long",
+    "d": "8 bits long"
+   },
+   "ans": "b",
+   "exp": "The ingress LER adds a 20-bit label which LSRs swap along the label-switched path."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "A pulse radar operates with a pulse repetition frequency (PRF) of 1 kHz. Its maximum unambiguous range is:",
+   "opts": {
+    "a": "300 km",
+    "b": "75 km",
+    "c": "1500 km",
+    "d": "150 km"
+   },
+   "ans": "d",
+   "exp": "Rmax = c/(2·PRF) = (3 × 10⁸)/(2 × 1000) = 150,000 m = 150 km."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "The typical channel spacing used in DWDM systems around 1550 nm is:",
+   "opts": {
+    "a": "20 nm",
+    "b": "8 nm",
+    "c": "200 nm",
+    "d": "0.8 nm (100 GHz)"
+   },
+   "ans": "d",
+   "exp": "DWDM uses 0.8 nm (100 GHz) spacing for 40-96+ channels, while CWDM uses 20 nm spacing."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "Which optical fibre window offers the lowest attenuation (about 0.2 dB/km)?",
+   "opts": {
+    "a": "1310 nm",
+    "b": "1550 nm",
+    "c": "850 nm",
+    "d": "650 nm"
+   },
+   "ans": "b",
+   "exp": "1550 nm has the lowest loss (~0.2 dB/km); 1310 nm (~0.35 dB/km) has zero dispersion and 850 nm is ~2.5 dB/km."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "A step-index fibre operates in single-mode if its V-number is:",
+   "opts": {
+    "a": "Greater than 2.405",
+    "b": "Equal to its numerical aperture",
+    "c": "Less than 2.405",
+    "d": "Greater than 10"
+   },
+   "ans": "c",
+   "exp": "Single-mode operation requires V = (2πa/λ)NA < 2.405."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "For a cellular system with cluster size N = 3, the co-channel reuse ratio D/R is:",
+   "opts": {
+    "a": "√3",
+    "b": "9",
+    "c": "3",
+    "d": "6"
+   },
+   "ans": "c",
+   "exp": "D/R = √(3N) = √9 = 3."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "Which statement about GSM is correct?",
+   "opts": {
+    "a": "It uses 200 kHz carriers, each divided into 8 TDMA time slots",
+    "b": "It uses 5 MHz carriers with WCDMA spreading",
+    "c": "It uses 1.25 MHz carriers separated by Walsh codes",
+    "d": "It uses OFDMA on the downlink and SC-FDMA on the uplink"
+   },
+   "ans": "a",
+   "exp": "GSM uses 200 kHz carriers with 8 TDMA slots and GMSK; WCDMA, IS-95 CDMA and LTE use the other schemes."
+  },
+  {
+   "sub": "B3. Telecommunications, Optical and Wireless Communication",
+   "q": "A geostationary (GEO) satellite orbits at an altitude of approximately:",
+   "opts": {
+    "a": "20,200 km",
+    "b": "2,000 km",
+    "c": "500 km",
+    "d": "35,786 km"
+   },
+   "ans": "d",
+   "exp": "GEO is at 35,786 km with a 24-hour period and ~250 ms one-way delay; GPS MEO is ~20,200 km and LEO is 500-2000 km."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In a PAL (Programmable Array Logic) device:",
+   "opts": {
+    "a": "The AND array is programmable and the OR array is fixed",
+    "b": "Both AND and OR arrays are programmable",
+    "c": "The AND array is fixed and the OR array is programmable",
+    "d": "Neither array is programmable"
+   },
+   "ans": "a",
+   "exp": "PAL has a programmable AND and fixed OR array; PLA has both programmable and PROM has a fixed AND (decoder) with programmable OR."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "The basic configurable logic block (CLB) of an FPGA is built mainly from:",
+   "opts": {
+    "a": "Fixed AND-OR arrays with fuses",
+    "b": "Look-up tables (LUTs) and flip-flops",
+    "c": "Cross-coupled inverters only",
+    "d": "Analog comparators"
+   },
+   "ans": "b",
+   "exp": "An FPGA is an array of CLBs (LUTs + flip-flops) with programmable routing, I/O blocks, block RAM and DSP slices."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In a masked gate array, customisation for a particular design is done by:",
+   "opts": {
+    "a": "Fabricating every mask layer from scratch",
+    "b": "Downloading a bitstream into SRAM cells",
+    "c": "Fabricating only the final metal interconnect layers",
+    "d": "Blowing fuses in the field"
+   },
+   "ans": "c",
+   "exp": "Gate array wafers are prefabricated with uncommitted gates; only the final metal layers are customised, lowering NRE and turnaround."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In RS-232, a mark (logic 1) is represented by a voltage of:",
+   "opts": {
+    "a": "-3 V to -15 V",
+    "b": "+3 V to +15 V",
+    "c": "0 V to +5 V",
+    "d": "-0.8 V to +0.8 V"
+   },
+   "ans": "a",
+   "exp": "RS-232 uses negative logic: mark/1 = -3 to -15 V and space/0 = +3 to +15 V."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In daisy-chain bus arbitration, the priority of a device is determined by:",
+   "opts": {
+    "a": "A random number generated at each request",
+    "b": "Its physical position along the grant line",
+    "c": "Collision detection on the bus",
+    "d": "The size of its data transfer"
+   },
+   "ans": "b",
+   "exp": "Daisy chaining is a centralised scheme where priority depends on a device's position in the chain."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "How many crosspoint switches does an 8 × 8 crossbar interconnection network require?",
+   "opts": {
+    "a": "64",
+    "b": "12",
+    "c": "16",
+    "d": "24"
+   },
+   "ans": "a",
+   "exp": "A crossbar needs N² = 64 switches (non-blocking), whereas an 8-input Omega network needs only (N/2)log2N = 12."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "The diameter of a hypercube interconnection network with 16 nodes is:",
+   "opts": {
+    "a": "8",
+    "b": "4",
+    "c": "16",
+    "d": "2"
+   },
+   "ans": "b",
+   "exp": "Hypercube diameter = log2N = log2 16 = 4."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "A grid of identical processing elements through which data pulse rhythmically, as used in Google's TPU matrix unit, is called a:",
+   "opts": {
+    "a": "Vector processor",
+    "b": "Dataflow machine",
+    "c": "Superscalar pipeline",
+    "d": "Systolic array"
+   },
+   "ans": "d",
+   "exp": "A systolic array passes data between neighbouring PEs each doing a simple operation; the TPU uses a systolic matrix-multiply unit."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "Which of the following is a Type 1 (bare-metal) hypervisor?",
+   "opts": {
+    "a": "Oracle VirtualBox",
+    "b": "VMware Workstation",
+    "c": "VMware ESXi",
+    "d": "Java Virtual Machine"
+   },
+   "ans": "c",
+   "exp": "ESXi, Hyper-V, Xen and KVM run directly on hardware; VirtualBox and VMware Workstation are Type 2 (hosted); the JVM is a process VM."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "Containers such as Docker differ from virtual machines in that they:",
+   "opts": {
+    "a": "Each run a complete guest OS on a hypervisor",
+    "b": "Require hardware-assisted virtualisation such as Intel VT-x",
+    "c": "Can only run a single Java program",
+    "d": "Share the host OS kernel and are isolated using namespaces and cgroups"
+   },
+   "ans": "d",
+   "exp": "Containers share the host kernel, making them lighter than VMs, with isolation provided by namespaces and cgroups."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In terms of integration scale, an IC containing 100 to 10,000 gates is classified as:",
+   "opts": {
+    "a": "MSI",
+    "b": "SSI",
+    "c": "LSI",
+    "d": "VLSI"
+   },
+   "ans": "c",
+   "exp": "SSI < 10 gates, MSI 10-100, LSI 100-10,000 and VLSI > 10,000 gates."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "A standard SRAM cell and a standard DRAM cell respectively consist of:",
+   "opts": {
+    "a": "1 transistor and 1 capacitor; 6 transistors",
+    "b": "4 transistors; 2 transistors",
+    "c": "6 transistors; 1 transistor and 1 capacitor",
+    "d": "6 transistors; 6 transistors and 1 capacitor"
+   },
+   "ans": "c",
+   "exp": "The SRAM cell is 6T (two cross-coupled inverters + two access transistors); the DRAM cell is 1T1C and needs refresh."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "Domino CMOS logic adds a static inverter after each dynamic stage mainly so that:",
+   "opts": {
+    "a": "No clock signal is needed",
+    "b": "Charge leakage is completely eliminated",
+    "c": "Inverting functions such as NAND can be implemented directly",
+    "d": "Stages can be cascaded, though only non-inverting functions can be implemented"
+   },
+   "ans": "d",
+   "exp": "The static inverter lets dynamic stages be cascaded safely, at the cost of implementing only non-inverting functions."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In Mead-Conway λ-based design rules, λ is defined as:",
+   "opts": {
+    "a": "The minimum feature size",
+    "b": "Half the minimum feature size",
+    "c": "Twice the minimum feature size",
+    "d": "The gate oxide thickness"
+   },
+   "ans": "b",
+   "exp": "All dimensions are multiples of λ (half the minimum feature size), e.g. poly width 2λ, making layouts scalable and foundry-independent."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "In LISP, the function CAR applied to a list returns:",
+   "opts": {
+    "a": "The list without its first element",
+    "b": "A new list built from two arguments",
+    "c": "The length of the list",
+    "d": "The first element of the list"
+   },
+   "ans": "d",
+   "exp": "CAR returns the first element, CDR returns the rest, and CONS constructs a list."
+  },
+  {
+   "sub": "B4. Digital Systems, Architecture and VLSI - Gaps",
+   "q": "Prolog program execution is based on:",
+   "opts": {
+    "a": "Unification and backtracking using depth-first SLD resolution over Horn clauses",
+    "b": "Prefix S-expressions evaluated by recursion",
+    "c": "Imperative assignment with loops",
+    "d": "Breadth-first search over production rules only"
+   },
+   "ans": "a",
+   "exp": "Prolog is a declarative language of Horn clauses (facts, rules, queries) executed by unification and depth-first, left-to-right backtracking."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "Which type of transparency hides where a resource is physically located in a distributed system?",
+   "opts": {
+    "a": "Access transparency",
+    "b": "Location transparency",
+    "c": "Replication transparency",
+    "d": "Concurrency transparency"
+   },
+   "ans": "b",
+   "exp": "Location transparency hides the physical location of a resource; access transparency hides differences in data representation and access."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "A distributed operating system differs from a network operating system in that it:",
+   "opts": {
+    "a": "Requires users to log in explicitly to remote machines",
+    "b": "Lets each machine keep its own independent OS",
+    "c": "Provides only file transfer between machines",
+    "d": "Makes multiple machines appear as a single system image"
+   },
+   "ans": "d",
+   "exp": "A network OS gives explicit remote access with each machine keeping its own OS; a distributed OS presents a single system image."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In remote procedure call (RPC), packing the parameters into a message is done by the:",
+   "opts": {
+    "a": "Client stub (marshalling)",
+    "b": "Server stub (unmarshalling)",
+    "c": "DNS resolver",
+    "d": "Network interface card"
+   },
+   "ans": "a",
+   "exp": "The client stub marshals parameters into a message; the server stub unmarshals them and calls the actual procedure."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "Which of the following is an example of a stateless server?",
+   "opts": {
+    "a": "An FTP server",
+    "b": "A database server holding sessions",
+    "c": "A server keeping per-client login sessions",
+    "d": "An HTTP server"
+   },
+   "ans": "d",
+   "exp": "HTTP and NFSv3 servers are stateless (simple recovery), whereas FTP and database sessions are stateful."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "Using Lamport's logical clocks, a process with clock C = 5 receives a message timestamped t = 9. Its new clock value is:",
+   "opts": {
+    "a": "9",
+    "b": "6",
+    "c": "15",
+    "d": "10"
+   },
+   "ans": "d",
+   "exp": "On receipt the process sets C = max(C, t) + 1 = max(5, 9) + 1 = 10."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In Cristian's algorithm, a client receives server time T = 10:00:00.000 and measures a round-trip time of 20 ms. It sets its clock to:",
+   "opts": {
+    "a": "10:00:00.000",
+    "b": "10:00:00.020",
+    "c": "10:00:00.010",
+    "d": "10:00:00.040"
+   },
+   "ans": "c",
+   "exp": "The client sets its clock to T + RTT/2 = 10:00:00.000 + 10 ms."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In the Bully election algorithm, the process chosen as coordinator is:",
+   "opts": {
+    "a": "The live process with the highest ID",
+    "b": "The process with the lowest ID",
+    "c": "The process that started the election",
+    "d": "A randomly chosen process"
+   },
+   "ans": "a",
+   "exp": "The Bully algorithm elects the highest-ID live process as coordinator."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "How many messages does the Ricart-Agrawala algorithm need per critical-section entry in a system of N = 5 processes?",
+   "opts": {
+    "a": "3",
+    "b": "10",
+    "c": "8",
+    "d": "4"
+   },
+   "ans": "c",
+   "exp": "Ricart-Agrawala needs 2(N - 1) = 2 × 4 = 8 messages; a centralised coordinator needs only 3."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "A system has MTTF = 990 hours and MTTR = 10 hours. Its availability is:",
+   "opts": {
+    "a": "90%",
+    "b": "99.9%",
+    "c": "99%",
+    "d": "98%"
+   },
+   "ans": "c",
+   "exp": "Availability = MTTF/(MTTF + MTTR) = 990/1000 = 0.99."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "To tolerate k = 2 Byzantine (arbitrary) failures, the minimum number of replicas required is:",
+   "opts": {
+    "a": "3",
+    "b": "5",
+    "c": "7",
+    "d": "6"
+   },
+   "ans": "c",
+   "exp": "Byzantine fault tolerance needs 3k + 1 = 7 replicas; crash failures need only k + 1."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In a quorum-based replicated store with N = 5 replicas, which read/write quorum sizes guarantee that every read overlaps the latest write?",
+   "opts": {
+    "a": "R = 3, W = 3",
+    "b": "R = 2, W = 3",
+    "c": "R = 1, W = 4",
+    "d": "R = 2, W = 2"
+   },
+   "ans": "a",
+   "exp": "Quorums must satisfy R + W > N; only 3 + 3 = 6 exceeds 5."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "According to the CAP theorem, during a network partition a distributed data store can guarantee only:",
+   "opts": {
+    "a": "Two of Consistency, Availability and Partition tolerance",
+    "b": "All three of Consistency, Availability and Partition tolerance",
+    "c": "Atomicity and Durability but not Isolation",
+    "d": "Consistency only if it uses two-phase commit"
+   },
+   "ans": "a",
+   "exp": "CAP states that only two of Consistency, Availability and Partition tolerance can be guaranteed during a partition."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "The main drawback of the two-phase commit (2PC) protocol is that:",
+   "opts": {
+    "a": "It cannot guarantee atomicity of distributed transactions",
+    "b": "Participants may block if the coordinator fails after they have voted YES",
+    "c": "It requires a pre-commit phase that adds an extra round of messages",
+    "d": "Participants never acknowledge the global decision"
+   },
+   "ans": "b",
+   "exp": "In 2PC, participants that voted YES must wait if the coordinator fails; 3PC adds a pre-commit phase to avoid this blocking."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In HDFS/GFS, file metadata is maintained by a single master (NameNode), and each data chunk is replicated by default:",
+   "opts": {
+    "a": "2 times",
+    "b": "3 times",
+    "c": "5 times",
+    "d": "Only once"
+   },
+   "ans": "b",
+   "exp": "GFS/HDFS store large 64-128 MB chunks replicated by default 3 times across commodity servers."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In the PaaS cloud service model, the customer is responsible for managing:",
+   "opts": {
+    "a": "The OS, middleware, runtime, applications and data",
+    "b": "Only use and configuration of the software",
+    "c": "The physical servers and network",
+    "d": "Only the applications and data"
+   },
+   "ans": "d",
+   "exp": "In PaaS the provider also manages OS, runtime and middleware (e.g. Google App Engine), leaving apps and data to the customer."
+  },
+  {
+   "sub": "B5. Distributed Systems and Cloud Computing",
+   "q": "In cloud virtualisation, NFV (Network Functions Virtualisation) refers to:",
+   "opts": {
+    "a": "Separating the control plane from the data plane",
+    "b": "Running network functions such as firewalls and routers as software",
+    "c": "Pooling disks into a SAN or NAS",
+    "d": "Delivering desktops to thin clients"
+   },
+   "ans": "b",
+   "exp": "NFV implements network functions in software; SDN separates control and data planes, and VDI virtualises desktops."
+  }
+ ]
+}

@@ -1,0 +1,2627 @@
+{
+ "chapter": "05",
+ "title": "Concept of Computer Network and Network Security System",
+ "subchapters": {
+  "5.1": "Introduction to Computer Network",
+  "5.2": "Data Link Layer",
+  "5.3": "Network Layer",
+  "5.4": "Transport Layer",
+  "5.5": "Application Layer",
+  "5.6": "Network Security"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "5.1",
+   "q": "What is a computer network?",
+   "opts": {
+    "a": "A device used to display information on a computer screen",
+    "b": "A collection of interconnected computers and devices that can communicate and share resources",
+    "c": "A type of software used to create documents and presentations",
+    "d": "The physical casing that protects a computer's internal components"
+   },
+   "ans": "b",
+   "exp": "A network is a set of interconnected autonomous devices that exchange data and share resources.",
+   "tick": "b",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "5.1",
+   "q": "What are nodes in a computer network?",
+   "opts": {
+    "a": "The computer that routes the data",
+    "b": "The computer that terminates the data",
+    "c": "The computer that originates the data",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Any device that originates, routes or terminates data on a network is a node.",
+   "tick": "d",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "5.1",
+   "q": "What is the full form of OSI?",
+   "opts": {
+    "a": "Optical Service Implementation",
+    "b": "Open Service Internet",
+    "c": "Open System Interconnection",
+    "d": "Operating System Interface"
+   },
+   "ans": "c",
+   "exp": "OSI stands for Open Systems Interconnection, the 7-layer reference model developed by ISO.",
+   "tick": "c",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "5.1",
+   "q": "The number of layers in the ISO OSI reference model is",
+   "opts": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "7"
+   },
+   "ans": "d",
+   "exp": "OSI has seven layers: physical, data link, network, transport, session, presentation and application.",
+   "tick": "d",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "5.1",
+   "q": "The TCP/IP model does not have a separate ______ layer, but the OSI model has it.",
+   "opts": {
+    "a": "Session",
+    "b": "Transport",
+    "c": "Application",
+    "d": "Network"
+   },
+   "ans": "a",
+   "exp": "TCP/IP merges the OSI session and presentation layers into its application layer.",
+   "tick": "a",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "5.1",
+   "q": "Which layer links the network support layers and the user support layers?",
+   "opts": {
+    "a": "Session layer",
+    "b": "Data link layer",
+    "c": "Transport layer",
+    "d": "Network layer"
+   },
+   "ans": "c",
+   "exp": "Layers 1–3 support the network and layers 5–7 support the user; the transport layer (4) links the two groups.",
+   "tick": "c",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "5.1",
+   "q": "The TCP/IP model was developed ______ the OSI model.",
+   "opts": {
+    "a": "Prior to",
+    "b": "After",
+    "c": "Simultaneous to",
+    "d": "With no link to"
+   },
+   "ans": "a",
+   "exp": "TCP/IP came from the ARPANET work of the 1970s, before ISO published OSI in 1984.",
+   "tick": "a",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "5.1",
+   "q": "Which layer is responsible for process-to-process delivery?",
+   "opts": {
+    "a": "Network layer",
+    "b": "Transport layer",
+    "c": "Session layer",
+    "d": "Data link layer"
+   },
+   "ans": "b",
+   "exp": "The transport layer uses port numbers to deliver data between processes; the network layer gives only host-to-host delivery.",
+   "tick": "b",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "5.1",
+   "q": "Which address does the transport layer use to identify a process on a host?",
+   "opts": {
+    "a": "Physical address",
+    "b": "Logical address",
+    "c": "Specific address",
+    "d": "Port address"
+   },
+   "ans": "d",
+   "exp": "A 16-bit port number identifies the process; the IP address identifies the host and the MAC address the interface.",
+   "tick": "d",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "5.1",
+   "q": "Which layer provides services directly to the user?",
+   "opts": {
+    "a": "Session layer",
+    "b": "Application layer",
+    "c": "Presentation layer",
+    "d": "Physical layer"
+   },
+   "ans": "b",
+   "exp": "The application layer is closest to the user and offers services such as web, mail and file transfer.",
+   "tick": "b",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "5.1",
+   "q": "The transmission data rate is decided by the",
+   "opts": {
+    "a": "Network layer",
+    "b": "Data link layer",
+    "c": "Physical layer",
+    "d": "Transport layer"
+   },
+   "ans": "c",
+   "exp": "The physical layer defines bit duration, encoding and therefore the data rate.",
+   "tick": "c",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "5.1",
+   "q": "The physical layer is concerned with",
+   "opts": {
+    "a": "Bit-by-bit delivery",
+    "b": "Process-to-process delivery",
+    "c": "Application-to-application delivery",
+    "d": "Port-to-port delivery"
+   },
+   "ans": "a",
+   "exp": "The physical layer moves individual bits over the medium; process/port delivery belongs to the transport layer.",
+   "tick": "a",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "5.1",
+   "q": "Which addresses are used on the Internet when employing the TCP/IP protocols?",
+   "opts": {
+    "a": "Physical and logical addresses only",
+    "b": "Port address only",
+    "c": "Specific address only",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "TCP/IP uses four levels of address: physical (MAC), logical (IP), port and specific (e.g. URL, e-mail).",
+   "tick": "d",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "5.1",
+   "q": "The PPP protocol operates at the ______ of the OSI model.",
+   "opts": {
+    "a": "Physical layer",
+    "b": "Data link layer",
+    "c": "Network layer",
+    "d": "Transport layer"
+   },
+   "ans": "b",
+   "exp": "Point-to-Point Protocol is a byte-oriented data link protocol used on serial point-to-point links.",
+   "tick": "b",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "5.1",
+   "q": "Which application layer protocol is used to send e-mail?",
+   "opts": {
+    "a": "HTTP",
+    "b": "FTP",
+    "c": "SMTP",
+    "d": "POP3"
+   },
+   "ans": "c",
+   "exp": "SMTP pushes mail from client to server and between servers; POP3/IMAP are used to retrieve mail.",
+   "tick": "c",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "5.1",
+   "q": "Encryption, compression and data translation are functions of which OSI layer?",
+   "opts": {
+    "a": "Session",
+    "b": "Application",
+    "c": "Transport",
+    "d": "Presentation"
+   },
+   "ans": "d",
+   "exp": "The presentation layer handles syntax and semantics of data: translation, encryption and compression.",
+   "tick": "d",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "5.1",
+   "q": "Which transmission medium provides the highest transmission speed in a network?",
+   "opts": {
+    "a": "Coaxial cable",
+    "b": "Twisted pair cable",
+    "c": "Optical fibre",
+    "d": "Electrical cable"
+   },
+   "ans": "c",
+   "exp": "Optical fibre has the largest bandwidth and lowest attenuation and is immune to electromagnetic interference.",
+   "tick": "c",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "5.1",
+   "q": "A single channel is shared by multiple signals by",
+   "opts": {
+    "a": "Analog modulation",
+    "b": "Multiplexing",
+    "c": "Digital modulation",
+    "d": "Phase modulation"
+   },
+   "ans": "b",
+   "exp": "Multiplexing (FDM, TDM, WDM, CDM) lets several signals share one link.",
+   "tick": "b",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "5.1",
+   "q": "Wireless transmission of signals can be done via",
+   "opts": {
+    "a": "Radio waves",
+    "b": "Microwaves",
+    "c": "Infrared",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "All three are unguided media; they differ in frequency, range and directionality.",
+   "tick": "d",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "5.1",
+   "q": "A local telephone network is an example of a ______ network.",
+   "opts": {
+    "a": "Packet switched",
+    "b": "Circuit switched",
+    "c": "Bit switched",
+    "d": "Line switched"
+   },
+   "ans": "b",
+   "exp": "The PSTN reserves a dedicated path for the duration of a call; the Internet, by contrast, is packet switched.",
+   "tick": "b",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "5.1",
+   "q": "Most packet switches use the principle of",
+   "opts": {
+    "a": "Stop and wait",
+    "b": "Store and forward",
+    "c": "Store and wait",
+    "d": "Stop and forward"
+   },
+   "ans": "b",
+   "exp": "A packet switch receives the complete packet, checks it and then forwards it on the outgoing link.",
+   "tick": "b",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "5.1",
+   "q": "The physical or logical arrangement of a network is called",
+   "opts": {
+    "a": "Topology",
+    "b": "Routing",
+    "c": "Networking",
+    "d": "Control"
+   },
+   "ans": "a",
+   "exp": "Topology describes how nodes and links are arranged (bus, star, ring, mesh, tree, hybrid).",
+   "tick": "a",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "5.1",
+   "q": "Which topology requires a central controller or hub?",
+   "opts": {
+    "a": "Mesh",
+    "b": "Ring",
+    "c": "Star",
+    "d": "Bus"
+   },
+   "ans": "c",
+   "exp": "In a star every node has a dedicated link to a central hub or switch.",
+   "tick": "c",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "5.1",
+   "q": "Which topology requires a multipoint connection?",
+   "opts": {
+    "a": "Star",
+    "b": "Mesh",
+    "c": "Ring",
+    "d": "Bus"
+   },
+   "ans": "d",
+   "exp": "In a bus all stations tap into one shared backbone cable, which is a multipoint link.",
+   "tick": "d",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "5.1",
+   "q": "How many duplex links are needed to fully connect 8 devices in a mesh topology?",
+   "opts": {
+    "a": "28",
+    "b": "56",
+    "c": "16",
+    "d": "64"
+   },
+   "ans": "a",
+   "exp": "Links = n(n − 1)/2 = 8 × 7 / 2 = 28; 56 would count each link twice.",
+   "tick": "a",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "5.2",
+   "q": "Which error detection method uses one's complement arithmetic?",
+   "opts": {
+    "a": "Simple parity check",
+    "b": "Two-dimensional parity check",
+    "c": "CRC",
+    "d": "Checksum"
+   },
+   "ans": "d",
+   "exp": "The Internet checksum adds words in one's complement arithmetic and sends the complement of the sum.",
+   "tick": "d",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "5.2",
+   "q": "Which error detection method consists of just one redundant bit per data unit?",
+   "opts": {
+    "a": "Simple parity check",
+    "b": "Two-dimensional parity check",
+    "c": "CRC",
+    "d": "Checksum"
+   },
+   "ans": "a",
+   "exp": "A simple parity check appends a single even or odd parity bit to each data unit.",
+   "tick": "a",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "5.2",
+   "q": "In cyclic redundancy checking, what is the CRC?",
+   "opts": {
+    "a": "The divisor",
+    "b": "The quotient",
+    "c": "The dividend",
+    "d": "The remainder"
+   },
+   "ans": "d",
+   "exp": "The remainder of the modulo-2 division is the CRC that is appended to the data.",
+   "tick": "d",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "5.2",
+   "q": "In cyclic redundancy checking, the divisor is ______ the CRC.",
+   "opts": {
+    "a": "The same size as",
+    "b": "One bit less than",
+    "c": "One bit more than",
+    "d": "Two bits more than"
+   },
+   "ans": "c",
+   "exp": "An r-bit CRC is produced by an (r + 1)-bit generator, so the divisor is one bit longer (some answer keys wrongly say \"one bit less\").",
+   "tick": "c",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "5.2",
+   "q": "A ______ error means that two or more bits in the data unit have changed.",
+   "opts": {
+    "a": "Double-bit",
+    "b": "Burst",
+    "c": "Single-bit",
+    "d": "None of the above"
+   },
+   "ans": "b",
+   "exp": "A burst error is a change of two or more bits, measured from the first to the last corrupted bit.",
+   "tick": "b",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "5.2",
+   "q": "In ______ error correction, the receiver corrects errors without requesting retransmission.",
+   "opts": {
+    "a": "Backward",
+    "b": "Onward",
+    "c": "Forward",
+    "d": "None of the above"
+   },
+   "ans": "c",
+   "exp": "Forward Error Correction (FEC) sends enough redundancy for the receiver to fix errors itself.",
+   "tick": "c",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "5.2",
+   "q": "In ______ error correction, the receiver asks the sender to send the data again.",
+   "opts": {
+    "a": "Forward",
+    "b": "Backward",
+    "c": "Retransmission-free",
+    "d": "None of the above"
+   },
+   "ans": "b",
+   "exp": "Backward error correction (ARQ) detects the error and requests retransmission.",
+   "tick": "b",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "5.2",
+   "q": "Coding schemes can be divided into two broad categories:",
+   "opts": {
+    "a": "Block and linear",
+    "b": "Linear and nonlinear",
+    "c": "Block and convolution",
+    "d": "None of the above"
+   },
+   "ans": "c",
+   "exp": "Codes are either block codes (each block coded independently) or convolutional codes (with memory).",
+   "tick": "c",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "5.2",
+   "q": "In modulo-2 arithmetic, which two operations give the same result?",
+   "opts": {
+    "a": "Addition and multiplication",
+    "b": "Addition and division",
+    "c": "Addition and subtraction",
+    "d": "None of the above"
+   },
+   "ans": "c",
+   "exp": "Both modulo-2 addition and subtraction are XOR with no carry or borrow.",
+   "tick": "c",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "5.2",
+   "q": "When r redundant bits are added to k data bits, the resulting n-bit blocks (n = k + r) are called",
+   "opts": {
+    "a": "Datawords",
+    "b": "Blockwords",
+    "c": "Codewords",
+    "d": "None of the above"
+   },
+   "ans": "c",
+   "exp": "The k-bit unit is the dataword; after adding redundancy the n-bit unit is the codeword.",
+   "tick": "c",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "5.2",
+   "q": "The number of positions in which two equal-length words differ is called the",
+   "opts": {
+    "a": "Hamming code",
+    "b": "Hamming distance",
+    "c": "Hamming rule",
+    "d": "Parity distance"
+   },
+   "ans": "b",
+   "exp": "Hamming distance = number of 1s in the XOR of the two words.",
+   "tick": "b",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "5.2",
+   "q": "The ______ of errors is more difficult than the ______.",
+   "opts": {
+    "a": "Correction; detection",
+    "b": "Detection; correction",
+    "c": "Creation; correction",
+    "d": "Creation; detection"
+   },
+   "ans": "a",
+   "exp": "Correction must locate the erroneous bits as well as notice them, so it needs more redundancy.",
+   "tick": "a",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "5.2",
+   "q": "The data link layer takes packets from the ______ and encapsulates them into frames.",
+   "opts": {
+    "a": "Physical layer",
+    "b": "Network layer",
+    "c": "Transport layer",
+    "d": "Application layer"
+   },
+   "ans": "b",
+   "exp": "The DLL receives packets from the network layer above and frames them for the physical layer.",
+   "tick": "b",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "5.2",
+   "q": "Which of the following tasks is NOT done by the data link layer?",
+   "opts": {
+    "a": "Framing",
+    "b": "Error control",
+    "c": "Flow control",
+    "d": "Channel coding"
+   },
+   "ans": "d",
+   "exp": "Channel (line) coding and modulation are physical-layer functions.",
+   "tick": "d",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "5.2",
+   "q": "Which sublayer of the data link layer performs functions that depend on the type of medium?",
+   "opts": {
+    "a": "Logical link control sublayer",
+    "b": "Media access control sublayer",
+    "c": "Network interface control sublayer",
+    "d": "Error control sublayer"
+   },
+   "ans": "b",
+   "exp": "The MAC sublayer is medium dependent (CSMA/CD, token passing, 802.11 access).",
+   "tick": "b",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "5.2",
+   "q": "The automatic repeat request (ARQ) error management mechanism is provided by the",
+   "opts": {
+    "a": "Logical link control sublayer",
+    "b": "Media access control sublayer",
+    "c": "Network interface control sublayer",
+    "d": "Application access control sublayer"
+   },
+   "ans": "a",
+   "exp": "Flow and error control including ARQ are LLC (IEEE 802.2) functions.",
+   "tick": "a",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "5.2",
+   "q": "Which of the following is a data link protocol?",
+   "opts": {
+    "a": "Ethernet",
+    "b": "Point-to-point protocol",
+    "c": "HDLC",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Ethernet, PPP and HDLC all define framing and link control at layer 2.",
+   "tick": "d",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "5.2",
+   "q": "Which of the following are multiple access protocols for channel access control?",
+   "opts": {
+    "a": "CSMA/CD only",
+    "b": "CSMA/CA only",
+    "c": "Both CSMA/CD and CSMA/CA",
+    "d": "HDLC"
+   },
+   "ans": "c",
+   "exp": "CSMA/CD (Ethernet) and CSMA/CA (Wi-Fi) are both random access MAC protocols; HDLC is a link protocol.",
+   "tick": "c",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "5.2",
+   "q": "Data 100100 is sent using CRC with generator 1101. What is the transmitted codeword?",
+   "opts": {
+    "a": "100100001",
+    "b": "100100110",
+    "c": "100100000",
+    "d": "100100101"
+   },
+   "ans": "a",
+   "exp": "Append 3 zeros (100100000), divide by 1101 using XOR; remainder = 001, so codeword = 100100001.",
+   "tick": "a",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "5.2",
+   "q": "How many redundant bits are needed for Hamming code with 7 data bits?",
+   "opts": {
+    "a": "3",
+    "b": "5",
+    "c": "4",
+    "d": "7"
+   },
+   "ans": "c",
+   "exp": "2^{r} ≥ m + r + 1: r = 3 gives 8 < 11; r = 4 gives 16 ≥ 12, so 4 bits.",
+   "tick": "c",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "5.2",
+   "q": "A received Hamming(7,4) word 0110001 gives syndrome C4C2C1 = 110. Which bit is in error?",
+   "opts": {
+    "a": "Bit 3",
+    "b": "Bit 4",
+    "c": "Bit 5",
+    "d": "Bit 6"
+   },
+   "ans": "d",
+   "exp": "The syndrome 110 in binary is 6, so bit position 6 is flipped; the corrected word is 0110011.",
+   "tick": "d",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "5.2",
+   "q": "A code has minimum Hamming distance 5. How many errors can it correct?",
+   "opts": {
+    "a": "2",
+    "b": "4",
+    "c": "1",
+    "d": "5"
+   },
+   "ans": "a",
+   "exp": "d_{min} ≥ 2t + 1 → 5 ≥ 2t + 1 → t = 2 (it can detect up to 4).",
+   "tick": "a",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "5.2",
+   "q": "The maximum throughput of pure ALOHA is approximately",
+   "opts": {
+    "a": "36.8%",
+    "b": "50%",
+    "c": "18.4%",
+    "d": "100%"
+   },
+   "ans": "c",
+   "exp": "S = G e^{−2G} peaks at 1/(2e) ≈ 0.184 when G = 0.5; 36.8% is slotted ALOHA.",
+   "tick": "c",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "5.2",
+   "q": "The vulnerable time of slotted ALOHA compared with pure ALOHA is",
+   "opts": {
+    "a": "Twice",
+    "b": "Half",
+    "c": "Same",
+    "d": "Four times"
+   },
+   "ans": "b",
+   "exp": "Pure ALOHA vulnerable time is 2 T_{fr}; slotted ALOHA reduces it to T_{fr}.",
+   "tick": "b",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "5.2",
+   "q": "In a 10 Mbps CSMA/CD network the maximum round-trip propagation time is 51.2 μs. What is the minimum frame size?",
+   "opts": {
+    "a": "256 bits",
+    "b": "512 bits",
+    "c": "1024 bits",
+    "d": "64 bits"
+   },
+   "ans": "b",
+   "exp": "L_{min} = 2T_{p} × R = 51.2 μs × 10 Mbps = 512 bits = 64 bytes.",
+   "tick": "b",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "5.2",
+   "q": "Which CSMA persistence method is used by classic Ethernet?",
+   "opts": {
+    "a": "Non-persistent",
+    "b": "p-persistent",
+    "c": "O-persistent",
+    "d": "1-persistent"
+   },
+   "ans": "d",
+   "exp": "Ethernet senses continuously and transmits with probability 1 as soon as the line is idle.",
+   "tick": "d",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "5.2",
+   "q": "The RTS/CTS mechanism in IEEE 802.11 mainly solves the",
+   "opts": {
+    "a": "Hidden terminal problem",
+    "b": "Count-to-infinity problem",
+    "c": "Exposed bit problem",
+    "d": "Runt frame problem"
+   },
+   "ans": "a",
+   "exp": "RTS/CTS lets stations that cannot hear the sender learn about the transmission from the receiver's CTS.",
+   "tick": "a",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "5.2",
+   "q": "With a 3-bit sequence number, the maximum sender window size in Go-Back-N ARQ is",
+   "opts": {
+    "a": "8",
+    "b": "4",
+    "c": "7",
+    "d": "3"
+   },
+   "ans": "c",
+   "exp": "Go-Back-N window ≤ 2^{m} − 1 = 7; Selective Repeat would allow 2^{m−1} = 4.",
+   "tick": "c",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "5.2",
+   "q": "Which statement about HDLC and PPP is correct?",
+   "opts": {
+    "a": "HDLC is byte-oriented and PPP is bit-oriented",
+    "b": "PPP supports PAP/CHAP authentication; HDLC does not",
+    "c": "HDLC has no error detection",
+    "d": "PPP supports multipoint links"
+   },
+   "ans": "b",
+   "exp": "PPP adds authentication and NCPs; HDLC is bit-oriented, has an FCS and supports multipoint links.",
+   "tick": "b",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "5.2",
+   "q": "What is the start frame delimiter (SFD) in an Ethernet frame?",
+   "opts": {
+    "a": "10101010",
+    "b": "10101011",
+    "c": "00000000",
+    "d": "11111111"
+   },
+   "ans": "b",
+   "exp": "The 7-byte preamble is 10101010 repeated; the SFD ends with 11 to mark the start of the frame.",
+   "tick": "b",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "5.2",
+   "q": "An Ethernet frame shorter than the IEEE 802.3 minimum of 64 bytes is called a",
+   "opts": {
+    "a": "Short frame",
+    "b": "Mini frame",
+    "c": "Jumbo frame",
+    "d": "Runt frame"
+   },
+   "ans": "d",
+   "exp": "Frames under 64 bytes, usually collision fragments, are runts.",
+   "tick": "d",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "5.2",
+   "q": "How many bits are used for the VLAN identifier in an IEEE 802.1Q tag?",
+   "opts": {
+    "a": "8",
+    "b": "12",
+    "c": "16",
+    "d": "32"
+   },
+   "ans": "b",
+   "exp": "The 4-byte 802.1Q tag holds a 12-bit VLAN ID, giving 4094 usable VLANs.",
+   "tick": "b",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "5.2",
+   "q": "Bit stuffing in HDLC inserts a 0 after",
+   "opts": {
+    "a": "Every 8 bits",
+    "b": "Four consecutive 1s",
+    "c": "Five consecutive 1s",
+    "d": "Six consecutive 1s"
+   },
+   "ans": "c",
+   "exp": "Stuffing a 0 after five 1s ensures the flag 01111110 never appears inside data.",
+   "tick": "c",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "5.2",
+   "q": "Which IEEE standard operates only in the 5 GHz band with a maximum rate of 54 Mbps?",
+   "opts": {
+    "a": "802.11a",
+    "b": "802.11b",
+    "c": "802.11g",
+    "d": "802.11n"
+   },
+   "ans": "a",
+   "exp": "802.11a uses OFDM at 5 GHz for 54 Mbps; 802.11g gives 54 Mbps at 2.4 GHz and 802.11b gives 11 Mbps.",
+   "tick": "a",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "5.3",
+   "q": "The network layer is concerned with ______ of data.",
+   "opts": {
+    "a": "Bits",
+    "b": "Frames",
+    "c": "Packets",
+    "d": "Bytes"
+   },
+   "ans": "c",
+   "exp": "The network layer PDU is the packet (datagram); frames belong to layer 2 and bits to layer 1.",
+   "tick": "c",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "5.3",
+   "q": "Which one of the following is NOT a function of the network layer?",
+   "opts": {
+    "a": "Routing",
+    "b": "Inter-networking",
+    "c": "Congestion control",
+    "d": "Error control"
+   },
+   "ans": "d",
+   "exp": "Data error control is handled by the data link and transport layers; IP checks only its header.",
+   "tick": "d",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "5.3",
+   "q": "A 4-byte IP address consists of",
+   "opts": {
+    "a": "Only network address",
+    "b": "Only host address",
+    "c": "Network address and host address",
+    "d": "Network address and MAC address"
+   },
+   "ans": "c",
+   "exp": "Every IPv4 address has a netid and a hostid separated by the subnet mask.",
+   "tick": "c",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "5.3",
+   "q": "In a virtual circuit network, each packet contains",
+   "opts": {
+    "a": "Full source and destination address",
+    "b": "A short VC number",
+    "c": "Only source address",
+    "d": "Only destination address"
+   },
+   "ans": "b",
+   "exp": "After circuit setup, packets carry only a short virtual-circuit identifier; datagram packets carry full addresses.",
+   "tick": "b",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "5.3",
+   "q": "Which of the following routing algorithms can be used for network layer design?",
+   "opts": {
+    "a": "Shortest path algorithm",
+    "b": "Distance vector routing",
+    "c": "Link state routing",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "All three are network-layer routing algorithms.",
+   "tick": "d",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "5.3",
+   "q": "A subset of a network that includes all the routers but contains no loops is called a",
+   "opts": {
+    "a": "Spanning tree",
+    "b": "Spider structure",
+    "c": "Spider tree",
+    "d": "Special tree"
+   },
+   "ans": "a",
+   "exp": "A spanning tree connects all routers without loops and is used for broadcast and multicast routing.",
+   "tick": "a",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "5.3",
+   "q": "Which one of the following is NOT used for congestion control?",
+   "opts": {
+    "a": "Traffic aware routing",
+    "b": "Admission control",
+    "c": "Load shedding",
+    "d": "Routing information protocol"
+   },
+   "ans": "d",
+   "exp": "RIP is a distance-vector routing protocol, not a congestion control technique.",
+   "tick": "d",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "5.3",
+   "q": "The network layer protocol of the Internet is",
+   "opts": {
+    "a": "Ethernet",
+    "b": "Internet protocol",
+    "c": "Hypertext transfer protocol",
+    "d": "File transfer protocol"
+   },
+   "ans": "b",
+   "exp": "IP is the Internet's network-layer protocol; Ethernet is layer 2, HTTP and FTP are application protocols.",
+   "tick": "b",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "5.3",
+   "q": "ICMP is primarily used for",
+   "opts": {
+    "a": "Error and diagnostic functions",
+    "b": "Addressing",
+    "c": "Forwarding",
+    "d": "Routing"
+   },
+   "ans": "a",
+   "exp": "ICMP reports errors (unreachable, time exceeded) and supports diagnostics such as ping and traceroute.",
+   "tick": "a",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "5.3",
+   "q": "What is the subnet mask of a Class C network divided into 4 subnets?",
+   "opts": {
+    "a": "255.255.255.192",
+    "b": "255.255.255.240",
+    "c": "255.255.255.248",
+    "d": "255.255.255.224"
+   },
+   "ans": "a",
+   "exp": "4 subnets need 2 borrowed bits → /26 → 255.255.255.192 (the old 2^{s} − 2 rule would give .224, as some keys show).",
+   "tick": "a",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "5.3",
+   "q": "How many subnets and hosts per subnet are possible with mask 255.255.255.240 on a Class C network?",
+   "opts": {
+    "a": "8 subnets, 14 hosts each",
+    "b": "16 subnets, 16 hosts each",
+    "c": "16 subnets, 14 hosts each",
+    "d": "8 subnets, 16 hosts each"
+   },
+   "ans": "c",
+   "exp": ".240 borrows 4 bits → 2^{4} = 16 subnets; 4 host bits → 2^{4} − 2 = 14 usable hosts.",
+   "tick": "c",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "5.3",
+   "q": "Given 192.168.1.0/26, which of the following is a valid subnet (network) address?",
+   "opts": {
+    "a": "192.168.1.64",
+    "b": "192.168.1.32",
+    "c": "192.168.1.96",
+    "d": "192.168.1.16"
+   },
+   "ans": "a",
+   "exp": "The /26 block size is 64, so subnets start at .0, .64, .128 and .192.",
+   "tick": "a",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "5.3",
+   "q": "For 172.16.0.0/20, how many usable host addresses are there in each subnet?",
+   "opts": {
+    "a": "2046",
+    "b": "4094",
+    "c": "1022",
+    "d": "8190"
+   },
+   "ans": "b",
+   "exp": "32 − 20 = 12 host bits → 2^{12} − 2 = 4094.",
+   "tick": "b",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "5.3",
+   "q": "What is the broadcast address of the subnet 10.0.0.0/28?",
+   "opts": {
+    "a": "10.0.0.16",
+    "b": "10.0.0.31",
+    "c": "10.0.0.14",
+    "d": "10.0.0.15"
+   },
+   "ans": "d",
+   "exp": "A /28 block has 16 addresses (.0 to .15); the last, 10.0.0.15, is the broadcast address.",
+   "tick": "d",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "5.3",
+   "q": "The host 192.168.1.100/26 belongs to which network?",
+   "opts": {
+    "a": "192.168.1.0",
+    "b": "192.168.1.96",
+    "c": "192.168.1.64",
+    "d": "192.168.1.128"
+   },
+   "ans": "c",
+   "exp": "Block size 64; 100 lies in the range 64–127, so the network is 192.168.1.64 and the broadcast .127.",
+   "tick": "c",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "5.3",
+   "q": "What is the network address of host 172.16.45.14/20?",
+   "opts": {
+    "a": "172.16.0.0",
+    "b": "172.16.32.0",
+    "c": "172.16.40.0",
+    "d": "172.16.45.0"
+   },
+   "ans": "b",
+   "exp": "/20 mask in the third octet is 240, block 16; 45 lies in 32–47, so the network is 172.16.32.0.",
+   "tick": "b",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "5.3",
+   "q": "Which prefix is the best choice for a point-to-point WAN link needing two host addresses?",
+   "opts": {
+    "a": "/28",
+    "b": "/29",
+    "c": "/32",
+    "d": "/30"
+   },
+   "ans": "d",
+   "exp": "A /30 gives 4 addresses with exactly 2 usable hosts, the classic VLSM choice for serial links.",
+   "tick": "d",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "5.3",
+   "q": "Which of the following is a private IP address?",
+   "opts": {
+    "a": "172.32.10.5",
+    "b": "192.169.1.1",
+    "c": "172.20.15.1",
+    "d": "11.0.0.1"
+   },
+   "ans": "c",
+   "exp": "The private Class B range is 172.16.0.0 to 172.31.255.255; 172.32.x.x and 192.169.x.x are public.",
+   "tick": "c",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "5.3",
+   "q": "Which address range is reserved for IPv4 multicast?",
+   "opts": {
+    "a": "224.0.0.0 – 239.255.255.255",
+    "b": "192.0.0.0 – 223.255.255.255",
+    "c": "240.0.0.0 – 255.255.255.255",
+    "d": "128.0.0.0 – 191.255.255.255"
+   },
+   "ans": "a",
+   "exp": "Class D (first bits 1110) is used for multicast groups.",
+   "tick": "a",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "5.3",
+   "q": "The routes 200.1.0.0/24, 200.1.1.0/24, 200.1.2.0/24 and 200.1.3.0/24 can be summarised as",
+   "opts": {
+    "a": "200.1.0.0/23",
+    "b": "200.1.0.0/22",
+    "c": "200.1.0.0/21",
+    "d": "200.1.0.0/16"
+   },
+   "ans": "b",
+   "exp": "Four contiguous /24 blocks share their first 22 bits, so the supernet is 200.1.0.0/22.",
+   "tick": "b",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "5.3",
+   "q": "A 4000-byte IPv4 datagram (20-byte header) crosses a link with MTU 1500. What is the fragment offset of the third fragment?",
+   "opts": {
+    "a": "185",
+    "b": "2960",
+    "c": "370",
+    "d": "296"
+   },
+   "ans": "c",
+   "exp": "Each fragment carries 1480 data bytes; the third starts at byte 2960, and 2960/8 = 370 because the offset is counted in 8-byte units.",
+   "tick": "c",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "5.3",
+   "q": "The maximum hop count supported by RIP is",
+   "opts": {
+    "a": "15",
+    "b": "16",
+    "c": "255",
+    "d": "30"
+   },
+   "ans": "a",
+   "exp": "RIP treats 16 as infinity (unreachable), so the largest valid hop count is 15.",
+   "tick": "a",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "5.3",
+   "q": "OSPF uses which algorithm to compute routes?",
+   "opts": {
+    "a": "Bellman-Ford",
+    "b": "Dijkstra's shortest path first",
+    "c": "Diffusing update algorithm",
+    "d": "Path vector"
+   },
+   "ans": "b",
+   "exp": "OSPF is a link-state protocol that runs Dijkstra's SPF on its link-state database.",
+   "tick": "b",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "5.3",
+   "q": "BGP is best described as a",
+   "opts": {
+    "a": "Distance vector IGP",
+    "b": "Link state IGP",
+    "c": "Path vector EGP",
+    "d": "Hybrid IGP"
+   },
+   "ans": "c",
+   "exp": "BGP-4 is the Internet's path-vector exterior gateway protocol and runs over TCP port 179.",
+   "tick": "c",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "5.3",
+   "q": "Which problem is typical of distance vector routing?",
+   "opts": {
+    "a": "Count-to-infinity",
+    "b": "Hidden terminal",
+    "c": "Need for full topology database",
+    "d": "LSA flooding storms"
+   },
+   "ans": "a",
+   "exp": "Bad news propagates slowly in distance vector protocols; split horizon and poison reverse reduce it.",
+   "tick": "a",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "5.3",
+   "q": "How many bits long is an IPv6 address?",
+   "opts": {
+    "a": "32",
+    "b": "64",
+    "c": "256",
+    "d": "128"
+   },
+   "ans": "d",
+   "exp": "IPv6 uses 128-bit addresses written as eight 16-bit hexadecimal groups.",
+   "tick": "d",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "5.3",
+   "q": "Which is the correct abbreviation of 2041:0000:140F:0000:0000:0000:875B:131B?",
+   "opts": {
+    "a": "2041::140F::875B:131B",
+    "b": "2041:0:140F::875B:131B",
+    "c": "2041:140F::875B:131B",
+    "d": "2041:0:140F:0:875B:131B"
+   },
+   "ans": "b",
+   "exp": "Leading zeros may be dropped and \"::\" may replace one run of zero groups only once; option A uses \"::\" twice.",
+   "tick": "b",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "5.3",
+   "q": "Which type of address does IPv6 NOT support?",
+   "opts": {
+    "a": "Unicast",
+    "b": "Multicast",
+    "c": "Broadcast",
+    "d": "Anycast"
+   },
+   "ans": "c",
+   "exp": "IPv6 replaces broadcast with multicast (e.g. FF02::1) and adds anycast.",
+   "tick": "c",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "5.3",
+   "q": "The base header of IPv6 is",
+   "opts": {
+    "a": "40 bytes fixed",
+    "b": "20 to 60 bytes",
+    "c": "20 bytes fixed",
+    "d": "64 bytes"
+   },
+   "ans": "a",
+   "exp": "IPv6 uses a fixed 40-byte base header with optional extension headers; 20–60 bytes is IPv4.",
+   "tick": "a",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "5.3",
+   "q": "Running IPv4 and IPv6 simultaneously on the same device is called",
+   "opts": {
+    "a": "Tunnelling",
+    "b": "Header translation",
+    "c": "NAT64",
+    "d": "Dual stack"
+   },
+   "ans": "d",
+   "exp": "Dual stack runs both protocol stacks; tunnelling encapsulates IPv6 inside IPv4.",
+   "tick": "d",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "5.3",
+   "q": "ARP is used to find the",
+   "opts": {
+    "a": "IP address from a MAC address",
+    "b": "MAC address from an IP address",
+    "c": "Port number from an IP address",
+    "d": "Domain name from an IP address"
+   },
+   "ans": "b",
+   "exp": "ARP resolves a known IP to a MAC via a broadcast request; RARP does the reverse.",
+   "tick": "b",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "5.3",
+   "q": "Which NAT type lets many private hosts share a single public IP address using port numbers?",
+   "opts": {
+    "a": "Static NAT",
+    "b": "Dynamic NAT",
+    "c": "PAT (NAT overload)",
+    "d": "Twice NAT"
+   },
+   "ans": "c",
+   "exp": "Port Address Translation distinguishes inside hosts by translated source port numbers.",
+   "tick": "c",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "5.3",
+   "q": "Traceroute discovers the routers on a path by relying on which ICMP message?",
+   "opts": {
+    "a": "Echo reply",
+    "b": "Redirect",
+    "c": "Source quench",
+    "d": "Time exceeded"
+   },
+   "ans": "d",
+   "exp": "Packets are sent with increasing TTL; each router that decrements TTL to 0 returns ICMP Time Exceeded (type 11).",
+   "tick": "d",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "5.3",
+   "q": "Which IP protocol number identifies TCP in the IPv4 Protocol field?",
+   "opts": {
+    "a": "1",
+    "b": "6",
+    "c": "17",
+    "d": "89"
+   },
+   "ans": "b",
+   "exp": "1 = ICMP, 6 = TCP, 17 = UDP, 89 = OSPF.",
+   "tick": "b",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "5.4",
+   "q": "Which protocol is responsible for error detection and correction (by retransmission) at the transport layer?",
+   "opts": {
+    "a": "UDP",
+    "b": "TCP",
+    "c": "ICMP",
+    "d": "ARP"
+   },
+   "ans": "b",
+   "exp": "TCP uses checksums, acknowledgements and retransmission; UDP has only an optional checksum and no recovery.",
+   "tick": "b",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "5.4",
+   "q": "The size of a port number is",
+   "opts": {
+    "a": "8 bits",
+    "b": "32 bits",
+    "c": "16 bits",
+    "d": "48 bits"
+   },
+   "ans": "c",
+   "exp": "Port numbers are 16-bit values from 0 to 65 535.",
+   "tick": "c",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "5.4",
+   "q": "The range of well-known port numbers is",
+   "opts": {
+    "a": "0 – 1023",
+    "b": "1024 – 49 151",
+    "c": "49 152 – 65 535",
+    "d": "0 – 255"
+   },
+   "ans": "a",
+   "exp": "IANA reserves 0–1023 for well-known services; 1024–49 151 are registered and 49 152 upwards are dynamic.",
+   "tick": "a",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "5.4",
+   "q": "A socket address is the combination of",
+   "opts": {
+    "a": "MAC address and IP address",
+    "b": "IP address and subnet mask",
+    "c": "Port number and MAC address",
+    "d": "IP address and port number"
+   },
+   "ans": "d",
+   "exp": "A socket address such as 192.168.1.10:80 identifies a process on a specific host.",
+   "tick": "d",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "5.4",
+   "q": "The UDP header length is",
+   "opts": {
+    "a": "8 bytes",
+    "b": "20 bytes",
+    "c": "16 bytes",
+    "d": "20 – 60 bytes"
+   },
+   "ans": "a",
+   "exp": "UDP has four 16-bit fields (source port, destination port, length, checksum) = 8 bytes.",
+   "tick": "a",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "5.4",
+   "q": "The TCP header size ranges from",
+   "opts": {
+    "a": "8 to 20 bytes",
+    "b": "20 to 40 bytes",
+    "c": "20 to 60 bytes",
+    "d": "40 bytes fixed"
+   },
+   "ans": "c",
+   "exp": "The 4-bit header-length field counts 4-byte words from 5 to 15, i.e. 20 to 60 bytes.",
+   "tick": "c",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "5.4",
+   "q": "Which of the following applications normally uses UDP?",
+   "opts": {
+    "a": "HTTP",
+    "b": "SMTP",
+    "c": "FTP",
+    "d": "DNS query"
+   },
+   "ans": "d",
+   "exp": "DNS queries use UDP port 53 for speed; HTTP, SMTP and FTP need TCP's reliability.",
+   "tick": "d",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "5.4",
+   "q": "The correct order of the TCP three-way handshake is",
+   "opts": {
+    "a": "SYN, ACK, SYN+ACK",
+    "b": "SYN, SYN+ACK, ACK",
+    "c": "ACK, SYN, FIN",
+    "d": "SYN, FIN, ACK"
+   },
+   "ans": "b",
+   "exp": "The client sends SYN, the server replies SYN+ACK, and the client confirms with ACK.",
+   "tick": "b",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "5.4",
+   "q": "A TCP segment carries data bytes numbered 1001 to 1500. What acknowledgement number will the receiver send?",
+   "opts": {
+    "a": "1500",
+    "b": "1000",
+    "c": "1501",
+    "d": "2001"
+   },
+   "ans": "c",
+   "exp": "TCP ACKs are cumulative and give the next byte expected, which is 1501.",
+   "tick": "c",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "5.4",
+   "q": "Which TCP flag is used to abort a connection immediately?",
+   "opts": {
+    "a": "RST",
+    "b": "FIN",
+    "c": "PSH",
+    "d": "URG"
+   },
+   "ans": "a",
+   "exp": "RST resets the connection at once; FIN performs an orderly close.",
+   "tick": "a",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "5.4",
+   "q": "The TIME_WAIT state in TCP lasts for",
+   "opts": {
+    "a": "One RTT",
+    "b": "2 × MSL",
+    "c": "30 seconds always",
+    "d": "Until the next SYN"
+   },
+   "ans": "b",
+   "exp": "The active closer waits twice the maximum segment lifetime so a lost final ACK can be resent and old duplicates expire.",
+   "tick": "b",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "5.4",
+   "q": "TCP flow control is implemented using",
+   "opts": {
+    "a": "Congestion window",
+    "b": "Slow start threshold",
+    "c": "Sequence number wrap-around",
+    "d": "Receiver-advertised window (rwnd)"
+   },
+   "ans": "d",
+   "exp": "The receiver advertises its free buffer space in the window field; cwnd is for congestion control.",
+   "tick": "d",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "5.4",
+   "q": "The effective TCP sender window is",
+   "opts": {
+    "a": "min(rwnd, cwnd)",
+    "b": "max(rwnd, cwnd)",
+    "c": "rwnd + cwnd",
+    "d": "cwnd only"
+   },
+   "ans": "a",
+   "exp": "The sender may not exceed either the receiver's capacity or the network's estimated capacity.",
+   "tick": "a",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "5.4",
+   "q": "During slow start, the congestion window",
+   "opts": {
+    "a": "Increases by 1 MSS per RTT",
+    "b": "Remains constant",
+    "c": "Doubles every RTT",
+    "d": "Halves every RTT"
+   },
+   "ans": "c",
+   "exp": "cwnd grows by 1 MSS per ACK, which doubles it each round trip until ssthresh is reached.",
+   "tick": "c",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "5.4",
+   "q": "In TCP Tahoe/Reno, when a retransmission timeout occurs at cwnd = 20 MSS, the new values are",
+   "opts": {
+    "a": "ssthresh = 10, cwnd = 1",
+    "b": "ssthresh = 20, cwnd = 10",
+    "c": "ssthresh = 10, cwnd = 10",
+    "d": "ssthresh = 5, cwnd = 1"
+   },
+   "ans": "a",
+   "exp": "On timeout ssthresh = cwnd/2 = 10 and cwnd restarts at 1 MSS with slow start.",
+   "tick": "a",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "5.4",
+   "q": "ssthresh = 16 MSS and cwnd = 1 MSS in transmission round 1. With no loss, what is cwnd in round 6?",
+   "opts": {
+    "a": "32",
+    "b": "17",
+    "c": "16",
+    "d": "64"
+   },
+   "ans": "b",
+   "exp": "Rounds 1–5 give 1, 2, 4, 8, 16 (slow start); at ssthresh growth becomes linear, so round 6 has cwnd = 17.",
+   "tick": "b",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "5.4",
+   "q": "Receipt of three duplicate ACKs in TCP triggers",
+   "opts": {
+    "a": "Slow start from cwnd = 1 in Reno",
+    "b": "Connection reset",
+    "c": "Window probe",
+    "d": "Fast retransmit"
+   },
+   "ans": "d",
+   "exp": "Three duplicate ACKs indicate a single lost segment, which is resent at once without waiting for the RTO.",
+   "tick": "d",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "5.4",
+   "q": "A TCP connection has window 65 535 bytes and RTT 100 ms. The maximum achievable throughput is about",
+   "opts": {
+    "a": "655 kbps",
+    "b": "5.24 Mbps",
+    "c": "52.4 Mbps",
+    "d": "65.5 Mbps"
+   },
+   "ans": "b",
+   "exp": "Throughput ≈ window/RTT = 65 535 × 8 bits / 0.1 s ≈ 5.24 Mbps.",
+   "tick": "b",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "5.4",
+   "q": "EstimatedRTT is 100 ms and a new SampleRTT is 120 ms with α = 0.125. What is the new EstimatedRTT?",
+   "opts": {
+    "a": "102.5 ms",
+    "b": "110 ms",
+    "c": "120 ms",
+    "d": "105 ms"
+   },
+   "ans": "a",
+   "exp": "0.875 × 100 + 0.125 × 120 = 87.5 + 15 = 102.5 ms.",
+   "tick": "a",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "5.4",
+   "q": "Nagle's algorithm is designed to reduce",
+   "opts": {
+    "a": "Count-to-infinity",
+    "b": "Congestion collapse in routers",
+    "c": "Silly window syndrome caused by the sender",
+    "d": "SYN flooding"
+   },
+   "ans": "c",
+   "exp": "Nagle buffers small writes until an ACK arrives or a full MSS is ready, avoiding many tiny segments.",
+   "tick": "c",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "5.4",
+   "q": "Which traffic shaping algorithm allows bursts by saving credit while the host is idle?",
+   "opts": {
+    "a": "Leaky bucket",
+    "b": "Token bucket",
+    "c": "FIFO queuing",
+    "d": "Random early detection"
+   },
+   "ans": "b",
+   "exp": "Tokens accumulate up to bucket capacity, so an idle host can later send a burst; leaky bucket output is always constant.",
+   "tick": "b",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "5.4",
+   "q": "A token bucket has capacity 250 KB, token rate 2 MB/s and maximum output rate 25 MB/s. The maximum burst duration is about",
+   "opts": {
+    "a": "125 ms",
+    "b": "10 ms exactly",
+    "c": "100 ms",
+    "d": "10.9 ms"
+   },
+   "ans": "d",
+   "exp": "S = C/(M − r) = 0.25 MB / 23 MB/s ≈ 10.9 ms.",
+   "tick": "d",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "5.4",
+   "q": "The transport layer provides which kind of delivery?",
+   "opts": {
+    "a": "Hop-to-hop",
+    "b": "Host-to-host",
+    "c": "Process-to-process",
+    "d": "Bit-by-bit"
+   },
+   "ans": "c",
+   "exp": "Ports let the transport layer deliver data to the right process; IP gives host-to-host delivery.",
+   "tick": "c",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "5.4",
+   "q": "Which statement about UDP is TRUE?",
+   "opts": {
+    "a": "It guarantees in-order delivery",
+    "b": "It supports broadcast and multicast",
+    "c": "It performs congestion control",
+    "d": "It requires a three-way handshake"
+   },
+   "ans": "b",
+   "exp": "UDP is connectionless and lightweight, so it can send to broadcast and multicast addresses; TCP cannot.",
+   "tick": "b",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "5.4",
+   "q": "Which socket call is used only by a TCP server to wait for incoming connection requests?",
+   "opts": {
+    "a": "listen()",
+    "b": "connect()",
+    "c": "sendto()",
+    "d": "recvfrom()"
+   },
+   "ans": "a",
+   "exp": "A TCP server calls bind, listen and accept; connect is a client call and sendto/recvfrom are used with UDP.",
+   "tick": "a",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "5.4",
+   "q": "Which pair of timers is used by TCP?",
+   "opts": {
+    "a": "Hold-down and flush timers",
+    "b": "Hello and dead timers",
+    "c": "Retransmission and persist timers",
+    "d": "Lease and rebinding timers"
+   },
+   "ans": "c",
+   "exp": "TCP uses retransmission, persist, keepalive and TIME_WAIT timers; hello/dead are OSPF timers and lease timers belong to DHCP.",
+   "tick": "c",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "5.5",
+   "q": "The default port number of HTTP is",
+   "opts": {
+    "a": "21",
+    "b": "80",
+    "c": "443",
+    "d": "8080"
+   },
+   "ans": "b",
+   "exp": "HTTP uses TCP port 80; HTTPS uses 443 and 8080 is only a common alternative.",
+   "tick": "b",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "5.5",
+   "q": "HTTPS operates by default on port",
+   "opts": {
+    "a": "443",
+    "b": "80",
+    "c": "22",
+    "d": "25"
+   },
+   "ans": "a",
+   "exp": "HTTPS is HTTP over TLS on TCP port 443.",
+   "tick": "a",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "5.5",
+   "q": "HTTP is called a stateless protocol because",
+   "opts": {
+    "a": "It does not use TCP",
+    "b": "It cannot transfer images",
+    "c": "The server keeps no information about previous client requests",
+    "d": "It encrypts every message"
+   },
+   "ans": "c",
+   "exp": "Each request is independent; state is added with cookies, sessions or tokens.",
+   "tick": "c",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "5.5",
+   "q": "Which HTTP method is used to submit form data to a server for processing?",
+   "opts": {
+    "a": "GET",
+    "b": "HEAD",
+    "c": "DELETE",
+    "d": "POST"
+   },
+   "ans": "d",
+   "exp": "POST sends data in the request body to be processed; GET retrieves a resource.",
+   "tick": "d",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "5.5",
+   "q": "The HTTP status code 404 means",
+   "opts": {
+    "a": "Not Found",
+    "b": "Moved Permanently",
+    "c": "Internal Server Error",
+    "d": "Forbidden"
+   },
+   "ans": "a",
+   "exp": "404 is the client-error code for a missing resource; 301 is moved, 403 forbidden and 500 server error.",
+   "tick": "a",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "5.5",
+   "q": "A web page has a base HTML file and 10 images. Using non-persistent HTTP fetching one object at a time (ignore transmission time), how many RTTs are needed?",
+   "opts": {
+    "a": "11",
+    "b": "12",
+    "c": "22",
+    "d": "3"
+   },
+   "ans": "c",
+   "exp": "Each of the 11 objects needs 2 RTT (TCP setup + request/response): 11 × 2 = 22 RTT.",
+   "tick": "c",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "5.5",
+   "q": "FTP uses which ports for control and data (active mode)?",
+   "opts": {
+    "a": "20 for control, 21 for data",
+    "b": "21 for control, 20 for data",
+    "c": "22 for both",
+    "d": "23 for control, 20 for data"
+   },
+   "ans": "b",
+   "exp": "The persistent control connection uses port 21; data connections in active mode come from port 20.",
+   "tick": "b",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "5.5",
+   "q": "FTP is said to send its control information",
+   "opts": {
+    "a": "In-band",
+    "b": "Out-of-band",
+    "c": "Inside the data connection",
+    "d": "Over UDP"
+   },
+   "ans": "b",
+   "exp": "Commands travel on a separate control connection (port 21), so FTP control is out-of-band.",
+   "tick": "b",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "5.5",
+   "q": "PuTTY is best described as",
+   "opts": {
+    "a": "A web browser",
+    "b": "A database server",
+    "c": "A terminal emulator supporting SSH, Telnet and serial connections",
+    "d": "A packet sniffer"
+   },
+   "ans": "c",
+   "exp": "PuTTY is a free terminal client for SSH, Telnet, rlogin and serial console access.",
+   "tick": "c",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "5.5",
+   "q": "WinSCP is mainly used for",
+   "opts": {
+    "a": "Secure file transfer using SFTP/SCP with a graphical interface",
+    "b": "Routing table management",
+    "c": "Sending e-mail",
+    "d": "Capturing packets"
+   },
+   "ans": "a",
+   "exp": "WinSCP is a Windows GUI client for SFTP, SCP, FTP and WebDAV transfers.",
+   "tick": "a",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "5.5",
+   "q": "Which protocol is used to send e-mail from a client to a server and between mail servers?",
+   "opts": {
+    "a": "POP3",
+    "b": "IMAP",
+    "c": "MIME",
+    "d": "SMTP"
+   },
+   "ans": "d",
+   "exp": "SMTP is the push protocol for mail transfer; POP3 and IMAP retrieve mail.",
+   "tick": "d",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "5.5",
+   "q": "Which mail access protocol keeps messages on the server and synchronises them across multiple devices?",
+   "opts": {
+    "a": "POP3",
+    "b": "IMAP",
+    "c": "SMTP",
+    "d": "FTP"
+   },
+   "ans": "b",
+   "exp": "IMAP keeps mail and folders on the server; POP3 usually downloads to one device and deletes from the server.",
+   "tick": "b",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "5.5",
+   "q": "The default port of POP3 is",
+   "opts": {
+    "a": "110",
+    "b": "143",
+    "c": "25",
+    "d": "993"
+   },
+   "ans": "a",
+   "exp": "POP3 uses 110 (995 secure); IMAP uses 143 (993 secure); SMTP uses 25.",
+   "tick": "a",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "5.5",
+   "q": "MIME is used in e-mail to",
+   "opts": {
+    "a": "Encrypt messages",
+    "b": "Authenticate the sender",
+    "c": "Send non-ASCII data such as images and attachments",
+    "d": "Resolve mail server addresses"
+   },
+   "ans": "c",
+   "exp": "MIME defines content types and encodings (e.g. base64) so binary data can travel over 7-bit SMTP.",
+   "tick": "c",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "5.5",
+   "q": "DNS translates",
+   "opts": {
+    "a": "MAC addresses into IP addresses",
+    "b": "IP addresses into MAC addresses",
+    "c": "Port numbers into services",
+    "d": "Domain names into IP addresses"
+   },
+   "ans": "d",
+   "exp": "DNS maps human-readable names to IP addresses (and back, with PTR records).",
+   "tick": "d",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "5.5",
+   "q": "Which DNS record maps a domain name to an IPv6 address?",
+   "opts": {
+    "a": "A",
+    "b": "AAAA",
+    "c": "MX",
+    "d": "CNAME"
+   },
+   "ans": "b",
+   "exp": "A is for IPv4, AAAA for IPv6, MX for mail servers and CNAME for aliases.",
+   "tick": "b",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "5.5",
+   "q": "Which DNS record specifies the mail server for a domain?",
+   "opts": {
+    "a": "NS",
+    "b": "PTR",
+    "c": "MX",
+    "d": "TXT"
+   },
+   "ans": "c",
+   "exp": "The MX (mail exchanger) record with a preference value lists the domain's mail servers.",
+   "tick": "c",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "5.5",
+   "q": "Normal DNS queries are carried over",
+   "opts": {
+    "a": "TCP port 53",
+    "b": "TCP port 80",
+    "c": "UDP port 69",
+    "d": "UDP port 53"
+   },
+   "ans": "d",
+   "exp": "Queries use UDP 53 for speed; TCP 53 is used for zone transfers and large responses.",
+   "tick": "d",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "5.5",
+   "q": "In the DNS hierarchy, \".com\" and \".np\" are examples of",
+   "opts": {
+    "a": "Top-level domains",
+    "b": "Root servers",
+    "c": "Second-level domains",
+    "d": "Subdomains"
+   },
+   "ans": "a",
+   "exp": "They sit directly under the root: .com is a generic TLD and .np a country-code TLD.",
+   "tick": "a",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "5.5",
+   "q": "The correct sequence of DHCP messages is",
+   "opts": {
+    "a": "Request, Offer, Discover, Acknowledge",
+    "b": "Offer, Discover, Request, Acknowledge",
+    "c": "Discover, Offer, Request, Acknowledge",
+    "d": "Discover, Request, Offer, Acknowledge"
+   },
+   "ans": "c",
+   "exp": "DHCP follows DORA: Discover, Offer, Request, Acknowledge.",
+   "tick": "c",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "5.5",
+   "q": "DHCP servers and clients use which ports?",
+   "opts": {
+    "a": "TCP 67 and 68",
+    "b": "UDP 67 and 68",
+    "c": "UDP 53 and 54",
+    "d": "UDP 161 and 162"
+   },
+   "ans": "b",
+   "exp": "The DHCP server listens on UDP 67 and the client on UDP 68.",
+   "tick": "b",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "5.5",
+   "q": "In peer-to-peer applications",
+   "opts": {
+    "a": "Every peer can act as both client and server",
+    "b": "A central server stores all files",
+    "c": "Clients never upload data",
+    "d": "Only one peer can download at a time"
+   },
+   "ans": "a",
+   "exp": "P2P peers share resources directly with each other, so the system scales as peers join.",
+   "tick": "a",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "5.5",
+   "q": "Which socket function is used by a UDP application to send a datagram to a specified address?",
+   "opts": {
+    "a": "send()",
+    "b": "connect()",
+    "c": "sendto()",
+    "d": "accept()"
+   },
+   "ans": "c",
+   "exp": "UDP is connectionless, so sendto()/recvfrom() carry the destination or source address with each datagram.",
+   "tick": "c",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "5.5",
+   "q": "SNMP agents send unsolicited trap messages to the manager on port",
+   "opts": {
+    "a": "161",
+    "b": "25",
+    "c": "110",
+    "d": "162"
+   },
+   "ans": "d",
+   "exp": "Managers poll agents on UDP 161; agents send traps to UDP 162.",
+   "tick": "d",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "5.5",
+   "q": "Which open-source tool captures and decodes network packets for analysis?",
+   "opts": {
+    "a": "MRTG",
+    "b": "Wireshark",
+    "c": "Packet Tracer",
+    "d": "WinSCP"
+   },
+   "ans": "b",
+   "exp": "Wireshark is a packet sniffer and protocol analyser; MRTG graphs SNMP traffic and Packet Tracer is a simulator.",
+   "tick": "b",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "5.5",
+   "q": "MRTG is primarily used to",
+   "opts": {
+    "a": "Graph traffic load on network links using SNMP data",
+    "b": "Simulate router configurations",
+    "c": "Transfer files securely",
+    "d": "Resolve domain names"
+   },
+   "ans": "a",
+   "exp": "The Multi Router Traffic Grapher polls SNMP counters and produces traffic graphs over time.",
+   "tick": "a",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "5.5",
+   "q": "Cisco Packet Tracer is a",
+   "opts": {
+    "a": "Hardware firewall",
+    "b": "Mail transfer agent",
+    "c": "Network simulation and visualisation tool",
+    "d": "DNS resolver"
+   },
+   "ans": "c",
+   "exp": "Packet Tracer simulates routers, switches and hosts for design practice and CCNA training.",
+   "tick": "c",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "5.6",
+   "q": "In an RSA cryptosystem, A uses the primes 13 and 17 to generate keys. If A's public key is 35, A's private key is",
+   "opts": {
+    "a": "13",
+    "b": "21",
+    "c": "11",
+    "d": "35"
+   },
+   "ans": "c",
+   "exp": "n = 221 and φ = 12 × 16 = 192; 35 × 11 = 385 = 2 × 192 + 1, so d = 11.",
+   "tick": "c",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "5.6",
+   "q": "In RSA with p = 3, q = 11 and e = 7, what is the private exponent d?",
+   "opts": {
+    "a": "3",
+    "b": "7",
+    "c": "9",
+    "d": "13"
+   },
+   "ans": "a",
+   "exp": "φ = 2 × 10 = 20 and 7 × 3 = 21 ≡ 1 (mod 20), so d = 3.",
+   "tick": "a",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "5.6",
+   "q": "Using RSA with n = 33 and e = 7, the ciphertext of the message M = 4 is",
+   "opts": {
+    "a": "4",
+    "b": "28",
+    "c": "31",
+    "d": "16"
+   },
+   "ans": "d",
+   "exp": "4^{7} = 16 384 and 16 384 mod 33 = 16 (33 × 496 = 16 368).",
+   "tick": "d",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "5.6",
+   "q": "The security of RSA is based on the difficulty of",
+   "opts": {
+    "a": "Computing discrete logarithms",
+    "b": "Factoring the product of two large primes",
+    "c": "Finding hash collisions",
+    "d": "Solving linear equations"
+   },
+   "ans": "b",
+   "exp": "Recovering d needs φ(n), which requires factoring n = p × q; discrete logarithms underpin Diffie-Hellman.",
+   "tick": "b",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "5.6",
+   "q": "In RSA, the exponent e must satisfy",
+   "opts": {
+    "a": "gcd(e, φ(n)) = 1",
+    "b": "e = n − 1",
+    "c": "e divides φ(n)",
+    "d": "e is even"
+   },
+   "ans": "a",
+   "exp": "e must be coprime to φ(n) = (p − 1)(q − 1) so that an inverse d exists.",
+   "tick": "a",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "5.6",
+   "q": "Which of the following is a symmetric key algorithm?",
+   "opts": {
+    "a": "RSA",
+    "b": "ECC",
+    "c": "AES",
+    "d": "Diffie-Hellman"
+   },
+   "ans": "c",
+   "exp": "AES (like DES) uses one shared secret key; RSA, ECC and DH are public-key techniques.",
+   "tick": "c",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "5.6",
+   "q": "Asymmetric encryption uses",
+   "opts": {
+    "a": "The same key for encryption and decryption",
+    "b": "A public key and a private key",
+    "c": "No key",
+    "d": "Only a hash function"
+   },
+   "ans": "b",
+   "exp": "A key pair is used: what one key encrypts only the other can decrypt.",
+   "tick": "b",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "5.6",
+   "q": "The effective key length of DES is",
+   "opts": {
+    "a": "64 bits",
+    "b": "128 bits",
+    "c": "48 bits",
+    "d": "56 bits"
+   },
+   "ans": "d",
+   "exp": "DES has a 64-bit key, but 8 bits are parity, leaving 56 effective bits; 48-bit values are round subkeys.",
+   "tick": "d",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "5.6",
+   "q": "AES operates on a block size of",
+   "opts": {
+    "a": "64 bits",
+    "b": "128 bits",
+    "c": "192 bits",
+    "d": "256 bits"
+   },
+   "ans": "b",
+   "exp": "AES always uses 128-bit blocks; 128, 192 and 256 bits are its key sizes.",
+   "tick": "b",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "5.6",
+   "q": "How many rounds does AES-256 use?",
+   "opts": {
+    "a": "10",
+    "b": "12",
+    "c": "16",
+    "d": "14"
+   },
+   "ans": "d",
+   "exp": "AES-128, AES-192 and AES-256 use 10, 12 and 14 rounds respectively; 16 rounds is DES.",
+   "tick": "d",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "5.6",
+   "q": "How many secret keys are required for 100 users to communicate pairwise using symmetric cryptography?",
+   "opts": {
+    "a": "4950",
+    "b": "200",
+    "c": "9900",
+    "d": "100"
+   },
+   "ans": "a",
+   "exp": "n(n − 1)/2 = 100 × 99 / 2 = 4950; public-key cryptography would need only 200 keys.",
+   "tick": "a",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "5.6",
+   "q": "In a digital signature, the sender signs the message digest with",
+   "opts": {
+    "a": "The receiver's public key",
+    "b": "The receiver's private key",
+    "c": "The sender's private key",
+    "d": "The sender's public key"
+   },
+   "ans": "c",
+   "exp": "Only the sender has the private key; anyone verifies the signature with the sender's public key.",
+   "tick": "c",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "5.6",
+   "q": "Which security service is provided by a digital signature but NOT by a MAC?",
+   "opts": {
+    "a": "Integrity",
+    "b": "Non-repudiation",
+    "c": "Authentication",
+    "d": "Confidentiality"
+   },
+   "ans": "b",
+   "exp": "A MAC key is shared by both parties, so either could have produced it; only the signer holds a private key.",
+   "tick": "b",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "5.6",
+   "q": "Diffie-Hellman with p = 23, g = 5 and private values a = 6 and b = 15 gives a shared key of",
+   "opts": {
+    "a": "8",
+    "b": "19",
+    "c": "2",
+    "d": "15"
+   },
+   "ans": "c",
+   "exp": "A = 5^{6} mod 23 = 8 and B = 5^{15} mod 23 = 19; 19^{6} mod 23 = 8^{15} mod 23 = 2.",
+   "tick": "c",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "5.6",
+   "q": "The Caesar cipher with key 3 encrypts \"HELLO\" as",
+   "opts": {
+    "a": "KHOOR",
+    "b": "IFMMP",
+    "c": "EBIIL",
+    "d": "KHLLR"
+   },
+   "ans": "a",
+   "exp": "Each letter is shifted forward by 3: H→K, E→H, L→O, L→O, O→R.",
+   "tick": "a",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "5.6",
+   "q": "A self-replicating program that spreads across networks without attaching to a host program is a",
+   "opts": {
+    "a": "Virus",
+    "b": "Trojan horse",
+    "c": "Spyware",
+    "d": "Worm"
+   },
+   "ans": "d",
+   "exp": "Worms spread independently; viruses need a host program and Trojans disguise themselves as legitimate software.",
+   "tick": "d",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "5.6",
+   "q": "A DDoS attack differs from a DoS attack because it",
+   "opts": {
+    "a": "Steals passwords",
+    "b": "Uses many compromised systems (a botnet) at the same time",
+    "c": "Encrypts the victim's data",
+    "d": "Requires physical access"
+   },
+   "ans": "b",
+   "exp": "A DoS comes from a single source, while a DDoS floods the target from many bots simultaneously.",
+   "tick": "b",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "5.6",
+   "q": "Downgrading a victim's HTTPS connection to HTTP to read the traffic is called",
+   "opts": {
+    "a": "SSL stripping",
+    "b": "Phishing",
+    "c": "SYN flooding",
+    "d": "Smurfing"
+   },
+   "ans": "a",
+   "exp": "SSL stripping is a man-in-the-middle attack that removes the TLS protection between victim and attacker.",
+   "tick": "a",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "5.6",
+   "q": "WEP uses which encryption algorithm and integrity check?",
+   "opts": {
+    "a": "AES and SHA-1",
+    "b": "DES and MD5",
+    "c": "RC4 and CRC-32",
+    "d": "3DES and HMAC"
+   },
+   "ans": "c",
+   "exp": "WEP combines the RC4 stream cipher with a 24-bit IV and a CRC-32 ICV, both of which are weak.",
+   "tick": "c",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "5.6",
+   "q": "WPA2 uses which encryption protocol?",
+   "opts": {
+    "a": "TKIP with RC4",
+    "b": "AES-CCMP",
+    "c": "WEP with a 128-bit key",
+    "d": "SAE only"
+   },
+   "ans": "b",
+   "exp": "WPA2 (802.11i) uses AES in CCMP mode; TKIP belongs to WPA and SAE to WPA3.",
+   "tick": "b",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "5.6",
+   "q": "TLS is the successor of",
+   "opts": {
+    "a": "IPsec",
+    "b": "SSH",
+    "c": "PGP",
+    "d": "SSL"
+   },
+   "ans": "d",
+   "exp": "TLS was developed by the IETF from Netscape's SSL 3.0; all SSL versions are now insecure.",
+   "tick": "d",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "5.6",
+   "q": "Which IPsec protocol provides encryption (confidentiality)?",
+   "opts": {
+    "a": "AH",
+    "b": "IKE",
+    "c": "ESP",
+    "d": "SA"
+   },
+   "ans": "c",
+   "exp": "ESP encrypts the payload and can also authenticate it; AH provides authentication and integrity only.",
+   "tick": "c",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "5.6",
+   "q": "In which IPsec mode is the entire original IP packet encapsulated inside a new IP packet?",
+   "opts": {
+    "a": "Tunnel mode",
+    "b": "Transport mode",
+    "c": "Passive mode",
+    "d": "Promiscuous mode"
+   },
+   "ans": "a",
+   "exp": "Tunnel mode, typical of site-to-site VPNs, adds a new outer header; transport mode protects only the payload.",
+   "tick": "a",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "5.6",
+   "q": "A VPN that connects the networks of a company's branch offices is a",
+   "opts": {
+    "a": "Remote-access VPN",
+    "b": "Site-to-site VPN",
+    "c": "Client-to-client VPN",
+    "d": "Dial-up VPN"
+   },
+   "ans": "b",
+   "exp": "Site-to-site VPNs link whole networks through gateways; remote-access VPNs connect individual users.",
+   "tick": "b",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "5.6",
+   "q": "Which firewall decides only on the source/destination IP addresses, ports and protocol of each individual packet?",
+   "opts": {
+    "a": "Application gateway",
+    "b": "Next-generation firewall",
+    "c": "Stateful inspection firewall",
+    "d": "Packet-filtering firewall"
+   },
+   "ans": "d",
+   "exp": "A stateless packet filter checks header fields of each packet against rules, with no connection context.",
+   "tick": "d",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "5.6",
+   "q": "A firewall that acts as an intermediary, making separate connections on behalf of the client and filtering application content, is a",
+   "opts": {
+    "a": "Packet filter",
+    "b": "Proxy (application gateway) firewall",
+    "c": "Router ACL",
+    "d": "Stateless firewall"
+   },
+   "ans": "b",
+   "exp": "An application gateway works at layer 7 and relays requests, so it can inspect commands and content.",
+   "tick": "b",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "5.6",
+   "q": "Which system detects suspicious traffic and only raises alerts, without blocking it?",
+   "opts": {
+    "a": "IDS",
+    "b": "IPS",
+    "c": "Packet-filtering firewall",
+    "d": "VPN concentrator"
+   },
+   "ans": "a",
+   "exp": "An IDS monitors passively and alerts; an IPS sits inline and blocks malicious traffic.",
+   "tick": "a",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "5.6",
+   "q": "PGP provides confidentiality for e-mail by encrypting the message with",
+   "opts": {
+    "a": "The sender's private key",
+    "b": "A one-time symmetric session key, which is itself encrypted with the receiver's public key",
+    "c": "The receiver's private key",
+    "d": "A hash function only"
+   },
+   "ans": "b",
+   "exp": "PGP uses hybrid encryption: a fast symmetric cipher for the message and public-key encryption for the session key.",
+   "tick": "b",
+   "practice_book_no": 174
+  }
+ ],
+ "file": "Chapter_05_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_05_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_05_MCQ_Without_Answers.pdf"
+}

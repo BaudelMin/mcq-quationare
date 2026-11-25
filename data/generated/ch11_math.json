@@ -1,0 +1,967 @@
+{
+ "code": "11",
+ "title": "Mathematics and Statistics",
+ "source": "Generated from Chapter 11 notes + NTC Gap Supplement B12",
+ "questions": [
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "The price of an item is increased by 10% and then decreased by 10%. What is the net change in price?",
+   "opts": {
+    "a": "No change",
+    "b": "1% increase",
+    "c": "1% decrease",
+    "d": "2% decrease"
+   },
+   "ans": "c",
+   "exp": "Net = a + b + ab/100 = 10 − 10 + (10)(−10)/100 = −1%, i.e. a 1% decrease."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "The price of sugar rises by 25%. By what percentage must a family reduce consumption so that its expenditure stays the same?",
+   "opts": {
+    "a": "20%",
+    "b": "25%",
+    "c": "15%",
+    "d": "12.5%"
+   },
+   "ans": "a",
+   "exp": "Required reduction = 100r/(100 + r) = 100 × 25/125 = 20%."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "Rs 1200 is divided between A and B in the ratio 3:5. What is B's share?",
+   "opts": {
+    "a": "Rs 450",
+    "b": "Rs 720",
+    "c": "Rs 750",
+    "d": "Rs 800"
+   },
+   "ans": "c",
+   "exp": "B's share = N·b/(a + b) = 1200 × 5/8 = Rs 750."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "What is the compounded ratio of 2:3 and 9:4?",
+   "opts": {
+    "a": "3:2",
+    "b": "11:7",
+    "c": "2:3",
+    "d": "8:27"
+   },
+   "ans": "a",
+   "exp": "Compounded ratio = ac:bd = (2 × 9):(3 × 4) = 18:12 = 3:2."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "The average of 5 numbers is 20. If each number is increased by 4, what is the new average?",
+   "opts": {
+    "a": "24",
+    "b": "20.8",
+    "c": "28",
+    "d": "40"
+   },
+   "ans": "a",
+   "exp": "Adding k to every value raises the average by k, so the new average is 20 + 4 = 24."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "A person travels from A to B at 30 km/h and returns over the same route at 60 km/h. What is the average speed for the whole journey?",
+   "opts": {
+    "a": "45 km/h",
+    "b": "42 km/h",
+    "c": "40 km/h",
+    "d": "50 km/h"
+   },
+   "ans": "c",
+   "exp": "For equal distances, average speed = 2uv/(u + v) = 2 × 30 × 60/90 = 40 km/h."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "An article bought for Rs 500 is sold for Rs 600. What is the profit percentage?",
+   "opts": {
+    "a": "16.67%",
+    "b": "25%",
+    "c": "10%",
+    "d": "20%"
+   },
+   "ans": "d",
+   "exp": "Profit% = (SP − CP)/CP × 100 = 100/500 × 100 = 20% (profit is computed on CP, not SP)."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "An article has a marked price of Rs 800 and is sold at a 15% discount. What is the selling price?",
+   "opts": {
+    "a": "Rs 665",
+    "b": "Rs 680",
+    "c": "Rs 720",
+    "d": "Rs 120"
+   },
+   "ans": "b",
+   "exp": "SP = MP(1 − d/100) = 800 × 0.85 = Rs 680."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "Two successive discounts of 20% and 10% are equivalent to a single discount of:",
+   "opts": {
+    "a": "30%",
+    "b": "28%",
+    "c": "27%",
+    "d": "25%"
+   },
+   "ans": "b",
+   "exp": "Net discount = d1 + d2 − d1d2/100 = 20 + 10 − 2 = 28%."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "What is the simple interest on Rs 5000 at 8% per annum for 3 years?",
+   "opts": {
+    "a": "Rs 400",
+    "b": "Rs 1200",
+    "c": "Rs 1500",
+    "d": "Rs 1000"
+   },
+   "ans": "b",
+   "exp": "SI = PTR/100 = 5000 × 3 × 8/100 = Rs 1200."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "What is the difference between compound interest (compounded annually) and simple interest on Rs 20 000 at 5% per annum for 2 years?",
+   "opts": {
+    "a": "Rs 100",
+    "b": "Rs 25",
+    "c": "Rs 50",
+    "d": "Rs 2050"
+   },
+   "ans": "c",
+   "exp": "CI = 20 000(1.05)² − 20 000 = Rs 2050 and SI = Rs 2000, so the difference = P(R/100)² = Rs 50."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "A can finish a job in 10 days and B can finish it in 15 days. Working together, in how many days will they finish it?",
+   "opts": {
+    "a": "6 days",
+    "b": "12.5 days",
+    "c": "5 days",
+    "d": "7.5 days"
+   },
+   "ans": "a",
+   "exp": "Together = ab/(a + b) = 10 × 15/25 = 6 days (1/10 + 1/15 = 1/6 per day)."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "12 men can complete a piece of work in 10 days. How many days will 15 men take to complete the same work?",
+   "opts": {
+    "a": "12.5 days",
+    "b": "9 days",
+    "c": "10 days",
+    "d": "8 days"
+   },
+   "ans": "d",
+   "exp": "M1D1 = M2D2 → 12 × 10 = 15 × D2 → D2 = 8 days."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "Pipe A can fill a tank in 6 hours and pipe B can empty the full tank in 12 hours. If both are opened together on an empty tank, how long will it take to fill?",
+   "opts": {
+    "a": "4 hours",
+    "b": "12 hours",
+    "c": "6 hours",
+    "d": "18 hours"
+   },
+   "ans": "b",
+   "exp": "Net rate = 1/6 − 1/12 = 1/12 tank per hour (leak is negative), so 12 hours."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "A 200 m long train running at 72 km/h crosses a 100 m long bridge. How long does it take?",
+   "opts": {
+    "a": "10 s",
+    "b": "5 s",
+    "c": "20 s",
+    "d": "15 s"
+   },
+   "ans": "d",
+   "exp": "72 km/h = 72 × 5/18 = 20 m/s; distance = 200 + 100 = 300 m, so time = 300/20 = 15 s."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "A bank pays a nominal interest rate of 20% per annum compounded half-yearly. What is the effective annual rate?",
+   "opts": {
+    "a": "20%",
+    "b": "21%",
+    "c": "21.55%",
+    "d": "22%"
+   },
+   "ans": "b",
+   "exp": "Effective rate = (1 + r/m)^m − 1 = (1 + 0.10)² − 1 = 0.21 = 21%."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "For a journey covering equal distances at speeds u and v, the average speed is:",
+   "opts": {
+    "a": "2uv/(u + v)",
+    "b": "(u + v)/2",
+    "c": "√(uv)",
+    "d": "uv/(u + v)"
+   },
+   "ans": "a",
+   "exp": "Total distance 2d over total time d/u + d/v gives 2uv/(u + v), the harmonic mean, not the arithmetic mean."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "Two trains move on parallel tracks in the same direction at speeds u and v (u > v). Their relative speed is:",
+   "opts": {
+    "a": "u + v",
+    "b": "(u + v)/2",
+    "c": "uv/(u + v)",
+    "d": "u − v"
+   },
+   "ans": "d",
+   "exp": "For motion in the same direction the relative speed is the difference u − v; for opposite directions it is u + v."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "In data interpretation, the percentage growth rate from an old value to a new value is calculated as:",
+   "opts": {
+    "a": "(new − old)/new × 100",
+    "b": "new/old × 100",
+    "c": "(old − new)/new × 100",
+    "d": "(new − old)/old × 100"
+   },
+   "ans": "d",
+   "exp": "Growth rate is measured relative to the base (old) value: (new − old)/old × 100."
+  },
+  {
+   "sub": "11.1 Arithmetic Reasoning",
+   "q": "In a data sufficiency question, the candidate is mainly required to:",
+   "opts": {
+    "a": "Compute the exact numerical answer to the question",
+    "b": "Find which statement contains an arithmetic error",
+    "c": "Decide whether the given statements are enough to answer the question",
+    "d": "Draw a chart that represents the given data"
+   },
+   "ans": "c",
+   "exp": "Data sufficiency tests whether the given statements (alone or together) provide enough information, not the final value."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "Evaluate lim(x→0) (sin 5x)/x.",
+   "opts": {
+    "a": "1",
+    "b": "5",
+    "c": "1/5",
+    "d": "0"
+   },
+   "ans": "b",
+   "exp": "sin 5x/x = 5 × (sin 5x)/(5x) → 5 × 1 = 5."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "Evaluate lim(x→3) (x² − 9)/(x − 3).",
+   "opts": {
+    "a": "6",
+    "b": "0",
+    "c": "9",
+    "d": "3"
+   },
+   "ans": "a",
+   "exp": "(x − 3)(x + 3)/(x − 3) = x + 3 → 6 as x → 3."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "Evaluate lim(x→2) (x³ − 8)/(x − 2).",
+   "opts": {
+    "a": "12",
+    "b": "4",
+    "c": "8",
+    "d": "6"
+   },
+   "ans": "a",
+   "exp": "Using lim (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹: 3 × 2² = 12."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "The value of lim(x→0) (2ˣ − 1)/x is:",
+   "opts": {
+    "a": "2",
+    "b": "ln 2",
+    "c": "1",
+    "d": "0"
+   },
+   "ans": "b",
+   "exp": "Standard limit lim(x→0) (aˣ − 1)/x = ln a, so the value is ln 2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "L'Hôpital's rule lim f/g = lim f′/g′ can be applied directly when the limit has the form:",
+   "opts": {
+    "a": "0/0 or ∞/∞",
+    "b": "0 × ∞ only",
+    "c": "1/0",
+    "d": "Any finite non-zero ratio"
+   },
+   "ans": "a",
+   "exp": "L'Hôpital's rule applies to the indeterminate forms 0/0 and ∞/∞; other forms must first be rewritten into these."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "The derivative of x² sin x is:",
+   "opts": {
+    "a": "2x cos x",
+    "b": "2x sin x − x² cos x",
+    "c": "2x sin x + x² cos x",
+    "d": "x² cos x"
+   },
+   "ans": "c",
+   "exp": "Product rule (uv)′ = u′v + uv′ = 2x sin x + x² cos x."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "If y = ln(x² + 1), what is dy/dx at x = 1?",
+   "opts": {
+    "a": "1",
+    "b": "1/2",
+    "c": "2",
+    "d": "ln 2"
+   },
+   "ans": "a",
+   "exp": "Chain rule: dy/dx = 2x/(x² + 1) = 2/2 = 1 at x = 1."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "The derivative of tan x with respect to x is:",
+   "opts": {
+    "a": "−cosec²x",
+    "b": "sec x tan x",
+    "c": "sec²x",
+    "d": "cot x"
+   },
+   "ans": "c",
+   "exp": "d(tan x)/dx = sec²x (from the quotient rule on sin x/cos x)."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "For f(x) = x³ − 3x, the local maximum value is:",
+   "opts": {
+    "a": "−2, at x = 1",
+    "b": "2, at x = −1",
+    "c": "2, at x = 1",
+    "d": "0, at x = 0"
+   },
+   "ans": "b",
+   "exp": "f′ = 3x² − 3 = 0 → x = ±1; f″ = 6x < 0 at x = −1, so max f(−1) = −1 + 3 = 2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "A stationary point x = a of f(x) is a local maximum if:",
+   "opts": {
+    "a": "f′(a) = 0 and f″(a) > 0",
+    "b": "f′(a) > 0 and f″(a) = 0",
+    "c": "f′(a) = 0 and f″(a) = 0",
+    "d": "f′(a) = 0 and f″(a) < 0"
+   },
+   "ans": "d",
+   "exp": "At a stationary point f′ = 0; a negative second derivative means the curve is concave down, giving a maximum."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "A rectangle has a perimeter of 40 cm. What is its maximum possible area?",
+   "opts": {
+    "a": "96 cm²",
+    "b": "84 cm²",
+    "c": "100 cm²",
+    "d": "400 cm²"
+   },
+   "ans": "c",
+   "exp": "Maximum area occurs for a square of side P/4 = 10 cm, so area = 100 cm²."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "Evaluate ∫ from 0 to 1 of (3x² + 1) dx.",
+   "opts": {
+    "a": "2",
+    "b": "4",
+    "c": "1",
+    "d": "3"
+   },
+   "ans": "a",
+   "exp": "[x³ + x] from 0 to 1 = 1 + 1 = 2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "∫ x eˣ dx equals:",
+   "opts": {
+    "a": "eˣ(x + 1) + C",
+    "b": "x²eˣ/2 + C",
+    "c": "eˣ(x − 1) + C",
+    "d": "xeˣ + C"
+   },
+   "ans": "c",
+   "exp": "By parts with u = x, dv = eˣdx: xeˣ − ∫eˣdx = eˣ(x − 1) + C."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "Evaluate ∫ from 0 to π of sin x dx.",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "−2"
+   },
+   "ans": "c",
+   "exp": "[−cos x] from 0 to π = −cos π + cos 0 = 1 + 1 = 2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "What is the slope of the line through the points (2, 3) and (5, 9)?",
+   "opts": {
+    "a": "1/2",
+    "b": "3",
+    "c": "−2",
+    "d": "2"
+   },
+   "ans": "d",
+   "exp": "m = (y2 − y1)/(x2 − x1) = (9 − 3)/(5 − 2) = 6/3 = 2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "A line perpendicular to y = 2x + 3 has slope:",
+   "opts": {
+    "a": "2",
+    "b": "−1/2",
+    "c": "1/2",
+    "d": "−2"
+   },
+   "ans": "b",
+   "exp": "Perpendicular lines satisfy m1m2 = −1, so m2 = −1/2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "What is the perpendicular distance of the point (1, 2) from the line 3x + 4y − 1 = 0?",
+   "opts": {
+    "a": "10",
+    "b": "2.2",
+    "c": "1",
+    "d": "2"
+   },
+   "ans": "d",
+   "exp": "d = |3(1) + 4(2) − 1|/√(3² + 4²) = 10/5 = 2."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "Find the centre and radius of the circle x² + y² − 6x + 8y = 0.",
+   "opts": {
+    "a": "Centre (−3, 4), radius 5",
+    "b": "Centre (3, −4), radius 5",
+    "c": "Centre (3, −4), radius 25",
+    "d": "Centre (6, −8), radius 10"
+   },
+   "ans": "b",
+   "exp": "2g = −6, 2f = 8 → centre (−g, −f) = (3, −4); r = √(g² + f² − c) = √(9 + 16) = 5."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "The focus of the parabola y² = 12x is:",
+   "opts": {
+    "a": "(12, 0)",
+    "b": "(0, 3)",
+    "c": "(6, 0)",
+    "d": "(3, 0)"
+   },
+   "ans": "d",
+   "exp": "Compare with y² = 4ax: 4a = 12 → a = 3, so focus (a, 0) = (3, 0)."
+  },
+  {
+   "sub": "11.2 Calculus and Analytic Geometry",
+   "q": "A right circular cone has base radius 3 cm and height 4 cm. Its curved surface area is:",
+   "opts": {
+    "a": "12π cm²",
+    "b": "24π cm²",
+    "c": "20π cm²",
+    "d": "15π cm²"
+   },
+   "ans": "d",
+   "exp": "Slant height l = √(3² + 4²) = 5; curved surface = πrl = π × 3 × 5 = 15π cm² (12π is the volume, 24π the total surface)."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The integrating factor of dy/dx + (2/x)y = x is:",
+   "opts": {
+    "a": "x²",
+    "b": "2x",
+    "c": "e²ˣ",
+    "d": "1/x²"
+   },
+   "ans": "a",
+   "exp": "IF = e^(∫P dx) = e^(∫2/x dx) = e^(2 ln x) = x²."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Bernoulli equation dy/dx + Py = Qyⁿ is reduced to a linear equation by the substitution:",
+   "opts": {
+    "a": "v = yⁿ",
+    "b": "v = y/x",
+    "c": "v = ln y",
+    "d": "v = y¹⁻ⁿ"
+   },
+   "ans": "d",
+   "exp": "Putting v = y¹⁻ⁿ converts the Bernoulli equation into a first-order linear ODE in v."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The general solution of y″ − 3y′ + 2y = 0 is:",
+   "opts": {
+    "a": "C1e⁻ˣ + C2e⁻²ˣ",
+    "b": "C1eˣ + C2e²ˣ",
+    "c": "(C1 + C2x)eˣ",
+    "d": "C1 cos x + C2 sin 2x"
+   },
+   "ans": "b",
+   "exp": "Auxiliary equation m² − 3m + 2 = 0 → m = 1, 2 (real, distinct), so y = C1eˣ + C2e²ˣ."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The general solution of y″ + 4y′ + 4y = 0 is:",
+   "opts": {
+    "a": "C1e²ˣ + C2e⁻²ˣ",
+    "b": "(C1 + C2x)e⁻²ˣ",
+    "c": "(C1 + C2x)e²ˣ",
+    "d": "C1 cos 2x + C2 sin 2x"
+   },
+   "ans": "b",
+   "exp": "m² + 4m + 4 = 0 → m = −2 (repeated), so y = (C1 + C2x)e⁻²ˣ."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The general solution of y″ + 9y = 0 is:",
+   "opts": {
+    "a": "C1e³ˣ + C2e⁻³ˣ",
+    "b": "C1 cos 9x + C2 sin 9x",
+    "c": "(C1 + C2x)e³ˣ",
+    "d": "C1 cos 3x + C2 sin 3x"
+   },
+   "ans": "d",
+   "exp": "m² + 9 = 0 → m = ±3j (α = 0, β = 3), so y = C1 cos 3x + C2 sin 3x."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The general solution of y″ − 2y′ + 5y = 0 is:",
+   "opts": {
+    "a": "e²ˣ(C1 cos x + C2 sin x)",
+    "b": "eˣ(C1 cos 2x + C2 sin 2x)",
+    "c": "e⁻ˣ(C1 cos 2x + C2 sin 2x)",
+    "d": "C1eˣ + C2e⁵ˣ"
+   },
+   "ans": "b",
+   "exp": "m = [2 ± √(4 − 20)]/2 = 1 ± 2j, so y = eˣ(C1 cos 2x + C2 sin 2x)."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The general solution of a non-homogeneous linear differential equation equals:",
+   "opts": {
+    "a": "Complementary function + particular integral",
+    "b": "Complementary function only",
+    "c": "Particular integral only",
+    "d": "Complementary function × particular integral"
+   },
+   "ans": "a",
+   "exp": "The CF solves the homogeneous part and the PI accounts for the forcing term; the general solution is their sum."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "In the Maclaurin series of eˣ, the coefficient of x³ is:",
+   "opts": {
+    "a": "1/3",
+    "b": "1",
+    "c": "1/6",
+    "d": "1/24"
+   },
+   "ans": "c",
+   "exp": "eˣ = 1 + x + x²/2! + x³/3! + ..., so the coefficient is 1/3! = 1/6."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Maclaurin series of cos x is:",
+   "opts": {
+    "a": "x − x³/3! + x⁵/5! − ...",
+    "b": "1 + x²/2! + x⁴/4! + ...",
+    "c": "1 + x + x²/2! + ...",
+    "d": "1 − x²/2! + x⁴/4! − ..."
+   },
+   "ans": "d",
+   "exp": "cos x is even, so it has only even powers with alternating signs: 1 − x²/2! + x⁴/4! − ..."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The series x − x²/2 + x³/3 − x⁴/4 + ... (for |x| < 1) represents:",
+   "opts": {
+    "a": "eˣ − 1",
+    "b": "sin x",
+    "c": "1/(1 + x)",
+    "d": "ln(1 + x)"
+   },
+   "ans": "d",
+   "exp": "This is the Maclaurin expansion of ln(1 + x)."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "Using the first two terms of the binomial series, (1.02)⁵ is approximately:",
+   "opts": {
+    "a": "1.01",
+    "b": "1.02",
+    "c": "1.10",
+    "d": "1.25"
+   },
+   "ans": "c",
+   "exp": "(1 + x)ⁿ ≈ 1 + nx = 1 + 5 × 0.02 = 1.10."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "Which of the following is an odd function?",
+   "opts": {
+    "a": "x² + cos x",
+    "b": "x³ + sin x",
+    "c": "x sin x",
+    "d": "|x|"
+   },
+   "ans": "b",
+   "exp": "x³ and sin x are both odd, so f(−x) = −f(x); the others satisfy f(−x) = f(x) (even)."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "Evaluate ∫ from −2 to 2 of x³ dx.",
+   "opts": {
+    "a": "8",
+    "b": "4",
+    "c": "0",
+    "d": "16"
+   },
+   "ans": "c",
+   "exp": "x³ is odd, so its integral over a symmetric interval [−a, a] is 0."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Fourier series of an even periodic function contains:",
+   "opts": {
+    "a": "Only cosine terms (and possibly a constant)",
+    "b": "Only sine terms",
+    "c": "Both sine and cosine terms in equal number",
+    "d": "Only the constant term"
+   },
+   "ans": "a",
+   "exp": "For an even function the sine coefficients vanish, leaving a0 and cosine terms."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Laplace transform of t² is:",
+   "opts": {
+    "a": "2/s³",
+    "b": "1/s³",
+    "c": "2/s²",
+    "d": "1/s²"
+   },
+   "ans": "a",
+   "exp": "L{tⁿ} = n!/sⁿ⁺¹, so L{t²} = 2!/s³ = 2/s³."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Laplace transform of e³ᵗ is:",
+   "opts": {
+    "a": "1/(s + 3)",
+    "b": "3/s",
+    "c": "1/(s − 3)",
+    "d": "s/(s − 3)"
+   },
+   "ans": "c",
+   "exp": "L{eᵃᵗ} = 1/(s − a), so with a = 3 it is 1/(s − 3)."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Laplace transform of sin 2t is:",
+   "opts": {
+    "a": "s/(s² + 4)",
+    "b": "2/(s² − 4)",
+    "c": "2/(s² + 4)",
+    "d": "1/(s² + 4)"
+   },
+   "ans": "c",
+   "exp": "L{sin at} = a/(s² + a²) = 2/(s² + 4)."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Laplace transform of the unit impulse δ(t) is:",
+   "opts": {
+    "a": "1",
+    "b": "1/s",
+    "c": "s",
+    "d": "0"
+   },
+   "ans": "a",
+   "exp": "L{δ(t)} = 1, whereas the unit step u(t) transforms to 1/s."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "The Laplace transform of the derivative f′(t) is:",
+   "opts": {
+    "a": "sF(s) + f(0)",
+    "b": "F(s)/s",
+    "c": "−dF/ds",
+    "d": "sF(s) − f(0)"
+   },
+   "ans": "d",
+   "exp": "Derivative property: L{f′} = sF(s) − f(0); F(s)/s is the integral property and −dF/ds is multiplication by t."
+  },
+  {
+   "sub": "11.3 Differential Equations, Series and Transforms",
+   "q": "If F(s) = 5/[s(s + 2)], the final value f(∞) is:",
+   "opts": {
+    "a": "5",
+    "b": "2.5",
+    "c": "0",
+    "d": "0.4"
+   },
+   "ans": "b",
+   "exp": "Final value theorem: f(∞) = lim(s→0) sF(s) = lim(s→0) 5/(s + 2) = 5/2 = 2.5."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "What is the median of the data 7, 3, 12, 5, 10, 1?",
+   "opts": {
+    "a": "6",
+    "b": "8.5",
+    "c": "5",
+    "d": "7"
+   },
+   "ans": "a",
+   "exp": "Sorted: 1, 3, 5, 7, 10, 12; median = (5 + 7)/2 = 6 (data must be sorted first)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "For a moderately skewed distribution the mean is 30 and the median is 27. Using the empirical relation, the mode is approximately:",
+   "opts": {
+    "a": "24",
+    "b": "33",
+    "c": "21",
+    "d": "28.5"
+   },
+   "ans": "c",
+   "exp": "Mode ≈ 3 median − 2 mean = 81 − 60 = 21."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "For any set of positive numbers (not all equal), the arithmetic mean (AM), geometric mean (GM) and harmonic mean (HM) satisfy:",
+   "opts": {
+    "a": "HM > GM > AM",
+    "b": "GM > AM > HM",
+    "c": "AM > GM > HM",
+    "d": "AM = GM = HM"
+   },
+   "ans": "c",
+   "exp": "AM ≥ GM ≥ HM, with equality only when all values are equal."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "What is the (population) variance of 2, 4, 6, 8?",
+   "opts": {
+    "a": "20",
+    "b": "5",
+    "c": "6.67",
+    "d": "√5"
+   },
+   "ans": "b",
+   "exp": "Mean = 5; Σ(x − x̄)² = 9 + 1 + 1 + 9 = 20; σ² = 20/4 = 5."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "A data set has mean 40 and standard deviation 8. What is its coefficient of variation?",
+   "opts": {
+    "a": "5%",
+    "b": "32%",
+    "c": "0.2%",
+    "d": "20%"
+   },
+   "ans": "d",
+   "exp": "CV = σ/x̄ × 100 = 8/40 × 100 = 20%."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "Two batsmen have the same average score. Batsman A has CV = 15% and batsman B has CV = 25%. Which statement is correct?",
+   "opts": {
+    "a": "A is more consistent",
+    "b": "B is more consistent",
+    "c": "Both are equally consistent",
+    "d": "Consistency cannot be compared using CV"
+   },
+   "ans": "a",
+   "exp": "A lower coefficient of variation indicates less relative variability, i.e. greater consistency."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "Machine A produces 60% and machine B 40% of a factory's output. Their defective rates are 1% and 4% respectively. An item is found defective. What is the probability it came from machine B?",
+   "opts": {
+    "a": "3/11",
+    "b": "8/11",
+    "c": "2/3",
+    "d": "2/5"
+   },
+   "ans": "b",
+   "exp": "Bayes: P(B|D) = 0.4 × 0.04/(0.6 × 0.01 + 0.4 × 0.04) = 0.016/0.022 = 8/11."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "For ranks of 5 individuals, Σd² = 10. What is Spearman's rank correlation coefficient?",
+   "opts": {
+    "a": "0.25",
+    "b": "0.5",
+    "c": "0.9",
+    "d": "−0.5"
+   },
+   "ans": "b",
+   "exp": "ρ = 1 − 6Σd²/(n(n² − 1)) = 1 − 60/(5 × 24) = 1 − 0.5 = 0.5."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "Which of the following cannot be a value of Karl Pearson's correlation coefficient r?",
+   "opts": {
+    "a": "−0.9",
+    "b": "1.2",
+    "c": "0",
+    "d": "1"
+   },
+   "ans": "b",
+   "exp": "r always lies between −1 and +1 inclusive, so 1.2 is impossible."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "The regression coefficients are byx = 0.8 and bxy = 0.2. What is the correlation coefficient r?",
+   "opts": {
+    "a": "0.16",
+    "b": "0.5",
+    "c": "0.4",
+    "d": "1.0"
+   },
+   "ans": "c",
+   "exp": "r = ±√(byx × bxy) = √0.16 = 0.4 (positive, since both coefficients are positive)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "The two regression lines (y on x and x on y) intersect at:",
+   "opts": {
+    "a": "The origin (0, 0)",
+    "b": "(σx, σy)",
+    "c": "(byx, bxy)",
+    "d": "(x̄, ȳ)"
+   },
+   "ans": "d",
+   "exp": "Both regression lines pass through the point of means (x̄, ȳ)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "If P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2, then P(A ∪ B) is:",
+   "opts": {
+    "a": "0.9",
+    "b": "0.2",
+    "c": "0.5",
+    "d": "0.7"
+   },
+   "ans": "d",
+   "exp": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0.5 + 0.4 − 0.2 = 0.7."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "In how many ways can 3 books out of 5 different books be arranged in a row on a shelf?",
+   "opts": {
+    "a": "10",
+    "b": "125",
+    "c": "20",
+    "d": "60"
+   },
+   "ans": "d",
+   "exp": "Order matters, so ⁵P₃ = 5!/2! = 5 × 4 × 3 = 60 (⁵C₃ = 10 would ignore order)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "For a binomial distribution with n = 10 and p = 0.4, the variance is:",
+   "opts": {
+    "a": "4",
+    "b": "6",
+    "c": "2.4",
+    "d": "1.55"
+   },
+   "ans": "c",
+   "exp": "Variance = npq = 10 × 0.4 × 0.6 = 2.4 (np = 4 is the mean)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "For a Poisson distribution with parameter λ:",
+   "opts": {
+    "a": "Mean = variance = λ",
+    "b": "Mean = λ, variance = λ²",
+    "c": "Mean = λ, variance = √λ",
+    "d": "Mean = 1/λ, variance = 1/λ²"
+   },
+   "ans": "a",
+   "exp": "A Poisson random variable has both mean and variance equal to λ."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "Calls arrive at an exchange as a Poisson process at λ = 4 calls per minute, so inter-arrival times are exponential. What is the mean inter-arrival time?",
+   "opts": {
+    "a": "0.25 minute",
+    "b": "4 minutes",
+    "c": "0.0625 minute",
+    "d": "2 minutes"
+   },
+   "ans": "a",
+   "exp": "For an exponential distribution the mean is 1/λ = 1/4 = 0.25 minute (1/λ² = 0.0625 is the variance)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "A population has σ = 20. What is the standard error of the mean for samples of size n = 100?",
+   "opts": {
+    "a": "0.2",
+    "b": "4",
+    "c": "2",
+    "d": "20"
+   },
+   "ans": "c",
+   "exp": "SE = σ/√n = 20/√100 = 20/10 = 2."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "A Type I error in hypothesis testing occurs when:",
+   "opts": {
+    "a": "A false null hypothesis is accepted",
+    "b": "A true alternative hypothesis is accepted",
+    "c": "The sample size is too small",
+    "d": "A true null hypothesis is rejected"
+   },
+   "ans": "d",
+   "exp": "Type I error (probability α) is rejecting H0 when it is true; accepting a false H0 is a Type II error (β)."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "Which of the following is a non-probability sampling method?",
+   "opts": {
+    "a": "Quota sampling",
+    "b": "Stratified sampling",
+    "c": "Cluster sampling",
+    "d": "Systematic sampling"
+   },
+   "ans": "a",
+   "exp": "Quota sampling (like convenience, judgement and snowball) is non-probability; stratified, cluster and systematic are probability methods."
+  },
+  {
+   "sub": "11.4 Statistics and Probability",
+   "q": "For a normal distribution, approximately what percentage of values lie within μ ± 2σ?",
+   "opts": {
+    "a": "68%",
+    "b": "95%",
+    "c": "99.7%",
+    "d": "90%"
+   },
+   "ans": "b",
+   "exp": "By the 68-95-99.7 rule, about 95% of values lie within two standard deviations of the mean."
+  }
+ ]
+}

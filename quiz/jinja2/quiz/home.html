@@ -1,0 +1,49 @@
+{% extends "quiz/base.html" %}
+{% block title %}Chapters{% endblock %}
+{% block content %}
+<h1>MCQ Question Bank</h1>
+<p class="muted">Practice by sub-chapter, or take a timed mock exam in the NTC pattern:
+  {{ settings.EXAM_DEFAULT_QUESTIONS }} questions × 1 mark, {{ settings.EXAM_DEFAULT_MINUTES }} minutes,
+  {{ (settings.EXAM_NEGATIVE_FRACTION * 100)|int }}% deducted per wrong answer, none for unanswered.</p>
+
+<div class="stats">
+  <div class="stat"><div class="num">{{ totals.questions }}</div><div class="lbl">Questions in total</div></div>
+  <div class="stat"><div class="num">{{ totals.original }}</div><div class="lbl">From the MCQ files</div></div>
+  <div class="stat"><div class="num">{{ totals.generated }}</div><div class="lbl">New, written from the notes</div></div>
+  <div class="stat"><div class="num">{{ totals.attempts }}</div><div class="lbl">Exams you have taken</div></div>
+</div>
+
+<div class="actions">
+  <a class="btn" href="{{ url('exam_new') }}">Start a mock exam</a>
+  <a class="btn secondary" href="{{ url('search') }}">Search questions</a>
+</div>
+
+<h2>Chapters</h2>
+<div class="grid">
+  {% for ch in chapters %}
+  <a class="card chapter-card" href="{{ url('chapter', ch.code) }}">
+    <div class="code">{% if ch.code.isdigit() %}CHAPTER {{ ch.code|int }}{% else %}SUPPLEMENT {{ ch.code }}{% endif %}
+      {% if ch.is_generated %}<span class="badge new">New MCQs</span>{% endif %}</div>
+    <div class="title">{{ ch.title }}</div>
+    <div class="muted small">{{ ch.n }} questions</div>
+  </a>
+  {% endfor %}
+</div>
+
+{% if attempts %}
+<h2>Recent exams</h2>
+<div class="card">
+  <table>
+    <tr><th>Exam</th><th>Date</th><th class="num">Score</th><th class="num">%</th></tr>
+    {% for a in attempts %}
+    <tr>
+      <td><a href="{{ url('exam_result', a.pk) }}">{{ a.title }}</a></td>
+      <td>{{ a.submitted_at|localtime }}</td>
+      <td class="num">{{ a.score|score }} / {{ a.max_score|score }}</td>
+      <td class="num">{{ a.percent }}%</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+{% endif %}
+{% endblock %}

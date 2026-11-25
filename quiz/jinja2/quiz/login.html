@@ -1,0 +1,22 @@
+{% extends "quiz/base.html" %}
+{% block title %}Log in{% endblock %}
+{% block content %}
+<div class="login-wrap card">
+  <h1>MCQ Practice</h1>
+  <p class="muted">NTC Computer Engineer / NEC Licence exam preparation</p>
+  {% if form.errors %}
+    <div class="flash error">Wrong username or password.</div>
+  {% endif %}
+  <form method="post" class="stack">
+    {{ csrf_input }}
+    <label class="field">Username
+      <input type="text" name="username" autofocus autocomplete="username" required>
+    </label>
+    <label class="field">Password
+      <input type="password" name="password" autocomplete="current-password" required>
+    </label>
+    <input type="hidden" name="next" value="{{ request.GET.get('next', '') }}">
+    <button class="btn" type="submit">Log in</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,1063 @@
+{
+ "code": "S2",
+ "title": "NTC Supplement: Systems, Internet, Security, Electronics & Management",
+ "source": "Generated from NTC Syllabus Gap Supplement B6–B13",
+ "questions": [
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Which is an advantage of dynamic linking over static linking?",
+   "opts": {
+    "a": "No dependency on any library at run time",
+    "b": "Library code is copied into every executable at link time",
+    "c": "Address binding is always done at compile time",
+    "d": "Smaller executables, library code shared in memory and easier library updates"
+   },
+   "ans": "d",
+   "exp": "Dynamic linking defers linking to load/run time using shared libraries (.dll, .so), giving smaller files, shared memory and easy updates; static linking copies library code and has no runtime dependency."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Which loader adjusts addresses in an object module using relocation information (relocation bits) so the program can be loaded anywhere in memory?",
+   "opts": {
+    "a": "Relocating loader",
+    "b": "Absolute loader",
+    "c": "Bootstrap loader",
+    "d": "Dynamic loading"
+   },
+   "ans": "a",
+   "exp": "A relocating loader adjusts addresses using relocation bits, whereas an absolute loader loads at a fixed address and a bootstrap loader starts the OS."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Address binding performed at execution time requires which hardware support?",
+   "opts": {
+    "a": "A DMA controller",
+    "b": "A relocating linker",
+    "c": "A memory management unit (MMU) to map logical to physical addresses",
+    "d": "An interrupt-driven I/O controller"
+   },
+   "ans": "c",
+   "exp": "Execution-time binding needs an MMU that translates logical addresses to physical addresses while the program runs."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "The Windows NT family uses which type of kernel?",
+   "opts": {
+    "a": "Monolithic kernel with loadable modules",
+    "b": "Hybrid kernel (NT executive with microkernel ideas and a HAL)",
+    "c": "Pure microkernel with all services in user space",
+    "d": "Single-user monitor without kernel mode"
+   },
+   "ans": "b",
+   "exp": "Windows NT uses a hybrid kernel; Linux is monolithic with loadable modules."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Which process scheduler is used by the Linux kernel according to the notes?",
+   "opts": {
+    "a": "32-level priority-based preemptive scheduler",
+    "b": "Multilevel feedback queue with 16 levels",
+    "c": "Lottery scheduler",
+    "d": "Completely Fair Scheduler (CFS)"
+   },
+   "ans": "d",
+   "exp": "Linux uses CFS; Windows uses priority-based preemptive scheduling with 32 levels and round-robin within a level."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Software re-engineering is best described as:",
+   "opts": {
+    "a": "Rewriting the system from scratch with new requirements",
+    "b": "Forward engineering from requirements to implementation only",
+    "c": "Adding new features to a legacy system while keeping its structure unchanged",
+    "d": "Reverse engineering + restructuring + forward engineering to improve maintainability without changing functionality"
+   },
+   "ans": "d",
+   "exp": "Re-engineering combines reverse engineering, restructuring and forward engineering, keeping functionality the same; it is cheaper and less risky than a rewrite."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Extracting UML diagrams and call graphs from legacy source code without modifying it is an example of:",
+   "opts": {
+    "a": "Forward engineering",
+    "b": "Refactoring",
+    "c": "Data restructuring",
+    "d": "Reverse engineering"
+   },
+   "ans": "d",
+   "exp": "Reverse engineering analyses an existing system to recover its design and specification and does not change the system."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "IBM IMS, accessed with DL/I commands such as GET UNIQUE and GET NEXT, is an example of which database model?",
+   "opts": {
+    "a": "Network (CODASYL) model",
+    "b": "Relational model",
+    "c": "Hierarchical model",
+    "d": "Object-oriented model"
+   },
+   "ans": "c",
+   "exp": "IMS is a hierarchical DBMS in which records form a tree and each child has exactly one parent."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "How does the network (CODASYL/DBTG) model represent a many-to-many relationship?",
+   "opts": {
+    "a": "Through virtual records because each child can have only one parent",
+    "b": "Through foreign keys in declarative SQL tables",
+    "c": "Through owner-member sets with link records, since a member can have several owners",
+    "d": "It cannot represent M:N relationships at all"
+   },
+   "ans": "c",
+   "exp": "In the network model records and owner-member sets form a graph, so M:N is handled via link records; the hierarchical model needs virtual records."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "Which is a standard heuristic rule in query optimisation?",
+   "opts": {
+    "a": "Perform Cartesian products before any selection",
+    "b": "Apply the least restrictive selections first",
+    "c": "Always use nested-loop join regardless of cost",
+    "d": "Push selections and projections down so they are applied as early as possible"
+   },
+   "ans": "d",
+   "exp": "Heuristic optimisation pushes selections and projections down, performs the most restrictive selections first and replaces a × followed by σ with a join."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "An inverted list (inverted file) organisation is characterised by:",
+   "opts": {
+    "a": "Records chained by pointer fields inside the records, with the index storing only the first record",
+    "b": "Records stored strictly in primary-key order with an overflow area",
+    "c": "For each secondary-key value, a list of addresses of records having that value; fast Boolean multi-key queries but costly updates",
+    "d": "Record address computed from the key by a hash function"
+   },
+   "ans": "c",
+   "exp": "An inverted list keeps, per secondary-key value, the list of matching record addresses, enabling AND/OR by list intersection/union; it is the basis of search-engine indexes."
+  },
+  {
+   "sub": "B6. Operating Systems, Software Engineering and File Systems - Gaps",
+   "q": "A disk block holds 4096 bytes and each fixed-length unspanned record is 100 bytes. What is the blocking factor?",
+   "opts": {
+    "a": "41",
+    "b": "4",
+    "c": "409",
+    "d": "40"
+   },
+   "ans": "d",
+   "exp": "bfr = ⌊B/R⌋ = ⌊4096/100⌋ = 40 records per block."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "What is the main drawback of classic CGI that FastCGI addresses?",
+   "opts": {
+    "a": "CGI scripts can be written only in Perl",
+    "b": "A new process is started for every request, which is slow and resource-heavy",
+    "c": "CGI cannot return HTML to the browser",
+    "d": "CGI cannot read form data sent by POST"
+   },
+   "ans": "b",
+   "exp": "Classic CGI spawns a new process per request; FastCGI keeps persistent processes to avoid that overhead."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "In a CGI program, data submitted with the GET method is read from:",
+   "opts": {
+    "a": "Standard input, CONTENT_LENGTH bytes",
+    "b": "The REMOTE_ADDR environment variable",
+    "c": "The QUERY_STRING environment variable",
+    "d": "The SCRIPT_NAME environment variable"
+   },
+   "ans": "c",
+   "exp": "For GET, the URL-encoded data after '?' is available in QUERY_STRING."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "How does a CGI script obtain form data sent with the POST method?",
+   "opts": {
+    "a": "It reads CONTENT_LENGTH bytes from standard input",
+    "b": "It reads QUERY_STRING",
+    "c": "It reads the HTTP_COOKIE variable",
+    "d": "It calls getenv(\"PATH_INFO\")"
+   },
+   "ans": "a",
+   "exp": "POST data comes in the request body, which the script reads from standard input; CONTENT_LENGTH gives the number of bytes."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "Which CGI output header redirects the browser to another URL?",
+   "opts": {
+    "a": "Content-type",
+    "b": "Status",
+    "c": "Location",
+    "d": "Set-Cookie"
+   },
+   "ans": "c",
+   "exp": "The Location header performs a redirect; Content-type declares the media type and Status sets the response code."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "Which HTML form attribute is required to upload a file through a form?",
+   "opts": {
+    "a": "method=\"get\"",
+    "b": "enctype=\"text/plain\"",
+    "c": "enctype=\"multipart/form-data\"",
+    "d": "action=\"/cgi-bin/\""
+   },
+   "ans": "c",
+   "exp": "File uploads need enctype=\"multipart/form-data\" (with POST)."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "In PHP, which practice prevents SQL injection when accessing a database?",
+   "opts": {
+    "a": "Using mysqli or PDO with prepared statements",
+    "b": "Reading input through $_REQUEST instead of $_POST",
+    "c": "Calling session_start() before every query",
+    "d": "Embedding the SQL inside <?php ... ?> tags"
+   },
+   "ans": "a",
+   "exp": "Prepared statements via mysqli or PDO separate the SQL from user data, preventing SQL injection."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "Java originated as which project, and who led it?",
+   "opts": {
+    "a": "Green Basic, by Dennis Ritchie at Bell Labs (1989)",
+    "b": "Oak, by James Gosling at Sun Microsystems (1991)",
+    "c": "Oak, by Bjarne Stroustrup at AT&T (1995)",
+    "d": "J++, by Anders Hejlsberg at Microsoft (1993)"
+   },
+   "ans": "b",
+   "exp": "Java began as Oak by James Gosling at Sun in 1991 and was released as Java 1.0 in 1995."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "Which relationship among JDK, JRE and JVM is correct?",
+   "opts": {
+    "a": "JVM = JRE + JDK",
+    "b": "JDK = JRE + development tools; JRE = JVM + class libraries",
+    "c": "JRE = JDK + development tools; JDK = JVM only",
+    "d": "JDK = JVM + class libraries; JRE = JDK + compiler"
+   },
+   "ans": "b",
+   "exp": "The JRE bundles the JVM with class libraries, and the JDK adds development tools such as javac to the JRE."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "How does Java support multiple inheritance?",
+   "opts": {
+    "a": "Through multiple inheritance of classes as in C++",
+    "b": "Only through interfaces; classes have single inheritance",
+    "c": "Through pointers to base classes",
+    "d": "Java does not support it in any form"
+   },
+   "ans": "b",
+   "exp": "Java allows single inheritance of classes, with multiple inheritance achieved via interfaces; C++ supports multiple class inheritance."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "What is the main benefit of a 3-tier client-server architecture over a 2-tier one?",
+   "opts": {
+    "a": "Application logic on a separate middle tier improves scalability, security and maintenance",
+    "b": "All logic runs in the client, so the server load is lower",
+    "c": "It removes the need for a database server",
+    "d": "It eliminates the need for middleware"
+   },
+   "ans": "a",
+   "exp": "Placing application logic on a separate middle tier improves scalability, security and maintenance."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "ODBC and JDBC are examples of which kind of SQL API?",
+   "opts": {
+    "a": "Call-Level Interface (CLI) that passes SQL strings at run time",
+    "b": "Embedded SQL that is pre-compiled into the host program",
+    "c": "Open SQL gateways such as IBM DRDA",
+    "d": "TP-monitor interfaces such as XA"
+   },
+   "ans": "a",
+   "exp": "ODBC and JDBC are call-level interfaces descended from the X/Open SAG CLI; embedded SQL is pre-compiled (EXEC SQL ...)."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "According to Inmon, a data warehouse is a collection of data that is:",
+   "opts": {
+    "a": "Application-oriented, normalised, current and volatile",
+    "b": "Transaction-oriented, distributed, real-time and updatable",
+    "c": "Subject-oriented, integrated, time-variant and non-volatile",
+    "d": "Subject-oriented, normalised (3NF), current and volatile"
+   },
+   "ans": "c",
+   "exp": "Inmon defines a data warehouse as subject-oriented, integrated, time-variant and non-volatile, supporting management decisions."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "In the X/Open DTP model, which interface connects the Transaction Manager (TM) to the Resource Managers (RM) for two-phase commit?",
+   "opts": {
+    "a": "TX",
+    "b": "TxRPC",
+    "c": "CPI-C",
+    "d": "XA"
+   },
+   "ans": "d",
+   "exp": "XA is the TM-RM interface used for 2PC; TX connects the Application Program to the TM."
+  },
+  {
+   "sub": "B7. Internet Programming and Client-Server Computing",
+   "q": "A browser sends a conditional GET with If-None-Match and the cached copy is still valid. What does the server return?",
+   "opts": {
+    "a": "200 OK with the full body",
+    "b": "404 Not Found",
+    "c": "301 Moved Permanently",
+    "d": "304 Not Modified"
+   },
+   "ans": "d",
+   "exp": "A conditional GET using ETag/If-None-Match or If-Modified-Since returns 304 Not Modified when the cached copy is still fresh."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "Which of the following is a passive attack?",
+   "opts": {
+    "a": "Replay",
+    "b": "Traffic analysis",
+    "c": "Masquerade",
+    "d": "Denial of service"
+   },
+   "ans": "b",
+   "exp": "Passive attacks are release of message contents and traffic analysis; masquerade, replay, modification and DoS are active attacks."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "Simplified DES (S-DES) uses:",
+   "opts": {
+    "a": "An 8-bit block, a 10-bit key and 2 rounds",
+    "b": "A 64-bit block, a 56-bit key and 16 rounds",
+    "c": "An 8-bit block, an 8-bit key and 4 rounds",
+    "d": "A 16-bit block, a 10-bit key and 2 rounds"
+   },
+   "ans": "a",
+   "exp": "S-DES is a teaching cipher with an 8-bit block, 10-bit key and 2 rounds (IP, fK1, SW, fK2, IP-1)."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "Which statement about DES and AES is correct?",
+   "opts": {
+    "a": "Both DES and AES are Feistel ciphers with 64-bit blocks",
+    "b": "DES uses a 64-bit block, 56-bit key and 16 rounds; AES is an SPN cipher with a 128-bit block",
+    "c": "AES uses a 56-bit key and 16 rounds",
+    "d": "DES uses a 128-bit block with 10, 12 or 14 rounds"
+   },
+   "ans": "b",
+   "exp": "DES: 64-bit block, 56-bit key, 16 Feistel rounds; AES: 128-bit block, 128/192/256-bit keys, 10/12/14 rounds, SPN (not Feistel)."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "In Shannon's terms, spreading the influence of each plaintext bit over many ciphertext bits, mainly by permutation, is called:",
+   "opts": {
+    "a": "Diffusion",
+    "b": "Confusion",
+    "c": "Compression",
+    "d": "Padding"
+   },
+   "ans": "a",
+   "exp": "Diffusion spreads the influence of each plaintext bit (permutation); confusion makes the key-ciphertext relation complex (substitution)."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "What is Euler's totient φ(35)?",
+   "opts": {
+    "a": "34",
+    "b": "24",
+    "c": "12",
+    "d": "20"
+   },
+   "ans": "b",
+   "exp": "35 = 5 × 7, so φ(35) = (5 - 1)(7 - 1) = 4 × 6 = 24."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "Using Euclid's algorithm, gcd(270, 192) is:",
+   "opts": {
+    "a": "2",
+    "b": "18",
+    "c": "12",
+    "d": "6"
+   },
+   "ans": "d",
+   "exp": "gcd(270,192) = gcd(192,78) = gcd(78,36) = gcd(36,6) = 6."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "In RSA with p = 5, q = 11 and public exponent e = 3, what is the private exponent d?",
+   "opts": {
+    "a": "13",
+    "b": "7",
+    "c": "37",
+    "d": "27"
+   },
+   "ans": "d",
+   "exp": "n = 55, φ(n) = 4 × 10 = 40; d = 3^-1 mod 40 = 27 because 3 × 27 = 81 ≡ 1 (mod 40)."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "RSA public key (e, n) = (3, 55). What is the ciphertext for plaintext M = 7?",
+   "opts": {
+    "a": "21",
+    "b": "13",
+    "c": "343",
+    "d": "8"
+   },
+   "ans": "b",
+   "exp": "C = 7^3 mod 55 = 343 mod 55 = 343 - 330 = 13."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "In Diffie-Hellman with q = 11, α = 2, private keys XA = 3 and XB = 4, what is the shared secret key?",
+   "opts": {
+    "a": "8",
+    "b": "4",
+    "c": "5",
+    "d": "3"
+   },
+   "ans": "b",
+   "exp": "YA = 2^3 mod 11 = 8, YB = 2^4 mod 11 = 5; K = 5^3 mod 11 = 125 mod 11 = 4 (= 8^4 mod 11)."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "In Kerberos, the Authentication Server (AS) and Ticket-Granting Server (TGS) together form the:",
+   "opts": {
+    "a": "Certification Authority (CA)",
+    "b": "Reference monitor",
+    "c": "Trusted Computing Base (TCB)",
+    "d": "Key Distribution Center (KDC)"
+   },
+   "ans": "d",
+   "exp": "AS and TGS together form the KDC, which issues the TGT and service tickets using symmetric keys."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "What is the purpose of the dual signature in SET?",
+   "opts": {
+    "a": "To link order information and payment information without revealing PI to the merchant or OI to the bank",
+    "b": "To encrypt the card number twice for extra strength",
+    "c": "To let both cardholder and merchant sign the same certificate",
+    "d": "To replace X.509 certificates with a web of trust"
+   },
+   "ans": "a",
+   "exp": "The dual signature DS = EKRc[H(H(PI) ∥ H(OI))] links OI and PI while keeping each hidden from the party that does not need it."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "The Bell-LaPadula multilevel security model enforces:",
+   "opts": {
+    "a": "No read down and no write up",
+    "b": "No read up and no write up",
+    "c": "No read up and no write down",
+    "d": "No read down and no write down"
+   },
+   "ans": "c",
+   "exp": "Bell-LaPadula (confidentiality) has the simple security property (no read up) and the *-property (no write down); Biba is its integrity dual."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "According to Anderson's classification, an insider who misuses legitimate privileges is a:",
+   "opts": {
+    "a": "Masquerader",
+    "b": "Clandestine user",
+    "c": "Logic bomb",
+    "d": "Misfeasor"
+   },
+   "ans": "d",
+   "exp": "A misfeasor is an insider misusing privileges; a masquerader is an outsider with stolen credentials; a clandestine user seizes supervisory control."
+  },
+  {
+   "sub": "B8. Cryptography and Network Security - Gaps",
+   "q": "What makes past blockchain data tamper-evident?",
+   "opts": {
+    "a": "Each block contains the hash of the previous block, so altering a block breaks the chain",
+    "b": "Each block is encrypted with the miner's private key",
+    "c": "Blocks are stored only on a single trusted server",
+    "d": "Proof of Stake prevents any block from being read"
+   },
+   "ans": "a",
+   "exp": "Each block includes the previous block's hash; changing any past block changes its hash and breaks the chain."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "Which is a secondary (rechargeable) cell with a nominal 1.2 V that suffers from memory effect?",
+   "opts": {
+    "a": "Alkaline",
+    "b": "Li-ion",
+    "c": "Zinc-carbon (Leclanché)",
+    "d": "Ni-Cd"
+   },
+   "ans": "d",
+   "exp": "Ni-Cd is a 1.2 V secondary cell with memory effect; alkaline and zinc-carbon are primary, and Li-ion (3.6-3.7 V) has no memory effect."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "Four cells, each of emf 1.5 V and internal resistance 0.5 Ω, are connected in series across a 4 Ω load. What is the load current?",
+   "opts": {
+    "a": "1 A",
+    "b": "1.5 A",
+    "c": "0.5 A",
+    "d": "0.25 A"
+   },
+   "ans": "a",
+   "exp": "I = nE/(R + nr) = 6/(4 + 2) = 1 A."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "A transformer operates at maximum efficiency when:",
+   "opts": {
+    "a": "Core loss is zero",
+    "b": "Copper loss equals core loss",
+    "c": "Copper loss is twice the core loss",
+    "d": "The load power factor is zero"
+   },
+   "ans": "b",
+   "exp": "Maximum efficiency occurs when the variable copper (I²R) loss equals the constant core loss."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "A 4-pole, 50 Hz three-phase induction motor runs at 1440 rpm. What is the slip?",
+   "opts": {
+    "a": "6%",
+    "b": "4%",
+    "c": "2%",
+    "d": "40%"
+   },
+   "ans": "b",
+   "exp": "Ns = 120f/P = 1500 rpm; s = (1500 - 1440)/1500 = 0.04 = 4%."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "An RCD/ELCB used for shock protection typically trips at a residual current of:",
+   "opts": {
+    "a": "1 mA",
+    "b": "30 mA",
+    "c": "300 mA",
+    "d": "1 A"
+   },
+   "ans": "b",
+   "exp": "RCDs/ELCBs trip at 30 mA residual current, below the 50-100 mA range that can cause ventricular fibrillation."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "Soil resistivity for earthing design is measured by which method?",
+   "opts": {
+    "a": "Fall-of-potential (3-point) method",
+    "b": "Kelvin double bridge",
+    "c": "Wenner four-pin method",
+    "d": "Two-wattmeter method"
+   },
+   "ans": "c",
+   "exp": "Soil resistivity is measured by the Wenner four-pin method; the earth resistance of an electrode is measured by the fall-of-potential method."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "An n-channel JFET has IDSS = 8 mA and VP = -4 V. What is ID at VGS = -2 V?",
+   "opts": {
+    "a": "4 mA",
+    "b": "6 mA",
+    "c": "2 mA",
+    "d": "1 mA"
+   },
+   "ans": "c",
+   "exp": "ID = IDSS(1 - VGS/VP)² = 8(1 - 0.5)² = 8 × 0.25 = 2 mA."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "A CMOS NAND gate is built with:",
+   "opts": {
+    "a": "PMOS in series and NMOS in parallel",
+    "b": "PMOS and NMOS both in parallel",
+    "c": "PMOS transistors in parallel and NMOS transistors in series",
+    "d": "PMOS and NMOS both in series"
+   },
+   "ans": "c",
+   "exp": "CMOS NAND = parallel PMOS pull-up + series NMOS pull-down; CMOS NOR is the opposite."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "How many comparators does a 4-bit flash (parallel) ADC need?",
+   "opts": {
+    "a": "16",
+    "b": "4",
+    "c": "8",
+    "d": "15"
+   },
+   "ans": "d",
+   "exp": "A flash ADC uses 2^n - 1 comparators: 2^4 - 1 = 15."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "An amplifier with open-loop gain A = 1000 has negative feedback with β = 0.009. What is the closed-loop gain?",
+   "opts": {
+    "a": "111",
+    "b": "100",
+    "c": "9",
+    "d": "1000"
+   },
+   "ans": "b",
+   "exp": "Af = A/(1 + Aβ) = 1000/(1 + 9) = 100."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "For a Wien-bridge oscillator to sustain oscillation, the amplifier gain must be at least:",
+   "opts": {
+    "a": "1",
+    "b": "3",
+    "c": "1/3",
+    "d": "29"
+   },
+   "ans": "b",
+   "exp": "At f0 = 1/(2πRC) the lead-lag network gives β = 1/3 with 0° phase, so the gain must be ≥ 3 (Rf = 2R1)."
+  },
+  {
+   "sub": "B9. Basic Electricity and Electronic Devices - Gaps",
+   "q": "Once an SCR has been turned ON, it remains ON as long as:",
+   "opts": {
+    "a": "A continuous gate current is applied",
+    "b": "The gate voltage is negative",
+    "c": "The anode current stays above the holding current IH",
+    "d": "The anode voltage exceeds the breakover voltage at all times"
+   },
+   "ans": "c",
+   "exp": "After triggering, an SCR stays ON while the current exceeds IH; it turns OFF only when the current falls below IH."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "The intrinsic impedance of free space is approximately:",
+   "opts": {
+    "a": "120π ≈ 377 Ω",
+    "b": "50 Ω",
+    "c": "73 Ω",
+    "d": "60π ≈ 188 Ω"
+   },
+   "ans": "a",
+   "exp": "η0 = √(μ0/ε0) = 120π ≈ 377 Ω."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "The Maxwell equation ∇·B = 0 expresses that:",
+   "opts": {
+    "a": "Electric charge is conserved",
+    "b": "A changing magnetic field induces an electric field",
+    "c": "Electric field lines begin on positive charges",
+    "d": "Magnetic monopoles do not exist"
+   },
+   "ans": "d",
+   "exp": "∇·B = 0 is Gauss's law for magnetism: there are no magnetic monopoles."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "The term ∂D/∂t that Maxwell added to Ampère's law represents:",
+   "opts": {
+    "a": "Displacement current density",
+    "b": "Conduction current density",
+    "c": "Magnetic charge density",
+    "d": "Poynting power density"
+   },
+   "ans": "a",
+   "exp": "∂D/∂t is the displacement current density, needed for continuity, e.g. current through a capacitor."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "The electric field due to an infinite uniform sheet of charge ρS in free space is:",
+   "opts": {
+    "a": "ρS/(2πε0r), decreasing as 1/r",
+    "b": "ρS/(4πε0r²), decreasing as 1/r²",
+    "c": "Zero everywhere outside the sheet",
+    "d": "ρS/(2ε0), independent of distance from the sheet"
+   },
+   "ans": "d",
+   "exp": "For an infinite sheet E = ρS/(2ε0), independent of distance."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "A uniform plane wave travels in a lossless dielectric with εr = 4 and μr = 1. What is its phase velocity?",
+   "opts": {
+    "a": "1.5 × 10^8 m/s",
+    "b": "0.75 × 10^8 m/s",
+    "c": "3 × 10^8 m/s",
+    "d": "6 × 10^8 m/s"
+   },
+   "ans": "a",
+   "exp": "v = c/√(εrμr) = 3 × 10^8/2 = 1.5 × 10^8 m/s."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "Skin depth δ in a good conductor is the depth at which the wave amplitude falls to:",
+   "opts": {
+    "a": "Half of its surface value",
+    "b": "1/e² (about 13.5%) of its surface value",
+    "c": "Zero",
+    "d": "1/e (about 37%) of its surface value"
+   },
+   "ans": "d",
+   "exp": "δ = 1/α = 1/√(πfμσ), the depth where amplitude falls to 1/e ≈ 37%."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "An air-filled rectangular waveguide has a = 5 cm (a > b). What is the cut-off frequency of the dominant TE10 mode?",
+   "opts": {
+    "a": "6 GHz",
+    "b": "1.5 GHz",
+    "c": "30 GHz",
+    "d": "3 GHz"
+   },
+   "ans": "d",
+   "exp": "fc = c/(2a) = (3 × 10^8)/(0.1) = 3 × 10^9 Hz = 3 GHz."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "Which mode cannot propagate in a hollow metallic waveguide?",
+   "opts": {
+    "a": "TE10",
+    "b": "TM11",
+    "c": "TEM",
+    "d": "TE11"
+   },
+   "ans": "c",
+   "exp": "Hollow waveguides support TE and TM modes but not TEM."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "A half-wave dipole has a radiation resistance and directivity of about:",
+   "opts": {
+    "a": "73 Ω and 1.64 (2.15 dBi)",
+    "b": "36.5 Ω and 1.5 (1.76 dBi)",
+    "c": "377 Ω and 1.64 (2.15 dBi)",
+    "d": "73 Ω and 1.5 (1.76 dBi)"
+   },
+   "ans": "a",
+   "exp": "Half-wave dipole: Rr ≈ 73 Ω, D = 1.64 (2.15 dBi); the Hertzian dipole has D = 1.5 and the quarter-wave monopole Rr ≈ 36.5 Ω."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "A quarter-wave transformer is used to match a 50 Ω line to a 200 Ω load. Its characteristic impedance should be:",
+   "opts": {
+    "a": "125 Ω",
+    "b": "100 Ω",
+    "c": "150 Ω",
+    "d": "250 Ω"
+   },
+   "ans": "b",
+   "exp": "Z = √(Z1Z2) = √(50 × 200) = √10000 = 100 Ω."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "A wave is circularly polarised when its two orthogonal E-field components have:",
+   "opts": {
+    "a": "Equal amplitudes and zero phase difference",
+    "b": "Unequal amplitudes and a 180° phase difference",
+    "c": "Any amplitudes and zero phase difference",
+    "d": "Equal amplitudes and a 90° phase difference"
+   },
+   "ans": "d",
+   "exp": "Circular polarisation needs equal amplitudes with a 90° phase difference; in-phase or 180° components give linear polarisation."
+  },
+  {
+   "sub": "B10. Electromagnetic Fields and Waves",
+   "q": "In a charge-free region, the electric potential V satisfies:",
+   "opts": {
+    "a": "Poisson's equation ∇²V = -ρv/ε with ρv ≠ 0",
+    "b": "∇×E = -∂B/∂t",
+    "c": "Laplace's equation ∇²V = 0",
+    "d": "∇·J = -∂ρv/∂t"
+   },
+   "ans": "c",
+   "exp": "Poisson's equation ∇²V = -ρv/ε reduces to Laplace's equation ∇²V = 0 where there is no charge."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "Which of the following is a closed-loop control system?",
+   "opts": {
+    "a": "Washing-machine timer",
+    "b": "Traffic lights on a fixed timer",
+    "c": "Air-conditioner thermostat",
+    "d": "Toaster"
+   },
+   "ans": "c",
+   "exp": "A thermostat measures the output (temperature) and compares it with the reference; the other examples are open-loop."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "For a negative-feedback system with loop gain GH = 99, the sensitivity of the closed-loop gain T to changes in G is:",
+   "opts": {
+    "a": "0.99",
+    "b": "0.01",
+    "c": "1",
+    "d": "99"
+   },
+   "ans": "b",
+   "exp": "S = 1/(1 + GH) = 1/100 = 0.01, so feedback reduces sensitivity by the factor (1 + GH)."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "A closed-loop system with simple (non-repeated) poles on the jω axis and all other poles in the left half-plane is:",
+   "opts": {
+    "a": "Asymptotically stable",
+    "b": "Marginally stable (sustained oscillation)",
+    "c": "Unstable with a growing response",
+    "d": "Overdamped"
+   },
+   "ans": "b",
+   "exp": "Simple poles on the jω axis give sustained oscillation, i.e. marginal stability."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "The 'type' of a control system is defined as:",
+   "opts": {
+    "a": "The number of poles of G(s)H(s) at the origin",
+    "b": "The order of the characteristic equation",
+    "c": "The number of zeros of G(s)H(s)",
+    "d": "The number of right-half-plane poles"
+   },
+   "ans": "a",
+   "exp": "System type equals the number of open-loop poles at the origin, which determines steady-state error."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "A type-0 unity-feedback system has position error constant Kp = 9. What is the steady-state error to a unit step?",
+   "opts": {
+    "a": "0.1",
+    "b": "0.9",
+    "c": "0.11",
+    "d": "1/9"
+   },
+   "ans": "a",
+   "exp": "ess = 1/(1 + Kp) = 1/(1 + 9) = 0.1."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "For a first-order system 1/(τs + 1), the step response reaches what fraction of its final value at t = τ?",
+   "opts": {
+    "a": "50%",
+    "b": "86.5%",
+    "c": "63.2%",
+    "d": "98%"
+   },
+   "ans": "c",
+   "exp": "The step response is 1 - e^(-t/τ); at t = τ it is 1 - e^-1 ≈ 63.2%."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "For T(s) = 25/(s² + 6s + 25), what is the damped natural frequency ωd?",
+   "opts": {
+    "a": "5 rad/s",
+    "b": "3 rad/s",
+    "c": "4 rad/s",
+    "d": "6 rad/s"
+   },
+   "ans": "c",
+   "exp": "ωn = 5 and 2ζωn = 6 so ζ = 0.6; ωd = ωn√(1 - ζ²) = 5 × 0.8 = 4 rad/s."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "For T(s) = 100/(s² + 8s + 100), the 2% settling time is approximately:",
+   "opts": {
+    "a": "1 s",
+    "b": "0.4 s",
+    "c": "2.5 s",
+    "d": "0.1 s"
+   },
+   "ans": "a",
+   "exp": "ωn = 10, ζ = 8/20 = 0.4; ts ≈ 4/(ζωn) = 4/4 = 1 s."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "In the Routh-Hurwitz criterion, the number of sign changes in the first column of the Routh array equals:",
+   "opts": {
+    "a": "The number of roots on the jω axis",
+    "b": "The number of open-loop zeros",
+    "c": "The number of roots in the right half of the s-plane",
+    "d": "The order of the system"
+   },
+   "ans": "c",
+   "exp": "Each sign change in the first column corresponds to one right-half-plane root."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "G(s)H(s) = K/[s(s + 1)(s + 5)] has no finite zeros. What is the centroid of the root-locus asymptotes?",
+   "opts": {
+    "a": "-2",
+    "b": "-3",
+    "c": "-6",
+    "d": "-1"
+   },
+   "ans": "a",
+   "exp": "σ = (Σpoles - Σzeros)/(P - Z) = (0 - 1 - 5)/3 = -2; the asymptotes are at ±60° and 180°."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "In the Nyquist criterion Z = N + P, what does Z represent?",
+   "opts": {
+    "a": "The number of open-loop zeros",
+    "b": "The number of clockwise encirclements of -1 + j0",
+    "c": "The number of closed-loop poles in the right half-plane",
+    "d": "The number of open-loop right-half-plane poles"
+   },
+   "ans": "c",
+   "exp": "Z is the number of closed-loop RHP poles; N is clockwise encirclements of (-1, j0) and P is open-loop RHP poles. Stable if Z = 0."
+  },
+  {
+   "sub": "B11. Control Systems",
+   "q": "In a PID controller, which action removes steady-state error?",
+   "opts": {
+    "a": "Proportional (P)",
+    "b": "Derivative (D)",
+    "c": "Integral (I)",
+    "d": "Lead compensation"
+   },
+   "ans": "c",
+   "exp": "P reduces error, I removes steady-state error and D improves damping."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "Time and motion study, standardisation and the differential piece-rate system are associated with:",
+   "opts": {
+    "a": "Henri Fayol (administrative management)",
+    "b": "F.W. Taylor (scientific management)",
+    "c": "Max Weber (bureaucracy)",
+    "d": "Elton Mayo (Hawthorne studies)"
+   },
+   "ans": "b",
+   "exp": "Taylor's scientific management introduced time and motion study, standardisation and differential piece rates."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "According to Herzberg's two-factor theory, which is a hygiene factor?",
+   "opts": {
+    "a": "Recognition",
+    "b": "Pay",
+    "c": "Achievement",
+    "d": "Responsibility"
+   },
+   "ans": "b",
+   "exp": "Hygiene factors (pay, policy, conditions) prevent dissatisfaction; motivators (achievement, recognition, responsibility, growth) create satisfaction."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "What is the correct order of Tuckman's stages of group development?",
+   "opts": {
+    "a": "Forming → norming → storming → performing → adjourning",
+    "b": "Storming → forming → norming → performing → adjourning",
+    "c": "Forming → performing → norming → storming → adjourning",
+    "d": "Forming → storming → norming → performing → adjourning"
+   },
+   "ans": "d",
+   "exp": "Tuckman's sequence is forming, storming, norming, performing, adjourning."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "In the BCG matrix, a product with high market share in a low-growth market is called a:",
+   "opts": {
+    "a": "Star",
+    "b": "Question mark",
+    "c": "Dog",
+    "d": "Cash cow"
+   },
+   "ans": "d",
+   "exp": "Cash cows have high share in low-growth markets; stars have high share in high-growth markets."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "An activity has a normal time of 10 days at Rs 20,000 and a crash time of 6 days at Rs 28,000. What is the crash cost slope?",
+   "opts": {
+    "a": "Rs 2,000 per day",
+    "b": "Rs 800 per day",
+    "c": "Rs 4,000 per day",
+    "d": "Rs 8,000 per day"
+   },
+   "ans": "a",
+   "exp": "Slope = (28,000 - 20,000)/(10 - 6) = 8,000/4 = Rs 2,000 per day."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "A project has BAC = Rs 1,000 lakh, EV = Rs 400 lakh and AC = Rs 500 lakh. What is the estimate at completion (EAC = BAC/CPI)?",
+   "opts": {
+    "a": "Rs 1,250 lakh",
+    "b": "Rs 800 lakh",
+    "c": "Rs 1,100 lakh",
+    "d": "Rs 1,500 lakh"
+   },
+   "ans": "a",
+   "exp": "CPI = EV/AC = 400/500 = 0.8; EAC = 1,000/0.8 = Rs 1,250 lakh."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "Fixed cost is Rs 60,000, selling price is Rs 50 per unit and variable cost is Rs 30 per unit. What is the break-even quantity?",
+   "opts": {
+    "a": "1,200 units",
+    "b": "3,000 units",
+    "c": "2,000 units",
+    "d": "1,500 units"
+   },
+   "ans": "b",
+   "exp": "Q = FC/(P - VC) = 60,000/(50 - 30) = 3,000 units."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "An investment of Rs 9,000 today returns a single Rs 13,310 at the end of year 3. At an interest rate of 10%, what is the NPV?",
+   "opts": {
+    "a": "Rs 4,310",
+    "b": "Rs 0",
+    "c": "Rs 1,000",
+    "d": "Rs 3,310"
+   },
+   "ans": "c",
+   "exp": "PV = 13,310/(1.1)³ = 13,310/1.331 = 10,000; NPV = 10,000 - 9,000 = Rs 1,000."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "A project costs Rs 50,000 and yields a uniform net cash inflow of Rs 12,500 per year. What is the simple payback period?",
+   "opts": {
+    "a": "2.5 years",
+    "b": "4 years",
+    "c": "5 years",
+    "d": "6.25 years"
+   },
+   "ans": "b",
+   "exp": "Simple payback = 50,000/12,500 = 4 years."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "How does EIRR differ from FIRR?",
+   "opts": {
+    "a": "EIRR uses shadow prices from society's viewpoint and excludes transfer payments such as taxes and subsidies",
+    "b": "EIRR uses market prices and includes taxes and subsidies",
+    "c": "EIRR is computed only from the project owner's actual cash revenues",
+    "d": "EIRR ignores external benefits such as time savings"
+   },
+   "ans": "a",
+   "exp": "EIRR uses economic (shadow) prices, excludes taxes/duties/subsidies and includes externalities; FIRR uses market prices and actual cash flows including taxes and subsidies."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "Under FOB (Free On Board) terms, the seller's responsibility for cost and risk ends when:",
+   "opts": {
+    "a": "The goods are loaded on the ship at the port of shipment",
+    "b": "The goods arrive at the destination port",
+    "c": "The goods are delivered to the buyer's warehouse",
+    "d": "The buyer opens a letter of credit"
+   },
+   "ans": "a",
+   "exp": "Under FOB the seller's cost and risk end at loading on board; the buyer pays freight and insurance."
+  },
+  {
+   "sub": "B13. Management, Project and Financial Management (Common Paper, Section B)",
+   "q": "Six Sigma quality corresponds to how many defects per million opportunities?",
+   "opts": {
+    "a": "34",
+    "b": "0.34",
+    "c": "66,807",
+    "d": "3.4"
+   },
+   "ans": "d",
+   "exp": "Six Sigma (DMAIC) targets 3.4 defects per million opportunities."
+  }
+ ]
+}

@@ -1,0 +1,2687 @@
+{
+ "chapter": "10",
+ "title": "Project Planning, Design and Implementation",
+ "subchapters": {
+  "10.1": "Engineering Drawings and its Concepts",
+  "10.2": "Engineering Economics",
+  "10.3": "Project Planning and Scheduling",
+  "10.4": "Project Management",
+  "10.5": "Engineering Professional Practice",
+  "10.6": "Engineering Regulations"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "10.1",
+   "q": "The type of projection in which projectors are parallel to each other but at an angle other than 90° to the plane of projection is:",
+   "opts": {
+    "a": "Oblique projection",
+    "b": "Perpendicular projection",
+    "c": "Aesthetic projection",
+    "d": "Angular projection"
+   },
+   "ans": "a",
+   "exp": "Oblique projection uses parallel projectors inclined to the picture plane; orthographic uses perpendicular projectors.",
+   "tick": "a",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "10.1",
+   "q": "The line that projects from an object for the express purpose of locating a dimension is a:",
+   "opts": {
+    "a": "Visible line",
+    "b": "Hidden line",
+    "c": "Dimension line",
+    "d": "Extension line"
+   },
+   "ans": "d",
+   "exp": "Extension (projection) lines extend from the object; the dimension line is drawn between them.",
+   "tick": "d",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "10.1",
+   "q": "In an isometric drawing:",
+   "opts": {
+    "a": "Two axes are equally inclined",
+    "b": "All three axes are equally inclined",
+    "c": "None of the axes are equally inclined",
+    "d": "Only the vertical axis is inclined"
+   },
+   "ans": "b",
+   "exp": "Isometric means \"equal measure\"; all three axes are equally inclined (120° between each pair).",
+   "tick": "b",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "10.1",
+   "q": "When the receding lines are drawn true length and the projectors are at 45° to the plane of projection, the oblique drawing is called:",
+   "opts": {
+    "a": "Cabinet projection",
+    "b": "Axonometric projection",
+    "c": "Cavalier projection",
+    "d": "Isometric projection"
+   },
+   "ans": "c",
+   "exp": "Cavalier uses full-length receding lines; cabinet uses half-length receding lines.",
+   "tick": "c",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "10.1",
+   "q": "Architectural drafters generally prefer ______ drawings to illustrate 3-dimensional views of a structure.",
+   "opts": {
+    "a": "isometric",
+    "b": "perspective",
+    "c": "orthographic",
+    "d": "auxiliary"
+   },
+   "ans": "b",
+   "exp": "Perspective views look most realistic (like the eye or a camera sees), so architects use them for presentation.",
+   "tick": "b",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "10.1",
+   "q": "The plane upon which the top view is projected is the:",
+   "opts": {
+    "a": "Frontal plane",
+    "b": "Profile plane",
+    "c": "Horizontal plane",
+    "d": "Base plane"
+   },
+   "ans": "c",
+   "exp": "Top view (plan) is projected on the horizontal plane (HP); front view on the vertical/frontal plane.",
+   "tick": "c",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "10.1",
+   "q": "The axonometric drawing having equal foreshortening along two axes and a different amount on the third axis is:",
+   "opts": {
+    "a": "Dimetric",
+    "b": "Multiview",
+    "c": "Isometric",
+    "d": "Trimetric"
+   },
+   "ans": "a",
+   "exp": "Dimetric = two axes equally foreshortened; isometric = all three equal; trimetric = all different.",
+   "tick": "a",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "10.1",
+   "q": "The edges of a cube in isometric projection make angles of how many degrees with each other?",
+   "opts": {
+    "a": "30",
+    "b": "60",
+    "c": "90",
+    "d": "120"
+   },
+   "ans": "d",
+   "exp": "The three isometric axes are 120° apart; receding axes are at 30° to the horizontal.",
+   "tick": "d",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "10.1",
+   "q": "In perspective drawings, which of the following is placed between the observer and the object?",
+   "opts": {
+    "a": "Vanishing point",
+    "b": "Station point",
+    "c": "Ground line",
+    "d": "Picture plane"
+   },
+   "ans": "d",
+   "exp": "The picture plane (plane of projection) lies between the station point (eye) and the object.",
+   "tick": "d",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "10.1",
+   "q": "Two-point perspective is also known as:",
+   "opts": {
+    "a": "Two-view perspective",
+    "b": "Angular perspective",
+    "c": "Parallel perspective",
+    "d": "Regular perspective"
+   },
+   "ans": "b",
+   "exp": "Two-point perspective is angular; one-point perspective is parallel perspective.",
+   "tick": "b",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "10.1",
+   "q": "Perspective drawings are classified according to the number of:",
+   "opts": {
+    "a": "Station points",
+    "b": "Picture planes",
+    "c": "Vanishing points",
+    "d": "Ground lines"
+   },
+   "ans": "c",
+   "exp": "One-, two- and three-point perspectives are named after the number of vanishing points.",
+   "tick": "c",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "10.1",
+   "q": "The value of the ratio of isometric projection length to true length is:",
+   "opts": {
+    "a": "0.141",
+    "b": "0.372",
+    "c": "0.642",
+    "d": "0.815"
+   },
+   "ans": "d",
+   "exp": "cos 45° / cos 30° = √(2/3) = 0.8165.",
+   "tick": "d",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "10.1",
+   "q": "The principal reason for using an auxiliary view is:",
+   "opts": {
+    "a": "to eliminate hidden lines",
+    "b": "to show the true shape of an inclined surface that is foreshortened in the principal views",
+    "c": "to show cylinders as ellipses",
+    "d": "to locate centre marks"
+   },
+   "ans": "b",
+   "exp": "An auxiliary plane parallel to the inclined surface shows it in true size and shape.",
+   "tick": "b",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "10.1",
+   "q": "The two main types of projection are:",
+   "opts": {
+    "a": "Parallel and orthographic",
+    "b": "Perspective and parallel",
+    "c": "Station-point and perspective",
+    "d": "Parallel and perpendicular"
+   },
+   "ans": "b",
+   "exp": "All projections are either parallel (observer at infinity) or perspective/central (observer at finite distance).",
+   "tick": "b",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "10.1",
+   "q": "Which of the following is NOT normally included in the title block of a drawing sheet?",
+   "opts": {
+    "a": "Sheet number",
+    "b": "Scale",
+    "c": "Method of projection",
+    "d": "Size of sheet"
+   },
+   "ans": "d",
+   "exp": "The title block contains title, scale, projection symbol, drawing/sheet number, names and dates; sheet size is not written.",
+   "tick": "d",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "10.1",
+   "q": "Which line is used for visible outlines?",
+   "opts": {
+    "a": "Continuous thin",
+    "b": "Continuous thick",
+    "c": "Chain thin",
+    "d": "Short zig-zag line"
+   },
+   "ans": "b",
+   "exp": "Visible outlines and edges are drawn as continuous thick lines (type A).",
+   "tick": "b",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "10.1",
+   "q": "Which line is used for dimension lines?",
+   "opts": {
+    "a": "Continuous thick",
+    "b": "Chain thin",
+    "c": "Continuous thin",
+    "d": "Short zig-zag line"
+   },
+   "ans": "c",
+   "exp": "Dimension, extension, leader and hatching lines are continuous thin (type B).",
+   "tick": "c",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "10.1",
+   "q": "Which of the following is represented by a dotted (dashed) line?",
+   "opts": {
+    "a": "Hidden edges",
+    "b": "Projection lines",
+    "c": "Visible outlines",
+    "d": "Hatching lines"
+   },
+   "ans": "a",
+   "exp": "Hidden outlines and edges are drawn with short dashes.",
+   "tick": "a",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "10.1",
+   "q": "A line of 1 metre is shown by 1 cm on a drawing. Its representative fraction (RF) is:",
+   "opts": {
+    "a": "1",
+    "b": "100",
+    "c": "1/50",
+    "d": "1/100"
+   },
+   "ans": "d",
+   "exp": "RF = 1 cm / 100 cm = 1/100 (a reducing scale).",
+   "tick": "d",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "10.1",
+   "q": "The internal angle of a regular pentagon is:",
+   "opts": {
+    "a": "72°",
+    "b": "120°",
+    "c": "108°",
+    "d": "150°"
+   },
+   "ans": "c",
+   "exp": "(n − 2) × 180° / n = 3 × 180° / 5 = 108°; 72° is the exterior angle.",
+   "tick": "c",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "10.1",
+   "q": "Which of the following is (are) method(s) of projecting pictorial views?",
+   "opts": {
+    "a": "Axonometric projection",
+    "b": "Oblique projection",
+    "c": "Perspective projection",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "Axonometric, oblique and perspective projections all produce single-view pictorial drawings.",
+   "tick": "d",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "10.1",
+   "q": "All of the following are polyhedra except:",
+   "opts": {
+    "a": "Triangular prism",
+    "b": "Square-based pyramid",
+    "c": "Cylinder",
+    "d": "Cube"
+   },
+   "ans": "c",
+   "exp": "A polyhedron has only flat polygonal faces; a cylinder has a curved surface.",
+   "tick": "c",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "10.1",
+   "q": "Which of the following positions is NOT possible for a plane?",
+   "opts": {
+    "a": "Perpendicular to both HP and VP",
+    "b": "Parallel to both HP and VP",
+    "c": "Perpendicular to HP and parallel to VP",
+    "d": "Perpendicular to VP and parallel to HP"
+   },
+   "ans": "b",
+   "exp": "HP and VP are mutually perpendicular, so no plane can be parallel to both.",
+   "tick": "b",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "10.1",
+   "q": "The length : width ratio of an arrowhead in dimensioning is:",
+   "opts": {
+    "a": "1 : 1",
+    "b": "2 : 1",
+    "c": "4 : 1",
+    "d": "3 : 1"
+   },
+   "ans": "d",
+   "exp": "Standard arrowheads are three times as long as they are wide.",
+   "tick": "d",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "10.1",
+   "q": "The development of the lateral surface of a cylinder is a:",
+   "opts": {
+    "a": "Circle",
+    "b": "Rectangle",
+    "c": "Ellipse",
+    "d": "Sector of a circle"
+   },
+   "ans": "b",
+   "exp": "Unrolled, the curved surface is a rectangle of size πD × H; a cone develops into a sector.",
+   "tick": "b",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "10.1",
+   "q": "What is the dimension of an A1 size drawing sheet?",
+   "opts": {
+    "a": "1189 mm × 841 mm",
+    "b": "594 mm × 841 mm",
+    "c": "1230 mm × 880 mm",
+    "d": "880 mm × 625 mm"
+   },
+   "ans": "b",
+   "exp": "A1 = 594 × 841 mm (half of A0 = 841 × 1189 mm).",
+   "tick": "b",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "10.1",
+   "q": "In an isometric sketch of a cube:",
+   "opts": {
+    "a": "The frontal face appears in its true shape",
+    "b": "The receding axes are at 45° to the horizontal",
+    "c": "All the faces are equally distorted",
+    "d": "Only the depth dimension must be reduced"
+   },
+   "ans": "c",
+   "exp": "All three visible faces appear as identical rhombuses; the 45° receding axis and true front face describe oblique drawing.",
+   "tick": "c",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "10.1",
+   "q": "Which of the following angles cannot be drawn using a pair of set squares?",
+   "opts": {
+    "a": "15°",
+    "b": "20°",
+    "c": "60°",
+    "d": "150°"
+   },
+   "ans": "b",
+   "exp": "Set squares (45° and 30°–60°) give only multiples of 15°; 20° is not a multiple of 15°.",
+   "tick": "b",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "10.1",
+   "q": "The curve generated by a point on the circumference of a circle as the circle rolls along a straight line without slipping is:",
+   "opts": {
+    "a": "Spiral",
+    "b": "Helix",
+    "c": "Parabola",
+    "d": "Cycloid"
+   },
+   "ans": "d",
+   "exp": "Rolling on a straight line gives a cycloid; rolling outside/inside another circle gives epi-/hypocycloid.",
+   "tick": "d",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "10.1",
+   "q": "The conic section whose eccentricity is exactly equal to 1 is:",
+   "opts": {
+    "a": "Ellipse",
+    "b": "Hyperbola",
+    "c": "Parabola",
+    "d": "Circle"
+   },
+   "ans": "c",
+   "exp": "Parabola e = 1 (plane parallel to a generator); ellipse e < 1, hyperbola e > 1, circle e = 0.",
+   "tick": "c",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "10.2",
+   "q": "A bank quotes a nominal interest rate of 9 % p.a. compounded quarterly. The effective interest rate per year is:",
+   "opts": {
+    "a": "9 %",
+    "b": "4.55 %",
+    "c": "2.25 %",
+    "d": "9.31 %"
+   },
+   "ans": "d",
+   "exp": "(1 + 0.09/4)^{4} − 1 = 1.0225^{4} − 1 = 0.0931 = 9.31 %.",
+   "tick": "d",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "10.2",
+   "q": "For a nominal rate of 9 % p.a. compounded quarterly, the effective interest rate per half-year is:",
+   "opts": {
+    "a": "4.55 %",
+    "b": "4.50 %",
+    "c": "2.25 %",
+    "d": "9.31 %"
+   },
+   "ans": "a",
+   "exp": "Two quarters per half-year: (1.0225)^{2} − 1 = 4.55 %.",
+   "tick": "a",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "10.2",
+   "q": "For a nominal rate of 9 % p.a. compounded quarterly, the effective interest rate per quarter is:",
+   "opts": {
+    "a": "0.744 %",
+    "b": "4.55 %",
+    "c": "3.00 %",
+    "d": "2.25 %"
+   },
+   "ans": "d",
+   "exp": "Within one compounding period, the effective rate equals the period rate 9 %/4 = 2.25 %.",
+   "tick": "d",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "10.2",
+   "q": "For a nominal rate of 9 % p.a. compounded quarterly, the effective interest rate per month is about:",
+   "opts": {
+    "a": "0.75 %",
+    "b": "0.700 %",
+    "c": "2.25 %",
+    "d": "0.744 %"
+   },
+   "ans": "d",
+   "exp": "(1.0225)^{1/3} − 1 = 0.00744 = 0.744 % (a month is one-third of a quarter).",
+   "tick": "d",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "10.2",
+   "q": "Rs 1,000 is deposited for 5 years at 10 % per year compound interest. The future amount is:",
+   "opts": {
+    "a": "Rs 1,500.00",
+    "b": "Rs 1,771.56",
+    "c": "Rs 1,464.10",
+    "d": "Rs 1,610.51"
+   },
+   "ans": "d",
+   "exp": "F = 1000(1.1)^{5} = 1610.51; Rs 1,500 would be the simple-interest answer.",
+   "tick": "d",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "10.2",
+   "q": "The future sum at the end of the 5th year of a yearly deposit of Rs 6,000 for 5 years earning 7 % per year is approximately:",
+   "opts": {
+    "a": "Rs 30,000",
+    "b": "Rs 32,100",
+    "c": "Rs 34,504",
+    "d": "Rs 36,920"
+   },
+   "ans": "c",
+   "exp": "F = A(F/A, 7 %, 5) = 6000 × [(1.07)^{5} − 1]/0.07 = 6000 × 5.7507 = 34,504.",
+   "tick": "c",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "10.2",
+   "q": "Rs 10,000 is deposited at 10 % nominal interest for 5 years compounded semi-annually. The amount after 5 years is about:",
+   "opts": {
+    "a": "Rs 16,105",
+    "b": "Rs 16,453",
+    "c": "Rs 15,000",
+    "d": "Rs 16,289"
+   },
+   "ans": "d",
+   "exp": "F = 10,000(1.05)^{10} = 16,288.95; monthly compounding would give 16,453.",
+   "tick": "d",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "10.2",
+   "q": "If P is principal, i the annual interest rate and n the number of years, the compound amount factor (CAF) is:",
+   "opts": {
+    "a": "(1 + i)^{n}",
+    "b": "(1 + i)",
+    "c": "n i",
+    "d": "1/(1 + i)^{n}"
+   },
+   "ans": "a",
+   "exp": "F = P(1 + i)^{n}; (1 + i)^{n} is F/P (CAF) and its reciprocal is the present worth factor.",
+   "tick": "a",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "10.2",
+   "q": "A person takes a loan of Rs 1,00,000 for 10 years at 11 % compound interest and repays it in 10 equal annual instalments. The instalment is about:",
+   "opts": {
+    "a": "Rs 19,680",
+    "b": "Rs 16,980",
+    "c": "Rs 18,690",
+    "d": "Rs 10,968"
+   },
+   "ans": "b",
+   "exp": "A = P(A/P, 11 %, 10) = 1,00,000 × 0.11(1.11)^{10}/[(1.11)^{10} − 1] = 16,980.",
+   "tick": "b",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "10.2",
+   "q": "The number of years required for the net operating benefits to pay back the initial cost of a project is called:",
+   "opts": {
+    "a": "Operation period",
+    "b": "Service period",
+    "c": "Payback period",
+    "d": "Maintenance period"
+   },
+   "ans": "c",
+   "exp": "Payback period is the time to recover the initial investment from net cash inflows.",
+   "tick": "c",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "10.2",
+   "q": "A cash flow diagram shows end-of-year receipts of Rs 2,50,000, 2,75,000, 3,00,000, 3,25,000 and 3,50,000 in years 1 to 5. The uniform gradient is:",
+   "opts": {
+    "a": "Rs 10,000 per year",
+    "b": "Rs 15,000 per year",
+    "c": "Rs 20,000 per year",
+    "d": "Rs 25,000 per year"
+   },
+   "ans": "d",
+   "exp": "Each year the amount increases by a constant Rs 25,000, which is the arithmetic gradient G.",
+   "tick": "d",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "10.2",
+   "q": "The ratio of discounted benefits to discounted costs is called:",
+   "opts": {
+    "a": "Discount ratio",
+    "b": "B/C ratio",
+    "c": "C/B ratio",
+    "d": "Payback ratio"
+   },
+   "ans": "b",
+   "exp": "B/C = PW(benefits)/PW(costs); B/C > 1 means the project is feasible.",
+   "tick": "b",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "10.2",
+   "q": "The difference between discounted benefits and discounted costs is called:",
+   "opts": {
+    "a": "NPV",
+    "b": "PV",
+    "c": "Benefit",
+    "d": "IRR"
+   },
+   "ans": "a",
+   "exp": "Net present value = PW(benefits) − PW(costs).",
+   "tick": "a",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "10.2",
+   "q": "The internal rate of return is the discount rate at which:",
+   "opts": {
+    "a": "B/C ratio equals zero",
+    "b": "Payback period equals project life",
+    "c": "NPV of all cash flows equals zero",
+    "d": "Annual worth is maximum"
+   },
+   "ans": "c",
+   "exp": "IRR makes PW (also FW and AW) of the cash flow series equal to zero.",
+   "tick": "c",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "10.2",
+   "q": "A project is economically acceptable by the IRR method when:",
+   "opts": {
+    "a": "IRR > MARR",
+    "b": "IRR < MARR",
+    "c": "IRR = 0",
+    "d": "IRR < inflation rate"
+   },
+   "ans": "a",
+   "exp": "If IRR exceeds the minimum attractive rate of return the project earns more than the cut-off rate.",
+   "tick": "a",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "10.2",
+   "q": "An investment of Rs 20,000 yields Rs 5,000 in years 1 and 2, Rs 10,000 in years 3 and 4 and Rs 12,500 in year 5. Cost of capital is 10 %. Which statement is correct?",
+   "opts": {
+    "a": "IRR ≈ 10 %, project marginal",
+    "b": "IRR ≈ 26 %, project acceptable",
+    "c": "IRR ≈ 18 %, project rejected",
+    "d": "NPV at 10 % is negative"
+   },
+   "ans": "b",
+   "exp": "NPV(10 %) ≈ +10,782 and solving NPV = 0 gives IRR ≈ 26.04 % > 10 %, so accept.",
+   "tick": "b",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "10.2",
+   "q": "The cash flow −1,000 (year 0), +2,300 (year 1), −1,320 (year 2) gives NPV = 0 at both 10 % and 20 %. This illustrates which drawback of IRR?",
+   "opts": {
+    "a": "IRR ignores time value of money",
+    "b": "Multiple IRRs can occur when cash flow signs change more than once",
+    "c": "IRR cannot be used for single projects",
+    "d": "IRR always exceeds MARR"
+   },
+   "ans": "b",
+   "exp": "Non-conventional cash flows can give more than one root; the PW criterion should then be used.",
+   "tick": "b",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "10.2",
+   "q": "The Modified IRR (MIRR) differs from IRR because it assumes intermediate cash flows are reinvested at:",
+   "opts": {
+    "a": "the IRR",
+    "b": "zero rate",
+    "c": "the cost of capital (MARR)",
+    "d": "the inflation rate"
+   },
+   "ans": "c",
+   "exp": "MIRR reinvests at the cost of capital, which is more realistic and gives a unique rate.",
+   "tick": "c",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "10.2",
+   "q": "The minimum interest rate an organisation expects to earn on an investment, used as the discount rate in evaluating projects, is called:",
+   "opts": {
+    "a": "IRR",
+    "b": "MARR",
+    "c": "ERR",
+    "d": "Nominal rate"
+   },
+   "ans": "b",
+   "exp": "MARR (hurdle/cut-off rate) is set by management based on cost and availability of funds and risk.",
+   "tick": "b",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "10.2",
+   "q": "The main disadvantage of the payback period method is that it:",
+   "opts": {
+    "a": "is difficult to calculate",
+    "b": "ignores cash flows occurring after the payback period",
+    "c": "always uses the discount rate",
+    "d": "cannot rank projects"
+   },
+   "ans": "b",
+   "exp": "A project with large inflows after payback may be wrongly rejected; simple payback also ignores TVM.",
+   "tick": "b",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "10.2",
+   "q": "A machine costs Rs 10,000 and gives net inflows of Rs 4,000 per year for 4 years. At 10 %, the discounted payback period is about:",
+   "opts": {
+    "a": "2.5 years",
+    "b": "2.8 years",
+    "c": "3.0 years",
+    "d": "4.0 years"
+   },
+   "ans": "c",
+   "exp": "Cumulative PVs: 3,636; 6,942; 9,947; 12,679 → 3 + 53/2,732 ≈ 3.02 years (simple payback = 2.5 years).",
+   "tick": "c",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "10.2",
+   "q": "For the machine above (cost Rs 10,000, Rs 4,000 per year for 4 years, i = 10 %, (P/A,10 %,4) = 3.1699), the NPV is about:",
+   "opts": {
+    "a": "Rs 2,680",
+    "b": "Rs 6,000",
+    "c": "Rs −2,680",
+    "d": "Rs 1,268"
+   },
+   "ans": "a",
+   "exp": "NPV = 4,000 × 3.1699 − 10,000 = 12,680 − 10,000 = 2,680 > 0.",
+   "tick": "a",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "10.2",
+   "q": "Project A: benefit 500, cost 100 (B/C = 5). Project B: benefit 3000, cost 2000 (B/C = 1.5). Both are mutually exclusive. Which is correct?",
+   "opts": {
+    "a": "A is better because its B/C is higher",
+    "b": "Both are equally good",
+    "c": "B is better because its incremental B/C (2500/1900 = 1.32) exceeds 1",
+    "d": "Neither is feasible"
+   },
+   "ans": "c",
+   "exp": "Ranking by B/C alone can mislead; incremental analysis (or larger net benefit 1000 vs 400) favours B.",
+   "tick": "c",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "10.2",
+   "q": "When comparing mutually exclusive alternatives by the present worth method, the alternative selected is the one with:",
+   "opts": {
+    "a": "Minimum present worth of benefits",
+    "b": "Maximum net present worth",
+    "c": "Maximum payback period",
+    "d": "Minimum IRR"
+   },
+   "ans": "b",
+   "exp": "The PW method selects the alternative with the largest NPW (or least PW of cost for cost-only alternatives).",
+   "tick": "b",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "10.2",
+   "q": "Functional depreciation is sometimes called:",
+   "opts": {
+    "a": "Demand depreciation",
+    "b": "Life depreciation",
+    "c": "Failure depreciation",
+    "d": "Obsolescence"
+   },
+   "ans": "d",
+   "exp": "Loss of value due to technological change or reduced demand, while the asset still works, is obsolescence.",
+   "tick": "d",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "10.2",
+   "q": "Which method of depreciation gives an increasing amount of depreciation as the age of the asset increases?",
+   "opts": {
+    "a": "Sum-of-years'-digits",
+    "b": "Sinking fund",
+    "c": "Diminishing balance",
+    "d": "Straight line"
+   },
+   "ans": "b",
+   "exp": "In the sinking fund method the fixed annual deposit earns interest, so net depreciation grows each year.",
+   "tick": "b",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "10.2",
+   "q": "A truck costing Rs 20,000 has a life of 5 years and no salvage value. Its book value at the end of year 3 by the straight-line method is:",
+   "opts": {
+    "a": "Rs 12,000",
+    "b": "Rs 4,000",
+    "c": "Rs 8,000",
+    "d": "Rs 10,240"
+   },
+   "ans": "c",
+   "exp": "D = 20,000/5 = 4,000 per year; B_{3} = 20,000 − 3 × 4,000 = 8,000.",
+   "tick": "c",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "10.2",
+   "q": "An asset costs Rs 1,00,000 and is depreciated by the declining balance method at 20 % per year. Depreciation in the 3rd year is:",
+   "opts": {
+    "a": "Rs 12,800",
+    "b": "Rs 16,000",
+    "c": "Rs 20,000",
+    "d": "Rs 10,240"
+   },
+   "ans": "a",
+   "exp": "Book values: 1,00,000 → 80,000 → 64,000; D_{3} = 0.2 × 64,000 = 12,800.",
+   "tick": "a",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "10.2",
+   "q": "A camera costs Rs 10,000 with a life of 5 years and zero salvage. By SOYD, depreciation in the 2nd year is about:",
+   "opts": {
+    "a": "Rs 3,333",
+    "b": "Rs 2,667",
+    "c": "Rs 2,000",
+    "d": "Rs 1,333"
+   },
+   "ans": "b",
+   "exp": "SOYD = 15; D_{2} = (5 − 2 + 1)/15 × 10,000 = 4/15 × 10,000 = 2,667.",
+   "tick": "b",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "10.2",
+   "q": "An asset costs Rs 1,00,000 with salvage Rs 20,000 after 8 years. By the sinking fund method at 12 %, the annual sinking fund deposit is about:",
+   "opts": {
+    "a": "Rs 10,000",
+    "b": "Rs 8,000",
+    "c": "Rs 6,504",
+    "d": "Rs 12,500"
+   },
+   "ans": "c",
+   "exp": "A = (P − S) × i/[(1 + i)^{N} − 1] = 80,000 × 0.12/1.476 = 6,504.",
+   "tick": "c",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "10.2",
+   "q": "For an unmarried individual in Nepal (FY 2080/81), the annual taxable income up to which only 1 % (social security) tax is levied is:",
+   "opts": {
+    "a": "Rs 5 lakhs",
+    "b": "Rs 6 lakhs",
+    "c": "Rs 5.5 lakhs",
+    "d": "Rs 7 lakhs"
+   },
+   "ans": "a",
+   "exp": "The first slab is Rs 5,00,000 at 1 % for individuals; for couples it is Rs 6,00,000.",
+   "tick": "a",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "10.2",
+   "q": "The standard rate of Value Added Tax (VAT) in Nepal is:",
+   "opts": {
+    "a": "10 %",
+    "b": "15 %",
+    "c": "13 %",
+    "d": "25 %"
+   },
+   "ans": "c",
+   "exp": "Nepal levies VAT at 13 % at each stage where value is added.",
+   "tick": "c",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "10.3",
+   "q": "If SPI > 1, which of the following is true?",
+   "opts": {
+    "a": "Project is behind schedule",
+    "b": "Project is over budget",
+    "c": "Project is exactly on time",
+    "d": "Project is ahead of schedule"
+   },
+   "ans": "d",
+   "exp": "SPI = BCWP/BCWS; more work earned than scheduled means ahead of schedule.",
+   "tick": "d",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "10.3",
+   "q": "A schedule performance index (SPI) of 0.76 means:",
+   "opts": {
+    "a": "You are over budget",
+    "b": "You are ahead of schedule",
+    "c": "You are progressing at only 24 % of the rate originally planned",
+    "d": "You are progressing at only 76 % of the rate originally planned"
+   },
+   "ans": "d",
+   "exp": "SPI is the ratio of earned value to planned value; 0.76 means 76 % of planned progress.",
+   "tick": "d",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "10.3",
+   "q": "After 25 days, BCWS = Rs 20,000, BCWP = Rs 16,000 and ACWP = Rs 18,000. The cost performance index (CPI) is:",
+   "opts": {
+    "a": "0.80",
+    "b": "1.13",
+    "c": "0.90",
+    "d": "0.89"
+   },
+   "ans": "d",
+   "exp": "CPI = BCWP/ACWP = 16,000/18,000 = 0.89 (< 1, over budget); SPI would be 0.80.",
+   "tick": "d",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "10.3",
+   "q": "For the same data (BCWS 20,000, BCWP 16,000, ACWP 18,000), the schedule variance is:",
+   "opts": {
+    "a": "−4,000",
+    "b": "−2,000",
+    "c": "+2,000",
+    "d": "+4,000"
+   },
+   "ans": "a",
+   "exp": "SV = BCWP − BCWS = 16,000 − 20,000 = −4,000 (behind schedule).",
+   "tick": "a",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "10.3",
+   "q": "Which of the following is NOT a characteristic of a project?",
+   "opts": {
+    "a": "Routine and repetitive operation",
+    "b": "Unique set of activities",
+    "c": "Temporary nature",
+    "d": "Limited resources"
+   },
+   "ans": "a",
+   "exp": "Projects are temporary and unique; routine repetitive operations are ongoing operations, not projects.",
+   "tick": "a",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "10.3",
+   "q": "A project in which the investment is not repaid to the donor (e.g. projects under MCC) is classified as a:",
+   "opts": {
+    "a": "Loan project",
+    "b": "Grant project",
+    "c": "Joint venture project",
+    "d": "Private sector project"
+   },
+   "ans": "b",
+   "exp": "Grant funds are not repaid; loan projects (e.g. Gautam Buddha International Airport) must be repaid.",
+   "tick": "b",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "10.3",
+   "q": "Projects financed by multilateral donors such as ADB and the World Bank are called:",
+   "opts": {
+    "a": "Bilateral projects",
+    "b": "Joint venture projects",
+    "c": "Private projects",
+    "d": "Multilateral projects"
+   },
+   "ans": "d",
+   "exp": "Bilateral funding comes from one donor country (USAID, KOICA); multilateral from agencies like ADB, WB, EU.",
+   "tick": "d",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "10.3",
+   "q": "Feasibility study is carried out in which phase of the project life cycle?",
+   "opts": {
+    "a": "Initiation phase",
+    "b": "Implementation phase",
+    "c": "Termination phase",
+    "d": "Detailed design phase"
+   },
+   "ans": "a",
+   "exp": "Initiation includes conceptual study, feasibility study and market study.",
+   "tick": "a",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "10.3",
+   "q": "Which of the following must be prepared before project scheduling?",
+   "opts": {
+    "a": "Earned value analysis",
+    "b": "Work Breakdown Structure",
+    "c": "Final evaluation report",
+    "d": "Handover certificate"
+   },
+   "ans": "b",
+   "exp": "WBS divides the work into manageable activities which are then sequenced and scheduled.",
+   "tick": "b",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "10.3",
+   "q": "The Gantt (bar) chart was developed by:",
+   "opts": {
+    "a": "Henry Gantt",
+    "b": "Morgan Walker",
+    "c": "James Kelley",
+    "d": "D.R. Fulkerson"
+   },
+   "ans": "a",
+   "exp": "Henry Gantt developed the bar chart in the early 1900s — the earliest scheduling technique.",
+   "tick": "a",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "10.3",
+   "q": "The main limitation of a bar chart is that it:",
+   "opts": {
+    "a": "is difficult to understand",
+    "b": "cannot show progress",
+    "c": "cannot show interdependency of activities, critical activities and floats",
+    "d": "cannot be used for resource planning"
+   },
+   "ans": "c",
+   "exp": "Bar charts are simple and show progress but do not show logic, critical path or float.",
+   "tick": "c",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "10.3",
+   "q": "In a milestone chart, milestones are usually represented by:",
+   "opts": {
+    "a": "Dashed arrows",
+    "b": "Triangles",
+    "c": "Horizontal bars",
+    "d": "Double lines"
+   },
+   "ans": "b",
+   "exp": "Milestones (key events) are marked with triangles, sometimes circles or squares.",
+   "tick": "b",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "10.3",
+   "q": "A dummy activity in a network:",
+   "opts": {
+    "a": "consumes time but no resources",
+    "b": "consumes resources but no time",
+    "c": "consumes neither time nor resources",
+    "d": "represents waiting time such as curing"
+   },
+   "ans": "c",
+   "exp": "A dummy has zero duration and no resources; it only maintains logical precedence.",
+   "tick": "c",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "10.3",
+   "q": "According to Fulkerson's rule, for any activity:",
+   "opts": {
+    "a": "the tail event number must be less than the head event number",
+    "b": "the head event number must be less than the tail event number",
+    "c": "all events are numbered from the end",
+    "d": "dummy activities are numbered first"
+   },
+   "ans": "a",
+   "exp": "Numbering ensures i < j for every activity i–j.",
+   "tick": "a",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "10.3",
+   "q": "An activity that is disconnected from the network and does not lead to the end event creates a:",
+   "opts": {
+    "a": "Looping error",
+    "b": "Redundancy error",
+    "c": "Wagon-wheel error",
+    "d": "Dangling error"
+   },
+   "ans": "d",
+   "exp": "A dangling activity has no successor; looping is an endless cycle; redundancy is an unnecessary dummy.",
+   "tick": "d",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "10.3",
+   "q": "The critical path in a network is the:",
+   "opts": {
+    "a": "shortest path from start to finish",
+    "b": "path with maximum float",
+    "c": "longest path from start to finish",
+    "d": "path with most activities"
+   },
+   "ans": "c",
+   "exp": "The longest-duration path determines project duration and has zero total float.",
+   "tick": "c",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "10.3",
+   "q": "Activities: A (4 days, no predecessor), B (5, none), C (3, none), D (7, after C), E (5, after A, B and D). The project duration is:",
+   "opts": {
+    "a": "9 days",
+    "b": "10 days",
+    "c": "15 days",
+    "d": "24 days"
+   },
+   "ans": "c",
+   "exp": "Paths: A–E = 9, B–E = 10, C–D–E = 3 + 7 + 5 = 15; the longest path gives 15 days.",
+   "tick": "c",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "10.3",
+   "q": "In a network, A 1–2 (2 d), B 1–3 (4 d), C 2–4 (1 d), D 3–4 (5 d), E 3–5 (6 d), F 4–5 (3 d). The critical path and duration are:",
+   "opts": {
+    "a": "1–2–4–5, 6 days",
+    "b": "1–3–5, 10 days",
+    "c": "1–3–4–5, 12 days",
+    "d": "1–3–4–5, 10 days"
+   },
+   "ans": "c",
+   "exp": "B–D–F = 4 + 5 + 3 = 12 days is the longest path; B–E = 10 and A–C–F = 6.",
+   "tick": "c",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "10.3",
+   "q": "Total float of an activity i–j is given by:",
+   "opts": {
+    "a": "E_{j} − E_{i} − D",
+    "b": "L_{j} − E_{i} − D",
+    "c": "E_{j} − L_{i} − D",
+    "d": "L_{j} − L_{i}"
+   },
+   "ans": "b",
+   "exp": "TF = LFT − EFT = L_{j} − (E_{i} + D); option A is free float and option C is independent float.",
+   "tick": "b",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "10.3",
+   "q": "An activity has EST = 3, duration = 5, and LFT = 10, while its head event's earliest time is 10. Its total float and free float are:",
+   "opts": {
+    "a": "TF = 2, FF = 2",
+    "b": "TF = 2, FF = 0",
+    "c": "TF = 0, FF = 0",
+    "d": "TF = 5, FF = 2"
+   },
+   "ans": "a",
+   "exp": "TF = 10 − (3 + 5) = 2; FF = E_{j} − EFT = 10 − 8 = 2.",
+   "tick": "a",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "10.3",
+   "q": "Interfering float is equal to:",
+   "opts": {
+    "a": "Total float + free float",
+    "b": "Free float − independent float",
+    "c": "Total float − free float",
+    "d": "Zero for all non-critical activities"
+   },
+   "ans": "c",
+   "exp": "Interfering float = TF − FF = head event slack.",
+   "tick": "c",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "10.3",
+   "q": "An activity having negative float is called a:",
+   "opts": {
+    "a": "Critical activity",
+    "b": "Super-critical activity",
+    "c": "Sub-critical activity",
+    "d": "Dummy activity"
+   },
+   "ans": "b",
+   "exp": "Negative float arises when the activity duration exceeds the time available.",
+   "tick": "b",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "10.3",
+   "q": "CPM was developed in 1957 by:",
+   "opts": {
+    "a": "US Navy for the Polaris missile programme",
+    "b": "Henry Gantt",
+    "c": "Morgan R. Walker of Du Pont and James E. Kelley of Remington Rand",
+    "d": "Booz Allen Hamilton"
+   },
+   "ans": "c",
+   "exp": "CPM was developed in 1957 by Walker (Du Pont) and Kelley (Remington Rand); PERT came in 1958 for Polaris.",
+   "tick": "c",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "10.3",
+   "q": "In PERT, the expected time of an activity with t_{o} = 4, t_{m} = 6 and t_{p} = 14 days is:",
+   "opts": {
+    "a": "6 days",
+    "b": "8 days",
+    "c": "7 days",
+    "d": "7.5 days"
+   },
+   "ans": "c",
+   "exp": "t_{e} = (4 + 4 × 6 + 14)/6 = 42/6 = 7 days.",
+   "tick": "c",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "10.3",
+   "q": "For the PERT activity with t_{o} = 4, t_{m} = 6 and t_{p} = 14 days, the variance is about:",
+   "opts": {
+    "a": "1.67",
+    "b": "10.0",
+    "c": "2.78",
+    "d": "1.11"
+   },
+   "ans": "c",
+   "exp": "σ^{2} = [(14 − 4)/6]^{2} = (1.667)^{2} = 2.78; the standard deviation is 1.67.",
+   "tick": "c",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "10.3",
+   "q": "In PERT, individual activity times are assumed to follow the ______ distribution while the project duration follows the ______ distribution.",
+   "opts": {
+    "a": "Normal, beta",
+    "b": "Beta, normal",
+    "c": "Poisson, normal",
+    "d": "Beta, exponential"
+   },
+   "ans": "b",
+   "exp": "Activities are beta-distributed; by the central limit theorem the sum along the critical path is normal.",
+   "tick": "b",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "10.3",
+   "q": "The expected project duration along the critical path is 14.67 weeks with a standard deviation of 2.6 weeks. The probability of completing the project in 14.67 weeks is:",
+   "opts": {
+    "a": "50 %",
+    "b": "84 %",
+    "c": "100 %",
+    "d": "16 %"
+   },
+   "ans": "a",
+   "exp": "Z = 0 at the mean of a normal distribution, so the probability is 50 %.",
+   "tick": "a",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "10.3",
+   "q": "Which of the following statements about PERT and CPM is correct?",
+   "opts": {
+    "a": "PERT is deterministic and CPM is probabilistic",
+    "b": "PERT is activity-oriented and CPM is event-oriented",
+    "c": "PERT is probabilistic and event-oriented; CPM is deterministic and activity-oriented",
+    "d": "Both use three time estimates"
+   },
+   "ans": "c",
+   "exp": "PERT uses three estimates for uncertain R&D work; CPM uses a single known duration for repetitive work.",
+   "tick": "c",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "10.3",
+   "q": "PERT is most suitable for:",
+   "opts": {
+    "a": "Repetitive construction of standard houses",
+    "b": "Research and development projects with uncertain durations",
+    "c": "Routine maintenance work",
+    "d": "Mass production"
+   },
+   "ans": "b",
+   "exp": "PERT handles uncertainty through probabilistic time estimates.",
+   "tick": "b",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "10.3",
+   "q": "Which statement about resource levelling is correct?",
+   "opts": {
+    "a": "Time is the constraint and duration remains unchanged",
+    "b": "It never changes the critical path",
+    "c": "Activities are shifted only within their float",
+    "d": "Resource is the constraint and project duration may get extended"
+   },
+   "ans": "d",
+   "exp": "Levelling is resource-limited scheduling; smoothing is time-limited and keeps duration and critical path unchanged.",
+   "tick": "d",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "10.3",
+   "q": "Which of the following is correct?",
+   "opts": {
+    "a": "Monitoring is periodic, evaluation is continuous",
+    "b": "Monitoring is continuous, evaluation is periodic",
+    "c": "Both are one-time activities at project end",
+    "d": "Evaluation precedes planning only"
+   },
+   "ans": "b",
+   "exp": "Monitoring is ongoing data collection; evaluation is a periodic systematic judgement.",
+   "tick": "b",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "10.3",
+   "q": "Warranty costs and product returns belong to which category of cost of quality?",
+   "opts": {
+    "a": "Prevention cost",
+    "b": "Appraisal cost",
+    "c": "Internal failure cost",
+    "d": "External failure cost"
+   },
+   "ans": "d",
+   "exp": "External failure costs occur after the product is sold; scrap and rework before delivery are internal failure costs.",
+   "tick": "d",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "10.4",
+   "q": "What is the purpose of project risk analysis and management?",
+   "opts": {
+    "a": "To eliminate all project risks completely",
+    "b": "To identify and assess potential project risks and plan responses",
+    "c": "To ignore project risks and proceed with the project",
+    "d": "To allocate all project risks to external stakeholders"
+   },
+   "ans": "b",
+   "exp": "Risk management identifies, quantifies and responds to risks; it cannot remove all risks.",
+   "tick": "b",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "10.4",
+   "q": "Which of the following is a source of project financing?",
+   "opts": {
+    "a": "Venture capitalists",
+    "b": "Project charter",
+    "c": "Project team members",
+    "d": "Project auditors"
+   },
+   "ans": "a",
+   "exp": "Venture capitalists provide equity finance; a charter is an authorising document, not a fund source.",
+   "tick": "a",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "10.4",
+   "q": "What is the purpose of project financing?",
+   "opts": {
+    "a": "To determine the project's scope and objectives",
+    "b": "To ensure the project is completed on time",
+    "c": "To secure financial resources for project activities",
+    "d": "To assess and manage project risks"
+   },
+   "ans": "c",
+   "exp": "Project financing arranges the funds (debt and equity) needed to implement the project.",
+   "tick": "c",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "10.4",
+   "q": "What is the primary objective of the tendering process in Nepal?",
+   "opts": {
+    "a": "To maximise profits for the project owner",
+    "b": "To select the lowest bidder regardless of quality",
+    "c": "To ensure transparency and fairness in procurement",
+    "d": "To expedite the project execution timeline"
+   },
+   "ans": "c",
+   "exp": "Tendering ensures transparent use of public funds and equal opportunity to all eligible bidders.",
+   "tick": "c",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "10.4",
+   "q": "Which government body is responsible for overseeing public procurement in Nepal?",
+   "opts": {
+    "a": "National Planning Commission",
+    "b": "Ministry of Finance",
+    "c": "Public Procurement Monitoring Office",
+    "d": "Department of Commerce"
+   },
+   "ans": "c",
+   "exp": "PPMO, under the Office of the Prime Minister and Council of Ministers, monitors public procurement.",
+   "tick": "c",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "10.4",
+   "q": "Which of the following is a source of risk to a project?",
+   "opts": {
+    "a": "New technology",
+    "b": "Force majeure",
+    "c": "Lack of skilled staff",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "All are listed sources of project risk, along with scope change, design errors and inaccurate estimates.",
+   "tick": "d",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "10.4",
+   "q": "Political factors come under which category of risk?",
+   "opts": {
+    "a": "Internal risk",
+    "b": "External risk",
+    "c": "Political factors are not a source of risk",
+    "d": "Local internal risk"
+   },
+   "ans": "b",
+   "exp": "Economic, physical, political, technological and environmental risks are external to the project.",
+   "tick": "b",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "10.4",
+   "q": "As per the source, contractor pre-qualification is required for works costing above:",
+   "opts": {
+    "a": "Rs 2 million",
+    "b": "Rs 10 million",
+    "c": "Rs 6 million",
+    "d": "Rs 20 million"
+   },
+   "ans": "d",
+   "exp": "PQ is not required when the work is below Rs 20 million (Rs 2 crore).",
+   "tick": "d",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "10.4",
+   "q": "A long-term bond issued by a company as loan capital (often without specific collateral in common usage) is called a:",
+   "opts": {
+    "a": "Preference share",
+    "b": "Equity share",
+    "c": "Debenture",
+    "d": "Retained earning"
+   },
+   "ans": "c",
+   "exp": "Debentures are long-term loan instruments; holders receive interest before dividends are paid.",
+   "tick": "c",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "10.4",
+   "q": "If two parties enter into a legally enforceable agreement for performing or not performing any work, it is known as a:",
+   "opts": {
+    "a": "Contract",
+    "b": "Tender",
+    "c": "Procurement",
+    "d": "Adjudication"
+   },
+   "ans": "a",
+   "exp": "A contract is an agreement enforceable by law; a tender is only an offer.",
+   "tick": "a",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "10.4",
+   "q": "A tender document issued to bidders does NOT contain:",
+   "opts": {
+    "a": "Tender form",
+    "b": "Amount of earnest money",
+    "c": "Bill of quantities",
+    "d": "Unit rates"
+   },
+   "ans": "d",
+   "exp": "Unit rates are quoted and filled in by the bidder; the BOQ is issued with blank rate columns.",
+   "tick": "d",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "10.4",
+   "q": "As per the source, the upper limit of the cost of works to be procured through National Competitive Bidding is:",
+   "opts": {
+    "a": "Rs 2 billion",
+    "b": "Rs 3 billion",
+    "c": "Rs 5 billion",
+    "d": "Rs 7 billion"
+   },
+   "ans": "c",
+   "exp": "The source gives NCB from Rs 20 lakh up to Rs 5 billion; ICB above that.",
+   "tick": "c",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "10.4",
+   "q": "A price escalation clause is required in construction contracts having a duration of:",
+   "opts": {
+    "a": "Less than a year",
+    "b": "More than a year (12 months)",
+    "c": "More than 15 months",
+    "d": "More than 3 years"
+   },
+   "ans": "b",
+   "exp": "Contracts longer than 12 months (multi-year) must include price adjustment, limited to 25 % of the original price.",
+   "tick": "b",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "10.4",
+   "q": "The cost estimate of a work is Rs 1 crore and the bid amount is Rs 80 lakh. The performance security required is:",
+   "opts": {
+    "a": "Rs 6 lakh",
+    "b": "Rs 6.5 lakh",
+    "c": "Rs 7.5 lakh",
+    "d": "Rs 8 lakh"
+   },
+   "ans": "b",
+   "exp": "Bid < 85 % of estimate, so PS = 5 % × 80 + 0.5 × (85 − 80) = 4 + 2.5 = Rs 6.5 lakh.",
+   "tick": "b",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "10.4",
+   "q": "The process of composing/raising required funds from different sources such as equity, preferred stock, bonds and debentures is known as:",
+   "opts": {
+    "a": "Capital structure planning",
+    "b": "Project financing",
+    "c": "Capital budgeting decision",
+    "d": "Deducing earning per share"
+   },
+   "ans": "a",
+   "exp": "Capital structure planning decides the mix of long-term funds; capital budgeting decides where to invest them.",
+   "tick": "a",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "10.4",
+   "q": "An investment of Rs 1,00,000 has a salvage value of Rs 20,000 and gives an average annual profit after tax of Rs 15,000. The accounting rate of return (ARR) is:",
+   "opts": {
+    "a": "15 %",
+    "b": "18.75 %",
+    "c": "25 %",
+    "d": "30 %"
+   },
+   "ans": "c",
+   "exp": "Average investment = (1,00,000 + 20,000)/2 = 60,000; ARR = 15,000/60,000 = 25 %.",
+   "tick": "c",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "10.4",
+   "q": "Buying insurance against damage to works during construction is an example of which risk response?",
+   "opts": {
+    "a": "Avoidance",
+    "b": "Mitigation",
+    "c": "Acceptance",
+    "d": "Transfer"
+   },
+   "ans": "d",
+   "exp": "Insurance shifts the financial consequence of a risk to a third party, i.e. risk transfer.",
+   "tick": "d",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "10.4",
+   "q": "Which of the following is a response strategy for positive risks (opportunities)?",
+   "opts": {
+    "a": "Avoid",
+    "b": "Exploit",
+    "c": "Mitigate",
+    "d": "Transfer"
+   },
+   "ans": "b",
+   "exp": "Opportunities are exploited, shared, enhanced or accepted; avoid, transfer and mitigate are for threats.",
+   "tick": "b",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "10.4",
+   "q": "Project financing is typically based on:",
+   "opts": {
+    "a": "Full recourse to the sponsor's balance sheet",
+    "b": "Non-recourse or limited-recourse lending repaid from project cash flows",
+    "c": "Government grants only",
+    "d": "Retained earnings of the sponsor only"
+   },
+   "ans": "b",
+   "exp": "Lenders look primarily to the project's own cash flow and assets for repayment.",
+   "tick": "b",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "10.4",
+   "q": "Liquidated damages for delay in completion under public works contracts in Nepal (as per source) are charged at:",
+   "opts": {
+    "a": "0.05 % of contract amount per day, maximum 10 %",
+    "b": "0.5 % per day, maximum 5 %",
+    "c": "1 % per week, maximum 20 %",
+    "d": "0.05 % per day, no maximum"
+   },
+   "ans": "a",
+   "exp": "The source gives 0.05 % per day subject to a ceiling of 10 % of the contract amount.",
+   "tick": "a",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "10.4",
+   "q": "The percentage of each running bill normally withheld as retention money is:",
+   "opts": {
+    "a": "2 %",
+    "b": "5 %",
+    "c": "10 %",
+    "d": "20 %"
+   },
+   "ans": "b",
+   "exp": "Retention of 5 % is released after the defect liability period.",
+   "tick": "b",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "10.4",
+   "q": "The minimum period of notice for International Competitive Bidding in Nepal (as per source) is:",
+   "opts": {
+    "a": "15 days",
+    "b": "21 days",
+    "c": "30 days",
+    "d": "45 days"
+   },
+   "ans": "d",
+   "exp": "Sealed quotation 15 days, NCB 30 days, ICB 45 days.",
+   "tick": "d",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "10.4",
+   "q": "A variation exceeding 25 % of the original contract amount must be approved by:",
+   "opts": {
+    "a": "Head of department",
+    "b": "Secretary of the ministry",
+    "c": "Government of Nepal, Council of Ministers",
+    "d": "Gazetted first class officer"
+   },
+   "ans": "c",
+   "exp": "Up to 15 % → head of department; 15–25 % → secretary; above 25 % → Council of Ministers.",
+   "tick": "c",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "10.4",
+   "q": "A contract in which a private company finances, builds and operates a facility for a concession period and then hands it over to the government is a:",
+   "opts": {
+    "a": "Lump sum contract",
+    "b": "Item rate contract",
+    "c": "Cost plus contract",
+    "d": "BOOT contract"
+   },
+   "ans": "d",
+   "exp": "Build–Own–Operate–Transfer contracts are common for private hydropower and infrastructure projects.",
+   "tick": "d",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "10.4",
+   "q": "After receiving the Letter of Acceptance, the successful bidder must submit the performance security within:",
+   "opts": {
+    "a": "7 days",
+    "b": "15 days",
+    "c": "30 days",
+    "d": "45 days"
+   },
+   "ans": "b",
+   "exp": "Performance security is deposited within 15 days of the LoA and released after the defect liability period.",
+   "tick": "b",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "10.4",
+   "q": "The maximum mobilisation advance payable to a contractor (as per source) is:",
+   "opts": {
+    "a": "10 % of contract amount",
+    "b": "15 % of contract amount",
+    "c": "20 % of contract amount",
+    "d": "25 % of contract amount"
+   },
+   "ans": "c",
+   "exp": "Up to 20 % may be paid, half in the first and half in the second instalment.",
+   "tick": "c",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "10.4",
+   "q": "Which of the following is NOT an essential element of a valid contract?",
+   "opts": {
+    "a": "Offer and acceptance",
+    "b": "Free consent",
+    "c": "Lawful purpose",
+    "d": "Lowest price"
+   },
+   "ans": "d",
+   "exp": "Validity requires competent parties, offer and acceptance, free consent, lawful object, intention and possibility of performance; price level is irrelevant.",
+   "tick": "d",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "10.4",
+   "q": "The two main flows handled by a PMIS are:",
+   "opts": {
+    "a": "Cash inflow and cash outflow",
+    "b": "Policy flow from management and information flow to management",
+    "c": "Material flow and labour flow",
+    "d": "Design flow and construction flow"
+   },
+   "ans": "b",
+   "exp": "PMIS carries policies down from management and information up to management for decisions.",
+   "tick": "b",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "10.5",
+   "q": "The relationship between environment and society is best described as:",
+   "opts": {
+    "a": "Independent",
+    "b": "Environment depends on society only",
+    "c": "Society depends on environment, but not vice versa",
+    "d": "Interdependent"
+   },
+   "ans": "d",
+   "exp": "Society uses environmental resources and human activity alters the environment, which in turn affects society.",
+   "tick": "d",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "10.5",
+   "q": "A society based mainly on information, knowledge and services with intensive use of ICT is called:",
+   "opts": {
+    "a": "Agricultural society",
+    "b": "Industrial society",
+    "c": "Horticultural society",
+    "d": "Post-industrial society"
+   },
+   "ans": "d",
+   "exp": "Post-industrial societies are knowledge and service based, with low pollution and high energy efficiency.",
+   "tick": "d",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "10.5",
+   "q": "Domestication of plants using hand tools such as hoes characterises which type of society?",
+   "opts": {
+    "a": "Pastoral",
+    "b": "Industrial",
+    "c": "Tribal",
+    "d": "Horticultural"
+   },
+   "ans": "d",
+   "exp": "Horticultural societies cultivate plants manually; pastoral societies domesticate animals.",
+   "tick": "d",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "10.5",
+   "q": "The functionalist theory of social change, which views society as a system seeking equilibrium, was put forward by:",
+   "opts": {
+    "a": "Talcott Parsons",
+    "b": "Karl Marx",
+    "c": "Charles Darwin",
+    "d": "Max Weber"
+   },
+   "ans": "a",
+   "exp": "Parsons' functionalism treats change as a response to strains that restore a new equilibrium; Marx proposed conflict theory.",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "10.5",
+   "q": "The theory that views each civilisation as having a life cycle of birth, maturity, old age and death is the:",
+   "opts": {
+    "a": "Evolutionary theory",
+    "b": "Conflict theory",
+    "c": "Functionalist theory",
+    "d": "Cyclical theory"
+   },
+   "ans": "d",
+   "exp": "Cyclical theory compares civilisations to biological organisms with a life cycle.",
+   "tick": "d",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "10.5",
+   "q": "Which of the following is a non-moral action?",
+   "opts": {
+    "a": "Anonymous donation",
+    "b": "An engineer falsifying a test report",
+    "c": "Damage caused by an earthquake",
+    "d": "Accepting a bribe"
+   },
+   "ans": "c",
+   "exp": "Events of nature cannot be controlled and are outside moral judgement; the others are moral or immoral acts.",
+   "tick": "c",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "10.5",
+   "q": "Which statement correctly distinguishes ethics from morals?",
+   "opts": {
+    "a": "Ethics are generally written and well defined; morals are personal and often unwritten",
+    "b": "Morals are written codes; ethics are personal beliefs",
+    "c": "Ethics apply only to doctors",
+    "d": "There is no difference"
+   },
+   "ans": "a",
+   "exp": "Professional ethics are codified (e.g. NEC code of conduct), while morals are an individual's internal sense of right and wrong.",
+   "tick": "a",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "10.5",
+   "q": "The primary purpose of professional ethics for engineers is to:",
+   "opts": {
+    "a": "Maximise personal profit",
+    "b": "Protect public safety and welfare and maintain trust in the profession",
+    "c": "Reduce competition among engineers",
+    "d": "Increase government revenue"
+   },
+   "ans": "b",
+   "exp": "Codes of ethics ensure engineers act in the best interest of clients and the public and uphold the profession's integrity.",
+   "tick": "b",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "10.5",
+   "q": "Under the Copyright Act 2059 of Nepal, the economic and moral rights of an author are protected for:",
+   "opts": {
+    "a": "Lifetime of the author only",
+    "b": "Lifetime plus 25 years",
+    "c": "Lifetime plus 50 years",
+    "d": "70 years from publication"
+   },
+   "ans": "c",
+   "exp": "Section 14 protects rights throughout the author's life and 50 years after death.",
+   "tick": "c",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "10.5",
+   "q": "Under the Copyright Act 2059, photographic works and applied art are protected for:",
+   "opts": {
+    "a": "25 years from preparation",
+    "b": "50 years from publication",
+    "c": "Lifetime plus 50 years",
+    "d": "10 years"
+   },
+   "ans": "a",
+   "exp": "Photographs and works of applied art have a shorter 25-year term.",
+   "tick": "a",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "10.5",
+   "q": "The punishment for copyright infringement in Nepal is a fine of:",
+   "opts": {
+    "a": "Rs 1,000 to Rs 10,000 or 1 month imprisonment",
+    "b": "Rs 10,000 to Rs 1,00,000 or up to 6 months imprisonment or both",
+    "c": "Rs 1 lakh to Rs 5 lakh or 1 year imprisonment",
+    "d": "Rs 25,000 only"
+   },
+   "ans": "b",
+   "exp": "Section 27 sets Rs 10,000–1,00,000 fine or 6 months or both; repeat offences attract double punishment.",
+   "tick": "b",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "10.5",
+   "q": "Under the Patent, Design and Trademark Act 2022, a patent is initially valid for:",
+   "opts": {
+    "a": "5 years",
+    "b": "7 years",
+    "c": "10 years",
+    "d": "20 years"
+   },
+   "ans": "b",
+   "exp": "A patent is valid for 7 years from registration and can be renewed up to a total of 21 years.",
+   "tick": "b",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "10.5",
+   "q": "The term of protection of a registered design in Nepal is:",
+   "opts": {
+    "a": "5 years, renewable up to 15 years in total",
+    "b": "7 years, renewable every 7 years",
+    "c": "10 years, non-renewable",
+    "d": "15 years, non-renewable"
+   },
+   "ans": "a",
+   "exp": "Design protection lasts 5 years and can be renewed twice (maximum 15 years).",
+   "tick": "a",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "10.5",
+   "q": "A word, symbol or picture used by a firm to distinguish its goods or services from others is a:",
+   "opts": {
+    "a": "Patent",
+    "b": "Design",
+    "c": "Copyright",
+    "d": "Trademark"
+   },
+   "ans": "d",
+   "exp": "Trademarks identify the source of goods/services and are valid for 7 years, renewable every 7 years.",
+   "tick": "d",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "10.5",
+   "q": "The World Intellectual Property Organization (WIPO) came into force in:",
+   "opts": {
+    "a": "1950",
+    "b": "1965",
+    "c": "1970",
+    "d": "1995"
+   },
+   "ans": "c",
+   "exp": "The WIPO Convention (signed 1967) entered into force in 1970.",
+   "tick": "c",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "10.5",
+   "q": "Under the Company Act 2063, the minimum number of shareholders of a public company is:",
+   "opts": {
+    "a": "2",
+    "b": "5",
+    "c": "7",
+    "d": "50"
+   },
+   "ans": "c",
+   "exp": "A public company must have at least seven shareholders, with no upper limit.",
+   "tick": "c",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "10.5",
+   "q": "The current Labour Act of Nepal is:",
+   "opts": {
+    "a": "Labour Act 2048",
+    "b": "Labour Act 2074",
+    "c": "Labour Act 2063",
+    "d": "Labour Act 2055"
+   },
+   "ans": "b",
+   "exp": "Labour Act 2074 came into force on Bhadra 19, 2074, replacing the Labour Act 2048.",
+   "tick": "b",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "10.5",
+   "q": "According to the Labour Act 2074, normal working hours are:",
+   "opts": {
+    "a": "8 hours a day and 48 hours a week",
+    "b": "9 hours a day and 54 hours a week",
+    "c": "7 hours a day and 42 hours a week",
+    "d": "10 hours a day and 60 hours a week"
+   },
+   "ans": "a",
+   "exp": "A worker may normally work 8 hours a day and 48 hours a week.",
+   "tick": "a",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "10.5",
+   "q": "Under the Labour Act 2074, overtime work is remunerated at:",
+   "opts": {
+    "a": "the normal rate",
+    "b": "1.25 times the normal rate",
+    "c": "1.5 times the normal rate",
+    "d": "double the normal rate"
+   },
+   "ans": "c",
+   "exp": "Overtime (max 4 h/day, 24 h/week) is paid at 1.5 times normal remuneration.",
+   "tick": "c",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "10.5",
+   "q": "A worker must not be made to work continuously for more than ______ hours without a 30-minute break.",
+   "opts": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "6"
+   },
+   "ans": "c",
+   "exp": "After 5 hours of continuous work a 30-minute break must be provided.",
+   "tick": "c",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "10.5",
+   "q": "Which body enforces occupational health and safety regulations in Nepal?",
+   "opts": {
+    "a": "Nepal Engineering Council",
+    "b": "Department of Labour and Occupational Safety",
+    "c": "Nepal Engineers' Association",
+    "d": "Public Procurement Monitoring Office"
+   },
+   "ans": "b",
+   "exp": "The Department of Labour and Occupational Safety inspects workplaces, fines employers and takes legal action.",
+   "tick": "b",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "10.5",
+   "q": "Under the Labour Act 2074, periodic health and safety inspection of a workplace must be done at least:",
+   "opts": {
+    "a": "once a month",
+    "b": "once in six months",
+    "c": "once a year",
+    "d": "once in five years"
+   },
+   "ans": "c",
+   "exp": "Employers must conduct OHS inspections at least once a year and keep records.",
+   "tick": "c",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "10.5",
+   "q": "The Nepal Engineers' Association (NEA) was established in:",
+   "opts": {
+    "a": "2019 BS (1962 AD)",
+    "b": "2055 BS (1998 AD)",
+    "c": "2046 BS (1990 AD)",
+    "d": "2007 BS (1951 AD)"
+   },
+   "ans": "a",
+   "exp": "NEA was founded in 2019 BS (1962); the NEC Act came much later in 2055 BS.",
+   "tick": "a",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "10.5",
+   "q": "The executive council of NEA consists of how many members and what is the President's tenure?",
+   "opts": {
+    "a": "21 members, 4 years",
+    "b": "25 members, 2 years",
+    "c": "15 members, 3 years",
+    "d": "11 members, 2 years"
+   },
+   "ans": "b",
+   "exp": "NEA is governed by an elected 25-member executive led by the President for a two-year term; provincial committees have 15 members.",
+   "tick": "b",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "10.5",
+   "q": "Which of the following is NOT a role of the Nepal Engineers' Association?",
+   "opts": {
+    "a": "Promoting professional development of engineers",
+    "b": "Advocating for the interests of engineers",
+    "c": "Licensing engineers to practise in Nepal",
+    "d": "Fostering international collaboration"
+   },
+   "ans": "c",
+   "exp": "Registration and licensing is the statutory function of the Nepal Engineering Council, not NEA.",
+   "tick": "c",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "10.5",
+   "q": "Which of the following is NOT a component of the regulatory environment for engineering in Nepal?",
+   "opts": {
+    "a": "Nepal Engineering Council",
+    "b": "Building codes",
+    "c": "Environmental Impact Assessment",
+    "d": "A private engineering consultancy's internal style guide"
+   },
+   "ans": "d",
+   "exp": "The regulatory environment consists of laws, regulatory bodies and mandatory codes, not a firm's internal practices.",
+   "tick": "d",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "10.5",
+   "q": "Providing personal protective equipment (PPE) to workers under the Labour Act 2074 is the responsibility of the:",
+   "opts": {
+    "a": "Worker",
+    "b": "Employer",
+    "c": "Trade union",
+    "d": "Nepal Engineering Council"
+   },
+   "ans": "b",
+   "exp": "Employers must provide PPE, ensure its proper use and give OHS training.",
+   "tick": "b",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "10.5",
+   "q": "The festival allowance payable to workers once a year under the Labour Act 2074 is equal to:",
+   "opts": {
+    "a": "Half a month's remuneration",
+    "b": "One month's remuneration",
+    "c": "Two months' remuneration",
+    "d": "A fixed Rs 10,000"
+   },
+   "ans": "b",
+   "exp": "An amount equivalent to one month's remuneration is provided annually as festival expenses.",
+   "tick": "b",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "10.6",
+   "q": "The Nepal Engineering Council was established under:",
+   "opts": {
+    "a": "NEC Act 2055",
+    "b": "NEC Act 2063",
+    "c": "Engineering Council Act 2048",
+    "d": "NEC Regulations 2057"
+   },
+   "ans": "a",
+   "exp": "NEC was established under the Nepal Engineering Council Act 2055; the Regulations 2057 were framed under it.",
+   "tick": "a",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "10.6",
+   "q": "The first Chairperson of the Nepal Engineering Council was:",
+   "opts": {
+    "a": "Er. Ram Babu Sharma",
+    "b": "Er. Bindeshwor Yadav",
+    "c": "Er. Niranjan Prasad Chalise",
+    "d": "Prof. Dr. Padma Bahadur Shahi"
+   },
+   "ans": "a",
+   "exp": "Er. Ram Babu Sharma chaired the first council (2056–2060); Er. Bindeshwor Yadav was the first Registrar.",
+   "tick": "a",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "10.6",
+   "q": "The first Registrar of the Nepal Engineering Council was:",
+   "opts": {
+    "a": "Er. Ram Babu Sharma",
+    "b": "Er. Dhruba Raj Bhattarai",
+    "c": "Er. Bindeshwor Yadav",
+    "d": "Er. Sant Bahadur Pun"
+   },
+   "ans": "c",
+   "exp": "Er. Bindeshwor Yadav served as the first Registrar from 2056 to 2060.",
+   "tick": "c",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "10.6",
+   "q": "As per the NEC Act 2055 (as amended), the total number of members of the Council is:",
+   "opts": {
+    "a": "15",
+    "b": "17",
+    "c": "25",
+    "d": "21"
+   },
+   "ans": "d",
+   "exp": "1 chair + 1 vice-chair + 7 provincial + NEA President + 5 NEA-elected + 3 academic + 2 Council-nominated + Registrar = 21.",
+   "tick": "d",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "10.6",
+   "q": "The minimum qualification for the Chairperson of NEC is:",
+   "opts": {
+    "a": "Bachelor's in engineering with 15 years experience",
+    "b": "Master's with 10 years experience",
+    "c": "Bachelor's with 10 years experience",
+    "d": "PhD with 5 years experience"
+   },
+   "ans": "a",
+   "exp": "The Chairperson needs a Bachelor's degree plus 15 years experience; Vice-chair and Registrar need 10 years.",
+   "tick": "a",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "10.6",
+   "q": "How many members of the Council are elected from the Nepal Engineers' Association?",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "7"
+   },
+   "ans": "c",
+   "exp": "Five members are elected from NEA, in addition to the NEA President as ex-officio member.",
+   "tick": "c",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "10.6",
+   "q": "The tenure of members of the Nepal Engineering Council is:",
+   "opts": {
+    "a": "2 years",
+    "b": "3 years",
+    "c": "4 years",
+    "d": "5 years"
+   },
+   "ans": "c",
+   "exp": "Council members serve a four-year term.",
+   "tick": "c",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "10.6",
+   "q": "The Council must hold its meetings at least:",
+   "opts": {
+    "a": "2 times a year",
+    "b": "once a month",
+    "c": "6 times a year",
+    "d": "4 times a year"
+   },
+   "ans": "d",
+   "exp": "At least four meetings a year with a quorum of 50 % of members.",
+   "tick": "d",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "10.6",
+   "q": "Which of the following is NOT a disqualification for becoming a member of NEC?",
+   "opts": {
+    "a": "Not being a Nepali citizen",
+    "b": "Holding permanent residence of a foreign country",
+    "c": "Being declared bankrupt",
+    "d": "Holding a Master's degree from a foreign university"
+   },
+   "ans": "d",
+   "exp": "Foreign degrees are not a disqualification; non-citizenship, foreign PR, bankruptcy, removal from register, conviction and mental illness are.",
+   "tick": "d",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "10.6",
+   "q": "A person practising engineering without registering his/her name with NEC is liable to:",
+   "opts": {
+    "a": "Fine up to Rs 25,000",
+    "b": "Fine up to Rs 10,000 or imprisonment up to 3 months or both",
+    "c": "Fine up to Rs 50,000 or 6 months imprisonment",
+    "d": "Only cancellation of degree"
+   },
+   "ans": "b",
+   "exp": "Section 30(2) provides fine up to Rs 10,000 or up to 3 months imprisonment or both; other violations attract up to Rs 25,000.",
+   "tick": "b",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "10.6",
+   "q": "The name of an engineer can be removed from the NEC register for violating the code of conduct if the motion is passed by:",
+   "opts": {
+    "a": "Two-thirds majority of the Council meeting",
+    "b": "Simple majority",
+    "c": "Three-fourths majority",
+    "d": "Unanimous decision"
+   },
+   "ans": "a",
+   "exp": "Removal on a code-of-conduct charge requires a two-thirds majority.",
+   "tick": "a",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "10.6",
+   "q": "The number of points in the professional code of conduct for engineers under the NEC Regulations is:",
+   "opts": {
+    "a": "9",
+    "b": "10",
+    "c": "11",
+    "d": "12"
+   },
+   "ans": "c",
+   "exp": "Rule 18 lists 11 points, from discipline and honesty to not preparing false reports.",
+   "tick": "c",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "10.6",
+   "q": "The professional code of conduct for engineers is given in which rule of the NEC Regulations 2057?",
+   "opts": {
+    "a": "Rule 8",
+    "b": "Rule 10",
+    "c": "Rule 16",
+    "d": "Rule 18"
+   },
+   "ans": "d",
+   "exp": "Rule 18 contains the code of conduct; Rules 8, 9 and 10 deal with registration.",
+   "tick": "d",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "10.6",
+   "q": "The registration fee for a General Engineer under the NEC Regulations (third amendment) is:",
+   "opts": {
+    "a": "Rs 2,000",
+    "b": "Rs 30,000",
+    "c": "Rs 20,000",
+    "d": "Rs 5,000"
+   },
+   "ans": "d",
+   "exp": "General engineers pay Rs 5,000 (plus Rs 200 for an ID card); professional Rs 20,000; foreign Rs 30,000.",
+   "tick": "d",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "10.6",
+   "q": "The registration of a Professional Engineer with NEC is valid for:",
+   "opts": {
+    "a": "2 years",
+    "b": "4 years",
+    "c": "5 years",
+    "d": "Lifetime"
+   },
+   "ans": "c",
+   "exp": "PEng registration is valid for 5 years and renewable with Rs 10,000.",
+   "tick": "c",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "10.6",
+   "q": "A foreign engineer registered with NEC is initially registered for:",
+   "opts": {
+    "a": "2 years",
+    "b": "1 year",
+    "c": "5 years",
+    "d": "10 years"
+   },
+   "ans": "a",
+   "exp": "Foreign engineers (BE + 10 years experience) are registered for 2 years, renewable one year at a time on employer's request.",
+   "tick": "a",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "10.6",
+   "q": "The NEC registration book of foreign engineers is maintained in:",
+   "opts": {
+    "a": "Nepali language",
+    "b": "English language",
+    "c": "Both Nepali and English",
+    "d": "The language of the engineer's home country"
+   },
+   "ans": "b",
+   "exp": "Books for general and professional engineers are in Nepali; the foreign engineers' book is in English.",
+   "tick": "b",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "10.6",
+   "q": "The examination committee formed by NEC to conduct the licence examination has:",
+   "opts": {
+    "a": "3 members",
+    "b": "5 members including at least one woman",
+    "c": "7 members",
+    "d": "11 members"
+   },
+   "ans": "b",
+   "exp": "A 5-member exam committee (at least one woman) with the Registrar as member-secretary; a separate 3-member committee inquires into complaints.",
+   "tick": "b",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "10.6",
+   "q": "Complaints regarding violation of the code of conduct by an engineer are examined by a:",
+   "opts": {
+    "a": "3-member committee coordinated by a Council member",
+    "b": "5-member examination committee",
+    "c": "District court directly",
+    "d": "Nepal Engineers' Association"
+   },
+   "ans": "a",
+   "exp": "NEC Regulations provide a 3-member inquiry committee under a Council member.",
+   "tick": "a",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "10.6",
+   "q": "NEC Regulations 2057 were framed under which section of the NEC Act 2055?",
+   "opts": {
+    "a": "Section 11",
+    "b": "Section 21",
+    "c": "Section 30",
+    "d": "Section 37"
+   },
+   "ans": "d",
+   "exp": "Section 37 empowers the Council to make rules, effective after GoN approval.",
+   "tick": "d",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "10.6",
+   "q": "The Nepal Engineering Council communicates with the Government of Nepal through the:",
+   "opts": {
+    "a": "Ministry of Education",
+    "b": "Ministry of Physical Infrastructure and Transport",
+    "c": "Ministry of Finance",
+    "d": "Ministry of Home Affairs"
+   },
+   "ans": "b",
+   "exp": "Under the Act, NEC contacts GoN via the Ministry of Physical Infrastructure and Transport.",
+   "tick": "b",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "10.6",
+   "q": "If the Council is dissolved, the Government shall generally constitute a new Council within:",
+   "opts": {
+    "a": "one month",
+    "b": "three months",
+    "c": "six months",
+    "d": "one year"
+   },
+   "ans": "b",
+   "exp": "The Act provides for a new Council generally within three months of dissolution.",
+   "tick": "b",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "10.6",
+   "q": "Who is an ex-officio member of the Nepal Engineering Council?",
+   "opts": {
+    "a": "Secretary of the Ministry of Physical Infrastructure",
+    "b": "Dean of IOE",
+    "c": "President of Nepal Engineers' Association",
+    "d": "Vice-chancellor of Tribhuvan University"
+   },
+   "ans": "c",
+   "exp": "The NEA President is an ex-officio member; IOE and university representatives are nominated by GoN.",
+   "tick": "c",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "10.6",
+   "q": "As per NEC's recognition guidelines, the maximum number of students in one class (class size) of an engineering programme is:",
+   "opts": {
+    "a": "40",
+    "b": "48",
+    "c": "60",
+    "d": "96"
+   },
+   "ans": "b",
+   "exp": "The Engineering Institution Recognition and Monitoring Guideline 2081 sets the class size at 48.",
+   "tick": "b",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "10.6",
+   "q": "The minimum number of licence examinations NEC must conduct in a year is:",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "b",
+   "exp": "The Act requires the Council to conduct at least two registration examinations a year.",
+   "tick": "b",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "10.6",
+   "q": "The quorum for a meeting of the Nepal Engineering Council is:",
+   "opts": {
+    "a": "One-third of members",
+    "b": "50 % of members",
+    "c": "Two-thirds of members",
+    "d": "All members"
+   },
+   "ans": "b",
+   "exp": "At least 50 % of members must be present; decisions are authenticated by the Member-secretary.",
+   "tick": "b",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "10.6",
+   "q": "For a person committing a violation of the NEC Act or Rules other than unregistered practice, the maximum fine is:",
+   "opts": {
+    "a": "Rs 5,000",
+    "b": "Rs 10,000",
+    "c": "Rs 25,000",
+    "d": "Rs 1,00,000"
+   },
+   "ans": "c",
+   "exp": "Section 30(3) provides a fine of up to Rs 25,000 for other violations.",
+   "tick": "c",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "10.6",
+   "q": "Temporary recognition granted by NEC to a newly established engineering college is valid for:",
+   "opts": {
+    "a": "one year",
+    "b": "two years",
+    "c": "five years",
+    "d": "ten years"
+   },
+   "ans": "a",
+   "exp": "Temporary recognition is valid for one year and renewed after monitoring; permanent recognition may follow after five years.",
+   "tick": "a",
+   "practice_book_no": 178
+  }
+ ],
+ "file": "Chapter_10_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_10_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_10_MCQ_Without_Answers.pdf"
+}

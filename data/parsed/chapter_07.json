@@ -1,0 +1,3647 @@
+{
+ "chapter": "07",
+ "title": "Data Structures and Algorithm, Database System and Operating System",
+ "subchapters": {
+  "7.1": "Introduction to Data Structures, Lists, Linked Lists, Stack and Queue",
+  "7.2": "Trees, Graphs and Their Applications",
+  "7.3": "Sorting, Searching, Hashing and Algorithm Analysis",
+  "7.4": "Database System Concepts",
+  "7.5": "Database Design and Transactions",
+  "7.6": "Operating System"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "7.1",
+   "q": "Which of the following is a non-linear data structure?",
+   "opts": {
+    "a": "Stack",
+    "b": "Queue",
+    "c": "Tree",
+    "d": "Linked list"
+   },
+   "ans": "c",
+   "exp": "In trees (and graphs) an element can be connected to several others, so elements do not form a single sequence.",
+   "tick": "c",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "7.1",
+   "q": "Which of the following best describes an array?",
+   "opts": {
+    "a": "A data structure showing hierarchical behaviour",
+    "b": "A container of objects of similar types stored contiguously",
+    "c": "A structure that is immutable once initialized",
+    "d": "Not a data structure at all"
+   },
+   "ans": "b",
+   "exp": "An array holds homogeneous elements in contiguous memory and is accessed by index.",
+   "tick": "b",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "7.1",
+   "q": "Assuming int is 4 bytes, what is the size of `int arr[15];`?",
+   "opts": {
+    "a": "15",
+    "b": "19",
+    "c": "60",
+    "d": "11"
+   },
+   "ans": "c",
+   "exp": "15 elements × 4 bytes = 60 bytes.",
+   "tick": "c",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "7.1",
+   "q": "For `int A[10][20]` stored in row-major order with base address 1000 and 4-byte integers, the address of A[3][5] (0-based) is",
+   "opts": {
+    "a": "1212",
+    "b": "1260",
+    "c": "1065",
+    "d": "1240"
+   },
+   "ans": "b",
+   "exp": "1000 + 4 × (3 × 20 + 5) = 1000 + 260 = 1260; 1212 is the column-major address.",
+   "tick": "b",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "7.1",
+   "q": "Which is a disadvantage of arrays?",
+   "opts": {
+    "a": "Random access to elements",
+    "b": "Memory may be wasted if fewer elements are stored than allocated",
+    "c": "Elements can only be accessed sequentially",
+    "d": "Index can be negative"
+   },
+   "ans": "b",
+   "exp": "Arrays have a fixed size, so unused allocated cells are wasted; random access is an advantage.",
+   "tick": "b",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "7.1",
+   "q": "Which C statement correctly creates a new node of type NODE?",
+   "opts": {
+    "a": "ptr = (NODE*)malloc(sizeof(NODE*));",
+    "b": "ptr = (NODE*)malloc(NODE);",
+    "c": "ptr = (NODE)malloc(sizeof(NODE));",
+    "d": "ptr = (NODE*)malloc(sizeof(NODE));"
+   },
+   "ans": "d",
+   "exp": "Memory equal to the size of the structure is allocated and the returned pointer is cast to NODE*; sizeof(NODE*) gives only a pointer's size.",
+   "tick": "d",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "7.1",
+   "q": "What is the time complexity of inserting a node at the end of a singly linked list when only the head pointer is known?",
+   "opts": {
+    "a": "O(1)",
+    "b": "O(n)",
+    "c": "O(log n)",
+    "d": "O(n^{2})"
+   },
+   "ans": "b",
+   "exp": "The list must be traversed to the last node before linking the new node.",
+   "tick": "b",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "7.1",
+   "q": "Given pointers to the first and last nodes of a singly linked list, which operation depends on the length of the list?",
+   "opts": {
+    "a": "Delete the first element",
+    "b": "Insert a new first element",
+    "c": "Delete the last element",
+    "d": "Add a new element at the end"
+   },
+   "ans": "c",
+   "exp": "Deleting the last node needs its predecessor, which can only be found by traversing from the head.",
+   "tick": "c",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "7.1",
+   "q": "Only a pointer to node X of a singly linked list is given (no head pointer). X can be deleted",
+   "opts": {
+    "a": "only if the list size is even",
+    "b": "only if X is not the last node",
+    "c": "only if X is not the first node",
+    "d": "never"
+   },
+   "ans": "b",
+   "exp": "Copy X->next's data into X and delete X->next; this fails when X is the last node because there is no next node.",
+   "tick": "b",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "7.1",
+   "q": "Which statement about a doubly linked list is FALSE?",
+   "opts": {
+    "a": "It can be traversed in both directions",
+    "b": "It needs more memory than a singly linked list",
+    "c": "Insertion and deletion need a few more pointer updates",
+    "d": "It is easier to implement than a singly linked list"
+   },
+   "ans": "d",
+   "exp": "A DLL manages two links per node, so it is more complex to implement, not easier.",
+   "tick": "d",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "7.1",
+   "q": "What differentiates a circular linked list from a normal singly linked list?",
+   "opts": {
+    "a": "No node's next pointer is NULL",
+    "b": "Each node points to its previous node",
+    "c": "It is always faster to traverse",
+    "d": "The head node is always known"
+   },
+   "ans": "a",
+   "exp": "The last node points back to the first node, so no next pointer is NULL.",
+   "tick": "a",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "7.1",
+   "q": "Which application commonly uses a circular linked list?",
+   "opts": {
+    "a": "Undo in a text editor",
+    "b": "Recursive function calls",
+    "c": "Allocating CPU time to processes in round-robin fashion",
+    "d": "Binary search"
+   },
+   "ans": "c",
+   "exp": "Round-robin scheduling cycles through processes repeatedly, matching the circular structure.",
+   "tick": "c",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "7.1",
+   "q": "In the worst case, the number of comparisons needed to search a singly linked list of length n is",
+   "opts": {
+    "a": "log_{2} n",
+    "b": "n/2",
+    "c": "n",
+    "d": "n − 1"
+   },
+   "ans": "c",
+   "exp": "Linked lists allow only sequential search, so in the worst case all n nodes are compared.",
+   "tick": "c",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "7.1",
+   "q": "Which of these is NOT an application of linked lists?",
+   "opts": {
+    "a": "Separate chaining in hash tables",
+    "b": "Polynomial representation",
+    "c": "Adjacency list of a graph",
+    "d": "Random access of elements"
+   },
+   "ans": "d",
+   "exp": "Linked lists support only sequential access; random access is an array property.",
+   "tick": "d",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "7.1",
+   "q": "The process of inserting an element into a stack is called",
+   "opts": {
+    "a": "Create",
+    "b": "Pop",
+    "c": "Push",
+    "d": "Evaluation"
+   },
+   "ans": "c",
+   "exp": "Insertion at the top of a stack is PUSH; deletion is POP.",
+   "tick": "c",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "7.1",
+   "q": "Trying to pop an element from an empty stack causes",
+   "opts": {
+    "a": "Overflow",
+    "b": "Underflow",
+    "c": "Garbage collection",
+    "d": "Empty collection"
+   },
+   "ans": "b",
+   "exp": "Popping from an empty stack is underflow; pushing onto a full stack is overflow.",
+   "tick": "b",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "7.1",
+   "q": "What is the value of the postfix expression 6 3 2 4 + − * ?",
+   "opts": {
+    "a": "1",
+    "b": "40",
+    "c": "74",
+    "d": "−18"
+   },
+   "ans": "d",
+   "exp": "2+4 = 6, then 3−6 = −3, then 6 × (−3) = −18.",
+   "tick": "d",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "7.1",
+   "q": "The result of evaluating the postfix expression 5 4 6 + * 4 9 3 / + * is",
+   "opts": {
+    "a": "600",
+    "b": "350",
+    "c": "650",
+    "d": "588"
+   },
+   "ans": "b",
+   "exp": "4+6 = 10, 5×10 = 50, 9/3 = 3, 4+3 = 7, 50×7 = 350.",
+   "tick": "b",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "7.1",
+   "q": "The postfix form of (A + B) * (C * D − E) * F / G is",
+   "opts": {
+    "a": "AB+CD*E−FG/**",
+    "b": "AB+CD*E−F**G/",
+    "c": "AB+CD*E−*F*G/",
+    "d": "AB+CDE*−*F*G/"
+   },
+   "ans": "c",
+   "exp": "(A+B) gives AB+, (C*D−E) gives CD*E−, then left-to-right * , * F and / G give AB+CD*E−*F*G/.",
+   "tick": "c",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "7.1",
+   "q": "The prefix form of A − B / (C * D ^ E) is",
+   "opts": {
+    "a": "−/*^ACBDE",
+    "b": "−ABCD*^DE",
+    "c": "−A/B*C^DE",
+    "d": "−A/BC*^DE"
+   },
+   "ans": "c",
+   "exp": "D^E → ^DE, C*(..) → *C^DE, B/(..) → /B*C^DE, A−(..) → −A/B*C^DE.",
+   "tick": "c",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "7.1",
+   "q": "The postfix form of x + y * z + (p * q + r) * s is",
+   "opts": {
+    "a": "xyz*+pq*r+s*+",
+    "b": "xyz*+pq*r+s+*",
+    "c": "xyz+pq*r+s+",
+    "d": "xyzp+**qr+s*+"
+   },
+   "ans": "a",
+   "exp": "x+(y*z) gives xyz*+, (p*q+r)s gives pq*r+s, and the final + joins them.",
+   "tick": "a",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "7.1",
+   "q": "While converting 4 + 3 * (6 * 3 − 12) to postfix using the usual stack algorithm, the maximum number of symbols on the stack at one time is",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "d",
+   "exp": "When the inner * is pushed the stack holds +, *, (, * which is 4 symbols.",
+   "tick": "d",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "7.1",
+   "q": "Using the usual stack algorithm, the maximum number of parentheses on the stack at any one time while checking (()(())(())) is",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4 or more"
+   },
+   "ans": "c",
+   "exp": "The deepest nesting, as in \"(()(\" followed by \"(\", reaches three open parentheses at once.",
+   "tick": "c",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "7.1",
+   "q": "Assume +, −, × are left associative and ^ is right associative with precedence (highest to lowest) ^, ×, +, −. The postfix of a + b × c − d ^ e ^ f is",
+   "opts": {
+    "a": "abc×+def^^−",
+    "b": "abc×+de^f^−",
+    "c": "ab+c×d−e^f^",
+    "d": "−+a×bc^^def"
+   },
+   "ans": "a",
+   "exp": "+ has higher precedence than − here, giving (a + b×c) − (d^(e^f)); right associativity of ^ gives def^^.",
+   "tick": "a",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "7.1",
+   "q": "Which data structure is used to implement recursion?",
+   "opts": {
+    "a": "Queue",
+    "b": "Stack",
+    "c": "Array",
+    "d": "Heap"
+   },
+   "ans": "b",
+   "exp": "Each call's activation record is pushed on the run-time call stack and popped on return.",
+   "tick": "b",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "7.1",
+   "q": "Which of the following is NOT an inherent application of a stack?",
+   "opts": {
+    "a": "Reversing a string",
+    "b": "Evaluation of postfix expression",
+    "c": "Implementation of recursion",
+    "d": "Job scheduling"
+   },
+   "ans": "d",
+   "exp": "Job scheduling is served in order of arrival, which needs a queue.",
+   "tick": "d",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "7.1",
+   "q": "How many moves are needed to solve the Tower of Hanoi with 5 discs?",
+   "opts": {
+    "a": "25",
+    "b": "31",
+    "c": "32",
+    "d": "63"
+   },
+   "ans": "b",
+   "exp": "Moves = 2^{n} − 1 = 2^{5} − 1 = 31.",
+   "tick": "b",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "7.1",
+   "q": "In the absence of a base (exit) condition, a recursive function produces",
+   "opts": {
+    "a": "a compile-time error",
+    "b": "a run-time error (stack overflow)",
+    "c": "a logical error only",
+    "d": "no error"
+   },
+   "ans": "b",
+   "exp": "The function keeps calling itself until the call stack overflows at run time.",
+   "tick": "b",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "7.1",
+   "q": "The data structure required for Breadth First Traversal of a graph is",
+   "opts": {
+    "a": "Stack",
+    "b": "Queue",
+    "c": "Tree",
+    "d": "Array"
+   },
+   "ans": "b",
+   "exp": "BFS visits vertices level by level, which needs FIFO order.",
+   "tick": "b",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "7.1",
+   "q": "A normal (linear) queue implemented in an array of size MAX_SIZE is full when",
+   "opts": {
+    "a": "rear = MAX_SIZE − 1",
+    "b": "front = (rear + 1) mod MAX_SIZE",
+    "c": "front = rear + 1",
+    "d": "rear = front"
+   },
+   "ans": "a",
+   "exp": "In a linear queue rear cannot go beyond the last index; (rear+1) mod MAX = front is the circular queue test.",
+   "tick": "a",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "7.1",
+   "q": "In a circular queue, how is the rear index advanced?",
+   "opts": {
+    "a": "rear++",
+    "b": "(rear + 1) % CAPACITY",
+    "c": "(rear % CAPACITY) + 1",
+    "d": "rear−−"
+   },
+   "ans": "b",
+   "exp": "Taking modulo the capacity wraps rear from the last index back to 0.",
+   "tick": "b",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "7.1",
+   "q": "Circular queue is also known as",
+   "opts": {
+    "a": "Ring buffer",
+    "b": "Square buffer",
+    "c": "Curve buffer",
+    "d": "Rectangle buffer"
+   },
+   "ans": "a",
+   "exp": "A circular queue reuses array cells cyclically, like a ring buffer.",
+   "tick": "a",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "7.1",
+   "q": "A data structure in which elements can be inserted or deleted at both ends but not in the middle is",
+   "opts": {
+    "a": "Queue",
+    "b": "Circular queue",
+    "c": "Priority queue",
+    "d": "Deque"
+   },
+   "ans": "d",
+   "exp": "A double-ended queue (deque) supports insertion and deletion at both front and rear.",
+   "tick": "d",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "7.1",
+   "q": "In the linked list implementation of a queue with front and rear pointers, which pointer(s) change when inserting into a NON-EMPTY queue?",
+   "opts": {
+    "a": "Only front",
+    "b": "Only rear",
+    "c": "Both front and rear",
+    "d": "Neither"
+   },
+   "ans": "b",
+   "exp": "The new node is attached after the current rear, so only rear changes; inserting into an empty queue changes both.",
+   "tick": "b",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "7.1",
+   "q": "Which of the following is NOT an application of a priority queue?",
+   "opts": {
+    "a": "Huffman coding",
+    "b": "Interrupt handling in an operating system",
+    "c": "Undo operation in text editors",
+    "d": "Dijkstra's shortest path algorithm"
+   },
+   "ans": "c",
+   "exp": "Undo needs the most recent action first, which is a stack (LIFO), not priority based.",
+   "tick": "c",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "7.1",
+   "q": "The most efficient data structure to implement a priority queue is",
+   "opts": {
+    "a": "Sorted array",
+    "b": "Binary heap",
+    "c": "Stack",
+    "d": "Unsorted linked list"
+   },
+   "ans": "b",
+   "exp": "A binary heap supports both insertion and deletion of the highest priority element in O(log n).",
+   "tick": "b",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "7.1",
+   "q": "If A, B, C, D are inserted into a queue and then deleted one at a time, the order of removal is",
+   "opts": {
+    "a": "ABCD",
+    "b": "DCBA",
+    "c": "DCAB",
+    "d": "ABDC"
+   },
+   "ans": "a",
+   "exp": "A queue is FIFO, so elements leave in the order they arrived.",
+   "tick": "a",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "7.2",
+   "q": "How many children can a node of a binary tree have?",
+   "opts": {
+    "a": "Exactly 2",
+    "b": "Any number",
+    "c": "0, 1 or 2",
+    "d": "0 or 1"
+   },
+   "ans": "c",
+   "exp": "A binary tree node has at most two children, so it may have none, one or two.",
+   "tick": "c",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "7.2",
+   "q": "In an array representation of a complete binary tree (0-based), the children of node w are at",
+   "opts": {
+    "a": "2w + 1 and 2w + 2",
+    "b": "2 + w and 2 − w",
+    "c": "w + 1/2 and w/2",
+    "d": "w − 1/2 and w + 1/2"
+   },
+   "ans": "a",
+   "exp": "With 0-based indexing the left child is at 2w+1 and the right child at 2w+2.",
+   "tick": "a",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "7.2",
+   "q": "In the same 0-based array representation, the parent of node w (w ≠ 0) is at",
+   "opts": {
+    "a": "ceil((w − 1)/2)",
+    "b": "floor((w − 1)/2)",
+    "c": "w − 1/2",
+    "d": "2w"
+   },
+   "ans": "b",
+   "exp": "Both children 2p+1 and 2p+2 map back to p = ⌊(w − 1)/2⌋.",
+   "tick": "b",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "7.2",
+   "q": "Is the array representation of a binary tree storage-efficient?",
+   "opts": {
+    "a": "Yes, because pointers are not needed",
+    "b": "Yes, because array values are indexable",
+    "c": "No for sparse/skewed trees, otherwise it is fine",
+    "d": "Only linked representation is ever acceptable"
+   },
+   "ans": "c",
+   "exp": "For sparse or skewed trees most array cells stay empty, wasting memory; complete trees use it well.",
+   "tick": "c",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "7.2",
+   "q": "Level order traversal of a tree is performed with the help of",
+   "opts": {
+    "a": "Breadth first search",
+    "b": "Depth first search",
+    "c": "Dijkstra's algorithm",
+    "d": "Prim's algorithm"
+   },
+   "ans": "a",
+   "exp": "Level order visits nodes level by level using a queue, which is BFS.",
+   "tick": "a",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "7.2",
+   "q": "Which property is obeyed by all three depth-first traversals (pre, in, post order)?",
+   "opts": {
+    "a": "Left subtree is visited before right subtree",
+    "b": "Right subtree is visited before left subtree",
+    "c": "Root is visited before left subtree",
+    "d": "Root is visited before right subtree"
+   },
+   "ans": "a",
+   "exp": "Only the position of the root changes; left is always visited before right.",
+   "tick": "a",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "7.2",
+   "q": "Preorder of a binary tree is 1, 2, 5, 3, 4 and inorder is 2, 5, 1, 4, 3. What is its postorder?",
+   "opts": {
+    "a": "5, 2, 4, 3, 1",
+    "b": "2, 5, 4, 3, 1",
+    "c": "5, 2, 3, 4, 1",
+    "d": "4, 3, 5, 2, 1"
+   },
+   "ans": "a",
+   "exp": "Root 1; left subtree is 2 with right child 5; right subtree is 3 with left child 4, so postorder is 5 2 4 3 1.",
+   "tick": "a",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "7.2",
+   "q": "S1: N, M, P, O, Q; S2: N, P, Q, O, M; S3: M, N, O, P, Q are traversals of the same tree. Which is correct?",
+   "opts": {
+    "a": "S1 preorder, S2 inorder, S3 postorder",
+    "b": "S1 inorder, S2 preorder, S3 postorder",
+    "c": "S1 inorder, S2 postorder, S3 preorder",
+    "d": "S1 postorder, S2 inorder, S3 preorder"
+   },
+   "ans": "c",
+   "exp": "S3 begins with M and S2 ends with M (the root); S1 places M between left (N) and right (P, O, Q) parts.",
+   "tick": "c",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "7.2",
+   "q": "The postorder traversal of a binary tree is O P Q R S T. A possible preorder traversal is",
+   "opts": {
+    "a": "T Q R S O P",
+    "b": "T O Q R P S",
+    "c": "T Q O P S R",
+    "d": "T Q O S P R"
+   },
+   "ans": "c",
+   "exp": "With root T, left subtree Q(O, P) and right subtree S(R), postorder is O P Q R S T and preorder is T Q O P S R.",
+   "tick": "c",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "7.2",
+   "q": "Which pair of traversals can always build a binary tree uniquely?",
+   "opts": {
+    "a": "Postorder and preorder",
+    "b": "Postorder and inorder",
+    "c": "Postorder and level order",
+    "d": "Level order and preorder"
+   },
+   "ans": "b",
+   "exp": "Inorder is needed to separate left and right subtrees; postorder supplies the roots.",
+   "tick": "b",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "7.2",
+   "q": "How many structurally different binary trees with 3 nodes give the postorder sequence N, M, L?",
+   "opts": {
+    "a": "15",
+    "b": "3",
+    "c": "5",
+    "d": "8"
+   },
+   "ans": "c",
+   "exp": "With fixed labelling by postorder, each of the Catalan(3) = 5 shapes gives exactly one tree.",
+   "tick": "c",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "7.2",
+   "q": "A BST has preorder 35, 13, 7, 8, 26, 70, 40, 75. Its postorder is",
+   "opts": {
+    "a": "7, 8, 26, 13, 75, 40, 70, 35",
+    "b": "26, 13, 7, 8, 70, 75, 40, 35",
+    "c": "7, 8, 13, 26, 35, 40, 70, 75",
+    "d": "8, 7, 26, 13, 40, 75, 70, 35"
+   },
+   "ans": "d",
+   "exp": "7 has right child 8, so the left subtree gives 8, 7, 26, 13; the right subtree 70(40, 75) gives 40, 75, 70; then 35.",
+   "tick": "d",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "7.2",
+   "q": "In a full binary tree with I internal nodes, the number of leaves L is",
+   "opts": {
+    "a": "L = 2I",
+    "b": "L = I + 1",
+    "c": "L = I − 1",
+    "d": "L = 2I − 1"
+   },
+   "ans": "b",
+   "exp": "Every internal node has exactly two children, giving L = I + 1 and N = 2I + 1.",
+   "tick": "b",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "7.2",
+   "q": "A full binary tree has 20 leaves. The total number of nodes is",
+   "opts": {
+    "a": "39",
+    "b": "40",
+    "c": "41",
+    "d": "21"
+   },
+   "ans": "a",
+   "exp": "N = 2L − 1 = 2 × 20 − 1 = 39.",
+   "tick": "a",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "7.2",
+   "q": "What is a complete binary tree?",
+   "opts": {
+    "a": "Each node has exactly zero or two children",
+    "b": "Completely filled except possibly the bottom level, which is filled from right to left",
+    "c": "Completely filled except possibly the bottom level, which is filled from left to right",
+    "d": "A tree in which all nodes have degree 2"
+   },
+   "ans": "c",
+   "exp": "Option A defines a full (strict) binary tree; completeness requires left-to-right filling of the last level.",
+   "tick": "c",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "7.2",
+   "q": "The number of edges from the root to a node is called its",
+   "opts": {
+    "a": "Height",
+    "b": "Depth",
+    "c": "Width",
+    "d": "Degree"
+   },
+   "ans": "b",
+   "exp": "Depth is measured from the root downwards; height is measured from the node to its deepest leaf.",
+   "tick": "b",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "7.2",
+   "q": "Which statement about a binary search tree is FALSE?",
+   "opts": {
+    "a": "The left child is smaller than its parent",
+    "b": "The right child is larger than its parent",
+    "c": "Left and right subtrees are also BSTs",
+    "d": "Inorder traversal gives keys in decreasing order"
+   },
+   "ans": "d",
+   "exp": "Inorder traversal of a BST gives keys in increasing order.",
+   "tick": "d",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "7.2",
+   "q": "The worst-case time to search for a key in a BST with n nodes is",
+   "opts": {
+    "a": "O(1)",
+    "b": "O(log n)",
+    "c": "O(n)",
+    "d": "O(n log n)"
+   },
+   "ans": "c",
+   "exp": "If keys are inserted in sorted order the BST becomes skewed with height n − 1.",
+   "tick": "c",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "7.2",
+   "q": "When deleting a node with two children from a BST, the node's key is replaced by",
+   "opts": {
+    "a": "Its parent's key",
+    "b": "Its inorder successor (or predecessor)",
+    "c": "The root's key",
+    "d": "Any leaf key"
+   },
+   "ans": "b",
+   "exp": "The inorder successor (minimum of the right subtree) keeps the BST ordering intact.",
+   "tick": "b",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "7.2",
+   "q": "The balance factor of a node in an AVL tree is defined as",
+   "opts": {
+    "a": "Sum of heights of left and right subtrees",
+    "b": "Height of right subtree minus one",
+    "c": "Height of left subtree minus height of right subtree",
+    "d": "Number of nodes in left subtree minus right subtree"
+   },
+   "ans": "c",
+   "exp": "BF = h(left) − h(right) and must stay in {−1, 0, +1}.",
+   "tick": "c",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "7.2",
+   "q": "Keys 10, 20, 30 are inserted in that order into an empty AVL tree. Which rotation is performed and what is the new root?",
+   "opts": {
+    "a": "Right rotation, root 10",
+    "b": "Left rotation, root 20",
+    "c": "Left-right rotation, root 30",
+    "d": "No rotation, root 10"
+   },
+   "ans": "b",
+   "exp": "10 gets balance factor −2 with insertion in the right subtree of its right child (RR case), so a single left rotation makes 20 the root.",
+   "tick": "b",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "7.2",
+   "q": "Keys 10, 20, 30, 40, 50, 25 are inserted into an empty AVL tree. The root of the final tree is",
+   "opts": {
+    "a": "20",
+    "b": "25",
+    "c": "40",
+    "d": "30"
+   },
+   "ans": "d",
+   "exp": "After inserting 25 the root 20 becomes unbalanced in an RL case; the double rotation makes 30 the root with children 20 and 40.",
+   "tick": "d",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "7.2",
+   "q": "Given a set of numbers, how can an AVL tree be built without performing any rotations?",
+   "opts": {
+    "a": "Insert keys in the given order",
+    "b": "Sort the keys, make the median the root and build halves recursively",
+    "c": "Use trial and error",
+    "d": "Use dynamic programming"
+   },
+   "ans": "b",
+   "exp": "Choosing medians recursively produces a perfectly balanced BST directly.",
+   "tick": "b",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "7.2",
+   "q": "A B-tree of order 4 and height 3 can hold a maximum of how many keys?",
+   "opts": {
+    "a": "255",
+    "b": "63",
+    "c": "127",
+    "d": "188"
+   },
+   "ans": "a",
+   "exp": "A full tree has (4^{4} − 1)/(4 − 1) nodes, each with 3 keys, giving 4^{3+1} − 1 = 255 keys.",
+   "tick": "a",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "7.2",
+   "q": "Which statement about B-trees is true?",
+   "opts": {
+    "a": "The larger the order, the more frequently splits occur",
+    "b": "The larger the order, the less frequently splits occur",
+    "c": "The smaller the order, the less frequently splits occur",
+    "d": "Leaves may be at different levels"
+   },
+   "ans": "b",
+   "exp": "Larger nodes hold more keys before overflowing, so splits are rarer; all leaves are at the same level.",
+   "tick": "b",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "7.2",
+   "q": "The array [10, 5, 3, 4, 1] results from building a max-heap from which input using bottom-up heapify?",
+   "opts": {
+    "a": "[4, 10, 3, 5, 1]",
+    "b": "[1, 3, 4, 5, 10]",
+    "c": "[10, 4, 3, 1, 5]",
+    "d": "[3, 10, 4, 5, 1]"
+   },
+   "ans": "a",
+   "exp": "Heapifying [4, 10, 3, 5, 1]: 4 swaps with 10, then with 5, giving [10, 5, 3, 4, 1].",
+   "tick": "a",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "7.2",
+   "q": "The time complexity to build a binary heap from n unsorted elements using bottom-up heapify is",
+   "opts": {
+    "a": "O(log n)",
+    "b": "O(n)",
+    "c": "O(n log n)",
+    "d": "O(n^{2})"
+   },
+   "ans": "b",
+   "exp": "Most nodes are near the bottom and sift down only a little; the sum is bounded by O(n).",
+   "tick": "b",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "7.2",
+   "q": "In Huffman coding, the characters (data) always appear at",
+   "opts": {
+    "a": "The root",
+    "b": "The leaves",
+    "c": "Left subtrees only",
+    "d": "Right subtrees only"
+   },
+   "ans": "b",
+   "exp": "Characters are leaves, which makes the codes prefix-free.",
+   "tick": "b",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "7.2",
+   "q": "Huffman coding with frequencies a:5, b:9, c:12, d:13, e:16, f:45 needs how many bits in total?",
+   "opts": {
+    "a": "300",
+    "b": "224",
+    "c": "250",
+    "d": "210"
+   },
+   "ans": "b",
+   "exp": "Code lengths are f 1, c d e 3, a b 4: 45 + 36 + 39 + 48 + 20 + 36 = 224 bits.",
+   "tick": "b",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "7.2",
+   "q": "The number of edges in a complete undirected graph with n vertices is",
+   "opts": {
+    "a": "n(n+1)/2",
+    "b": "n(n−1)/2",
+    "c": "n",
+    "d": "n^{2}"
+   },
+   "ans": "b",
+   "exp": "Each of the C(n, 2) pairs of vertices is joined by one edge.",
+   "tick": "b",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "7.2",
+   "q": "The maximum number of edges in a simple directed graph with 8 vertices and no self loops is",
+   "opts": {
+    "a": "28",
+    "b": "64",
+    "c": "56",
+    "d": "256"
+   },
+   "ans": "c",
+   "exp": "Each ordered pair (u, v) with u ≠ v can have an edge: 8 × 7 = 56.",
+   "tick": "c",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "7.2",
+   "q": "A connected graph with v vertices and e edges has no cycles. Then",
+   "opts": {
+    "a": "v = e",
+    "b": "v = e + 1",
+    "c": "v + 1 = e",
+    "d": "v = e − 1"
+   },
+   "ans": "b",
+   "exp": "A connected acyclic graph is a tree, which has e = v − 1 edges.",
+   "tick": "b",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "7.2",
+   "q": "A complete graph with 4 vertices has how many spanning trees?",
+   "opts": {
+    "a": "15",
+    "b": "8",
+    "c": "16",
+    "d": "13"
+   },
+   "ans": "c",
+   "exp": "Cayley's formula gives n^{n−2} = 4^{2} = 16.",
+   "tick": "c",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "7.2",
+   "q": "Which statement about a spanning tree of a graph G is FALSE?",
+   "opts": {
+    "a": "It includes every vertex of G",
+    "b": "It is a subgraph of G",
+    "c": "It has V − 1 edges",
+    "d": "It can be cyclic or acyclic"
+   },
+   "ans": "d",
+   "exp": "A spanning tree is a tree and therefore can never contain a cycle.",
+   "tick": "d",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "7.2",
+   "q": "Which of the following is NOT an algorithm for finding a minimum spanning tree?",
+   "opts": {
+    "a": "Boruvka's algorithm",
+    "b": "Prim's algorithm",
+    "c": "Kruskal's algorithm",
+    "d": "Bellman-Ford algorithm"
+   },
+   "ans": "d",
+   "exp": "Bellman-Ford solves the single-source shortest path problem.",
+   "tick": "d",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "7.2",
+   "q": "A graph has edges A–B 4, A–C 1, B–C 2, B–D 5, C–D 8, D–E 3, C–E 9. The weight of its MST is",
+   "opts": {
+    "a": "10",
+    "b": "11",
+    "c": "12",
+    "d": "15"
+   },
+   "ans": "b",
+   "exp": "Kruskal picks A–C 1, B–C 2, D–E 3, rejects A–B 4 (cycle), picks B–D 5: 1 + 2 + 3 + 5 = 11.",
+   "tick": "b",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "7.2",
+   "q": "In the same graph, the shortest distance from A to D found by Dijkstra's algorithm is",
+   "opts": {
+    "a": "9",
+    "b": "8",
+    "c": "10",
+    "d": "7"
+   },
+   "ans": "b",
+   "exp": "A–C–B–D costs 1 + 2 + 5 = 8, which is less than A–C–D = 9 or A–B–D = 9.",
+   "tick": "b",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "7.2",
+   "q": "Which data structure is most commonly used to implement Dijkstra's algorithm efficiently?",
+   "opts": {
+    "a": "Max priority queue",
+    "b": "Stack",
+    "c": "Min priority queue",
+    "d": "Circular queue"
+   },
+   "ans": "c",
+   "exp": "Dijkstra repeatedly extracts the vertex with the minimum tentative distance.",
+   "tick": "c",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "7.2",
+   "q": "Dijkstra's algorithm is an example of",
+   "opts": {
+    "a": "Greedy algorithm",
+    "b": "Branch and bound",
+    "c": "Backtracking",
+    "d": "Dynamic programming"
+   },
+   "ans": "a",
+   "exp": "It always commits to the currently closest unvisited vertex, a locally optimal choice.",
+   "tick": "a",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "7.2",
+   "q": "The Floyd-Warshall algorithm is used for",
+   "opts": {
+    "a": "Single source shortest path",
+    "b": "All pairs shortest path (and, as Warshall, transitive closure)",
+    "c": "Minimum spanning tree",
+    "d": "Topological sort"
+   },
+   "ans": "b",
+   "exp": "Its O(V^{3}) triple loop computes shortest distances between every pair of vertices.",
+   "tick": "b",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "7.2",
+   "q": "Bellman-Ford is preferred over Dijkstra when the graph",
+   "opts": {
+    "a": "Is unweighted",
+    "b": "Has negative edge weights",
+    "c": "Is dense",
+    "d": "Is a tree"
+   },
+   "ans": "b",
+   "exp": "Bellman-Ford handles negative weights and detects negative cycles; Dijkstra may give wrong answers there.",
+   "tick": "b",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "7.2",
+   "q": "The time complexity of BFS or DFS using an adjacency list is",
+   "opts": {
+    "a": "O(V + E)",
+    "b": "O(V)",
+    "c": "O(E)",
+    "d": "O(V × E)"
+   },
+   "ans": "a",
+   "exp": "Each vertex is enqueued or visited once and each adjacency list is scanned once.",
+   "tick": "a",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "7.2",
+   "q": "DFS of a graph corresponds to which traversal of a tree?",
+   "opts": {
+    "a": "Level order",
+    "b": "Inorder",
+    "c": "Preorder",
+    "d": "Postorder"
+   },
+   "ans": "c",
+   "exp": "DFS visits a vertex first and then explores its children depth-wise, like preorder.",
+   "tick": "c",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "7.2",
+   "q": "Undirected graph with edges A–B, A–C, B–D, B–E, C–F, E–F (neighbours taken alphabetically). The DFS order from A is",
+   "opts": {
+    "a": "A B C D E F",
+    "b": "A B D E F C",
+    "c": "A C F E B D",
+    "d": "A B E F C D"
+   },
+   "ans": "b",
+   "exp": "A→B→D (dead end), back to B→E→F→C; A B C D E F is the BFS order.",
+   "tick": "b",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "7.3",
+   "q": "f(n) = 3n^{2} + 5n log n + 100 is",
+   "opts": {
+    "a": "Θ(n log n)",
+    "b": "Θ(n^{2})",
+    "c": "Θ(n^{3})",
+    "d": "Θ(1)"
+   },
+   "ans": "b",
+   "exp": "The dominant term is 3n^{2}; constants and lower-order terms are dropped.",
+   "tick": "b",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "7.3",
+   "q": "Which notation gives an asymptotic lower bound?",
+   "opts": {
+    "a": "Big-O",
+    "b": "Big-Omega",
+    "c": "Big-Theta",
+    "d": "Little-o"
+   },
+   "ans": "b",
+   "exp": "Ω(g(n)) means f(n) ≥ c·g(n) for large n.",
+   "tick": "b",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "7.3",
+   "q": "What is the time complexity of the following code?\n```\nfor (i = 1; i < n; i = i * 2)\n    for (j = 0; j < n; j++)\n        sum++;\n```",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(log n)",
+    "c": "O(n log n)",
+    "d": "O(n^{2})"
+   },
+   "ans": "c",
+   "exp": "The outer loop runs log_{2}n times and the inner loop n times per outer iteration.",
+   "tick": "c",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "7.3",
+   "q": "The solution of the recurrence T(n) = 2T(n/2) + n is",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(n log n)",
+    "c": "O(n^{2})",
+    "d": "O(log n)"
+   },
+   "ans": "b",
+   "exp": "Master theorem: a = 2, b = 2, k = 1, a = b^{k}, so Θ(n log n).",
+   "tick": "b",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "7.3",
+   "q": "The solution of T(n) = 2T(n − 1) + 1 with T(1) = 1 is",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(n^{2})",
+    "c": "O(2^{n})",
+    "d": "O(n log n)"
+   },
+   "ans": "c",
+   "exp": "T(n) = 2^{n} − 1, the Tower of Hanoi recurrence.",
+   "tick": "c",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "7.3",
+   "q": "Using the Master theorem, T(n) = 4T(n/2) + n solves to",
+   "opts": {
+    "a": "Θ(n)",
+    "b": "Θ(n log n)",
+    "c": "Θ(n^{2})",
+    "d": "Θ(n^{2} log n)"
+   },
+   "ans": "c",
+   "exp": "a = 4 > b^{k} = 2, so T(n) = Θ(n^{log}^{2}^{4}) = Θ(n^{2}).",
+   "tick": "c",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "7.3",
+   "q": "Which ordering of growth rates is correct?",
+   "opts": {
+    "a": "n log n < n < n^{2}",
+    "b": "log n < n log n < 2^{n} < n!",
+    "c": "2^{n} < n^{3} < n!",
+    "d": "n! < 2^{n} < n^{2}"
+   },
+   "ans": "b",
+   "exp": "log n < n log n < polynomial < 2^{n} < n!.",
+   "tick": "b",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "7.3",
+   "q": "Which sorting algorithm is generally fastest for sorting a small array?",
+   "opts": {
+    "a": "Insertion sort",
+    "b": "Heap sort",
+    "c": "Merge sort",
+    "d": "Radix sort"
+   },
+   "ans": "a",
+   "exp": "For small n insertion sort has very low overhead, which is why hybrid sorts switch to it for small subarrays.",
+   "tick": "a",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "7.3",
+   "q": "The advantage of selection sort over other simple sorts is that it",
+   "opts": {
+    "a": "Is faster than all other sorts",
+    "b": "Requires no additional storage and makes at most n − 1 swaps",
+    "c": "Works best on already sorted input",
+    "d": "Is stable"
+   },
+   "ans": "b",
+   "exp": "Selection sort is in-place and performs at most one swap per pass; it is not adaptive and not stable.",
+   "tick": "b",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "7.3",
+   "q": "Quick sort uses which method to sort?",
+   "opts": {
+    "a": "Merging",
+    "b": "Selection",
+    "c": "Partitioning",
+    "d": "Insertion"
+   },
+   "ans": "c",
+   "exp": "Quick sort partitions the array around a pivot; merge sort uses merging.",
+   "tick": "c",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "7.3",
+   "q": "The worst-case time complexity of quick sort is",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(n log n)",
+    "c": "O(n^{2})",
+    "d": "O(log n)"
+   },
+   "ans": "c",
+   "exp": "When the pivot is always the smallest or largest element, T(n) = T(n − 1) + n = O(n^{2}).",
+   "tick": "c",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "7.3",
+   "q": "Which pivot selection method is most effective at avoiding quick sort's worst case?",
+   "opts": {
+    "a": "First element",
+    "b": "Last element",
+    "c": "Median-of-three",
+    "d": "Always the minimum"
+   },
+   "ans": "c",
+   "exp": "The median of first, middle and last elements avoids bad splits on sorted or reverse-sorted input.",
+   "tick": "c",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "7.3",
+   "q": "Which of the following is a stable sorting algorithm?",
+   "opts": {
+    "a": "Typical in-place quick sort",
+    "b": "Merge sort",
+    "c": "Heap sort",
+    "d": "Selection sort"
+   },
+   "ans": "b",
+   "exp": "Merge sort takes from the left half on ties, preserving the order of equal keys.",
+   "tick": "b",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "7.3",
+   "q": "Which of the following is NOT an in-place sorting algorithm?",
+   "opts": {
+    "a": "Selection sort",
+    "b": "Heap sort",
+    "c": "Merge sort",
+    "d": "Quick sort"
+   },
+   "ans": "c",
+   "exp": "Array merge sort needs an auxiliary array of size O(n).",
+   "tick": "c",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "7.3",
+   "q": "Running merge sort on an already sorted array of size n takes",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(n log n)",
+    "c": "O(n^{2})",
+    "d": "O(log n)"
+   },
+   "ans": "b",
+   "exp": "Merge sort is non-adaptive; it always divides and merges, giving Θ(n log n).",
+   "tick": "b",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "7.3",
+   "q": "The best-case time complexity of optimized bubble sort (with a swap flag) is",
+   "opts": {
+    "a": "Θ(n^{2})",
+    "b": "Θ(n log n)",
+    "c": "Θ(n)",
+    "d": "Θ(1)"
+   },
+   "ans": "c",
+   "exp": "On sorted input one pass with no swaps detects sortedness and stops.",
+   "tick": "c",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "7.3",
+   "q": "Which algorithm has the lowest worst-case time complexity?",
+   "opts": {
+    "a": "Heap sort",
+    "b": "Selection sort",
+    "c": "Quick sort",
+    "d": "Insertion sort"
+   },
+   "ans": "a",
+   "exp": "Heap sort is O(n log n) in the worst case; the others are O(n^{2}).",
+   "tick": "a",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "7.3",
+   "q": "If the input array is sorted or nearly sorted, which algorithm performs best?",
+   "opts": {
+    "a": "Insertion sort",
+    "b": "Selection sort",
+    "c": "Quick sort with last-element pivot",
+    "d": "Heap sort"
+   },
+   "ans": "a",
+   "exp": "Insertion sort is adaptive and runs in O(n) on sorted input; quick sort degrades to O(n^{2}) here.",
+   "tick": "a",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "7.3",
+   "q": "How many passes does insertion sort need to sort 14, 12, 16, 6, 3, 10?",
+   "opts": {
+    "a": "6",
+    "b": "7",
+    "c": "1",
+    "d": "5"
+   },
+   "ans": "d",
+   "exp": "Insertion sort needs n − 1 = 5 passes for 6 elements.",
+   "tick": "d",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "7.3",
+   "q": "Using insertion sort on 34, 8, 64, 51, 32, 21, what is the array after the second pass?",
+   "opts": {
+    "a": "8, 34, 64, 51, 32, 21",
+    "b": "8, 32, 34, 51, 64, 21",
+    "c": "8, 34, 51, 64, 32, 21",
+    "d": "8, 21, 32, 34, 51, 64"
+   },
+   "ans": "a",
+   "exp": "Pass 1 inserts 8 before 34; pass 2 inserts 64, which is already in place.",
+   "tick": "a",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "7.3",
+   "q": "The other name of shell sort is",
+   "opts": {
+    "a": "Diminishing decrement sort",
+    "b": "Partition exchange sort",
+    "c": "Bucket sort",
+    "d": "Diminishing increment sort"
+   },
+   "ans": "d",
+   "exp": "Shell sort uses a decreasing sequence of gaps (increments), ending with gap 1.",
+   "tick": "d",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "7.3",
+   "q": "Why is shell sort called a generalization of insertion sort?",
+   "opts": {
+    "a": "It allows exchange of far-apart items, while insertion sort moves items one position at a time",
+    "b": "It has an improved lower bound",
+    "c": "It always performs internal sorting",
+    "d": "It is always stable"
+   },
+   "ans": "a",
+   "exp": "Insertion sorting with a large gap moves elements long distances in one step; the final gap of 1 is plain insertion sort.",
+   "tick": "a",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "7.3",
+   "q": "After the first pass of LSD radix sort on 170, 45, 75, 90, 802, 24, 2, 66, the list is",
+   "opts": {
+    "a": "2, 24, 45, 66, 75, 90, 170, 802",
+    "b": "802, 2, 24, 45, 66, 170, 75, 90",
+    "c": "170, 90, 802, 2, 24, 45, 75, 66",
+    "d": "170, 90, 2, 802, 24, 45, 66, 75"
+   },
+   "ans": "c",
+   "exp": "Sorting stably by the units digit gives 0s (170, 90), 2s (802, 2), 4 (24), 5s (45, 75), 6 (66).",
+   "tick": "c",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "7.3",
+   "q": "Which sorting algorithm is used internally by C++ std::sort?",
+   "opts": {
+    "a": "Quick sort only",
+    "b": "Merge sort",
+    "c": "Introsort",
+    "d": "Heap sort only"
+   },
+   "ans": "c",
+   "exp": "Introsort is a hybrid of quick sort, heap sort and insertion sort.",
+   "tick": "c",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "7.3",
+   "q": "The worst-case time complexity of bucket sort with k buckets is",
+   "opts": {
+    "a": "O(n + k)",
+    "b": "O(n^{2})",
+    "c": "O(n·k)",
+    "d": "O(n log n)"
+   },
+   "ans": "b",
+   "exp": "If all keys fall into one bucket that is sorted by insertion sort, the time becomes O(n^{2}).",
+   "tick": "b",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "7.3",
+   "q": "Binary search on arr = {45, 77, 89, 90, 94, 99, 100} for key 99 examines which middle elements in the first two steps?",
+   "opts": {
+    "a": "90 and 99",
+    "b": "90 and 94",
+    "c": "89 and 99",
+    "d": "89 and 94"
+   },
+   "ans": "a",
+   "exp": "mid = (0+6)/2 = 3 → 90; key larger so lb = 4, mid = (4+6)/2 = 5 → 99 (found).",
+   "tick": "a",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "7.3",
+   "q": "For arr = {5, 6, 77, 88, 99} and key = 88, how many iterations does binary search take?",
+   "opts": {
+    "a": "1",
+    "b": "3",
+    "c": "4",
+    "d": "2"
+   },
+   "ans": "d",
+   "exp": "mid = 2 (77) then lb = 3, mid = (3+4)/2 = 3 → 88 is found in the second iteration.",
+   "tick": "d",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "7.3",
+   "q": "The maximum number of comparisons needed by binary search on a sorted array of 1000 elements is",
+   "opts": {
+    "a": "10",
+    "b": "500",
+    "c": "100",
+    "d": "1000"
+   },
+   "ans": "a",
+   "exp": "⌊log_{2}1000⌋ + 1 = 9 + 1 = 10.",
+   "tick": "a",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "7.3",
+   "q": "The average number of comparisons in a successful linear search over n elements is",
+   "opts": {
+    "a": "n",
+    "b": "log n",
+    "c": "(n + 1)/2",
+    "d": "n/4"
+   },
+   "ans": "c",
+   "exp": "Each position is equally likely, so the average is (1 + 2 + ... + n)/n = (n + 1)/2.",
+   "tick": "c",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "7.3",
+   "q": "Which of the following is NOT an application of binary search?",
+   "opts": {
+    "a": "Finding lower/upper bound in an ordered sequence",
+    "b": "Debugging by bisection",
+    "c": "Searching in a sorted array",
+    "d": "Searching in an unordered list"
+   },
+   "ans": "d",
+   "exp": "Binary search requires sorted data.",
+   "tick": "d",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "7.3",
+   "q": "Binary search belongs to which category of algorithms?",
+   "opts": {
+    "a": "Brute force",
+    "b": "Greedy",
+    "c": "Divide and conquer",
+    "d": "Dynamic programming"
+   },
+   "ans": "c",
+   "exp": "It halves the problem at every step and solves only one half.",
+   "tick": "c",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "7.3",
+   "q": "What is a hash table?",
+   "opts": {
+    "a": "A structure that maps values to keys",
+    "b": "A structure that maps keys to values (slots) using a hash function",
+    "c": "A structure used only for storage of stacks",
+    "d": "A structure used to implement queues"
+   },
+   "ans": "b",
+   "exp": "A hash function maps each key to a slot where its value/record is stored.",
+   "tick": "b",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "7.3",
+   "q": "Using linear probing with table size 10 and h(k) = k mod 10, keys 72, 27, 36, 24, 63, 81, 92 are inserted in order. Where is 92 stored?",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "9"
+   },
+   "ans": "c",
+   "exp": "92 hashes to 2; slots 2, 3 and 4 are occupied by 72, 63 and 24, so it goes to 5.",
+   "tick": "c",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "7.3",
+   "q": "Using quadratic probing (h + i^{2}) with table size 7 and h(k) = k mod 7, keys 76, 40, 48, 5 are inserted in order. Where is 5 stored?",
+   "opts": {
+    "a": "2",
+    "b": "5",
+    "c": "6",
+    "d": "0"
+   },
+   "ans": "a",
+   "exp": "5 → 5 (taken by 40), 5+1 = 6 (taken by 76), 5+4 = 9 mod 7 = 2 (free).",
+   "tick": "a",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "7.3",
+   "q": "In double hashing with h_{1}(k) = k mod 10 and h_{2}(k) = 7 − (k mod 7), after inserting 89 and 49, where is 49 stored?",
+   "opts": {
+    "a": "9",
+    "b": "0",
+    "c": "3",
+    "d": "6"
+   },
+   "ans": "d",
+   "exp": "49 collides at 9; h_{2}(49) = 7 − 0 = 7, so (9 + 7) mod 10 = 6.",
+   "tick": "d",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "7.3",
+   "q": "Primary clustering is a problem caused by",
+   "opts": {
+    "a": "Linear probing",
+    "b": "Quadratic probing",
+    "c": "Double hashing",
+    "d": "Separate chaining"
+   },
+   "ans": "a",
+   "exp": "Consecutive occupied runs grow with linear probing, slowing later insertions and searches.",
+   "tick": "a",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "7.3",
+   "q": "Which of the following is NOT a collision resolution strategy for open addressing?",
+   "opts": {
+    "a": "Linear probing",
+    "b": "Quadratic probing",
+    "c": "Double hashing",
+    "d": "Separate chaining"
+   },
+   "ans": "d",
+   "exp": "Separate chaining stores colliding keys in linked lists outside the table (open hashing).",
+   "tick": "d",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "7.3",
+   "q": "The load factor of a hash table with 30 keys and 40 slots is",
+   "opts": {
+    "a": "1.33",
+    "b": "0.75",
+    "c": "0.25",
+    "d": "10"
+   },
+   "ans": "b",
+   "exp": "α = n/m = 30/40 = 0.75.",
+   "tick": "b",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "7.3",
+   "q": "In simple uniform hashing, the expected search complexity is",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(log n)",
+    "c": "O(n log n)",
+    "d": "O(1)"
+   },
+   "ans": "d",
+   "exp": "Keys are spread evenly, so each chain or probe sequence has constant expected length (for a bounded load factor).",
+   "tick": "d",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "7.3",
+   "q": "What is direct addressing?",
+   "opts": {
+    "a": "A distinct array position for every possible key",
+    "b": "Fewer array positions than keys",
+    "c": "Fewer keys than array positions",
+    "d": "The same position for all keys"
+   },
+   "ans": "a",
+   "exp": "Direct addressing uses the key itself as the index, which needs one slot per possible key.",
+   "tick": "a",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "7.3",
+   "q": "Merge sort is based on which algorithm design strategy?",
+   "opts": {
+    "a": "Backtracking",
+    "b": "Divide and conquer",
+    "c": "Greedy",
+    "d": "Heuristic search"
+   },
+   "ans": "b",
+   "exp": "It divides the array, sorts halves recursively and combines them by merging.",
+   "tick": "b",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "7.3",
+   "q": "The fractional knapsack problem with capacity 50 and items (weight, value) (10, 60), (20, 100), (30, 120) has maximum value",
+   "opts": {
+    "a": "220",
+    "b": "160",
+    "c": "240",
+    "d": "280"
+   },
+   "ans": "c",
+   "exp": "Greedy by value/weight: 60 + 100 + (20/30) × 120 = 240.",
+   "tick": "c",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "7.3",
+   "q": "Which problem is solved optimally by dynamic programming but NOT by the greedy value/weight method?",
+   "opts": {
+    "a": "Fractional knapsack",
+    "b": "0/1 knapsack",
+    "c": "Huffman coding",
+    "d": "Activity selection"
+   },
+   "ans": "b",
+   "exp": "In 0/1 knapsack items cannot be split, so the greedy choice can fail; DP gives the optimum.",
+   "tick": "b",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "7.3",
+   "q": "For matrices A_{1}(10×30), A_{2}(30×5), A_{3}(5×60), the minimum number of scalar multiplications is",
+   "opts": {
+    "a": "27000",
+    "b": "9000",
+    "c": "18000",
+    "d": "4500"
+   },
+   "ans": "d",
+   "exp": "(A_{1}A_{2})A_{3} costs 1500 + 3000 = 4500, versus 27000 for A_{1}(A_{2}A_{3}).",
+   "tick": "d",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "7.3",
+   "q": "Which of the following problems is typically solved using backtracking?",
+   "opts": {
+    "a": "N-queens",
+    "b": "Binary search",
+    "c": "Merge sort",
+    "d": "Prim's MST"
+   },
+   "ans": "a",
+   "exp": "Backtracking places queens incrementally and undoes placements that violate constraints.",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "7.4",
+   "q": "Which of the following is NOT a disadvantage of file processing systems that a DBMS overcomes?",
+   "opts": {
+    "a": "Data redundancy and inconsistency",
+    "b": "Difficulty in accessing data",
+    "c": "Concurrent access anomalies",
+    "d": "Fast access to a single sequential file"
+   },
+   "ans": "d",
+   "exp": "Simple sequential access is not a problem of file systems; the others are classic drawbacks solved by a DBMS.",
+   "tick": "d",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "7.4",
+   "q": "The ability to change the conceptual schema without changing external schemas or application programs is called",
+   "opts": {
+    "a": "Physical data independence",
+    "b": "Logical data independence",
+    "c": "Data abstraction",
+    "d": "Data integrity"
+   },
+   "ans": "b",
+   "exp": "Logical independence insulates views and programs from conceptual changes; physical independence insulates the conceptual level from storage changes.",
+   "tick": "b",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "7.4",
+   "q": "In the three-schema architecture, the level that describes how data is actually stored is the",
+   "opts": {
+    "a": "External level",
+    "b": "Conceptual level",
+    "c": "Internal level",
+    "d": "View level"
+   },
+   "ans": "c",
+   "exp": "The internal (physical) level describes files, indexes and record layouts.",
+   "tick": "c",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "7.4",
+   "q": "The overall design of a database, which changes rarely, is called the",
+   "opts": {
+    "a": "Instance",
+    "b": "Schema",
+    "c": "Snapshot",
+    "d": "Tuple"
+   },
+   "ans": "b",
+   "exp": "The schema is the intension; an instance is the data at a particular moment.",
+   "tick": "b",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "7.4",
+   "q": "Which data model represents data as a tree of parent–child records?",
+   "opts": {
+    "a": "Network model",
+    "b": "Relational model",
+    "c": "Hierarchical model",
+    "d": "Object-oriented model"
+   },
+   "ans": "c",
+   "exp": "The hierarchical model (e.g. IBM IMS) allows each record only one parent.",
+   "tick": "c",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "7.4",
+   "q": "Which of the following is a DDL command?",
+   "opts": {
+    "a": "SELECT",
+    "b": "UPDATE",
+    "c": "GRANT",
+    "d": "ALTER"
+   },
+   "ans": "d",
+   "exp": "ALTER changes the schema; SELECT and UPDATE are DML, GRANT is DCL.",
+   "tick": "d",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "7.4",
+   "q": "GRANT and REVOKE belong to",
+   "opts": {
+    "a": "DCL",
+    "b": "DML",
+    "c": "DDL",
+    "d": "TCL"
+   },
+   "ans": "a",
+   "exp": "Data Control Language handles authorization.",
+   "tick": "a",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "7.4",
+   "q": "Who is responsible for defining the schema, granting authorization and planning backup and recovery?",
+   "opts": {
+    "a": "Naive user",
+    "b": "Application programmer",
+    "c": "Database Administrator",
+    "d": "End user"
+   },
+   "ans": "c",
+   "exp": "The DBA has central control over the data and the programs that access it.",
+   "tick": "c",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "7.4",
+   "q": "In an ER diagram, a multivalued attribute is represented by",
+   "opts": {
+    "a": "Double ellipse",
+    "b": "Dashed ellipse",
+    "c": "Double rectangle",
+    "d": "Diamond"
+   },
+   "ans": "a",
+   "exp": "Double ellipse = multivalued; dashed ellipse = derived; double rectangle = weak entity.",
+   "tick": "a",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "7.4",
+   "q": "Age computed from Date of Birth is an example of a",
+   "opts": {
+    "a": "Composite attribute",
+    "b": "Multivalued attribute",
+    "c": "Key attribute",
+    "d": "Derived attribute"
+   },
+   "ans": "d",
+   "exp": "A derived attribute's value is computed from another stored attribute.",
+   "tick": "d",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "7.4",
+   "q": "A weak entity set",
+   "opts": {
+    "a": "Has a primary key of its own",
+    "b": "Depends on an identifying (owner) entity set for identification",
+    "c": "Cannot have attributes",
+    "d": "Always has partial participation"
+   },
+   "ans": "b",
+   "exp": "A weak entity is identified by the owner's key plus its own partial key and has total participation in the identifying relationship.",
+   "tick": "b",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "7.4",
+   "q": "An M:N relationship between STUDENT and COURSE is mapped to the relational model by",
+   "opts": {
+    "a": "Adding the student key to COURSE",
+    "b": "Adding the course key to STUDENT",
+    "c": "Creating a new relation containing the keys of both entities",
+    "d": "Merging both entities into one table"
+   },
+   "ans": "c",
+   "exp": "A separate relation with both primary keys (as a composite key) is required for M:N relationships.",
+   "tick": "c",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "7.4",
+   "q": "The process of defining subclasses of an entity set in a top-down manner is called",
+   "opts": {
+    "a": "Generalization",
+    "b": "Aggregation",
+    "c": "Specialization",
+    "d": "Normalization"
+   },
+   "ans": "c",
+   "exp": "Specialization is top-down; generalization is the bottom-up combination of entity sets into a superclass.",
+   "tick": "c",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "7.4",
+   "q": "Total participation of an entity set in a relationship is shown in an ER diagram by",
+   "opts": {
+    "a": "A double line",
+    "b": "A dashed line",
+    "c": "An arrow",
+    "d": "A single line"
+   },
+   "ans": "a",
+   "exp": "A double line indicates every entity must participate; a single line means partial participation.",
+   "tick": "a",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "7.4",
+   "q": "In the relational model, the number of tuples in a relation is called its",
+   "opts": {
+    "a": "Degree",
+    "b": "Arity",
+    "c": "Cardinality",
+    "d": "Domain"
+   },
+   "ans": "c",
+   "exp": "Cardinality counts rows; degree (arity) counts columns.",
+   "tick": "c",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "7.4",
+   "q": "A minimal super key is called a",
+   "opts": {
+    "a": "Foreign key",
+    "b": "Candidate key",
+    "c": "Composite key",
+    "d": "Alternate key"
+   },
+   "ans": "b",
+   "exp": "A candidate key has no proper subset that is also a super key.",
+   "tick": "b",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "7.4",
+   "q": "Relation R(A, B, C, D) has A as its only candidate key. How many super keys does R have?",
+   "opts": {
+    "a": "4",
+    "b": "16",
+    "c": "15",
+    "d": "8"
+   },
+   "ans": "d",
+   "exp": "Every super key must contain A plus any subset of {B, C, D}: 2^{3} = 8.",
+   "tick": "d",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "7.4",
+   "q": "The entity integrity constraint states that",
+   "opts": {
+    "a": "A foreign key must refer to an existing primary key",
+    "b": "A primary key value cannot be NULL",
+    "c": "Values must belong to the attribute's domain",
+    "d": "Every relation must have a foreign key"
+   },
+   "ans": "b",
+   "exp": "NULL in a primary key would make tuples unidentifiable; option A is referential integrity.",
+   "tick": "b",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "7.4",
+   "q": "A foreign key value in a referencing table must",
+   "opts": {
+    "a": "Always be unique",
+    "b": "Never be NULL",
+    "c": "Match an existing primary key value in the referenced table or be NULL",
+    "d": "Be the same as the primary key of the referencing table"
+   },
+   "ans": "c",
+   "exp": "This is the referential integrity rule.",
+   "tick": "c",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "7.4",
+   "q": "Which relational algebra operation selects a horizontal subset (rows) of a relation?",
+   "opts": {
+    "a": "Projection (π)",
+    "b": "Selection (σ)",
+    "c": "Rename (ρ)",
+    "d": "Cartesian product (×)"
+   },
+   "ans": "b",
+   "exp": "Selection picks rows satisfying a predicate; projection picks columns.",
+   "tick": "b",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "7.4",
+   "q": "Relation R has 5 tuples and 4 attributes; relation S has 4 tuples and 3 attributes. R × S has",
+   "opts": {
+    "a": "20 tuples and 7 attributes",
+    "b": "9 tuples and 7 attributes",
+    "c": "20 tuples and 12 attributes",
+    "d": "9 tuples and 12 attributes"
+   },
+   "ans": "a",
+   "exp": "Cardinalities multiply (5 × 4 = 20) and degrees add (4 + 3 = 7).",
+   "tick": "a",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "7.4",
+   "q": "Which of the following is NOT a fundamental relational algebra operation?",
+   "opts": {
+    "a": "Selection",
+    "b": "Union",
+    "c": "Set difference",
+    "d": "Natural join"
+   },
+   "ans": "d",
+   "exp": "Natural join can be expressed using Cartesian product, selection and projection.",
+   "tick": "d",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "7.4",
+   "q": "Which relational algebra operator is best suited for queries containing \"for all\", such as students enrolled in all courses?",
+   "opts": {
+    "a": "Union",
+    "b": "Division",
+    "c": "Projection",
+    "d": "Intersection"
+   },
+   "ans": "b",
+   "exp": "R ÷ S returns tuples of R associated with every tuple of S.",
+   "tick": "b",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "7.4",
+   "q": "Union of two relations requires them to be",
+   "opts": {
+    "a": "Of the same cardinality",
+    "b": "Joined on a key",
+    "c": "Union compatible (same degree and compatible domains)",
+    "d": "In BCNF"
+   },
+   "ans": "c",
+   "exp": "∪, − and ∩ need the same number of attributes with matching domains.",
+   "tick": "c",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "7.4",
+   "q": "Which SQL clause filters groups after aggregation?",
+   "opts": {
+    "a": "WHERE",
+    "b": "ORDER BY",
+    "c": "HAVING",
+    "d": "DISTINCT"
+   },
+   "ans": "c",
+   "exp": "WHERE filters rows before grouping; HAVING applies conditions to groups.",
+   "tick": "c",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "7.4",
+   "q": "EMPLOYEE has salaries 50000 and 45000 in department 10, 60000 and 55000 in department 20, and 70000 in department 30. How many rows does this query return?\n```\nSELECT DeptNo, AVG(Salary) FROM EMPLOYEE\nGROUP BY DeptNo HAVING AVG(Salary) > 50000;\n```",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "5"
+   },
+   "ans": "b",
+   "exp": "Averages are 47500, 57500 and 70000; only departments 20 and 30 qualify.",
+   "tick": "b",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "7.4",
+   "q": "Which statement correctly finds rows whose Phone column has no value?",
+   "opts": {
+    "a": "WHERE Phone = NULL",
+    "b": "WHERE Phone == NULL",
+    "c": "WHERE Phone IS NULL",
+    "d": "WHERE Phone = ''"
+   },
+   "ans": "c",
+   "exp": "Comparisons with NULL using = yield UNKNOWN; IS NULL must be used.",
+   "tick": "c",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "7.4",
+   "q": "In the pattern `LIKE '_a%'`, which names match?",
+   "opts": {
+    "a": "Names whose second character is 'a'",
+    "b": "Names starting with 'a'",
+    "c": "Names ending with 'a'",
+    "d": "Names containing exactly two characters"
+   },
+   "ans": "a",
+   "exp": "`_` matches exactly one character and `%` matches any sequence, so 'a' must be the second character.",
+   "tick": "a",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "7.4",
+   "q": "Which command removes all rows from a table but keeps its structure and cannot use a WHERE clause?",
+   "opts": {
+    "a": "DELETE",
+    "b": "DROP",
+    "c": "TRUNCATE",
+    "d": "REMOVE"
+   },
+   "ans": "c",
+   "exp": "TRUNCATE is a DDL command that empties the table; DROP removes the table itself.",
+   "tick": "c",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "7.4",
+   "q": "Which query returns the second highest salary from EMPLOYEE?",
+   "opts": {
+    "a": "SELECT MAX(Salary) FROM EMPLOYEE WHERE Salary < (SELECT MAX(Salary) FROM EMPLOYEE);",
+    "b": "SELECT MAX(Salary) - 1 FROM EMPLOYEE;",
+    "c": "SELECT Salary FROM EMPLOYEE WHERE Salary = MAX(Salary) - 1;",
+    "d": "SELECT MIN(Salary) FROM EMPLOYEE;"
+   },
+   "ans": "a",
+   "exp": "The subquery finds the maximum, and the outer query finds the largest salary below it.",
+   "tick": "a",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "7.4",
+   "q": "A LEFT OUTER JOIN of DEPARTMENT with EMPLOYEE returns",
+   "opts": {
+    "a": "Only departments that have employees",
+    "b": "All departments, with NULLs for departments without employees",
+    "c": "All employees, with NULLs for missing departments",
+    "d": "The Cartesian product"
+   },
+   "ans": "b",
+   "exp": "The left outer join preserves every row of the left table.",
+   "tick": "b",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "7.4",
+   "q": "COUNT(Commission) on a column containing 10 rows of which 3 are NULL returns",
+   "opts": {
+    "a": "10",
+    "b": "3",
+    "c": "0",
+    "d": "7"
+   },
+   "ans": "d",
+   "exp": "COUNT(column) ignores NULLs; COUNT(*) would return 10.",
+   "tick": "d",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "7.4",
+   "q": "A view in SQL is best described as",
+   "opts": {
+    "a": "A physical copy of a table",
+    "b": "A virtual table defined by a stored query",
+    "c": "An index on a table",
+    "d": "A backup of the database"
+   },
+   "ans": "b",
+   "exp": "A view stores only its defining query; a materialized view stores results.",
+   "tick": "b",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "7.4",
+   "q": "Which language type is SQL primarily considered?",
+   "opts": {
+    "a": "Procedural",
+    "b": "Declarative (non-procedural)",
+    "c": "Assembly",
+    "d": "Object code"
+   },
+   "ans": "b",
+   "exp": "SQL specifies what data is required, not how to retrieve it; relational algebra is procedural.",
+   "tick": "b",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "7.5",
+   "q": "Which of the following is NOT one of Armstrong's basic axioms?",
+   "opts": {
+    "a": "Reflexivity",
+    "b": "Augmentation",
+    "c": "Transitivity",
+    "d": "Commutativity"
+   },
+   "ans": "d",
+   "exp": "The three basic axioms are reflexivity, augmentation and transitivity; union and decomposition are derived rules.",
+   "tick": "d",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "7.5",
+   "q": "An FD X → Y is trivial if",
+   "opts": {
+    "a": "X ⊆ Y",
+    "b": "Y ⊆ X",
+    "c": "X ∩ Y = ∅",
+    "d": "X is a key"
+   },
+   "ans": "b",
+   "exp": "If Y is a subset of X, X → Y holds in every relation.",
+   "tick": "b",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "7.5",
+   "q": "R(A, B, C, D, E) has FDs A → B, B → C, CD → E. The closure of {A, D} is",
+   "opts": {
+    "a": "{A, B, C, D, E}",
+    "b": "{A, B, C}",
+    "c": "{A, D, E}",
+    "d": "{A, B, D}"
+   },
+   "ans": "a",
+   "exp": "A gives B, B gives C, then CD gives E; so (AD)^{+} contains all attributes.",
+   "tick": "a",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "7.5",
+   "q": "R(A, B, C, D) has FDs A → B, B → C, C → A. How many candidate keys does R have?",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "4",
+    "d": "3"
+   },
+   "ans": "d",
+   "exp": "D must be in every key; AD, BD and CD each determine all attributes, so there are 3 candidate keys.",
+   "tick": "d",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "7.5",
+   "q": "A relation is in 2NF if it is in 1NF and",
+   "opts": {
+    "a": "It has no transitive dependency",
+    "b": "No non-prime attribute is partially dependent on any candidate key",
+    "c": "Every determinant is a candidate key",
+    "d": "It has no multivalued dependency"
+   },
+   "ans": "b",
+   "exp": "2NF removes partial dependencies; 3NF removes transitive ones.",
+   "tick": "b",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "7.5",
+   "q": "A relation is in BCNF if for every non-trivial FD X → A",
+   "opts": {
+    "a": "X is a super key",
+    "b": "A is a prime attribute",
+    "c": "X is a super key or A is prime",
+    "d": "X is a non-prime attribute"
+   },
+   "ans": "a",
+   "exp": "BCNF requires every determinant to be a super key; option C is the 3NF condition.",
+   "tick": "a",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "7.5",
+   "q": "R(Student, Course, Teacher) has FDs {Student, Course} → Teacher and Teacher → Course. R is in",
+   "opts": {
+    "a": "1NF only",
+    "b": "2NF but not 3NF",
+    "c": "3NF but not BCNF",
+    "d": "BCNF"
+   },
+   "ans": "c",
+   "exp": "All attributes are prime, so 3NF holds; Teacher → Course has a non-super-key determinant, violating BCNF.",
+   "tick": "c",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "7.5",
+   "q": "Which statement is TRUE?",
+   "opts": {
+    "a": "Every 3NF relation is in BCNF",
+    "b": "Every BCNF relation is in 3NF",
+    "c": "Every 2NF relation is in 3NF",
+    "d": "Every 1NF relation is in BCNF"
+   },
+   "ans": "b",
+   "exp": "Normal forms are nested; BCNF is stricter than 3NF.",
+   "tick": "b",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "7.5",
+   "q": "A relation with only two attributes is always in",
+   "opts": {
+    "a": "BCNF",
+    "b": "2NF but not 3NF",
+    "c": "1NF only",
+    "d": "Unnormalized form"
+   },
+   "ans": "a",
+   "exp": "Any non-trivial FD between two attributes has a determinant that is a key, so BCNF holds.",
+   "tick": "a",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "7.5",
+   "q": "Being unable to record a new course until at least one student enrolls in it is an example of",
+   "opts": {
+    "a": "Deletion anomaly",
+    "b": "Update anomaly",
+    "c": "Insertion anomaly",
+    "d": "Lost update"
+   },
+   "ans": "c",
+   "exp": "An insertion anomaly prevents storing one fact without another unrelated fact.",
+   "tick": "c",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "7.5",
+   "q": "A decomposition of R into R1 and R2 is lossless if",
+   "opts": {
+    "a": "R1 ∪ R2 ≠ R",
+    "b": "R1 ∩ R2 = ∅",
+    "c": "R1 ∩ R2 is a key of R1 or of R2",
+    "d": "R1 and R2 have the same number of attributes"
+   },
+   "ans": "c",
+   "exp": "If the common attributes functionally determine one of the parts, the natural join reproduces R exactly.",
+   "tick": "c",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "7.5",
+   "q": "Which is guaranteed when decomposing into 3NF using the synthesis algorithm but NOT always for BCNF?",
+   "opts": {
+    "a": "Lossless join",
+    "b": "Dependency preservation",
+    "c": "Removal of all redundancy",
+    "d": "Atomic values"
+   },
+   "ans": "b",
+   "exp": "BCNF decomposition is always lossless but may fail to preserve some FDs.",
+   "tick": "b",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "7.5",
+   "q": "How many primary or clustering indexes can a data file have?",
+   "opts": {
+    "a": "At most one",
+    "b": "Exactly two",
+    "c": "Unlimited",
+    "d": "One per attribute"
+   },
+   "ans": "a",
+   "exp": "A file can be physically ordered on only one field.",
+   "tick": "a",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "7.5",
+   "q": "A secondary index on a non-ordering field must be",
+   "opts": {
+    "a": "Sparse",
+    "b": "Dense",
+    "c": "Clustered",
+    "d": "Hashed"
+   },
+   "ans": "b",
+   "exp": "Because records are not ordered on that field, every value (record) needs an index entry.",
+   "tick": "b",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "7.5",
+   "q": "In a B+ tree index, data record pointers are stored in",
+   "opts": {
+    "a": "Only the root",
+    "b": "Only internal nodes",
+    "c": "Only leaf nodes, which are linked together",
+    "d": "All nodes equally"
+   },
+   "ans": "c",
+   "exp": "Internal nodes guide search; linked leaves hold all pointers and support range queries.",
+   "tick": "c",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "7.5",
+   "q": "Which index type is best for range queries such as `Salary BETWEEN 40000 AND 60000`?",
+   "opts": {
+    "a": "Hash index",
+    "b": "B+ tree index",
+    "c": "Bitmap index on the primary key",
+    "d": "No index"
+   },
+   "ans": "b",
+   "exp": "Sorted linked leaves let a B+ tree scan a key range sequentially; hashing only supports equality.",
+   "tick": "b",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "7.5",
+   "q": "The property ensuring that either all operations of a transaction are reflected in the database or none are is",
+   "opts": {
+    "a": "Consistency",
+    "b": "Isolation",
+    "c": "Durability",
+    "d": "Atomicity"
+   },
+   "ans": "d",
+   "exp": "Atomicity is the all-or-nothing property, ensured by undo in the recovery manager.",
+   "tick": "d",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "7.5",
+   "q": "Which DBMS component is mainly responsible for ensuring isolation?",
+   "opts": {
+    "a": "Concurrency control manager",
+    "b": "Recovery manager",
+    "c": "Query optimizer",
+    "d": "Buffer manager"
+   },
+   "ans": "a",
+   "exp": "Isolation is enforced by locking or timestamp protocols; atomicity and durability by recovery.",
+   "tick": "a",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "7.5",
+   "q": "After executing its final statement but before its changes are safely written, a transaction is in the",
+   "opts": {
+    "a": "Active state",
+    "b": "Partially committed state",
+    "c": "Committed state",
+    "d": "Aborted state"
+   },
+   "ans": "b",
+   "exp": "It moves to committed only after its updates/log are safely recorded.",
+   "tick": "b",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "7.5",
+   "q": "Two operations conflict when they belong to different transactions, access the same item, and",
+   "opts": {
+    "a": "Both are reads",
+    "b": "At least one is a write",
+    "c": "Both are commits",
+    "d": "They access different tables"
+   },
+   "ans": "b",
+   "exp": "R–W, W–R and W–W pairs conflict; R–R pairs never conflict.",
+   "tick": "b",
+   "practice_book_no": 180
+  },
+  {
+   "n": 181,
+   "sub": "7.5",
+   "q": "For schedule S: R1(A) R2(A) W1(A) W2(A), the precedence graph",
+   "opts": {
+    "a": "Has edge T1 → T2 only, so S is serializable",
+    "b": "Has edge T2 → T1 only",
+    "c": "Has no edges",
+    "d": "Has a cycle T1 → T2 → T1, so S is not conflict serializable"
+   },
+   "ans": "d",
+   "exp": "R1(A) before W2(A) gives T1 → T2 and R2(A) before W1(A) gives T2 → T1.",
+   "tick": "d",
+   "practice_book_no": 181
+  },
+  {
+   "n": 182,
+   "sub": "7.5",
+   "q": "How many serial schedules are possible for 4 transactions?",
+   "opts": {
+    "a": "4",
+    "b": "16",
+    "c": "24",
+    "d": "8"
+   },
+   "ans": "c",
+   "exp": "Serial schedules correspond to permutations: 4! = 24.",
+   "tick": "c",
+   "practice_book_no": 182
+  },
+  {
+   "n": 183,
+   "sub": "7.5",
+   "q": "How many different schedules (interleavings) are possible for T1 with 2 operations and T2 with 3 operations?",
+   "opts": {
+    "a": "10",
+    "b": "6",
+    "c": "120",
+    "d": "5"
+   },
+   "ans": "a",
+   "exp": "(2 + 3)! / (2! × 3!) = 120 / 12 = 10.",
+   "tick": "a",
+   "practice_book_no": 183
+  },
+  {
+   "n": 184,
+   "sub": "7.5",
+   "q": "A transaction reads a value written by another transaction that later aborts. This problem is called",
+   "opts": {
+    "a": "Lost update",
+    "b": "Dirty read",
+    "c": "Phantom read",
+    "d": "Unrepeatable read"
+   },
+   "ans": "b",
+   "exp": "Reading uncommitted data is a dirty read (temporary update problem).",
+   "tick": "b",
+   "practice_book_no": 184
+  },
+  {
+   "n": 185,
+   "sub": "7.5",
+   "q": "A view-serializable schedule that is not conflict serializable must contain",
+   "opts": {
+    "a": "Blind writes",
+    "b": "Only reads",
+    "c": "A deadlock",
+    "d": "Cascading rollback"
+   },
+   "ans": "a",
+   "exp": "Without blind writes (writes without a prior read) view and conflict serializability coincide.",
+   "tick": "a",
+   "practice_book_no": 185
+  },
+  {
+   "n": 186,
+   "sub": "7.5",
+   "q": "Two-phase locking (basic 2PL) guarantees",
+   "opts": {
+    "a": "Freedom from deadlock",
+    "b": "Conflict serializability",
+    "c": "Freedom from cascading rollback",
+    "d": "Freedom from starvation"
+   },
+   "ans": "b",
+   "exp": "Basic 2PL ensures serializability but deadlocks and cascading rollbacks may still occur.",
+   "tick": "b",
+   "practice_book_no": 186
+  },
+  {
+   "n": 187,
+   "sub": "7.5",
+   "q": "Which locking protocol holds all exclusive locks until the transaction commits or aborts, producing cascadeless schedules?",
+   "opts": {
+    "a": "Basic 2PL",
+    "b": "Conservative 2PL",
+    "c": "Strict 2PL",
+    "d": "Tree protocol"
+   },
+   "ans": "c",
+   "exp": "Holding X locks until commit prevents others reading uncommitted data.",
+   "tick": "c",
+   "practice_book_no": 187
+  },
+  {
+   "n": 188,
+   "sub": "7.5",
+   "q": "Which concurrency control approach is deadlock free because transactions never wait?",
+   "opts": {
+    "a": "Basic 2PL",
+    "b": "Strict 2PL",
+    "c": "Rigorous 2PL",
+    "d": "Timestamp ordering"
+   },
+   "ans": "d",
+   "exp": "Conflicting requests cause rollback rather than waiting, so no wait-for cycle can form.",
+   "tick": "d",
+   "practice_book_no": 188
+  },
+  {
+   "n": 189,
+   "sub": "7.5",
+   "q": "Under Thomas' write rule, an obsolete write (TS(T) < W-timestamp(Q)) is",
+   "opts": {
+    "a": "Ignored",
+    "b": "Executed and T is committed",
+    "c": "Causes T to be rolled back",
+    "d": "Converted to a read"
+   },
+   "ans": "a",
+   "exp": "The newer value already written makes the old write irrelevant, so it is skipped.",
+   "tick": "a",
+   "practice_book_no": 189
+  },
+  {
+   "n": 190,
+   "sub": "7.5",
+   "q": "In the wait-die scheme, when a younger transaction requests an item held by an older transaction, the younger transaction",
+   "opts": {
+    "a": "Waits",
+    "b": "Wounds the older one",
+    "c": "Dies (is rolled back)",
+    "d": "Gets the lock immediately"
+   },
+   "ans": "c",
+   "exp": "Wait-die lets only older transactions wait; younger requesters are rolled back and restarted with the same timestamp.",
+   "tick": "c",
+   "practice_book_no": 190
+  },
+  {
+   "n": 191,
+   "sub": "7.5",
+   "q": "Which SQL isolation level prevents dirty reads but still allows unrepeatable reads?",
+   "opts": {
+    "a": "Read uncommitted",
+    "b": "Read committed",
+    "c": "Repeatable read",
+    "d": "Serializable"
+   },
+   "ans": "b",
+   "exp": "Read committed reads only committed data but a re-read may see a newer committed value.",
+   "tick": "b",
+   "practice_book_no": 191
+  },
+  {
+   "n": 192,
+   "sub": "7.5",
+   "q": "The write-ahead logging (WAL) rule requires that",
+   "opts": {
+    "a": "Data pages are written before log records",
+    "b": "Log records are written to stable storage before the corresponding data pages",
+    "c": "Logs are written only at checkpoints",
+    "d": "No log is kept for committed transactions"
+   },
+   "ans": "b",
+   "exp": "The old value must be in the log before the data changes on disk, so undo is always possible.",
+   "tick": "b",
+   "practice_book_no": 192
+  },
+  {
+   "n": 193,
+   "sub": "7.5",
+   "q": "In the deferred database modification technique, recovery after a crash needs",
+   "opts": {
+    "a": "Only UNDO",
+    "b": "Both UNDO and REDO",
+    "c": "Only REDO",
+    "d": "Neither UNDO nor REDO"
+   },
+   "ans": "c",
+   "exp": "Nothing reaches the database before commit, so only committed transactions are redone.",
+   "tick": "c",
+   "practice_book_no": 193
+  },
+  {
+   "n": 194,
+   "sub": "7.5",
+   "q": "Log after a checkpoint: [T2 start], [T3 start], [T2 commit], then the system crashes. T1 committed before the checkpoint. What does recovery do?",
+   "opts": {
+    "a": "Redo T1, T2 and T3",
+    "b": "Undo T2, redo T3",
+    "c": "Redo T2 and undo T3; ignore T1",
+    "d": "Undo all three"
+   },
+   "ans": "c",
+   "exp": "Committed-after-checkpoint transactions are redone, active ones undone, and those committed before the checkpoint ignored.",
+   "tick": "c",
+   "practice_book_no": 194
+  },
+  {
+   "n": 195,
+   "sub": "7.5",
+   "q": "Which recovery technique maintains two page tables and needs no undo log?",
+   "opts": {
+    "a": "Shadow paging",
+    "b": "Deferred update",
+    "c": "Immediate update",
+    "d": "ARIES"
+   },
+   "ans": "a",
+   "exp": "Shadow paging keeps an unmodified shadow page table and switches tables atomically at commit.",
+   "tick": "a",
+   "practice_book_no": 195
+  },
+  {
+   "n": 196,
+   "sub": "7.6",
+   "q": "Which type of operating system keeps several jobs in memory and switches the CPU to another job when the current one waits for I/O?",
+   "opts": {
+    "a": "Batch",
+    "b": "Multiprogramming",
+    "c": "Real-time",
+    "d": "Single-user"
+   },
+   "ans": "b",
+   "exp": "Multiprogramming overlaps the CPU work of one job with the I/O of another to keep the CPU busy.",
+   "tick": "b",
+   "practice_book_no": 196
+  },
+  {
+   "n": 197,
+   "sub": "7.6",
+   "q": "An operating system in which missing a deadline is treated as a system failure is a",
+   "opts": {
+    "a": "Soft real-time system",
+    "b": "Time-sharing system",
+    "c": "Hard real-time system",
+    "d": "Batch system"
+   },
+   "ans": "c",
+   "exp": "Hard real-time systems (airbags, pacemakers) must always meet deadlines.",
+   "tick": "c",
+   "practice_book_no": 197
+  },
+  {
+   "n": 198,
+   "sub": "7.6",
+   "q": "In a microkernel operating system",
+   "opts": {
+    "a": "All services run in kernel mode",
+    "b": "Only minimal services run in the kernel, others run as user-space processes",
+    "c": "There is no kernel",
+    "d": "Device drivers must be part of the kernel"
+   },
+   "ans": "b",
+   "exp": "A microkernel keeps IPC and basic scheduling in the kernel and moves other services to user space.",
+   "tick": "b",
+   "practice_book_no": 198
+  },
+  {
+   "n": 199,
+   "sub": "7.6",
+   "q": "Which section of a process's memory stores local variables and return addresses?",
+   "opts": {
+    "a": "Text",
+    "b": "Data",
+    "c": "Heap",
+    "d": "Stack"
+   },
+   "ans": "d",
+   "exp": "Function call frames with parameters, locals and return addresses live on the stack; globals are in the data section.",
+   "tick": "d",
+   "practice_book_no": 199
+  },
+  {
+   "n": 200,
+   "sub": "7.6",
+   "q": "A process waiting for an I/O operation to complete is in which state?",
+   "opts": {
+    "a": "Ready",
+    "b": "Running",
+    "c": "Waiting (blocked)",
+    "d": "Terminated"
+   },
+   "ans": "c",
+   "exp": "After the I/O completes it moves to ready, not directly to running.",
+   "tick": "c",
+   "practice_book_no": 200
+  },
+  {
+   "n": 201,
+   "sub": "7.6",
+   "q": "Which information is NOT normally stored in a Process Control Block?",
+   "opts": {
+    "a": "Program counter",
+    "b": "CPU registers",
+    "c": "Process state",
+    "d": "Source code of the program"
+   },
+   "ans": "d",
+   "exp": "The PCB holds state, registers, scheduling, memory and I/O information, not the program's source code.",
+   "tick": "d",
+   "practice_book_no": 201
+  },
+  {
+   "n": 202,
+   "sub": "7.6",
+   "q": "The scheduler that controls the degree of multiprogramming is the",
+   "opts": {
+    "a": "Short-term scheduler",
+    "b": "Long-term scheduler",
+    "c": "Medium-term scheduler",
+    "d": "Dispatcher"
+   },
+   "ans": "b",
+   "exp": "The long-term (job) scheduler decides how many jobs are admitted into memory.",
+   "tick": "b",
+   "practice_book_no": 202
+  },
+  {
+   "n": 203,
+   "sub": "7.6",
+   "q": "How many processes exist after the following code executes (counting the original)?\n```\nfork();\nfork();\nfork();\n```",
+   "opts": {
+    "a": "3",
+    "b": "6",
+    "c": "7",
+    "d": "8"
+   },
+   "ans": "d",
+   "exp": "Each fork doubles the number of processes: 2^{3} = 8 (7 children).",
+   "tick": "d",
+   "practice_book_no": 203
+  },
+  {
+   "n": 204,
+   "sub": "7.6",
+   "q": "Which of the following is shared among threads of the same process?",
+   "opts": {
+    "a": "Stack",
+    "b": "Program counter",
+    "c": "Registers",
+    "d": "Code and global data"
+   },
+   "ans": "d",
+   "exp": "Each thread has its own stack, PC and registers but shares code, data, heap and open files.",
+   "tick": "d",
+   "practice_book_no": 204
+  },
+  {
+   "n": 205,
+   "sub": "7.6",
+   "q": "A major disadvantage of user-level threads (many-to-one model) is that",
+   "opts": {
+    "a": "Creating them requires system calls",
+    "b": "A blocking system call by one thread blocks the entire process",
+    "c": "They are slower to switch than kernel threads",
+    "d": "They cannot share data"
+   },
+   "ans": "b",
+   "exp": "The kernel sees only one schedulable entity, so a blocking call blocks all threads of the process.",
+   "tick": "b",
+   "practice_book_no": 205
+  },
+  {
+   "n": 206,
+   "sub": "7.6",
+   "q": "Processes P1, P2, P3 with burst times 24, 3 and 3 ms arrive at time 0 in that order. The average waiting time under FCFS is",
+   "opts": {
+    "a": "3 ms",
+    "b": "17 ms",
+    "c": "15 ms",
+    "d": "27 ms"
+   },
+   "ans": "b",
+   "exp": "Waiting times are 0, 24 and 27, so the average is 51/3 = 17 ms (convoy effect).",
+   "tick": "b",
+   "practice_book_no": 206
+  },
+  {
+   "n": 207,
+   "sub": "7.6",
+   "q": "For P1(AT 0, BT 8), P2(AT 1, BT 4), P3(AT 2, BT 9), P4(AT 3, BT 5), the average waiting time under preemptive SJF (SRTF) is",
+   "opts": {
+    "a": "6.5",
+    "b": "7.75",
+    "c": "8.75",
+    "d": "11.75"
+   },
+   "ans": "a",
+   "exp": "Gantt chart P1 0–1, P2 1–5, P4 5–10, P1 10–17, P3 17–26 gives waiting times 9, 0, 15, 2; sum 26/4 = 6.5.",
+   "tick": "a",
+   "practice_book_no": 207
+  },
+  {
+   "n": 208,
+   "sub": "7.6",
+   "q": "For the same four processes, the average waiting time under FCFS is",
+   "opts": {
+    "a": "6.5",
+    "b": "7.75",
+    "c": "8.75",
+    "d": "15.25"
+   },
+   "ans": "c",
+   "exp": "Completion times 8, 12, 21, 26 give waiting times 0, 7, 10, 18; sum 35/4 = 8.75 (15.25 is the average TAT).",
+   "tick": "c",
+   "practice_book_no": 208
+  },
+  {
+   "n": 209,
+   "sub": "7.6",
+   "q": "For the same processes under non-preemptive SJF, the average turnaround time is",
+   "opts": {
+    "a": "14.25",
+    "b": "13",
+    "c": "15.25",
+    "d": "7.75"
+   },
+   "ans": "a",
+   "exp": "Order P1, P2, P4, P3 gives completion 8, 12, 17, 26 and TATs 8, 11, 14, 24; sum 57/4 = 14.25.",
+   "tick": "a",
+   "practice_book_no": 209
+  },
+  {
+   "n": 210,
+   "sub": "7.6",
+   "q": "Processes P1, P2, P3 with bursts 5, 3 and 1 arrive at time 0 and are scheduled round-robin with quantum 2. The average waiting time is",
+   "opts": {
+    "a": "3.67",
+    "b": "4.33",
+    "c": "5",
+    "d": "4"
+   },
+   "ans": "b",
+   "exp": "Gantt P1 0–2, P2 2–4, P3 4–5, P1 5–7, P2 7–8, P1 8–9 gives completion 9, 8, 5 and waiting 4, 5, 4; sum 13/3 ≈ 4.33.",
+   "tick": "b",
+   "practice_book_no": 210
+  },
+  {
+   "n": 211,
+   "sub": "7.6",
+   "q": "Which scheduling algorithm can cause starvation and uses aging as a remedy?",
+   "opts": {
+    "a": "Round robin",
+    "b": "FCFS",
+    "c": "Priority scheduling",
+    "d": "None of these"
+   },
+   "ans": "c",
+   "exp": "Low-priority processes may wait indefinitely; aging gradually raises their priority.",
+   "tick": "c",
+   "practice_book_no": 211
+  },
+  {
+   "n": 212,
+   "sub": "7.6",
+   "q": "If the time quantum in round-robin scheduling is made very large, the algorithm behaves like",
+   "opts": {
+    "a": "SJF",
+    "b": "FCFS",
+    "c": "Priority",
+    "d": "SRTF"
+   },
+   "ans": "b",
+   "exp": "Each process finishes its burst within one quantum, so processes simply run in arrival order.",
+   "tick": "b",
+   "practice_book_no": 212
+  },
+  {
+   "n": 213,
+   "sub": "7.6",
+   "q": "Which requirement of a critical-section solution ensures that a process requesting entry is not postponed forever by others repeatedly entering?",
+   "opts": {
+    "a": "Mutual exclusion",
+    "b": "Progress",
+    "c": "Bounded waiting",
+    "d": "Atomicity"
+   },
+   "ans": "c",
+   "exp": "Bounded waiting limits how many times others may enter before a waiting process gets its turn.",
+   "tick": "c",
+   "practice_book_no": 213
+  },
+  {
+   "n": 214,
+   "sub": "7.6",
+   "q": "A situation where the outcome depends on the particular order in which concurrent processes access shared data is called",
+   "opts": {
+    "a": "Deadlock",
+    "b": "Starvation",
+    "c": "Race condition",
+    "d": "Thrashing"
+   },
+   "ans": "c",
+   "exp": "A race condition arises from unsynchronized access to shared data.",
+   "tick": "c",
+   "practice_book_no": 214
+  },
+  {
+   "n": 215,
+   "sub": "7.6",
+   "q": "A counting semaphore is initialized to 10. Then 6 wait (P) and 4 signal (V) operations are performed. The final value is",
+   "opts": {
+    "a": "8",
+    "b": "0",
+    "c": "12",
+    "d": "2"
+   },
+   "ans": "a",
+   "exp": "10 − 6 + 4 = 8.",
+   "tick": "a",
+   "practice_book_no": 215
+  },
+  {
+   "n": 216,
+   "sub": "7.6",
+   "q": "In the bounded-buffer producer–consumer solution with buffer size n, the semaphores empty and full are initialized to",
+   "opts": {
+    "a": "empty = 0, full = n",
+    "b": "empty = n, full = 0",
+    "c": "empty = 1, full = 1",
+    "d": "empty = n, full = n"
+   },
+   "ans": "b",
+   "exp": "Initially all n slots are empty and no slot is full; mutex is initialized to 1.",
+   "tick": "b",
+   "practice_book_no": 216
+  },
+  {
+   "n": 217,
+   "sub": "7.6",
+   "q": "Which is a high-level synchronization construct in which only one process can be active at a time and condition variables are used?",
+   "opts": {
+    "a": "Monitor",
+    "b": "Spinlock",
+    "c": "Pipe",
+    "d": "Message queue"
+   },
+   "ans": "a",
+   "exp": "A monitor encapsulates shared data and procedures and guarantees mutual exclusion automatically.",
+   "tick": "a",
+   "practice_book_no": 217
+  },
+  {
+   "n": 218,
+   "sub": "7.6",
+   "q": "Which of the following is NOT a necessary condition for deadlock?",
+   "opts": {
+    "a": "Mutual exclusion",
+    "b": "Hold and wait",
+    "c": "Preemption of resources",
+    "d": "Circular wait"
+   },
+   "ans": "c",
+   "exp": "The condition is no preemption; allowing preemption is a way to prevent deadlock.",
+   "tick": "c",
+   "practice_book_no": 218
+  },
+  {
+   "n": 219,
+   "sub": "7.6",
+   "q": "Three processes each require at most 2 units of a resource. What is the minimum number of units that guarantees no deadlock?",
+   "opts": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "6"
+   },
+   "ans": "b",
+   "exp": "n(k − 1) + 1 = 3(2 − 1) + 1 = 4.",
+   "tick": "b",
+   "practice_book_no": 219
+  },
+  {
+   "n": 220,
+   "sub": "7.6",
+   "q": "In the Banker's algorithm example with Available = (3, 3, 2) and Need P0 (7,4,3), P1 (1,2,2), P2 (6,0,0), P3 (0,1,1), P4 (4,3,1), which process can be satisfied first?",
+   "opts": {
+    "a": "P0",
+    "b": "P2",
+    "c": "P4",
+    "d": "P1"
+   },
+   "ans": "d",
+   "exp": "Only P1 (1,2,2) and P3 (0,1,1) fit within (3,3,2); P1 is checked first, giving the safe sequence P1, P3, P4, P0, P2.",
+   "tick": "d",
+   "practice_book_no": 220
+  },
+  {
+   "n": 221,
+   "sub": "7.6",
+   "q": "Banker's algorithm is used for deadlock",
+   "opts": {
+    "a": "Prevention",
+    "b": "Avoidance",
+    "c": "Detection",
+    "d": "Recovery"
+   },
+   "ans": "b",
+   "exp": "It grants requests only if the resulting state remains safe.",
+   "tick": "b",
+   "practice_book_no": 221
+  },
+  {
+   "n": 222,
+   "sub": "7.6",
+   "q": "Holes of 100K, 500K, 200K, 300K and 600K are available. Using best fit, the 212K process is placed in the",
+   "opts": {
+    "a": "500K hole",
+    "b": "600K hole",
+    "c": "300K hole",
+    "d": "200K hole"
+   },
+   "ans": "c",
+   "exp": "Best fit chooses the smallest hole that is large enough: 300K (leaving 88K).",
+   "tick": "c",
+   "practice_book_no": 222
+  },
+  {
+   "n": 223,
+   "sub": "7.6",
+   "q": "Free memory exists in total but cannot be allocated because it is not contiguous. This is",
+   "opts": {
+    "a": "Internal fragmentation",
+    "b": "External fragmentation",
+    "c": "Thrashing",
+    "d": "Memory leak"
+   },
+   "ans": "b",
+   "exp": "External fragmentation is cured by compaction or non-contiguous allocation such as paging.",
+   "tick": "b",
+   "practice_book_no": 223
+  },
+  {
+   "n": 224,
+   "sub": "7.6",
+   "q": "With a page size of 1 KB, logical address 2500 maps to page 2 which is stored in frame 5. The physical address is",
+   "opts": {
+    "a": "5572",
+    "b": "2500",
+    "c": "5120",
+    "d": "7620"
+   },
+   "ans": "a",
+   "exp": "Offset = 2500 − 2048 = 452; physical = 5 × 1024 + 452 = 5572.",
+   "tick": "a",
+   "practice_book_no": 224
+  },
+  {
+   "n": 225,
+   "sub": "7.6",
+   "q": "A system has 32-bit logical addresses, 4 KB pages and 4-byte page-table entries. The size of a single-level page table is",
+   "opts": {
+    "a": "1 MB",
+    "b": "4 KB",
+    "c": "4 MB",
+    "d": "16 MB"
+   },
+   "ans": "c",
+   "exp": "2^{32}/2^{12} = 2^{20} entries × 4 bytes = 4 MB.",
+   "tick": "c",
+   "practice_book_no": 225
+  },
+  {
+   "n": 226,
+   "sub": "7.6",
+   "q": "TLB access time is 20 ns, memory access time is 100 ns and the TLB hit ratio is 80 %. The effective memory access time is",
+   "opts": {
+    "a": "120 ns",
+    "b": "122 ns",
+    "c": "140 ns",
+    "d": "220 ns"
+   },
+   "ans": "c",
+   "exp": "0.8 × (20 + 100) + 0.2 × (20 + 200) = 96 + 44 = 140 ns.",
+   "tick": "c",
+   "practice_book_no": 226
+  },
+  {
+   "n": 227,
+   "sub": "7.6",
+   "q": "Memory access time is 200 ns, page-fault service time is 8 ms and the page-fault rate is 0.001. The effective access time is about",
+   "opts": {
+    "a": "8.2 μs",
+    "b": "200 ns",
+    "c": "8 ms",
+    "d": "1 μs"
+   },
+   "ans": "a",
+   "exp": "0.999 × 200 + 0.001 × 8,000,000 ≈ 199.8 + 8000 = 8199.8 ns ≈ 8.2 μs.",
+   "tick": "a",
+   "practice_book_no": 227
+  },
+  {
+   "n": 228,
+   "sub": "7.6",
+   "q": "Using FIFO page replacement with 3 frames, how many page faults occur for the reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1?",
+   "opts": {
+    "a": "9",
+    "b": "12",
+    "c": "15",
+    "d": "10"
+   },
+   "ans": "c",
+   "exp": "Only 5 references hit under FIFO, so 20 − 5 = 15 faults (LRU gives 12 and OPT gives 9).",
+   "tick": "c",
+   "practice_book_no": 228
+  },
+  {
+   "n": 229,
+   "sub": "7.6",
+   "q": "Using LRU with 3 frames on the same reference string, the number of page faults is",
+   "opts": {
+    "a": "12",
+    "b": "15",
+    "c": "9",
+    "d": "11"
+   },
+   "ans": "a",
+   "exp": "Tracing LRU gives 8 hits and 12 faults.",
+   "tick": "a",
+   "practice_book_no": 229
+  },
+  {
+   "n": 230,
+   "sub": "7.6",
+   "q": "With FIFO and 3 frames, how many page faults occur for the reference string 4, 7, 6, 1, 7, 6, 1, 2, 7, 2?",
+   "opts": {
+    "a": "5",
+    "b": "7",
+    "c": "8",
+    "d": "6"
+   },
+   "ans": "d",
+   "exp": "Faults on 4, 7, 6, 1 (replaces 4), 2 (replaces 7) and 7 (replaces 6); the other four references hit, giving 6 faults.",
+   "tick": "d",
+   "practice_book_no": 230
+  },
+  {
+   "n": 231,
+   "sub": "7.6",
+   "q": "Belady's anomaly, where more frames cause more page faults, can occur with",
+   "opts": {
+    "a": "FIFO",
+    "b": "LRU",
+    "c": "Optimal",
+    "d": "All stack algorithms"
+   },
+   "ans": "a",
+   "exp": "For 1,2,3,4,1,2,5,1,2,3,4,5, FIFO gives 9 faults with 3 frames and 10 with 4; LRU and OPT are stack algorithms and immune.",
+   "tick": "a",
+   "practice_book_no": 231
+  },
+  {
+   "n": 232,
+   "sub": "7.6",
+   "q": "A system that spends more time servicing page faults than executing processes is said to be",
+   "opts": {
+    "a": "Deadlocked",
+    "b": "Thrashing",
+    "c": "Starving",
+    "d": "Swapping out"
+   },
+   "ans": "b",
+   "exp": "Thrashing occurs when processes lack enough frames for their working sets.",
+   "tick": "b",
+   "practice_book_no": 232
+  },
+  {
+   "n": 233,
+   "sub": "7.6",
+   "q": "Which file allocation method suffers from external fragmentation but supports fast direct access?",
+   "opts": {
+    "a": "Linked allocation",
+    "b": "Indexed allocation",
+    "c": "Contiguous allocation",
+    "d": "FAT"
+   },
+   "ans": "c",
+   "exp": "Contiguous allocation computes any block address directly but needs contiguous free space.",
+   "tick": "c",
+   "practice_book_no": 233
+  },
+  {
+   "n": 234,
+   "sub": "7.6",
+   "q": "In linked file allocation, the main disadvantage is that",
+   "opts": {
+    "a": "It causes external fragmentation",
+    "b": "Direct (random) access is inefficient",
+    "c": "Files cannot grow",
+    "d": "It needs compaction"
+   },
+   "ans": "b",
+   "exp": "To reach the i-th block, all preceding pointers must be followed.",
+   "tick": "b",
+   "practice_book_no": 234
+  },
+  {
+   "n": 235,
+   "sub": "7.6",
+   "q": "In a bit-vector free-space list, a free block is commonly represented by the bit",
+   "opts": {
+    "a": "1",
+    "b": "0",
+    "c": "Either, depending on block size",
+    "d": "A pointer value"
+   },
+   "ans": "a",
+   "exp": "By convention 1 means free and 0 means allocated.",
+   "tick": "a",
+   "practice_book_no": 235
+  },
+  {
+   "n": 236,
+   "sub": "7.6",
+   "q": "Disk requests are queued for cylinders 98, 183, 37, 122, 14, 124, 65, 67 with the head at 53. Total head movement using FCFS is",
+   "opts": {
+    "a": "236",
+    "b": "640",
+    "c": "299",
+    "d": "382"
+   },
+   "ans": "b",
+   "exp": "45 + 85 + 146 + 85 + 108 + 110 + 59 + 2 = 640 cylinders.",
+   "tick": "b",
+   "practice_book_no": 236
+  },
+  {
+   "n": 237,
+   "sub": "7.6",
+   "q": "For the same queue and head position, total head movement using SSTF is",
+   "opts": {
+    "a": "236",
+    "b": "208",
+    "c": "331",
+    "d": "640"
+   },
+   "ans": "a",
+   "exp": "Order 65, 67, 37, 14, 98, 122, 124, 183 gives 12 + 2 + 30 + 23 + 84 + 24 + 2 + 59 = 236.",
+   "tick": "a",
+   "practice_book_no": 237
+  },
+  {
+   "n": 238,
+   "sub": "7.6",
+   "q": "The disk scheduling algorithm that may cause starvation of requests far from the head is",
+   "opts": {
+    "a": "FCFS",
+    "b": "SCAN",
+    "c": "SSTF",
+    "d": "C-SCAN"
+   },
+   "ans": "c",
+   "exp": "SSTF keeps serving nearby requests and can postpone distant ones indefinitely.",
+   "tick": "c",
+   "practice_book_no": 238
+  },
+  {
+   "n": 239,
+   "sub": "7.6",
+   "q": "A disk rotates at 7200 RPM. The average rotational latency is about",
+   "opts": {
+    "a": "8.33 ms",
+    "b": "2.08 ms",
+    "c": "16.7 ms",
+    "d": "4.17 ms"
+   },
+   "ans": "d",
+   "exp": "One rotation takes 60/7200 s = 8.33 ms; the average latency is half a rotation, 4.17 ms.",
+   "tick": "d",
+   "practice_book_no": 239
+  },
+  {
+   "n": 240,
+   "sub": "7.6",
+   "q": "Which I/O technique transfers a whole block between device and memory and interrupts the CPU only once at the end?",
+   "opts": {
+    "a": "Programmed I/O",
+    "b": "Interrupt-driven I/O",
+    "c": "DMA",
+    "d": "Polling"
+   },
+   "ans": "c",
+   "exp": "The DMA controller performs the transfer itself, freeing the CPU.",
+   "tick": "c",
+   "practice_book_no": 240
+  },
+  {
+   "n": 241,
+   "sub": "7.6",
+   "q": "Holding output for a printer in a disk queue so that several jobs can print one after another is called",
+   "opts": {
+    "a": "Spooling",
+    "b": "Caching",
+    "c": "Buffering",
+    "d": "Paging"
+   },
+   "ans": "a",
+   "exp": "SPOOL (Simultaneous Peripheral Operations On-Line) queues output for devices that cannot interleave streams.",
+   "tick": "a",
+   "practice_book_no": 241
+  },
+  {
+   "n": 242,
+   "sub": "7.6",
+   "q": "The firmware routine that checks hardware immediately after a computer is powered on is",
+   "opts": {
+    "a": "Bootstrap loader",
+    "b": "POST",
+    "c": "Kernel",
+    "d": "Shell"
+   },
+   "ans": "b",
+   "exp": "POST (Power-On Self-Test) runs before the bootstrap loader loads the OS.",
+   "tick": "b",
+   "practice_book_no": 242
+  }
+ ],
+ "file": "Chapter_07_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_07_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_07_MCQ_Without_Answers.pdf"
+}

@@ -1,0 +1,2717 @@
+{
+ "chapter": "06",
+ "title": "Theory of Computation and Computer Graphics",
+ "subchapters": {
+  "6.1": "Introduction to Finite Automata",
+  "6.2": "Introduction to Context-Free Languages",
+  "6.3": "Turing Machine",
+  "6.4": "Introduction to Computer Graphics",
+  "6.5": "Two-Dimensional Transformation",
+  "6.6": "Three-Dimensional Transformation and Rendering"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "6.1",
+   "q": "The transition function of a DFA is defined as",
+   "opts": {
+    "a": "δ : Q × Σ → 2^{Q}",
+    "b": "δ : Q × Σ → Q",
+    "c": "δ : Q × (Σ ∪ {ε}) → 2^{Q}",
+    "d": "δ : Q → Σ"
+   },
+   "ans": "b",
+   "exp": "A DFA has exactly one next state for each (state, symbol) pair; option A is the NFA definition and C the ε-NFA definition.",
+   "tick": "b",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "6.1",
+   "q": "An NFA with n states can be converted to an equivalent DFA having at most",
+   "opts": {
+    "a": "n states",
+    "b": "2n states",
+    "c": "n^{2} states",
+    "d": "2^{n} states"
+   },
+   "ans": "d",
+   "exp": "Each DFA state of the subset construction is a subset of the n NFA states, giving at most 2^{n} states.",
+   "tick": "d",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "6.1",
+   "q": "Which of the following statements is TRUE?",
+   "opts": {
+    "a": "NFAs recognise more languages than DFAs",
+    "b": "ε-NFAs recognise more languages than NFAs",
+    "c": "DFA, NFA and ε-NFA recognise exactly the same class of languages",
+    "d": "DFAs recognise context-free languages"
+   },
+   "ans": "c",
+   "exp": "All three models accept exactly the regular languages; non-determinism only makes machines more compact.",
+   "tick": "c",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "6.1",
+   "q": "The minimum number of states in a DFA accepting binary numbers (read MSB first) divisible by 3 is",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "ans": "b",
+   "exp": "The DFA tracks the remainder (0, 1 or 2), giving 3 states; the state for remainder 0 is both start and final.",
+   "tick": "b",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "6.1",
+   "q": "The minimum number of states of a DFA over {0,1} accepting all strings whose 3rd symbol from the right end is 1 is",
+   "opts": {
+    "a": "3",
+    "b": "4",
+    "c": "6",
+    "d": "8"
+   },
+   "ans": "d",
+   "exp": "The DFA must remember the last 3 symbols, so it needs 2^{3} = 8 states (the NFA needs only 4).",
+   "tick": "d",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "6.1",
+   "q": "The minimum number of states in a DFA over {a, b} that accepts strings of length exactly 3 is",
+   "opts": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "6"
+   },
+   "ans": "c",
+   "exp": "States count lengths 0, 1, 2, 3 (four states) plus one dead state for longer strings: 5 states.",
+   "tick": "c",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "6.1",
+   "q": "ε-closure of a state q is",
+   "opts": {
+    "a": "the set of states reachable from q using only ε-transitions, including q itself",
+    "b": "the set of states reachable from q on any input",
+    "c": "the set of final states reachable from q",
+    "d": "always the empty set for a DFA"
+   },
+   "ans": "a",
+   "exp": "ε-closure(q) contains q and every state reachable from q through ε-moves only; for a DFA it is {q}, not ∅.",
+   "tick": "a",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "6.1",
+   "q": "In the subset construction, a DFA state is marked final if",
+   "opts": {
+    "a": "all the NFA states in it are final",
+    "b": "it is the empty set",
+    "c": "it contains the NFA start state",
+    "d": "at least one NFA state in it is final"
+   },
+   "ans": "d",
+   "exp": "A set of NFA states accepts if any one of the possible paths ends in a final state.",
+   "tick": "d",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "6.1",
+   "q": "Which regular expression denotes all strings over {0, 1} ending in 01?",
+   "opts": {
+    "a": "(0 + 1)*01",
+    "b": "01(0 + 1)*",
+    "c": "(01)*",
+    "d": "0*1*"
+   },
+   "ans": "a",
+   "exp": "Any prefix (0 + 1)* followed by the fixed suffix 01.",
+   "tick": "a",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "6.1",
+   "q": "Which of the following is NOT equal to the regular expression a*?",
+   "opts": {
+    "a": "(a*)*",
+    "b": "ε + aa*",
+    "c": "a*a*",
+    "d": "aa*"
+   },
+   "ans": "d",
+   "exp": "aa* = a^{+}, which excludes ε; the other three equal a*.",
+   "tick": "d",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "6.1",
+   "q": "The value of ∅* is",
+   "opts": {
+    "a": "∅",
+    "b": "{ε}",
+    "c": "Σ*",
+    "d": "undefined"
+   },
+   "ans": "b",
+   "exp": "The Kleene star of any language always includes ε (zero concatenations), so ∅* = {ε}.",
+   "tick": "b",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "6.1",
+   "q": "According to Arden's theorem, the solution of R = Q + RP (P not containing ε) is",
+   "opts": {
+    "a": "R = PQ*",
+    "b": "R = Q*P",
+    "c": "R = QP*",
+    "d": "R = P*Q"
+   },
+   "ans": "c",
+   "exp": "Repeated substitution gives R = Q + QP + QP^{2} + ... = QP*.",
+   "tick": "c",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "6.1",
+   "q": "Which language is NOT regular?",
+   "opts": {
+    "a": "{a^{n}b^{n} | n ≥ 0}",
+    "b": "{a^{n}b^{m} | n, m ≥ 0}",
+    "c": "{a^{n}b^{n} | 0 ≤ n ≤ 1000}",
+    "d": "Strings over {a, b} with an even number of a's"
+   },
+   "ans": "a",
+   "exp": "Matching an unbounded number of a's with b's needs unbounded memory; option C is finite and therefore regular.",
+   "tick": "a",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "6.1",
+   "q": "The pumping lemma for regular languages is used to",
+   "opts": {
+    "a": "prove that a language is regular",
+    "b": "minimize a DFA",
+    "c": "prove that a language is not regular",
+    "d": "convert an NFA to a DFA"
+   },
+   "ans": "c",
+   "exp": "It states a property all regular languages share, so it is applied by contradiction to show non-regularity.",
+   "tick": "c",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "6.1",
+   "q": "In the pumping lemma, a string w = xyz with |w| ≥ n must satisfy",
+   "opts": {
+    "a": "|y| ≥ 1 and |xy| ≤ n",
+    "b": "|y| = 0 and |xy| ≥ n",
+    "c": "|x| ≥ 1 and |yz| ≤ n",
+    "d": "|z| ≥ 1 and |xz| ≤ n"
+   },
+   "ans": "a",
+   "exp": "y is non-empty and lies within the first n symbols; then xy^{k}z ∈ L for all k ≥ 0.",
+   "tick": "a",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "6.1",
+   "q": "Regular languages are NOT closed under which operation?",
+   "opts": {
+    "a": "Complement",
+    "b": "Intersection",
+    "c": "Kleene star",
+    "d": "Infinite union"
+   },
+   "ans": "d",
+   "exp": "An infinite union of the finite languages {a^{i}b^{i}} gives the non-regular {a^{n}b^{n}}; the others preserve regularity.",
+   "tick": "d",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "6.1",
+   "q": "If DFA M_{1} has 4 states and DFA M_{2} has 5 states, the product DFA for L(M_{1}) ∩ L(M_{2}) has at most",
+   "opts": {
+    "a": "9 states",
+    "b": "20 states",
+    "c": "32 states",
+    "d": "512 states"
+   },
+   "ans": "b",
+   "exp": "The product construction uses pairs of states, giving 4 × 5 = 20 states.",
+   "tick": "b",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "6.1",
+   "q": "The complement of a language accepted by a complete DFA is obtained by",
+   "opts": {
+    "a": "reversing all transitions",
+    "b": "removing the dead state",
+    "c": "making the start state final",
+    "d": "swapping final and non-final states"
+   },
+   "ans": "d",
+   "exp": "Swapping accepting and non-accepting states of a complete DFA accepts exactly the strings it previously rejected.",
+   "tick": "d",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "6.1",
+   "q": "In a Moore machine, the output depends on",
+   "opts": {
+    "a": "the present state only",
+    "b": "the present input only",
+    "c": "the present state and present input",
+    "d": "the previous output"
+   },
+   "ans": "a",
+   "exp": "Moore output λ : Q → Δ is attached to states; Mealy output depends on state and input.",
+   "tick": "a",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "6.1",
+   "q": "For an input string of length 6, a Moore machine produces an output string of length",
+   "opts": {
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "12"
+   },
+   "ans": "c",
+   "exp": "A Moore machine emits the output of the initial state before reading any input, giving n + 1 = 7 outputs.",
+   "tick": "c",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "6.1",
+   "q": "A Mealy machine has 3 states and 2 output symbols. The equivalent Moore machine may require at most about",
+   "opts": {
+    "a": "3 states",
+    "b": "5 states",
+    "c": "6 states",
+    "d": "9 states"
+   },
+   "ans": "c",
+   "exp": "Each Mealy state may need to be split into one copy per output, giving up to 3 × 2 = 6 Moore states.",
+   "tick": "c",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "6.1",
+   "q": "Which of the following is TRUE about DFA minimization?",
+   "opts": {
+    "a": "The minimal DFA of a regular language is unique up to renaming of states",
+    "b": "A minimal DFA can be smaller than the minimal NFA for the same language",
+    "c": "Minimization may change the language accepted",
+    "d": "Unreachable states are retained in the minimal DFA"
+   },
+   "ans": "a",
+   "exp": "The Myhill–Nerode theorem guarantees a unique minimal DFA; minimization never changes the language and removes unreachable states.",
+   "tick": "a",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "6.1",
+   "q": "Consider the DFA with states A (start), B, C and final state C: δ(A,0)=B, δ(A,1)=A, δ(B,0)=B, δ(B,1)=C, δ(C,0)=B, δ(C,1)=A. The language accepted is",
+   "opts": {
+    "a": "strings containing 00",
+    "b": "strings with an odd number of 1s",
+    "c": "strings starting with 01",
+    "d": "strings ending in 01"
+   },
+   "ans": "d",
+   "exp": "B records \"last symbol 0\" and C records \"last two symbols 01\"; any 0 returns to B and a 1 from C returns to A.",
+   "tick": "d",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "6.1",
+   "q": "Which regular expression describes strings over {0, 1} with no two consecutive 1s?",
+   "opts": {
+    "a": "(0 + 1)*11(0 + 1)*",
+    "b": "(01)*",
+    "c": "(0 + 10)*(ε + 1)",
+    "d": "0*1*"
+   },
+   "ans": "c",
+   "exp": "Every 1 except possibly a final one is immediately followed by a 0; option A is the complement (contains 11).",
+   "tick": "c",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "6.1",
+   "q": "The number of strings of length 4 over the alphabet {a, b, c} is",
+   "opts": {
+    "a": "12",
+    "b": "64",
+    "c": "81",
+    "d": "256"
+   },
+   "ans": "c",
+   "exp": "|Σ^{k}| = |Σ|^{k} = 3^{4} = 81.",
+   "tick": "c",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "6.1",
+   "q": "The language accepted by a finite automaton is always",
+   "opts": {
+    "a": "context-sensitive but not regular",
+    "b": "inherently ambiguous",
+    "c": "recursively enumerable but not recursive",
+    "d": "regular"
+   },
+   "ans": "d",
+   "exp": "By Kleene's theorem, finite automata accept exactly the regular languages.",
+   "tick": "d",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "6.1",
+   "q": "Which of the following is the most common practical application of DFAs in compilers?",
+   "opts": {
+    "a": "Lexical analysis",
+    "b": "Code optimisation",
+    "c": "Register allocation",
+    "d": "Type checking"
+   },
+   "ans": "a",
+   "exp": "Tokens are specified by regular expressions and recognised by DFAs in the scanner (lexical analyser).",
+   "tick": "a",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "6.2",
+   "q": "In a context-free grammar, every production has the form",
+   "opts": {
+    "a": "αAβ → αγβ",
+    "b": "α → β with |α| ≤ |β|",
+    "c": "A → aB or A → a only",
+    "d": "A → α, where A is a single variable"
+   },
+   "ans": "d",
+   "exp": "Context-free means the left side is a single variable that can be rewritten regardless of context; option C describes regular grammars.",
+   "tick": "d",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "6.2",
+   "q": "A grammar is said to be ambiguous if",
+   "opts": {
+    "a": "some string has two or more distinct parse trees",
+    "b": "it has more than one start symbol",
+    "c": "it contains left recursion",
+    "d": "it contains ε-productions"
+   },
+   "ans": "a",
+   "exp": "Ambiguity means some string has more than one parse tree (equivalently, more than one leftmost derivation).",
+   "tick": "a",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "6.2",
+   "q": "The grammar S → aSb | ε generates",
+   "opts": {
+    "a": "{a^{n}b^{m} | n, m ≥ 0}",
+    "b": "{(ab)^{n} | n ≥ 0}",
+    "c": "{a^{n}b^{n} | n ≥ 0}",
+    "d": "{a^{n}b^{n} | n ≥ 1}"
+   },
+   "ans": "c",
+   "exp": "Each application of S → aSb adds one a and one matching b, and S → ε allows n = 0.",
+   "tick": "c",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "6.2",
+   "q": "In Chomsky Normal Form, every production is of the form",
+   "opts": {
+    "a": "A → aα",
+    "b": "A → BCD or A → a",
+    "c": "A → aB or A → a",
+    "d": "A → BC or A → a"
+   },
+   "ans": "d",
+   "exp": "CNF allows exactly two variables or a single terminal on the right side; A → aα is Greibach Normal Form.",
+   "tick": "d",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "6.2",
+   "q": "For a grammar in CNF, the number of steps needed to derive a string of length 10 is",
+   "opts": {
+    "a": "10",
+    "b": "11",
+    "c": "19",
+    "d": "20"
+   },
+   "ans": "c",
+   "exp": "A CNF derivation takes 2n − 1 = 2(10) − 1 = 19 steps.",
+   "tick": "c",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "6.2",
+   "q": "For a grammar in GNF, the number of steps needed to derive a string of length n is",
+   "opts": {
+    "a": "n",
+    "b": "n − 1",
+    "c": "2n − 1",
+    "d": "2^{n}"
+   },
+   "ans": "a",
+   "exp": "Each GNF production introduces exactly one terminal, so n steps produce n terminals.",
+   "tick": "a",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "6.2",
+   "q": "The CYK algorithm decides membership of a string of length n in a CNF grammar in time",
+   "opts": {
+    "a": "O(n)",
+    "b": "O(n log n)",
+    "c": "O(n^{2})",
+    "d": "O(n^{3})"
+   },
+   "ans": "d",
+   "exp": "CYK fills an n × n triangular table, trying O(n) split points per cell, giving O(n^{3}).",
+   "tick": "d",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "6.2",
+   "q": "The correct order of steps in simplifying a CFG is",
+   "opts": {
+    "a": "Remove useless symbols, then unit productions, then ε-productions",
+    "b": "Remove ε-productions, then unit productions, then useless symbols",
+    "c": "Remove unit productions, then useless symbols, then ε-productions",
+    "d": "Any order gives the same result"
+   },
+   "ans": "b",
+   "exp": "Removing ε-productions can create unit productions, and both steps can make symbols useless, so useless symbols are removed last.",
+   "tick": "b",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "6.2",
+   "q": "A pushdown automaton is a finite automaton augmented with",
+   "opts": {
+    "a": "a queue",
+    "b": "two stacks",
+    "c": "a stack",
+    "d": "a read/write tape"
+   },
+   "ans": "c",
+   "exp": "A PDA has a single unbounded stack; two stacks would give the power of a Turing machine.",
+   "tick": "c",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "6.2",
+   "q": "The number of components in the formal tuple definition of a PDA is",
+   "opts": {
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "8"
+   },
+   "ans": "c",
+   "exp": "PDA = (Q, Σ, Γ, δ, q_{0}, Z_{0}, F), a 7-tuple including the stack alphabet and initial stack symbol.",
+   "tick": "c",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "6.2",
+   "q": "Which of the following is TRUE?",
+   "opts": {
+    "a": "DPDA and NPDA are equivalent in power",
+    "b": "Both are equivalent to finite automata",
+    "c": "DPDA is more powerful than NPDA",
+    "d": "NPDA is strictly more powerful than DPDA"
+   },
+   "ans": "d",
+   "exp": "Languages like {ww^{R}} need non-determinism to guess the middle, so DCFLs are a proper subset of CFLs.",
+   "tick": "d",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "6.2",
+   "q": "Which language can be accepted by a deterministic PDA?",
+   "opts": {
+    "a": "{ww^{R} | w ∈ {a,b}*}",
+    "b": "{wcw^{R} | w ∈ {a,b}*}",
+    "c": "{ww | w ∈ {a,b}*}",
+    "d": "{a^{n}b^{n}c^{n} | n ≥ 0}"
+   },
+   "ans": "b",
+   "exp": "The centre marker c tells the DPDA when to switch from pushing to popping; A needs an NPDA and C, D are not CFLs.",
+   "tick": "b",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "6.2",
+   "q": "Context-free languages are NOT closed under",
+   "opts": {
+    "a": "union",
+    "b": "concatenation",
+    "c": "Kleene star",
+    "d": "intersection"
+   },
+   "ans": "d",
+   "exp": "{a^{n}b^{n}c^{m}} ∩ {a^{m}b^{n}c^{n}} = {a^{n}b^{n}c^{n}}, which is not context-free.",
+   "tick": "d",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "6.2",
+   "q": "The intersection of a context-free language and a regular language is always",
+   "opts": {
+    "a": "context-free",
+    "b": "regular",
+    "c": "context-sensitive but not context-free",
+    "d": "not necessarily recursive"
+   },
+   "ans": "a",
+   "exp": "A product of a PDA with a DFA is still a PDA, so CFL ∩ regular is a CFL.",
+   "tick": "a",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "6.2",
+   "q": "Which of the following languages is NOT context-free?",
+   "opts": {
+    "a": "{a^{n}b^{n} | n ≥ 0}",
+    "b": "Palindromes over {a, b}",
+    "c": "{a^{n}b^{m}c^{m} | n, m ≥ 0}",
+    "d": "{a^{n}b^{n}c^{n} | n ≥ 0}"
+   },
+   "ans": "d",
+   "exp": "Matching three equal counts cannot be done with a single stack; the pumping lemma for CFLs proves it.",
+   "tick": "d",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "6.2",
+   "q": "In the pumping lemma for CFLs, z = uvwxy must satisfy",
+   "opts": {
+    "a": "|vwx| ≤ n and |vx| ≥ 1",
+    "b": "|uv| ≤ n and |v| ≥ 1",
+    "c": "|vx| = 0",
+    "d": "|uvw| ≥ n"
+   },
+   "ans": "a",
+   "exp": "The pumped parts v and x lie within a window of length at most n, and at least one of them is non-empty.",
+   "tick": "a",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "6.2",
+   "q": "Deterministic context-free languages are closed under",
+   "opts": {
+    "a": "union",
+    "b": "intersection",
+    "c": "complement",
+    "d": "concatenation"
+   },
+   "ans": "c",
+   "exp": "A DPDA can be modified to always read its whole input and then swap accepting states, so DCFLs are closed under complement but not under union, intersection or concatenation.",
+   "tick": "c",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "6.2",
+   "q": "Which problem is undecidable for context-free grammars?",
+   "opts": {
+    "a": "Whether L(G) is empty",
+    "b": "Whether L(G) is finite",
+    "c": "Whether a given string w belongs to L(G)",
+    "d": "Whether G is ambiguous"
+   },
+   "ans": "d",
+   "exp": "Ambiguity of an arbitrary CFG is undecidable; emptiness, finiteness and membership are decidable.",
+   "tick": "d",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "6.2",
+   "q": "The grammar E → E + E | E * E | id is",
+   "opts": {
+    "a": "ambiguous",
+    "b": "unambiguous",
+    "c": "in CNF",
+    "d": "in GNF"
+   },
+   "ans": "a",
+   "exp": "id + id * id has two parse trees (one with + at the root, one with * at the root).",
+   "tick": "a",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "6.2",
+   "q": "A context-free language for which every grammar is ambiguous is called",
+   "opts": {
+    "a": "deterministic",
+    "b": "inherently ambiguous",
+    "c": "recursively enumerable",
+    "d": "regular"
+   },
+   "ans": "b",
+   "exp": "{a^{i}b^{j}c^{k} | i = j or j = k} is a standard inherently ambiguous CFL.",
+   "tick": "b",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "6.2",
+   "q": "In the Chomsky hierarchy, context-sensitive languages are recognised by",
+   "opts": {
+    "a": "finite automata",
+    "b": "pushdown automata",
+    "c": "linear bounded automata",
+    "d": "two-way finite automata"
+   },
+   "ans": "c",
+   "exp": "Type 1 (context-sensitive) languages correspond to linear bounded automata, TMs whose tape is limited to the input length.",
+   "tick": "c",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "6.2",
+   "q": "Type 3 grammars in the Chomsky hierarchy generate",
+   "opts": {
+    "a": "regular languages",
+    "b": "context-free languages",
+    "c": "context-sensitive languages",
+    "d": "recursively enumerable languages"
+   },
+   "ans": "a",
+   "exp": "Type 3 = regular (right/left-linear) grammars; Type 2 = CFG, Type 1 = CSG, Type 0 = unrestricted.",
+   "tick": "a",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "6.2",
+   "q": "Removing left recursion from A → Aα | β gives",
+   "opts": {
+    "a": "A → αA' , A' → βA' | ε",
+    "b": "A → β | Aα",
+    "c": "A → Aβ | α",
+    "d": "A → βA' , A' → αA' | ε"
+   },
+   "ans": "d",
+   "exp": "A generates βα*; this is rewritten right-recursively as A → βA', A' → αA' | ε.",
+   "tick": "d",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "6.2",
+   "q": "In the grammar S → AB | a, A → a, the variable B is",
+   "opts": {
+    "a": "nullable",
+    "b": "a unit variable",
+    "c": "non-generating (useless)",
+    "d": "the start symbol"
+   },
+   "ans": "c",
+   "exp": "B has no productions, so it never derives a terminal string; S → AB is removed and A then becomes unreachable.",
+   "tick": "c",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "6.2",
+   "q": "For a non-deterministic PDA, acceptance by final state and acceptance by empty stack are",
+   "opts": {
+    "a": "equivalent in power",
+    "b": "different; final state is more powerful",
+    "c": "different; empty stack is more powerful",
+    "d": "equivalent only for regular languages"
+   },
+   "ans": "a",
+   "exp": "Any NPDA accepting by final state can be converted into one accepting by empty stack and vice versa.",
+   "tick": "a",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "6.2",
+   "q": "In a leftmost derivation, at each step we replace",
+   "opts": {
+    "a": "the rightmost variable",
+    "b": "the leftmost terminal",
+    "c": "the leftmost variable",
+    "d": "any variable"
+   },
+   "ans": "c",
+   "exp": "Leftmost derivation always expands the leftmost variable of the sentential form; top-down (LL) parsers follow it.",
+   "tick": "c",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "6.2",
+   "q": "Every regular language is also",
+   "opts": {
+    "a": "context-free",
+    "b": "inherently ambiguous",
+    "c": "non-deterministic context-free only",
+    "d": "not recursive"
+   },
+   "ans": "a",
+   "exp": "Regular grammars are a restricted form of CFG, so regular ⊂ CFL.",
+   "tick": "a",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "6.2",
+   "q": "Which of the following grammars is in Greibach Normal Form?",
+   "opts": {
+    "a": "S → AB, A → a, B → b",
+    "b": "S → aSB | aB, B → b",
+    "c": "S → Sa | b",
+    "d": "S → aSb | ε"
+   },
+   "ans": "b",
+   "exp": "Every right side begins with one terminal followed only by variables; option D has a trailing terminal b and an ε-rule.",
+   "tick": "b",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "6.3",
+   "q": "The transition function of a standard (deterministic) Turing machine is",
+   "opts": {
+    "a": "δ : Q × Σ → Q",
+    "b": "δ : Q × Γ → Q × Γ × {L, R}",
+    "c": "δ : Q × Σ × Γ → Q × Γ*",
+    "d": "δ : Q × Γ → 2^{Q × Γ × {L, R}}"
+   },
+   "ans": "b",
+   "exp": "A TM reads a tape symbol and in one move writes a symbol, moves left or right and changes state; option D is the non-deterministic TM.",
+   "tick": "b",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "6.3",
+   "q": "Which component distinguishes a Turing machine from a pushdown automaton?",
+   "opts": {
+    "a": "A finite set of states",
+    "b": "An input alphabet",
+    "c": "A read/write tape on which the head can move in both directions",
+    "d": "A start state"
+   },
+   "ans": "c",
+   "exp": "A TM can write on an unbounded tape and move both ways, giving random-like access, while a PDA only has LIFO stack access.",
+   "tick": "c",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "6.3",
+   "q": "The languages accepted by Turing machines are called",
+   "opts": {
+    "a": "recursively enumerable languages",
+    "b": "context-sensitive languages",
+    "c": "context-free languages",
+    "d": "regular languages"
+   },
+   "ans": "a",
+   "exp": "TM-recognisable languages are exactly the recursively enumerable (Type 0) languages.",
+   "tick": "a",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "6.3",
+   "q": "A language L is recursive if",
+   "opts": {
+    "a": "some TM accepts L, possibly looping on strings not in L",
+    "b": "L is infinite",
+    "c": "L is generated by a context-free grammar",
+    "d": "some TM halts on every input, accepting exactly the strings in L"
+   },
+   "ans": "d",
+   "exp": "Recursive (decidable) languages have a decider — a TM that always halts with the correct yes/no answer.",
+   "tick": "d",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "6.3",
+   "q": "If a language L and its complement are both recursively enumerable, then L is",
+   "opts": {
+    "a": "regular",
+    "b": "context-free",
+    "c": "recursive",
+    "d": "not necessarily recursive"
+   },
+   "ans": "c",
+   "exp": "Running the recognisers for L and its complement in parallel, one must halt on every input, giving a decider for L.",
+   "tick": "c",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "6.3",
+   "q": "Which of the following is TRUE about the Church–Turing thesis?",
+   "opts": {
+    "a": "It has been formally proved",
+    "b": "It states that every effectively computable function can be computed by a Turing machine",
+    "c": "It states that P = NP",
+    "d": "It applies only to regular languages"
+   },
+   "ans": "b",
+   "exp": "It is a hypothesis linking the informal notion of algorithm to TMs, so it cannot be formally proved.",
+   "tick": "b",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "6.3",
+   "q": "The halting problem of Turing machines is",
+   "opts": {
+    "a": "undecidable but recursively enumerable",
+    "b": "decidable",
+    "c": "not recursively enumerable",
+    "d": "solvable by a linear bounded automaton"
+   },
+   "ans": "a",
+   "exp": "A UTM can confirm halting by simulation (so it is RE), but no TM decides it for all inputs.",
+   "tick": "a",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "6.3",
+   "q": "A universal Turing machine is one that",
+   "opts": {
+    "a": "accepts every string over Σ",
+    "b": "has an infinite number of states",
+    "c": "can simulate any Turing machine given its encoding and input",
+    "d": "never halts"
+   },
+   "ans": "c",
+   "exp": "U takes ⟨M, w⟩ as input and simulates M on w; it is the model of a stored-program computer.",
+   "tick": "c",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "6.3",
+   "q": "A multi-tape Turing machine compared with a single-tape Turing machine is",
+   "opts": {
+    "a": "equal in power, though it may be faster",
+    "b": "more powerful",
+    "c": "less powerful",
+    "d": "equivalent only to a PDA"
+   },
+   "ans": "a",
+   "exp": "A k-tape TM running t steps can be simulated by a single-tape TM in O(t^{2}) steps, so the language class is the same.",
+   "tick": "a",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "6.3",
+   "q": "A non-deterministic Turing machine",
+   "opts": {
+    "a": "recognises more languages than a deterministic TM",
+    "b": "recognises fewer languages than a deterministic TM",
+    "c": "is equivalent to a pushdown automaton",
+    "d": "recognises exactly the same languages as a deterministic TM"
+   },
+   "ans": "d",
+   "exp": "A DTM can simulate an NTM by breadth-first search of its computation tree (with exponential slowdown), so power is equal.",
+   "tick": "d",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "6.3",
+   "q": "A pushdown automaton with two stacks is equivalent in power to",
+   "opts": {
+    "a": "a finite automaton",
+    "b": "a one-stack PDA",
+    "c": "a linear bounded automaton",
+    "d": "a Turing machine"
+   },
+   "ans": "d",
+   "exp": "Two stacks can simulate the tape to the left and right of a TM head, giving full TM power.",
+   "tick": "d",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "6.3",
+   "q": "Context-sensitive languages are accepted by",
+   "opts": {
+    "a": "linear bounded automata",
+    "b": "deterministic PDA",
+    "c": "finite automata with output",
+    "d": "two-way finite automata"
+   },
+   "ans": "a",
+   "exp": "An LBA is a non-deterministic TM whose tape is restricted to the cells holding the input; it recognises exactly the CSLs.",
+   "tick": "a",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "6.3",
+   "q": "Rice's theorem states that",
+   "opts": {
+    "a": "every property of Turing machines is decidable",
+    "b": "every non-trivial property of the language of a TM is undecidable",
+    "c": "the halting problem is decidable for finite inputs",
+    "d": "every CFG is unambiguous"
+   },
+   "ans": "b",
+   "exp": "Any property true of some RE languages and false of others (e.g. \"L(M) is empty\") is undecidable.",
+   "tick": "b",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "6.3",
+   "q": "Which of the following problems is decidable?",
+   "opts": {
+    "a": "Whether a TM halts on a given input",
+    "b": "Whether two TMs accept the same language",
+    "c": "Whether a DFA accepts a given string",
+    "d": "Whether a CFG is ambiguous"
+   },
+   "ans": "c",
+   "exp": "Simulating a DFA on a string always terminates in |w| steps; the other three are undecidable.",
+   "tick": "c",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "6.3",
+   "q": "The Post Correspondence Problem is",
+   "opts": {
+    "a": "decidable in polynomial time",
+    "b": "decidable but NP-complete",
+    "c": "undecidable",
+    "d": "decidable for all alphabets"
+   },
+   "ans": "c",
+   "exp": "PCP is undecidable in general (it is decidable only for a one-symbol alphabet) and is used to prove CFG problems undecidable.",
+   "tick": "c",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "6.3",
+   "q": "Recursively enumerable languages are NOT closed under",
+   "opts": {
+    "a": "union",
+    "b": "intersection",
+    "c": "concatenation",
+    "d": "complement"
+   },
+   "ans": "d",
+   "exp": "HALT is RE but its complement is not RE, so RE languages are not closed under complement.",
+   "tick": "d",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "6.3",
+   "q": "The class P consists of problems that can be",
+   "opts": {
+    "a": "solved by a non-deterministic TM in polynomial time",
+    "b": "verified in exponential time",
+    "c": "solved by a deterministic TM in polynomial time",
+    "d": "solved only by a universal TM"
+   },
+   "ans": "c",
+   "exp": "P is deterministic polynomial time; NP is non-deterministic polynomial time (polynomial-time verifiable).",
+   "tick": "c",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "6.3",
+   "q": "A problem is NP-complete if it is",
+   "opts": {
+    "a": "in NP and every problem in NP is polynomial-time reducible to it",
+    "b": "in P and NP-hard",
+    "c": "undecidable",
+    "d": "solvable in linear time"
+   },
+   "ans": "a",
+   "exp": "NP-complete = NP ∩ NP-hard; it is among the hardest problems within NP.",
+   "tick": "a",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "6.3",
+   "q": "The first problem proved to be NP-complete was",
+   "opts": {
+    "a": "Travelling salesman problem",
+    "b": "Vertex cover",
+    "c": "Hamiltonian cycle",
+    "d": "Boolean satisfiability (SAT)"
+   },
+   "ans": "d",
+   "exp": "The Cook–Levin theorem (1971) showed SAT is NP-complete; other NPC proofs reduce from SAT.",
+   "tick": "d",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "6.3",
+   "q": "Which of the following problems is in P?",
+   "opts": {
+    "a": "3-SAT",
+    "b": "2-SAT",
+    "c": "Clique",
+    "d": "Subset sum"
+   },
+   "ans": "b",
+   "exp": "2-SAT is solvable in linear time using the implication graph; 3-SAT, clique and subset sum are NP-complete.",
+   "tick": "b",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "6.3",
+   "q": "If an NP-complete problem is found to have a polynomial-time algorithm, then",
+   "opts": {
+    "a": "P = NP",
+    "b": "P ≠ NP",
+    "c": "NP = EXPTIME",
+    "d": "the halting problem becomes decidable"
+   },
+   "ans": "a",
+   "exp": "Every NP problem reduces to an NPC problem in polynomial time, so all of NP would be solvable in polynomial time.",
+   "tick": "a",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "6.3",
+   "q": "To prove that a new problem X is NP-complete, one must show that X ∈ NP and",
+   "opts": {
+    "a": "X reduces to a known NP-complete problem",
+    "b": "a known NP-complete problem reduces to X in polynomial time",
+    "c": "X is solvable in polynomial time",
+    "d": "X is undecidable"
+   },
+   "ans": "b",
+   "exp": "The reduction direction must be known NPC ≤_{p} X, showing X is at least as hard; reducing X to an NPC problem only shows X ∈ NP.",
+   "tick": "b",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "6.3",
+   "q": "The halting problem is",
+   "opts": {
+    "a": "in P",
+    "b": "NP-complete",
+    "c": "NP-hard but not in NP",
+    "d": "in co-NP"
+   },
+   "ans": "c",
+   "exp": "SAT reduces to HALT (build a TM that halts iff a satisfying assignment exists), so HALT is NP-hard, but being undecidable it is not in NP.",
+   "tick": "c",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "6.3",
+   "q": "Which relation among complexity classes is known to be TRUE?",
+   "opts": {
+    "a": "P = NP",
+    "b": "NP ⊂ P",
+    "c": "P ⊆ NP",
+    "d": "P = EXPTIME"
+   },
+   "ans": "c",
+   "exp": "Every deterministic polynomial-time algorithm is a special case of a non-deterministic one; P = NP is open and P ≠ EXPTIME is proven.",
+   "tick": "c",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "6.3",
+   "q": "In the TM that accepts {a^{n}b^{n}} by marking, an a is replaced by X and a matching b by Y. The input aab is rejected because",
+   "opts": {
+    "a": "the machine loops forever",
+    "b": "after marking the second a, no unmarked b is found before the blank",
+    "c": "the first symbol is not b",
+    "d": "the machine reaches the final state too early"
+   },
+   "ans": "b",
+   "exp": "Tape becomes XXY followed by blank; the state searching for b reads a blank, has no move and halts in a non-final state.",
+   "tick": "b",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "6.3",
+   "q": "Which statement about a Turing machine's behaviour on an input is TRUE?",
+   "opts": {
+    "a": "It always halts",
+    "b": "It can only halt in an accepting state",
+    "c": "It never writes on the input cells",
+    "d": "It may halt and accept, halt and reject, or loop forever"
+   },
+   "ans": "d",
+   "exp": "Unlike FA and PDA, a TM may run forever on some inputs, which is the root of undecidability.",
+   "tick": "d",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "6.3",
+   "q": "The set of all Turing machines is countable, while the set of all languages over Σ is uncountable. This proves that",
+   "opts": {
+    "a": "every language is recursive",
+    "b": "the Church–Turing thesis is false",
+    "c": "all languages are context-free",
+    "d": "there exist languages not accepted by any Turing machine"
+   },
+   "ans": "d",
+   "exp": "There are more languages than machines, so some languages (e.g. the diagonal language) are not RE.",
+   "tick": "d",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "6.4",
+   "q": "Persistence of a phosphor is defined as the time taken for the emitted light to decay to",
+   "opts": {
+    "a": "zero",
+    "b": "one-half of its original intensity",
+    "c": "one-tenth of its original intensity",
+    "d": "one-hundredth of its original intensity"
+   },
+   "ans": "c",
+   "exp": "Persistence is the time for light intensity to fall to 1/10 of its initial value after the beam is removed.",
+   "tick": "c",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "6.4",
+   "q": "In a CRT, the brightness (intensity) of the spot is controlled by",
+   "opts": {
+    "a": "the deflection plates",
+    "b": "the phosphor coating",
+    "c": "the focusing anode",
+    "d": "the control grid"
+   },
+   "ans": "d",
+   "exp": "The negatively charged control grid regulates the number of electrons in the beam and hence the intensity.",
+   "tick": "d",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "6.4",
+   "q": "Which display stores the picture definition as a set of line-drawing commands in a display file?",
+   "opts": {
+    "a": "Random-scan display",
+    "b": "Raster-scan display",
+    "c": "LCD",
+    "d": "Plasma panel"
+   },
+   "ans": "a",
+   "exp": "Random-scan (vector) systems keep line commands in the display list; raster systems keep pixel values in a frame buffer.",
+   "tick": "a",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "6.4",
+   "q": "The beam-penetration method of colour CRT can display",
+   "opts": {
+    "a": "2 colours",
+    "b": "4 colours",
+    "c": "256 colours",
+    "d": "millions of colours"
+   },
+   "ans": "b",
+   "exp": "Red and green layers excited at different beam speeds give red, orange, yellow and green only.",
+   "tick": "b",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "6.4",
+   "q": "The shadow-mask CRT uses",
+   "opts": {
+    "a": "one electron gun and two phosphor layers",
+    "b": "three electron guns and a triad of R, G, B phosphor dots per pixel",
+    "c": "no electron gun",
+    "d": "a storage grid instead of refresh"
+   },
+   "ans": "b",
+   "exp": "Three guns (R, G, B) and a shadow mask ensure each beam hits only its own colour dot; it is used in raster displays.",
+   "tick": "b",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "6.4",
+   "q": "Which display device does NOT need refreshing but cannot erase parts of the picture selectively?",
+   "opts": {
+    "a": "Raster CRT",
+    "b": "Random-scan CRT",
+    "c": "LCD",
+    "d": "Direct-view storage tube"
+   },
+   "ans": "d",
+   "exp": "A DVST stores the image as a charge distribution, so no refresh is needed, but the whole screen must be erased at once.",
+   "tick": "d",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "6.4",
+   "q": "An LCD is classified as",
+   "opts": {
+    "a": "an emissive display",
+    "b": "a storage-tube display",
+    "c": "a vector display",
+    "d": "a non-emissive display"
+   },
+   "ans": "d",
+   "exp": "Liquid crystals only modulate light from a backlight or ambient source; they do not generate light themselves.",
+   "tick": "d",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "6.4",
+   "q": "In an active-matrix LCD, each pixel is controlled by",
+   "opts": {
+    "a": "a thin-film transistor",
+    "b": "a separate electron gun",
+    "c": "a neon gas cell",
+    "d": "a phosphor dot"
+   },
+   "ans": "a",
+   "exp": "A TFT at every pixel holds its voltage, giving faster response and better contrast than passive-matrix LCD.",
+   "tick": "a",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "6.4",
+   "q": "The frame buffer size required for a 1024 × 768 display with 24 bits per pixel is",
+   "opts": {
+    "a": "768 KB",
+    "b": "1.5 MB",
+    "c": "2.25 MB",
+    "d": "3 MB"
+   },
+   "ans": "c",
+   "exp": "1024 × 768 × 3 bytes = 2,359,296 bytes = 2.25 MB.",
+   "tick": "c",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "6.4",
+   "q": "A 640 × 480 raster system with 8 bits per pixel needs a frame buffer of",
+   "opts": {
+    "a": "300 KB",
+    "b": "600 KB",
+    "c": "37.5 KB",
+    "d": "2.4 MB"
+   },
+   "ans": "a",
+   "exp": "640 × 480 × 1 byte = 307,200 bytes = 300 KB.",
+   "tick": "a",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "6.4",
+   "q": "An 800 × 600 display with 16 bits per pixel requires approximately",
+   "opts": {
+    "a": "480 KB",
+    "b": "937.5 KB",
+    "c": "1.37 MB",
+    "d": "7.5 MB"
+   },
+   "ans": "b",
+   "exp": "800 × 600 × 2 = 960,000 bytes = 960,000 / 1024 = 937.5 KB.",
+   "tick": "b",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "6.4",
+   "q": "How many distinct colours can be displayed with 12 bits per pixel?",
+   "opts": {
+    "a": "12",
+    "b": "144",
+    "c": "1024",
+    "d": "4096"
+   },
+   "ans": "d",
+   "exp": "Number of colours = 2^{12} = 4096.",
+   "tick": "d",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "6.4",
+   "q": "A 1024 × 1024 display has a 1 MB frame buffer. The number of bits per pixel is",
+   "opts": {
+    "a": "1",
+    "b": "4",
+    "c": "8",
+    "d": "16"
+   },
+   "ans": "c",
+   "exp": "bpp = (1,048,576 × 8) / (1024 × 1024) = 8 bits per pixel.",
+   "tick": "c",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "6.4",
+   "q": "For an 800 × 600 raster display refreshed at 60 frames per second, the time available to access each pixel (ignoring retrace) is about",
+   "opts": {
+    "a": "34.7 ns",
+    "b": "21.2 ns",
+    "c": "54.3 ns",
+    "d": "347 ns"
+   },
+   "ans": "a",
+   "exp": "Pixels per second = 800 × 600 × 60 = 28,800,000, so time per pixel = 1/28.8 × 10^{6} s ≈ 34.7 ns.",
+   "tick": "a",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "6.4",
+   "q": "A system uses an 8-bit frame buffer with a colour look-up table of 24-bit entries. The number of colours that can be displayed simultaneously is",
+   "opts": {
+    "a": "8",
+    "b": "256",
+    "c": "16,777,216",
+    "d": "24"
+   },
+   "ans": "b",
+   "exp": "The 8-bit index selects one of 2^{8} = 256 table entries at a time, chosen from a 2^{24} palette.",
+   "tick": "b",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "6.4",
+   "q": "The return of the electron beam from the right end of a scan line to the left end of the next line is called",
+   "opts": {
+    "a": "vertical retrace",
+    "b": "interlacing",
+    "c": "horizontal retrace",
+    "d": "persistence"
+   },
+   "ans": "c",
+   "exp": "Horizontal retrace occurs after each scan line; vertical retrace occurs after each complete frame.",
+   "tick": "c",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "6.4",
+   "q": "Using Bresenham's line algorithm for the line from (1, 1) to (8, 5), the initial decision parameter p_{0} is",
+   "opts": {
+    "a": "−3",
+    "b": "4",
+    "c": "8",
+    "d": "1"
+   },
+   "ans": "d",
+   "exp": "Δx = 7, Δy = 4, so p_{0} = 2Δy − Δx = 8 − 7 = 1.",
+   "tick": "d",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "6.4",
+   "q": "In Bresenham's line algorithm (0 < m < 1), if p_{k} < 0 the next decision parameter is",
+   "opts": {
+    "a": "p_{k} + 2Δy − 2Δx",
+    "b": "p_{k} + 2Δy",
+    "c": "p_{k} − 2Δx",
+    "d": "p_{k} + 2Δx"
+   },
+   "ans": "b",
+   "exp": "When p_{k} < 0, y is unchanged and p_{k+1} = p_{k} + 2Δy; otherwise y increments and 2Δy − 2Δx is added.",
+   "tick": "b",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "6.4",
+   "q": "Using DDA to draw a line from (2, 3) to (10, 9), the y-increment per step is",
+   "opts": {
+    "a": "0.75",
+    "b": "1",
+    "c": "1.33",
+    "d": "0.6"
+   },
+   "ans": "a",
+   "exp": "Δx = 8, Δy = 6, steps = max(8, 6) = 8, so yinc = 6/8 = 0.75 and xinc = 1.",
+   "tick": "a",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "6.4",
+   "q": "How many pixels are plotted by Bresenham's algorithm for the line from (2, 2) to (12, 6), including both endpoints?",
+   "opts": {
+    "a": "4",
+    "b": "5",
+    "c": "10",
+    "d": "11"
+   },
+   "ans": "d",
+   "exp": "Pixels = max(|Δx|, |Δy|) + 1 = max(10, 4) + 1 = 11.",
+   "tick": "d",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "6.4",
+   "q": "The main disadvantage of the DDA line algorithm compared with Bresenham's algorithm is",
+   "opts": {
+    "a": "it cannot draw lines with slope greater than 1",
+    "b": "it uses floating-point arithmetic and rounding at each step",
+    "c": "it needs a seed point",
+    "d": "it draws only horizontal lines"
+   },
+   "ans": "b",
+   "exp": "Floating-point additions and rounding make DDA slower and cause round-off error to accumulate along long lines.",
+   "tick": "b",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "6.4",
+   "q": "In the midpoint circle algorithm for a circle of radius 8, the initial decision parameter is",
+   "opts": {
+    "a": "−7",
+    "b": "7",
+    "c": "−8",
+    "d": "1.25"
+   },
+   "ans": "a",
+   "exp": "p_{0} = 1 − r = 1 − 8 = −7 (exactly 5/4 − r = −6.75, rounded for integer radius).",
+   "tick": "a",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "6.4",
+   "q": "The midpoint circle algorithm computes points in one octant only because a circle has",
+   "opts": {
+    "a": "two-way symmetry",
+    "b": "four-way symmetry",
+    "c": "eight-way symmetry",
+    "d": "no symmetry"
+   },
+   "ans": "c",
+   "exp": "Each computed point (x, y) gives eight points (±x, ±y) and (±y, ±x); an ellipse has only four-way symmetry.",
+   "tick": "c",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "6.4",
+   "q": "In the midpoint circle algorithm with r = 10, the current pixel is (3, 10) and p = 6. The next pixel plotted is",
+   "opts": {
+    "a": "(4, 10)",
+    "b": "(3, 9)",
+    "c": "(4, 11)",
+    "d": "(4, 9)"
+   },
+   "ans": "d",
+   "exp": "Since p ≥ 0, the midpoint lies outside the circle, so both x increments and y decrements: (4, 9).",
+   "tick": "d",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "6.4",
+   "q": "In the midpoint ellipse algorithm with r_{x} = 4 and r_{y} = 2, the initial region-1 decision parameter is",
+   "opts": {
+    "a": "−28",
+    "b": "−24",
+    "c": "−32",
+    "d": "4"
+   },
+   "ans": "b",
+   "exp": "p1_{0} = r_{y} 2 − r_{x} 2r_{y} + r_{x} 2/4 = 4 − 32 + 4 = −24.",
+   "tick": "b",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "6.4",
+   "q": "In the midpoint ellipse algorithm, the switch from region 1 to region 2 occurs when",
+   "opts": {
+    "a": "x = y",
+    "b": "y = 0",
+    "c": "p1 becomes negative",
+    "d": "2r_{y} 2x ≥ 2r_{x} 2y"
+   },
+   "ans": "d",
+   "exp": "Region 1 ends where the slope reaches −1, i.e. when 2r_{y} 2x ≥ 2r_{x} 2y.",
+   "tick": "d",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "6.4",
+   "q": "According to the odd–even rule, a point is inside a polygon if a ray from it to infinity crosses the boundary",
+   "opts": {
+    "a": "zero times",
+    "b": "an even number of times",
+    "c": "an odd number of times",
+    "d": "exactly twice"
+   },
+   "ans": "c",
+   "exp": "An odd number of crossings means the point is inside; an even number (including zero) means outside.",
+   "tick": "c",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "6.4",
+   "q": "Which fill algorithm replaces all connected pixels of a specified interior colour with a new colour?",
+   "opts": {
+    "a": "Flood fill",
+    "b": "Boundary fill",
+    "c": "Scan-line fill",
+    "d": "Bresenham fill"
+   },
+   "ans": "a",
+   "exp": "Flood fill works on the interior colour; boundary fill stops when it reaches a specified boundary colour.",
+   "tick": "a",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "6.4",
+   "q": "In a 4-connected fill, the neighbours of pixel (x, y) are",
+   "opts": {
+    "a": "all eight surrounding pixels",
+    "b": "only the diagonal pixels",
+    "c": "(x ± 1, y) and (x, y ± 1)",
+    "d": "(x + 1, y + 1) only"
+   },
+   "ans": "c",
+   "exp": "4-connected uses left, right, up and down; 8-connected adds the four diagonal neighbours.",
+   "tick": "c",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "6.4",
+   "q": "In scan-line polygon filling, after finding the intersections of a scan line with polygon edges, the next step is to",
+   "opts": {
+    "a": "fill all pixels from the first to the last intersection",
+    "b": "sort the intersections by x and fill between successive pairs",
+    "c": "choose a seed pixel and fill recursively",
+    "d": "clip the polygon against the window"
+   },
+   "ans": "b",
+   "exp": "Intersections are sorted in increasing x and pixels are filled between pairs (1–2, 3–4, ...).",
+   "tick": "b",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "6.4",
+   "q": "In scan-line filling, a vertex at which the two adjacent edges lie on opposite sides of the scan line (monotonic vertex) is counted",
+   "opts": {
+    "a": "zero times",
+    "b": "once",
+    "c": "twice",
+    "d": "three times"
+   },
+   "ans": "b",
+   "exp": "A vertex where edges continue through the scan line is counted once; a local maximum or minimum is counted twice.",
+   "tick": "b",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "6.4",
+   "q": "Which application of computer graphics is used to design buildings, automobiles and VLSI circuits?",
+   "opts": {
+    "a": "Presentation graphics",
+    "b": "Image processing",
+    "c": "Entertainment",
+    "d": "Computer-aided design (CAD)"
+   },
+   "ans": "d",
+   "exp": "CAD systems are used for engineering and architectural design, often with wireframe and solid models.",
+   "tick": "d",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "6.4",
+   "q": "Which statement about raster-scan displays is TRUE?",
+   "opts": {
+    "a": "They draw smooth lines without aliasing",
+    "b": "Their refresh time depends on the number of lines in the picture",
+    "c": "They store pixel intensities in a frame buffer and can display realistic shaded scenes",
+    "d": "They use the beam-penetration method for colour"
+   },
+   "ans": "c",
+   "exp": "Raster systems refresh a fixed pixel grid from the frame buffer; aliasing (jaggies) is their typical drawback.",
+   "tick": "c",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "6.5",
+   "q": "The point (3, 4) is translated by the vector (2, −5). The new point is",
+   "opts": {
+    "a": "(1, 9)",
+    "b": "(5, −1)",
+    "c": "(6, −20)",
+    "d": "(5, 9)"
+   },
+   "ans": "b",
+   "exp": "x' = 3 + 2 = 5 and y' = 4 − 5 = −1.",
+   "tick": "b",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "6.5",
+   "q": "The point (2, 3) rotated by 180° about the origin becomes",
+   "opts": {
+    "a": "(−2, −3)",
+    "b": "(3, 2)",
+    "c": "(−3, 2)",
+    "d": "(2, −3)"
+   },
+   "ans": "a",
+   "exp": "cos 180° = −1 and sin 180° = 0, so (x, y) → (−x, −y).",
+   "tick": "a",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "6.5",
+   "q": "The point (4, 0) is rotated by 30° anticlockwise about the origin. The new coordinates are approximately",
+   "opts": {
+    "a": "(2, 3.46)",
+    "b": "(4, 2)",
+    "c": "(3.46, 2)",
+    "d": "(3.46, −2)"
+   },
+   "ans": "c",
+   "exp": "x' = 4 cos 30° = 3.46 and y' = 4 sin 30° = 2.",
+   "tick": "c",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "6.5",
+   "q": "The point (2, 3) is scaled with s_{x} = 3 and s_{y} = 2 about the origin. The result is",
+   "opts": {
+    "a": "(5, 5)",
+    "b": "(6, 6)",
+    "c": "(6, 5)",
+    "d": "(0.67, 1.5)"
+   },
+   "ans": "b",
+   "exp": "x' = 2 × 3 = 6 and y' = 3 × 2 = 6.",
+   "tick": "b",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "6.5",
+   "q": "The reflection of the point (3, 1) about the line y = −x is",
+   "opts": {
+    "a": "(1, 3)",
+    "b": "(−3, 1)",
+    "c": "(3, −1)",
+    "d": "(−1, −3)"
+   },
+   "ans": "d",
+   "exp": "Reflection about y = −x maps (x, y) to (−y, −x) = (−1, −3); reflection about y = x would give (1, 3).",
+   "tick": "d",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "6.5",
+   "q": "An x-direction shear with sh_{x} = 3 is applied to the point (2, 1). The result is",
+   "opts": {
+    "a": "(5, 1)",
+    "b": "(2, 7)",
+    "c": "(6, 1)",
+    "d": "(2, 4)"
+   },
+   "ans": "a",
+   "exp": "x' = x + sh_{x}·y = 2 + 3(1) = 5 and y' = y = 1.",
+   "tick": "a",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "6.5",
+   "q": "The main reason for using homogeneous coordinates in computer graphics is to",
+   "opts": {
+    "a": "save memory",
+    "b": "represent translation as a matrix multiplication so that all transformations can be concatenated",
+    "c": "increase display resolution",
+    "d": "avoid floating-point arithmetic"
+   },
+   "ans": "b",
+   "exp": "In (x, y, 1) form translation becomes a 3 × 3 matrix product, so any sequence of transformations reduces to a single matrix.",
+   "tick": "b",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "6.5",
+   "q": "In 2D homogeneous coordinates, a transformation matrix has the order",
+   "opts": {
+    "a": "2 × 2",
+    "b": "2 × 3",
+    "c": "3 × 3",
+    "d": "4 × 4"
+   },
+   "ans": "c",
+   "exp": "2D points become (x, y, 1), so transformations are 3 × 3 matrices; 4 × 4 is used for 3D.",
+   "tick": "c",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "6.5",
+   "q": "The point (2, 1) is rotated by 90° anticlockwise about the pivot point (1, 1). The result is",
+   "opts": {
+    "a": "(0, 1)",
+    "b": "(2, 2)",
+    "c": "(1, 0)",
+    "d": "(1, 2)"
+   },
+   "ans": "d",
+   "exp": "Translate to origin: (1, 0); rotate 90°: (0, 1); translate back by (1, 1): (1, 2).",
+   "tick": "d",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "6.5",
+   "q": "The point (3, 3) is scaled uniformly by a factor of 3 about the fixed point (2, 2). The new point is",
+   "opts": {
+    "a": "(9, 9)",
+    "b": "(5, 5)",
+    "c": "(6, 6)",
+    "d": "(3, 3)"
+   },
+   "ans": "b",
+   "exp": "x' = x_{f} + s(x − x_{f}) = 2 + 3(1) = 5, and similarly y' = 5.",
+   "tick": "b",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "6.5",
+   "q": "Two successive rotations of 30° and 60° about the origin are equivalent to a single rotation of",
+   "opts": {
+    "a": "90°",
+    "b": "30°",
+    "c": "1800°",
+    "d": "60°"
+   },
+   "ans": "a",
+   "exp": "Successive rotations about the same point are additive: R(60°)·R(30°) = R(90°).",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "6.5",
+   "q": "Two successive scalings S(2, 2) and S(3, 4) are equivalent to",
+   "opts": {
+    "a": "S(5, 6)",
+    "b": "S(6, 8)",
+    "c": "S(1, 2)",
+    "d": "S(2/3, 1/2)"
+   },
+   "ans": "b",
+   "exp": "Successive scalings are multiplicative: (2 × 3, 2 × 4) = (6, 8).",
+   "tick": "b",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "6.5",
+   "q": "Which statement about composite transformations is TRUE?",
+   "opts": {
+    "a": "Matrix multiplication of transformations is always commutative",
+    "b": "Translation followed by rotation always equals rotation followed by translation",
+    "c": "The order of transformations generally affects the result",
+    "d": "Scaling and translation always commute"
+   },
+   "ans": "c",
+   "exp": "Matrix products are generally non-commutative; only special pairs (e.g. two translations, two rotations) commute.",
+   "tick": "c",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "6.5",
+   "q": "The inverse of the rotation matrix R(θ) is",
+   "opts": {
+    "a": "R(θ) itself",
+    "b": "R(2θ)",
+    "c": "its negative −R(θ)",
+    "d": "R(−θ), which equals the transpose of R(θ)"
+   },
+   "ans": "d",
+   "exp": "Rotation matrices are orthogonal, so R^{−1} = R^{T} = R(−θ).",
+   "tick": "d",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "6.5",
+   "q": "Reflection of an object about the origin is equivalent to",
+   "opts": {
+    "a": "rotation by 180° about the origin",
+    "b": "rotation by 90° about the origin",
+    "c": "reflection about the line y = x",
+    "d": "scaling by 2"
+   },
+   "ans": "a",
+   "exp": "(x, y) → (−x, −y) is exactly a 180° rotation; reflection about y = x gives (y, x).",
+   "tick": "a",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "6.5",
+   "q": "Which of the following is NOT a rigid-body transformation?",
+   "opts": {
+    "a": "Translation",
+    "b": "Rotation",
+    "c": "Reflection",
+    "d": "Non-uniform scaling"
+   },
+   "ans": "d",
+   "exp": "Rigid-body transformations preserve size and shape; scaling changes size and non-uniform scaling also changes shape.",
+   "tick": "d",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "6.5",
+   "q": "A window (0, 0)–(10, 10) is mapped to a viewport (100, 100)–(300, 300). The window point (5, 2) maps to",
+   "opts": {
+    "a": "(200, 140)",
+    "b": "(150, 120)",
+    "c": "(100, 40)",
+    "d": "(250, 200)"
+   },
+   "ans": "a",
+   "exp": "s_{x} = s_{y} = 200/10 = 20; x_{v} = 100 + 5(20) = 200, y_{v} = 100 + 2(20) = 140.",
+   "tick": "a",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "6.5",
+   "q": "In window-to-viewport mapping, the object appears distorted when",
+   "opts": {
+    "a": "the window is smaller than the viewport",
+    "b": "the viewport is at the origin",
+    "c": "s_{x} ≠ s_{y}",
+    "d": "s_{x} = s_{y}"
+   },
+   "ans": "c",
+   "exp": "Unequal scale factors change the aspect ratio, stretching the picture in one direction.",
+   "tick": "c",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "6.5",
+   "q": "Which statement is TRUE about window and viewport?",
+   "opts": {
+    "a": "A window defines what is to be viewed and a viewport defines where it is displayed",
+    "b": "A window is defined in device coordinates",
+    "c": "A viewport is always larger than the window",
+    "d": "Window and viewport must have the same size"
+   },
+   "ans": "a",
+   "exp": "The window selects a region in world coordinates; the viewport is the area on the display device (or NDC) where it is mapped.",
+   "tick": "a",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "6.5",
+   "q": "Keeping the viewport fixed and reducing the size of the window results in",
+   "opts": {
+    "a": "zooming out",
+    "b": "zooming in (magnification)",
+    "c": "panning",
+    "d": "clipping the whole picture"
+   },
+   "ans": "b",
+   "exp": "A smaller window maps less of the scene onto the same viewport, enlarging the objects.",
+   "tick": "b",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "6.5",
+   "q": "In Cohen–Sutherland clipping with window (0, 0)–(100, 100) and bit order TBRL, the region code of the point (−5, 120) is",
+   "opts": {
+    "a": "0101",
+    "b": "1010",
+    "c": "0001",
+    "d": "1001"
+   },
+   "ans": "d",
+   "exp": "x < x_{min} sets L (bit 1) and y > y_{max} sets T (bit 4), giving 1001.",
+   "tick": "d",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "6.5",
+   "q": "In Cohen–Sutherland line clipping, a line with endpoint codes 0101 and 0110 is",
+   "opts": {
+    "a": "completely inside",
+    "b": "completely outside (trivially rejected)",
+    "c": "partially inside, needs clipping",
+    "d": "undetermined, always subdivided"
+   },
+   "ans": "b",
+   "exp": "0101 AND 0110 = 0100 ≠ 0000, so both endpoints are below the window and the line is rejected.",
+   "tick": "b",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "6.5",
+   "q": "In Cohen–Sutherland clipping, a line is trivially accepted when",
+   "opts": {
+    "a": "the logical AND of its endpoint codes is non-zero",
+    "b": "the logical OR of its endpoint codes is 0000",
+    "c": "one endpoint code is 0000",
+    "d": "both codes are 1111"
+   },
+   "ans": "b",
+   "exp": "If both codes are 0000 (their OR is zero) both endpoints are inside, so the whole line is inside.",
+   "tick": "b",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "6.5",
+   "q": "Using Liang–Barsky, the line from (−10, 50) to (110, 50) is clipped against the window (0, 0)–(100, 100). The value of u_{1} is approximately",
+   "opts": {
+    "a": "0",
+    "b": "0.917",
+    "c": "0.083",
+    "d": "0.5"
+   },
+   "ans": "c",
+   "exp": "Δx = 120; for the left edge p_{1} = −120, q_{1} = −10, r = 10/120 ≈ 0.083, so u_{1} = max(0, 0.083) = 0.083 (x = 0).",
+   "tick": "c",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "6.5",
+   "q": "In the Liang–Barsky algorithm, a line is rejected when",
+   "opts": {
+    "a": "u_{1} > u_{2}",
+    "b": "u_{1} < u_{2}",
+    "c": "all p_{k} are positive",
+    "d": "u_{1} = 0"
+   },
+   "ans": "a",
+   "exp": "If the entering parameter exceeds the leaving parameter, no part of the line is inside the window.",
+   "tick": "a",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "6.5",
+   "q": "Compared with Cohen–Sutherland, the Liang–Barsky algorithm is generally more efficient because",
+   "opts": {
+    "a": "it uses region codes",
+    "b": "it never uses division",
+    "c": "it computes only the final intersection points using parametric inequalities",
+    "d": "it works only for horizontal lines"
+   },
+   "ans": "c",
+   "exp": "Liang–Barsky computes u_{1} and u_{2} directly, avoiding the repeated intermediate intersections of Cohen–Sutherland.",
+   "tick": "c",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "6.5",
+   "q": "In Sutherland–Hodgman polygon clipping, when an edge goes from an outside vertex to an inside vertex, the output is",
+   "opts": {
+    "a": "nothing",
+    "b": "only the inside vertex",
+    "c": "only the intersection point",
+    "d": "the intersection point followed by the inside vertex"
+   },
+   "ans": "d",
+   "exp": "Out → in outputs the intersection and then the inside vertex; in → out outputs only the intersection.",
+   "tick": "d",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "6.5",
+   "q": "In Sutherland–Hodgman clipping, when both vertices of an edge lie outside the clip boundary, the output is",
+   "opts": {
+    "a": "both vertices",
+    "b": "nothing",
+    "c": "the intersection point",
+    "d": "the first vertex"
+   },
+   "ans": "b",
+   "exp": "An edge entirely outside the current clip boundary contributes no vertices.",
+   "tick": "b",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "6.5",
+   "q": "Which algorithm correctly clips concave polygons without producing extraneous edges?",
+   "opts": {
+    "a": "Weiler–Atherton",
+    "b": "Sutherland–Hodgman",
+    "c": "Cohen–Sutherland",
+    "d": "Bresenham"
+   },
+   "ans": "a",
+   "exp": "Weiler–Atherton follows polygon and window boundaries at entering/leaving intersections, handling concave polygons.",
+   "tick": "a",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "6.5",
+   "q": "Which matrix represents reflection about the line y = x in homogeneous coordinates?\n```\nP = | 0 1 0 |    Q = | 1  0 0 |    R = | -1 0 0 |    S = | 0 -1 0 |\n    | 1 0 0 |        | 0 -1 0 |        |  0 1 0 |        | -1 0 0 |\n    | 0 0 1 |        | 0  0 1 |        |  0 0 1 |        | 0  0 1 |\n```",
+   "opts": {
+    "a": "Q",
+    "b": "R",
+    "c": "P",
+    "d": "S"
+   },
+   "ans": "c",
+   "exp": "P swaps x and y; Q reflects about the x-axis, R about the y-axis and S about the line y = −x.",
+   "tick": "c",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "6.5",
+   "q": "The determinant of a pure 2D rotation matrix is",
+   "opts": {
+    "a": "0",
+    "b": "−1",
+    "c": "cos θ",
+    "d": "1"
+   },
+   "ans": "d",
+   "exp": "det = cos^{2}θ + sin^{2}θ = 1, so rotation preserves area; a reflection has determinant −1.",
+   "tick": "d",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "6.6",
+   "q": "In homogeneous coordinates, 3D transformations are represented by matrices of order",
+   "opts": {
+    "a": "3 × 3",
+    "b": "2 × 2",
+    "c": "3 × 4",
+    "d": "4 × 4"
+   },
+   "ans": "d",
+   "exp": "A 3D point is written (x, y, z, 1), so 3D transformations including translation are 4 × 4 matrices.",
+   "tick": "d",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "6.6",
+   "q": "The point (1, 2, 3) translated by (2, −1, 4) becomes",
+   "opts": {
+    "a": "(3, 1, 7)",
+    "b": "(2, −2, 12)",
+    "c": "(−1, 3, −1)",
+    "d": "(3, 3, 7)"
+   },
+   "ans": "a",
+   "exp": "Add the translation components: (1 + 2, 2 − 1, 3 + 4) = (3, 1, 7).",
+   "tick": "a",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "6.6",
+   "q": "The point (1, 0, 0) is rotated by 90° anticlockwise about the z-axis. The result is",
+   "opts": {
+    "a": "(0, 0, 1)",
+    "b": "(−1, 0, 0)",
+    "c": "(0, −1, 0)",
+    "d": "(0, 1, 0)"
+   },
+   "ans": "d",
+   "exp": "x' = x cos 90° − y sin 90° = 0 and y' = x sin 90° + y cos 90° = 1, z unchanged: (0, 1, 0).",
+   "tick": "d",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "6.6",
+   "q": "The point (0, 1, 0) is rotated by 90° anticlockwise about the x-axis. The result is",
+   "opts": {
+    "a": "(0, 0, 1)",
+    "b": "(0, 0, −1)",
+    "c": "(1, 0, 0)",
+    "d": "(0, −1, 0)"
+   },
+   "ans": "a",
+   "exp": "y' = y cos θ − z sin θ = 0 and z' = y sin θ + z cos θ = 1, giving (0, 0, 1).",
+   "tick": "a",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "6.6",
+   "q": "The point (2, 3, 4) scaled by (0.5, 2, 1) about the origin becomes",
+   "opts": {
+    "a": "(2.5, 5, 5)",
+    "b": "(4, 1.5, 4)",
+    "c": "(1, 6, 4)",
+    "d": "(1, 6, 1)"
+   },
+   "ans": "c",
+   "exp": "Multiply each coordinate: (2 × 0.5, 3 × 2, 4 × 1) = (1, 6, 4).",
+   "tick": "c",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "6.6",
+   "q": "Reflection of the point (x, y, z) about the xy-plane gives",
+   "opts": {
+    "a": "(x, y, −z)",
+    "b": "(−x, y, z)",
+    "c": "(x, −y, z)",
+    "d": "(−x, −y, −z)"
+   },
+   "ans": "a",
+   "exp": "Reflecting about the xy-plane changes only the sign of the z-coordinate.",
+   "tick": "a",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "6.6",
+   "q": "Rotation of an object about an arbitrary axis in 3D requires a composite of",
+   "opts": {
+    "a": "only one rotation matrix",
+    "b": "translation and scaling only",
+    "c": "translation, rotations to align the axis with a coordinate axis, rotation by θ, and the inverse transformations",
+    "d": "a perspective projection matrix"
+   },
+   "ans": "c",
+   "exp": "The axis is moved to the origin and aligned with (say) the z-axis, the rotation is applied, and the alignment and translation are undone.",
+   "tick": "c",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "6.6",
+   "q": "In parallel projection, the centre of projection is",
+   "opts": {
+    "a": "at the origin",
+    "b": "at the viewer's eye at a finite distance",
+    "c": "on the view plane",
+    "d": "at infinity"
+   },
+   "ans": "d",
+   "exp": "Projectors are parallel, which corresponds to a centre of projection at infinity; perspective projection uses a finite COP.",
+   "tick": "d",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "6.6",
+   "q": "With the centre of projection at the origin and the view plane at z = 4, the point (8, 4, 16) projects to",
+   "opts": {
+    "a": "(32, 16)",
+    "b": "(8, 4)",
+    "c": "(4, 2)",
+    "d": "(2, 1)"
+   },
+   "ans": "d",
+   "exp": "x_{p} = x·d/z = 8 × 4/16 = 2 and y_{p} = 4 × 4/16 = 1.",
+   "tick": "d",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "6.6",
+   "q": "In a cabinet oblique projection, lines perpendicular to the projection plane are drawn at",
+   "opts": {
+    "a": "full length",
+    "b": "half their true length",
+    "c": "one-third of their true length",
+    "d": "zero length"
+   },
+   "ans": "b",
+   "exp": "Cabinet projection (≈ 63.4°) halves receding lengths; cavalier projection (45°) keeps them at full length.",
+   "tick": "b",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "6.6",
+   "q": "The point at which parallel lines (not parallel to the view plane) appear to converge in a perspective projection is called",
+   "opts": {
+    "a": "the centre of projection",
+    "b": "the view reference point",
+    "c": "the vanishing point",
+    "d": "the principal point"
+   },
+   "ans": "c",
+   "exp": "Such lines meet at a vanishing point; there may be one, two or three principal vanishing points.",
+   "tick": "c",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "6.6",
+   "q": "Which statement about perspective projection is TRUE?",
+   "opts": {
+    "a": "It preserves the relative proportions of objects",
+    "b": "Objects farther from the viewer appear smaller",
+    "c": "Parallel lines always remain parallel",
+    "d": "It is preferred for engineering drawings that require exact measurements"
+   },
+   "ans": "b",
+   "exp": "Perspective foreshortening shrinks distant objects, giving realism but not preserving proportions; parallel projection suits measurement.",
+   "tick": "b",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "6.6",
+   "q": "An isometric projection is a type of",
+   "opts": {
+    "a": "oblique projection",
+    "b": "perspective projection",
+    "c": "axonometric orthographic projection",
+    "d": "multiview projection"
+   },
+   "ans": "c",
+   "exp": "Isometric is an axonometric orthographic projection in which all three principal axes are equally foreshortened.",
+   "tick": "c",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "6.6",
+   "q": "A polygon has normal N = (0, 0, −5) and the viewing direction is V = (0, 0, −1). The polygon is",
+   "opts": {
+    "a": "a back face",
+    "b": "a front face",
+    "c": "parallel to the line of sight",
+    "d": "undetermined"
+   },
+   "ans": "a",
+   "exp": "V · N = 5 > 0 (C < 0 when viewing along −z), so the polygon faces away from the viewer and is removed.",
+   "tick": "a",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "6.6",
+   "q": "Back-face detection alone is sufficient to remove hidden surfaces for",
+   "opts": {
+    "a": "any scene",
+    "b": "a single convex polyhedron",
+    "c": "intersecting polygons",
+    "d": "concave objects with overlapping parts"
+   },
+   "ans": "b",
+   "exp": "For one convex polyhedron every front face is fully visible; concave or multiple objects need further tests.",
+   "tick": "b",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "6.6",
+   "q": "The z-buffer (depth-buffer) algorithm is an",
+   "opts": {
+    "a": "object-space method that requires sorting",
+    "b": "image-space method that requires sorting by depth",
+    "c": "object-space method using a BSP tree",
+    "d": "image-space method that does not require sorting of polygons"
+   },
+   "ans": "d",
+   "exp": "Polygons may be processed in any order; each pixel keeps the nearest depth found so far.",
+   "tick": "d",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "6.6",
+   "q": "A z-buffer for an 800 × 600 display stores 16 bits of depth per pixel. Its size is approximately",
+   "opts": {
+    "a": "480 KB",
+    "b": "1.83 MB",
+    "c": "937.5 KB",
+    "d": "7.3 MB"
+   },
+   "ans": "c",
+   "exp": "800 × 600 × 2 bytes = 960,000 bytes = 960,000 / 1024 = 937.5 KB.",
+   "tick": "c",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "6.6",
+   "q": "Which visible-surface method supports transparent surfaces and anti-aliasing by keeping a list of surface fragments per pixel?",
+   "opts": {
+    "a": "A-buffer",
+    "b": "Z-buffer",
+    "c": "Back-face detection",
+    "d": "Scan-line method"
+   },
+   "ans": "a",
+   "exp": "The A-buffer stores, per pixel, a linked list of fragments with opacity, depth and coverage, which the z-buffer cannot do.",
+   "tick": "a",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "6.6",
+   "q": "The painter's algorithm is so called because it",
+   "opts": {
+    "a": "uses a colour palette",
+    "b": "paints only the front faces",
+    "c": "draws surfaces from the farthest to the nearest so that nearer ones overwrite farther ones",
+    "d": "paints pixels in random order"
+   },
+   "ans": "c",
+   "exp": "After sorting by depth, surfaces are scan-converted back to front, like an oil painter painting the background first.",
+   "tick": "c",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "6.6",
+   "q": "Which hidden-surface method requires the polygons to be sorted by depth?",
+   "opts": {
+    "a": "Z-buffer",
+    "b": "A-buffer",
+    "c": "Back-face detection",
+    "d": "Depth-sort (painter's) algorithm"
+   },
+   "ans": "d",
+   "exp": "Depth-sort first orders surfaces by decreasing depth; the z-buffer processes polygons in any order.",
+   "tick": "d",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "6.6",
+   "q": "According to Lambert's cosine law, the diffuse reflection with k_{d} = 0.6, I_{l} = 1 and the angle between N and L equal to 60° is",
+   "opts": {
+    "a": "0.6",
+    "b": "0.3",
+    "c": "0.52",
+    "d": "0.15"
+   },
+   "ans": "b",
+   "exp": "I_{diff} = k_{d} I_{l} cos θ = 0.6 × 1 × 0.5 = 0.3.",
+   "tick": "b",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "6.6",
+   "q": "Using the Phong specular model with k_{s} = 0.4, I_{l} = 1, cos φ = 0.5 and specular exponent n_{s} = 3, the specular intensity is",
+   "opts": {
+    "a": "0.05",
+    "b": "0.2",
+    "c": "0.6",
+    "d": "0.125"
+   },
+   "ans": "a",
+   "exp": "I_{spec} = 0.4 × 1 × (0.5)^{3} = 0.4 × 0.125 = 0.05.",
+   "tick": "a",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "6.6",
+   "q": "The ambient reflection with k_{a} = 0.3 and ambient intensity I_{a} = 0.6 is",
+   "opts": {
+    "a": "0.9",
+    "b": "0.5",
+    "c": "0.18",
+    "d": "0.3"
+   },
+   "ans": "c",
+   "exp": "I_{amb} = k_{a} I_{a} = 0.3 × 0.6 = 0.18.",
+   "tick": "c",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "6.6",
+   "q": "Which component of the basic illumination model depends on the position of the viewer?",
+   "opts": {
+    "a": "Ambient reflection",
+    "b": "Diffuse reflection",
+    "c": "Light-source attenuation",
+    "d": "Specular reflection"
+   },
+   "ans": "d",
+   "exp": "Specular intensity depends on the angle between the reflection direction R and viewing direction V; diffuse reflection is the same from all viewpoints.",
+   "tick": "d",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "6.6",
+   "q": "A large value of the specular-reflection exponent n_{s} indicates",
+   "opts": {
+    "a": "a shiny surface with a small, sharp highlight",
+    "b": "a dull, matte surface with a broad highlight",
+    "c": "a transparent surface",
+    "d": "no specular reflection"
+   },
+   "ans": "a",
+   "exp": "cos^{ns}φ falls off quickly for large ns, concentrating the highlight around the mirror direction.",
+   "tick": "a",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "6.6",
+   "q": "In Gouraud shading, the quantity that is linearly interpolated across a polygon is",
+   "opts": {
+    "a": "the intensity (colour)",
+    "b": "the surface normal vector",
+    "c": "the depth only",
+    "d": "the texture coordinate only"
+   },
+   "ans": "a",
+   "exp": "Gouraud computes intensities at vertices and interpolates them; Phong shading interpolates normal vectors.",
+   "tick": "a",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "6.6",
+   "q": "Which statement comparing Gouraud and Phong shading is TRUE?",
+   "opts": {
+    "a": "Gouraud shading renders specular highlights more accurately than Phong shading",
+    "b": "Phong shading interpolates normals and evaluates the illumination model at each pixel, giving better highlights at higher cost",
+    "c": "Both compute the illumination model only once per polygon",
+    "d": "Phong shading is cheaper than Gouraud shading"
+   },
+   "ans": "b",
+   "exp": "Per-pixel lighting with interpolated normals captures highlights inside polygons, which Gouraud may miss, but costs more computation.",
+   "tick": "b",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "6.6",
+   "q": "The bright and dark streaks that appear along polygon edges in flat or Gouraud-shaded surfaces are called",
+   "opts": {
+    "a": "jaggies",
+    "b": "z-fighting",
+    "c": "Mach bands",
+    "d": "moiré patterns"
+   },
+   "ans": "c",
+   "exp": "Mach bands are a perceptual effect at intensity-gradient discontinuities; Phong shading greatly reduces them.",
+   "tick": "c",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "6.6",
+   "q": "In OpenGL, the call glEnable(GL_DEPTH_TEST) is used to",
+   "opts": {
+    "a": "enable lighting",
+    "b": "clear the depth buffer",
+    "c": "enable double buffering",
+    "d": "enable hidden-surface removal using the depth (z) buffer"
+   },
+   "ans": "d",
+   "exp": "It activates depth testing so that fragments farther than the stored depth are discarded; glClear with GL_DEPTH_BUFFER_BIT clears the buffer.",
+   "tick": "d",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "6.6",
+   "q": "Which OpenGL primitive draws a closed polyline joining the last vertex back to the first?",
+   "opts": {
+    "a": "GL_LINES",
+    "b": "GL_LINE_STRIP",
+    "c": "GL_POLYGON",
+    "d": "GL_LINE_LOOP"
+   },
+   "ans": "d",
+   "exp": "GL_LINE_LOOP closes the loop; GL_LINE_STRIP leaves it open and GL_LINES draws separate segments from pairs.",
+   "tick": "d",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "6.6",
+   "q": "How many triangles are drawn by GL_TRIANGLE_STRIP when 8 vertices are specified?",
+   "opts": {
+    "a": "6",
+    "b": "8",
+    "c": "2",
+    "d": "7"
+   },
+   "ans": "a",
+   "exp": "A triangle strip with n vertices produces n − 2 triangles: 8 − 2 = 6.",
+   "tick": "a",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "6.6",
+   "q": "Which library provides window management, event handling and callback registration for OpenGL programs?",
+   "opts": {
+    "a": "GL",
+    "b": "GLU",
+    "c": "GLUT",
+    "d": "GLSL"
+   },
+   "ans": "c",
+   "exp": "GLUT (OpenGL Utility Toolkit) handles windows, input and callbacks such as glutDisplayFunc; GLU provides viewing and quadric utilities.",
+   "tick": "c",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "6.6",
+   "q": "The OpenGL call glShadeModel(GL_SMOOTH) selects",
+   "opts": {
+    "a": "flat shading",
+    "b": "Gouraud shading",
+    "c": "Phong shading",
+    "d": "ray tracing"
+   },
+   "ans": "b",
+   "exp": "GL_SMOOTH interpolates vertex colours across primitives (Gouraud); GL_FLAT uses one colour per primitive.",
+   "tick": "b",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "6.6",
+   "q": "In the OpenGL function name glVertex3f, the suffix \"3f\" indicates",
+   "opts": {
+    "a": "three vertices in floating-point format",
+    "b": "a 3D float matrix",
+    "c": "three arguments of type float",
+    "d": "the third vertex of a face"
+   },
+   "ans": "c",
+   "exp": "The digit gives the number of arguments and the letter gives the data type (f = GLfloat).",
+   "tick": "c",
+   "practice_book_no": 180
+  }
+ ],
+ "file": "Chapter_06_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_06_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_06_MCQ_Without_Answers.pdf"
+}

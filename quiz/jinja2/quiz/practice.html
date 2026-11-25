@@ -1,0 +1,15 @@
+{% extends "quiz/base.html" %}
+{% from "quiz/_macros.html" import practice_question, practice_script, pager %}
+{% block title %}{{ sub.code }} {{ sub.title }}{% endblock %}
+{% block content %}
+<p class="small"><a href="{{ url('chapter', chapter.code) }}">← {{ chapter.title }}</a></p>
+<h1>{{ sub.code }} {{ sub.title }}</h1>
+<p class="muted">Practice mode: click an option to check it right away. {{ page.paginator.count }} questions.</p>
+
+{{ pager(page) }}
+{% for q in page.object_list %}
+  {{ practice_question(q, page.start_index() + loop.index0) }}
+{% endfor %}
+{{ pager(page) }}
+{% endblock %}
+{% block scripts %}{{ practice_script() }}{% endblock %}

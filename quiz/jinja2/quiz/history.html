@@ -1,0 +1,30 @@
+{% extends "quiz/base.html" %}
+{% block title %}History{% endblock %}
+{% block content %}
+<h1>Exam history</h1>
+<p class="muted">Every mock exam result is kept. Question-by-question review is available for your latest {{ keep }} exams.</p>
+{% if attempts %}
+<div class="card">
+  <table>
+    <tr><th>Exam</th><th>Started</th><th class="num">Questions</th><th class="num">Correct</th><th class="num">Wrong</th><th class="num">Score</th><th class="num">%</th><th>Review</th></tr>
+    {% for a in attempts %}
+    <tr>
+      <td>
+        {% if a.is_submitted %}<a href="{{ url('exam_result', a.pk) }}">{{ a.title }}</a>
+        {% else %}<a href="{{ url('exam_take', a.pk) }}">{{ a.title }}</a> <span class="badge">in progress</span>{% endif %}
+      </td>
+      <td>{{ a.started_at|localtime }}</td>
+      <td class="num">{{ a.total }}</td>
+      <td class="num">{% if a.is_submitted %}{{ a.correct }}{% else %}–{% endif %}</td>
+      <td class="num">{% if a.is_submitted %}{{ a.wrong }}{% else %}–{% endif %}</td>
+      <td class="num">{% if a.is_submitted %}{{ a.score|score }} / {{ a.max_score|score }}{% else %}–{% endif %}</td>
+      <td class="num">{% if a.is_submitted %}{{ a.percent }}%{% else %}–{% endif %}</td>
+      <td class="small">{% if not a.is_submitted %}–{% elif a.details_pruned %}<span class="muted">Result only</span>{% else %}Available{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+{% else %}
+<p class="muted">No exams yet. <a href="{{ url('exam_new') }}">Start one</a>.</p>
+{% endif %}
+{% endblock %}

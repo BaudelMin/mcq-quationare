@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}MCQ Practice{% endblock %} · MCQ Practice</title>
+  <link rel="stylesheet" href="{{ static('quiz/style.css') }}">
+</head>
+<body>
+  {% if request.user.is_authenticated %}
+  <header class="topbar">
+    <a class="brand" href="{{ url('home') }}">MCQ Practice</a>
+    <nav>
+      <a href="{{ url('home') }}">Chapters</a>
+      <a href="{{ url('exam_new') }}">Mock exam</a>
+      <a href="{{ url('history') }}">History</a>
+      <a href="{{ url('search') }}">Search</a>
+    </nav>
+    <form method="post" action="{{ url('logout') }}" class="logout">
+      {{ csrf_input }}
+      <button type="submit" class="btn-link">Log out</button>
+    </form>
+  </header>
+  {% endif %}
+
+  <main class="container">
+    {% for m in get_messages(request) %}
+      <div class="flash {{ m.tags }}">{{ m }}</div>
+    {% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

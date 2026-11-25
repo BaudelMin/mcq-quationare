@@ -1,0 +1,3242 @@
+{
+ "chapter": "08",
+ "title": "Software Engineering and Object-Oriented Analysis & Design",
+ "subchapters": {
+  "8.1": "Software Process and Requirements",
+  "8.2": "Software Design",
+  "8.3": "Software Testing, Cost Estimation, Quality Management and Configuration",
+  "8.4": "Object-Oriented Fundamentals and Analysis",
+  "8.5": "Object-Oriented Design",
+  "8.6": "Object-Oriented Design Implementation"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "8.1",
+   "q": "Software is defined as:",
+   "opts": {
+    "a": "A set of programs, documentation and configuration data",
+    "b": "A set of programs only",
+    "c": "Documentation and configuration data only",
+    "d": "None of the mentioned"
+   },
+   "ans": "a",
+   "exp": "Software includes the programs plus the documentation and configuration data needed to operate them correctly.",
+   "tick": "a",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "8.1",
+   "q": "Software engineering is best described as:",
+   "opts": {
+    "a": "Designing a software",
+    "b": "Testing a software",
+    "c": "Application of engineering principles to the development, operation and maintenance of software",
+    "d": "Writing programs in a high-level language"
+   },
+   "ans": "c",
+   "exp": "IEEE defines software engineering as a systematic, disciplined, quantifiable (engineering) approach to software.",
+   "tick": "c",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "8.1",
+   "q": "Which of the following is NOT one of the four fundamental activities of a software process?",
+   "opts": {
+    "a": "Specification",
+    "b": "Validation",
+    "c": "Evolution",
+    "d": "Verification"
+   },
+   "ans": "d",
+   "exp": "The four fundamental activities are specification, design and implementation, validation and evolution; verification is not listed separately.",
+   "tick": "d",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "8.1",
+   "q": "Agile Scrum methodology is a form of project management that emphasizes:",
+   "opts": {
+    "a": "Decremental progress",
+    "b": "Incremental progress",
+    "c": "Neutral progress",
+    "d": "No progress"
+   },
+   "ans": "b",
+   "exp": "Scrum delivers a potentially shippable increment of the product at the end of each sprint.",
+   "tick": "b",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "8.1",
+   "q": "The process of generating analysis and design documents from existing code is called:",
+   "opts": {
+    "a": "Re-engineering",
+    "b": "Forward engineering",
+    "c": "Reverse engineering",
+    "d": "Software evolution"
+   },
+   "ans": "c",
+   "exp": "Reverse engineering recovers higher-level design/analysis representations from existing code.",
+   "tick": "c",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "8.1",
+   "q": "A functional requirement specifies:",
+   "opts": {
+    "a": "The tasks the program must complete",
+    "b": "The tasks the program should not complete",
+    "c": "Performance limits of the program",
+    "d": "The programming language to be used"
+   },
+   "ans": "a",
+   "exp": "Functional requirements describe the services/behaviour the system must provide.",
+   "tick": "a",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "8.1",
+   "q": "Which of the following are attributes of good software?",
+   "opts": {
+    "a": "Development",
+    "b": "Maintainability only",
+    "c": "Functionality only",
+    "d": "Maintainability and functionality"
+   },
+   "ans": "d",
+   "exp": "Good software must deliver the required functionality and also be maintainable, dependable and usable.",
+   "tick": "d",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "8.1",
+   "q": "Which of the following is/are CASE tools?",
+   "opts": {
+    "a": "Central repository",
+    "b": "Integrated CASE tools",
+    "c": "Upper CASE tools",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Central repository, upper CASE, lower CASE and integrated CASE are all CASE tools or classes of CASE tools.",
+   "tick": "d",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "8.1",
+   "q": "Which of the following is a value stated in the Manifesto for Agile Software Development?",
+   "opts": {
+    "a": "Customer collaboration",
+    "b": "Individuals and interactions",
+    "c": "Working software",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "The manifesto values individuals and interactions, working software, customer collaboration and responding to change.",
+   "tick": "d",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "8.1",
+   "q": "Agile software development is based on:",
+   "opts": {
+    "a": "Iterative development only",
+    "b": "Incremental development only",
+    "c": "Both iterative and incremental development",
+    "d": "Linear sequential development"
+   },
+   "ans": "c",
+   "exp": "Agile repeatedly refines the product (iterative) and delivers it in working pieces (incremental).",
+   "tick": "c",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "8.1",
+   "q": "The 4GT (Fourth Generation Techniques) model is a set of:",
+   "opts": {
+    "a": "Programs",
+    "b": "Hardware platforms",
+    "c": "Software tools",
+    "d": "Process standards"
+   },
+   "ans": "c",
+   "exp": "4GT uses software tools (report/screen/code generators, query languages) to generate code from high-level specifications.",
+   "tick": "c",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "8.1",
+   "q": "Which one of the following is NOT a software process quality?",
+   "opts": {
+    "a": "Visibility",
+    "b": "Timeliness",
+    "c": "Productivity",
+    "d": "Portability"
+   },
+   "ans": "d",
+   "exp": "Portability is a product quality; visibility, timeliness and productivity describe the process.",
+   "tick": "d",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "8.1",
+   "q": "Which of the following is an indirect measure of the software development process?",
+   "opts": {
+    "a": "Cost",
+    "b": "Effort applied",
+    "c": "Efficiency",
+    "d": "Lines of code"
+   },
+   "ans": "c",
+   "exp": "Cost, effort and LOC are direct measures; efficiency, quality and reliability are indirect measures.",
+   "tick": "c",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "8.1",
+   "q": "Which document contains the user and system requirements of a software product?",
+   "opts": {
+    "a": "SDD",
+    "b": "DDD",
+    "c": "Test plan",
+    "d": "SRS"
+   },
+   "ans": "d",
+   "exp": "The Software Requirements Specification records the user and system requirements.",
+   "tick": "d",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "8.1",
+   "q": "The SRS document is also known as a ________ specification.",
+   "opts": {
+    "a": "White-box",
+    "b": "Grey-box",
+    "c": "Black-box",
+    "d": "Glass-box"
+   },
+   "ans": "c",
+   "exp": "The SRS states what the system does from outside, without internal design details, hence black-box specification.",
+   "tick": "c",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "8.1",
+   "q": "Which of the following is NOT a part of software evolution?",
+   "opts": {
+    "a": "Re-engineering activities",
+    "b": "Maintenance activities",
+    "c": "Development activities",
+    "d": "Negotiating with the client"
+   },
+   "ans": "d",
+   "exp": "Evolution covers development, maintenance and re-engineering; negotiation is a project/contract activity (the source key \"A\" was wrong).",
+   "tick": "d",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "8.1",
+   "q": "Software debugging is best described as:",
+   "opts": {
+    "a": "Finding and correcting errors in the program code",
+    "b": "Identifying the task to be computerized",
+    "c": "Creating program code",
+    "d": "Creating the algorithm"
+   },
+   "ans": "a",
+   "exp": "Testing reveals that a fault exists; debugging locates and removes it.",
+   "tick": "a",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "8.1",
+   "q": "Which one of the following is a functional requirement?",
+   "opts": {
+    "a": "Maintainability",
+    "b": "Portability",
+    "c": "Robustness",
+    "d": "None of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Maintainability, portability and robustness are all quality attributes, i.e. non-functional requirements.",
+   "tick": "d",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "8.1",
+   "q": "\"A heat sensor detects an intrusion and alerts the security company.\" What kind of requirement is this?",
+   "opts": {
+    "a": "Non-functional",
+    "b": "Functional",
+    "c": "Domain constraint",
+    "d": "None of the mentioned"
+   },
+   "ans": "b",
+   "exp": "It describes a behaviour (detect and alert) the system must perform, so it is functional.",
+   "tick": "b",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "8.1",
+   "q": "Which statement explains portability as a non-functional requirement?",
+   "opts": {
+    "a": "The ability of the system to behave consistently under its intended environment",
+    "b": "It cannot be enhanced by using standard languages and tools",
+    "c": "The degree to which software running on one platform can easily be converted to run on another",
+    "d": "The time taken to respond to a request"
+   },
+   "ans": "c",
+   "exp": "Portability is the ease of transferring software to another hardware/software platform; option A describes reliability.",
+   "tick": "c",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "8.1",
+   "q": "What are the four principal dimensions of dependability?",
+   "opts": {
+    "a": "Usability, reliability, security, flexibility",
+    "b": "Availability, reliability, maintainability, security",
+    "c": "Security, safety, testability, usability",
+    "d": "Availability, reliability, safety, security"
+   },
+   "ans": "d",
+   "exp": "Sommerville lists availability, reliability, safety and security as the dependability properties.",
+   "tick": "d",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "8.1",
+   "q": "What is the first step of requirements elicitation?",
+   "opts": {
+    "a": "Identifying stakeholders",
+    "b": "Listing out requirements",
+    "c": "Prioritizing requirements",
+    "d": "Writing the SRS"
+   },
+   "ans": "a",
+   "exp": "You must first know who to ask (stakeholders) before gathering requirements.",
+   "tick": "a",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "8.1",
+   "q": "Why is requirements elicitation a difficult task?",
+   "opts": {
+    "a": "Problem of scope",
+    "b": "Problem of understanding",
+    "c": "Problem of volatility",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Unclear boundaries (scope), users not knowing or expressing needs (understanding) and changing needs (volatility) all make elicitation hard.",
+   "tick": "d",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "8.1",
+   "q": "The two major issues/parties considered in requirement analysis are:",
+   "opts": {
+    "a": "Performance and design",
+    "b": "Stakeholder and developer",
+    "c": "Hardware and software",
+    "d": "Cost and schedule"
+   },
+   "ans": "b",
+   "exp": "Requirement analysis must reconcile what stakeholders want with what developers can build.",
+   "tick": "b",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "8.1",
+   "q": "Which two classes of requirements are prioritized and tracked during requirements management?",
+   "opts": {
+    "a": "User and developer",
+    "b": "Functional and non-functional",
+    "c": "Enduring and volatile",
+    "d": "Hardware and software"
+   },
+   "ans": "c",
+   "exp": "Requirements management separates stable (enduring) requirements from those likely to change (volatile).",
+   "tick": "c",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "8.1",
+   "q": "Which two models do NOT require the requirements to be fully defined early in the cycle?",
+   "opts": {
+    "a": "Waterfall and RAD",
+    "b": "Prototyping and spiral",
+    "c": "Waterfall and spiral",
+    "d": "V-model and RAD"
+   },
+   "ans": "b",
+   "exp": "Prototyping and spiral evolve requirements through feedback; waterfall, V and RAD need them upfront.",
+   "tick": "b",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "8.1",
+   "q": "The spiral model was proposed by:",
+   "opts": {
+    "a": "Winston Royce",
+    "b": "Barry Boehm",
+    "c": "Watts Humphrey",
+    "d": "Grady Booch"
+   },
+   "ans": "b",
+   "exp": "Boehm proposed the risk-driven spiral model in 1986; Royce described the waterfall model.",
+   "tick": "b",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "8.1",
+   "q": "The distinguishing feature of the spiral model is:",
+   "opts": {
+    "a": "Risk analysis in every loop",
+    "b": "Strict sequential phases",
+    "c": "Pair programming",
+    "d": "No documentation"
+   },
+   "ans": "a",
+   "exp": "Each spiral loop has a quadrant devoted to identifying and resolving risks.",
+   "tick": "a",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "8.1",
+   "q": "In the V-model, unit testing corresponds to which development phase?",
+   "opts": {
+    "a": "Requirements analysis",
+    "b": "System design",
+    "c": "Architectural design",
+    "d": "Module (detailed) design"
+   },
+   "ans": "d",
+   "exp": "Unit tests verify the modules defined in detailed/module design; acceptance tests pair with requirements.",
+   "tick": "d",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "8.1",
+   "q": "Which model is most suitable when the customer cannot state the requirements clearly at the start?",
+   "opts": {
+    "a": "Waterfall",
+    "b": "Prototyping",
+    "c": "V-model",
+    "d": "Big bang"
+   },
+   "ans": "b",
+   "exp": "A prototype lets the customer see a working model and clarify requirements through feedback.",
+   "tick": "b",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "8.1",
+   "q": "Pair programming and test-driven development are key practices of:",
+   "opts": {
+    "a": "Scrum",
+    "b": "Crystal",
+    "c": "Extreme Programming (XP)",
+    "d": "DSDM"
+   },
+   "ans": "c",
+   "exp": "XP emphasises pair programming, TDD, continuous integration and short releases.",
+   "tick": "c",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "8.1",
+   "q": "In Scrum, the person who removes impediments and ensures the process is followed is the:",
+   "opts": {
+    "a": "Product Owner",
+    "b": "Project Manager",
+    "c": "Customer",
+    "d": "Scrum Master"
+   },
+   "ans": "d",
+   "exp": "The Scrum Master is a servant-leader who facilitates the process; the Product Owner manages the backlog.",
+   "tick": "d",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "8.1",
+   "q": "RAD (Rapid Application Development) model is a high-speed adaptation of which model?",
+   "opts": {
+    "a": "Incremental model using component reuse",
+    "b": "Spiral model",
+    "c": "Big bang model",
+    "d": "V-model"
+   },
+   "ans": "a",
+   "exp": "RAD is an incremental model that achieves very short delivery (60-90 days) via reuse and parallel teams.",
+   "tick": "a",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "8.1",
+   "q": "\"Are we building the product right?\" refers to:",
+   "opts": {
+    "a": "Validation",
+    "b": "Verification",
+    "c": "Certification",
+    "d": "Acceptance"
+   },
+   "ans": "b",
+   "exp": "Verification checks conformance to the specification; validation (\"the right product\") checks user needs.",
+   "tick": "b",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "8.1",
+   "q": "Which CASE tools support the early phases such as requirements analysis and design?",
+   "opts": {
+    "a": "Lower CASE",
+    "b": "Back-end CASE",
+    "c": "Upper CASE",
+    "d": "Debugging tools"
+   },
+   "ans": "c",
+   "exp": "Upper (front-end) CASE supports planning, analysis and design; lower CASE supports coding and testing.",
+   "tick": "c",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "8.1",
+   "q": "Which interface specification type is most common in embedded and real-time systems, dealing with ordering of bits?",
+   "opts": {
+    "a": "Procedural interface",
+    "b": "Data structure interface",
+    "c": "Message passing interface",
+    "d": "Representation of data"
+   },
+   "ans": "d",
+   "exp": "Data representation interfaces specify bit layouts, which matter most in embedded/real-time systems.",
+   "tick": "d",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "8.1",
+   "q": "Which of the following is NOT a requirements validation check?",
+   "opts": {
+    "a": "Validity check",
+    "b": "Realism check",
+    "c": "Coupling check",
+    "d": "Consistency check"
+   },
+   "ans": "c",
+   "exp": "Validation checks are validity, consistency, completeness, realism and verifiability; coupling is a design measure.",
+   "tick": "c",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "8.1",
+   "q": "Which of the following is NOT a characteristic of a good SRS?",
+   "opts": {
+    "a": "Ambiguous",
+    "b": "Verifiable",
+    "c": "Traceable",
+    "d": "Consistent"
+   },
+   "ans": "a",
+   "exp": "A good SRS must be unambiguous: each requirement should have only one interpretation.",
+   "tick": "a",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "8.1",
+   "q": "\"The system shall respond to any query within 2 seconds\" is an example of a:",
+   "opts": {
+    "a": "Functional requirement",
+    "b": "Non-functional (performance) requirement",
+    "c": "Domain requirement only",
+    "d": "User interface requirement"
+   },
+   "ans": "b",
+   "exp": "It constrains how fast a service is delivered, so it is a non-functional performance requirement.",
+   "tick": "b",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "8.1",
+   "q": "Which model releases the whole product at once without any formal planning or defined requirements?",
+   "opts": {
+    "a": "Big bang model",
+    "b": "Incremental model",
+    "c": "Spiral model",
+    "d": "RAD model"
+   },
+   "ans": "a",
+   "exp": "Big bang puts all effort into coding with no planning and releases everything at once; suitable only for tiny projects.",
+   "tick": "a",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "8.2",
+   "q": "In the design phase, which is the primary area of concern?",
+   "opts": {
+    "a": "Architecture",
+    "b": "Data",
+    "c": "Interface",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "The design model covers data, architecture, interface and component-level design.",
+   "tick": "d",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "8.2",
+   "q": "The importance of software design can be summarized in a single word:",
+   "opts": {
+    "a": "Efficiency",
+    "b": "Quality",
+    "c": "Accuracy",
+    "d": "Complexity"
+   },
+   "ans": "b",
+   "exp": "Design is where quality is fostered; it is the only way to accurately translate requirements into a quality product.",
+   "tick": "b",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "8.2",
+   "q": "Cohesion is a qualitative indication of the degree to which a module:",
+   "opts": {
+    "a": "Can be written more compactly",
+    "b": "Completes its function in a timely manner",
+    "c": "Focuses on just one thing",
+    "d": "Is connected to other modules and the outside world"
+   },
+   "ans": "c",
+   "exp": "Cohesion measures how strongly the elements inside a module serve a single purpose.",
+   "tick": "c",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "8.2",
+   "q": "Coupling is a qualitative indication of the degree to which a module:",
+   "opts": {
+    "a": "Is connected to other modules and the outside world",
+    "b": "Focuses on just one thing",
+    "c": "Can be written more compactly",
+    "d": "Is able to complete its function in a timely manner"
+   },
+   "ans": "a",
+   "exp": "Coupling measures interdependence between modules.",
+   "tick": "a",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "8.2",
+   "q": "Which type of cohesion is the most desirable?",
+   "opts": {
+    "a": "Logical",
+    "b": "Temporal",
+    "c": "Communicational",
+    "d": "Functional"
+   },
+   "ans": "d",
+   "exp": "Functional cohesion (all elements contribute to one well-defined function) is the strongest and best.",
+   "tick": "d",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "8.2",
+   "q": "When one module directly modifies the internal data of another module, the coupling is:",
+   "opts": {
+    "a": "Data coupling",
+    "b": "Content coupling",
+    "c": "Stamp coupling",
+    "d": "Control coupling"
+   },
+   "ans": "b",
+   "exp": "Content coupling, the worst type, occurs when a module accesses or modifies another module's internals.",
+   "tick": "b",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "8.2",
+   "q": "Passing a flag from one module to another to decide its logic results in:",
+   "opts": {
+    "a": "Control coupling",
+    "b": "Data coupling",
+    "c": "Common coupling",
+    "d": "Stamp coupling"
+   },
+   "ans": "a",
+   "exp": "A control flag that directs the receiver's behaviour creates control coupling.",
+   "tick": "a",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "8.2",
+   "q": "Grouping initialization statements that execute at program start-up into one module gives:",
+   "opts": {
+    "a": "Coincidental cohesion",
+    "b": "Sequential cohesion",
+    "c": "Temporal cohesion",
+    "d": "Functional cohesion"
+   },
+   "ans": "c",
+   "exp": "Elements grouped because they execute at the same time exhibit temporal cohesion.",
+   "tick": "c",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "8.2",
+   "q": "The architecture of a software system is primarily based on:",
+   "opts": {
+    "a": "Coding standards",
+    "b": "Test cases",
+    "c": "Requirements",
+    "d": "Hardware only"
+   },
+   "ans": "c",
+   "exp": "Architecture is derived from the functional and especially non-functional requirements.",
+   "tick": "c",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "8.2",
+   "q": "If different organizations are given the same set of requirements, they will most likely:",
+   "opts": {
+    "a": "Produce different architectures",
+    "b": "Produce the same architecture",
+    "c": "Produce no architecture",
+    "d": "Produce the same code"
+   },
+   "ans": "a",
+   "exp": "Architecture is influenced by the organization, the architect's background and experience, so results differ.",
+   "tick": "a",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "8.2",
+   "q": "An architectural style is:",
+   "opts": {
+    "a": "A description of component types",
+    "b": "A pattern of run-time control",
+    "c": "A set of constraints on an architecture",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "A style describes component types, the pattern of control/data transfer and the constraints on the architecture.",
+   "tick": "d",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "8.2",
+   "q": "Which of the following is true?",
+   "opts": {
+    "a": "Architecture is low-level design",
+    "b": "Architecture is mid-level design",
+    "c": "Architecture is high-level design",
+    "d": "Architecture is the same as coding"
+   },
+   "ans": "c",
+   "exp": "Architectural design specifies the overall structure and major components, i.e. high-level design.",
+   "tick": "c",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "8.2",
+   "q": "A reference model is:",
+   "opts": {
+    "a": "A description of component types only",
+    "b": "A pattern of run-time control",
+    "c": "A test plan for a domain",
+    "d": "A standard decomposition of a known problem into parts, with the data flow between them"
+   },
+   "ans": "d",
+   "exp": "A reference model divides functionality and the data flow between pieces in a standard way (e.g., OSI).",
+   "tick": "d",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "8.2",
+   "q": "Which architectural organization is best for security?",
+   "opts": {
+    "a": "Layered architecture with critical assets in the innermost layer",
+    "b": "A single large component",
+    "c": "Shared repository with no access control",
+    "d": "Peer-to-peer with no validation"
+   },
+   "ans": "a",
+   "exp": "Sommerville recommends a layered architecture with the most critical assets protected in the inner layers.",
+   "tick": "a",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "8.2",
+   "q": "To achieve high availability, the architecture should include:",
+   "opts": {
+    "a": "Shared global data structures",
+    "b": "Redundant components that can be replaced without stopping the system",
+    "c": "Large monolithic components",
+    "d": "A single centralized server"
+   },
+   "ans": "b",
+   "exp": "Redundancy allows replacement and update of components while the system keeps running.",
+   "tick": "b",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "8.2",
+   "q": "The OSI 7-layer model is an example of:",
+   "opts": {
+    "a": "A generic model derived bottom-up",
+    "b": "A control style",
+    "c": "A reference model",
+    "d": "A design pattern"
+   },
+   "ans": "c",
+   "exp": "OSI is a reference model for communication systems, derived top-down from the domain.",
+   "tick": "c",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "8.2",
+   "q": "In which control style does one sub-system start, stop and coordinate other concurrent processes?",
+   "opts": {
+    "a": "Broadcast model",
+    "b": "Manager model",
+    "c": "Interrupt-driven model",
+    "d": "Call-return model"
+   },
+   "ans": "b",
+   "exp": "The manager model is a centralized control style for concurrent systems.",
+   "tick": "b",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "8.2",
+   "q": "Interrupt-driven control is mainly used in:",
+   "opts": {
+    "a": "Batch processing systems",
+    "b": "Database repositories",
+    "c": "Real-time systems requiring fast response to events",
+    "d": "Compilers"
+   },
+   "ans": "c",
+   "exp": "Interrupts are detected by a handler and passed to a processing component, giving fast response in real-time systems.",
+   "tick": "c",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "8.2",
+   "q": "In which architecture are main-program-and-subroutine systems decomposed into parts that live on computers connected via a network?",
+   "opts": {
+    "a": "Main program and subroutine architecture",
+    "b": "Object-oriented architecture",
+    "c": "Layered architecture",
+    "d": "Remote Procedure Call system"
+   },
+   "ans": "d",
+   "exp": "RPC systems distribute the call-return structure across networked computers.",
+   "tick": "d",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "8.2",
+   "q": "In a client-server architecture, which statement is true?",
+   "opts": {
+    "a": "Clients must know the servers, but servers need not know the clients",
+    "b": "Servers must know all clients in advance",
+    "c": "Processes must map 1:1 to processors",
+    "d": "Clients and servers must be on the same machine"
+   },
+   "ans": "a",
+   "exp": "Clients request services from known servers; servers simply respond and need not know clients.",
+   "tick": "a",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "8.2",
+   "q": "Which design concept focuses on breaking a system into smaller, independent modules?",
+   "opts": {
+    "a": "Coupling",
+    "b": "Cohesion",
+    "c": "Abstraction",
+    "d": "Modularity"
+   },
+   "ans": "d",
+   "exp": "Modularity divides software into separately named and addressable components.",
+   "tick": "d",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "8.2",
+   "q": "A multiprocessor architecture emphasizes:",
+   "opts": {
+    "a": "Parallel execution of tasks on multiple processors",
+    "b": "Centralized processing on a single processor",
+    "c": "Distributed storage across servers",
+    "d": "Sequential execution on multiple processors"
+   },
+   "ans": "a",
+   "exp": "Processes run in parallel on different processors, allocated statically or by a dispatcher.",
+   "tick": "a",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "8.2",
+   "q": "In a distributed object architecture, objects communicate through:",
+   "opts": {
+    "a": "A shared repository",
+    "b": "A central main program",
+    "c": "An Object Request Broker (software bus)",
+    "d": "Interrupts"
+   },
+   "ans": "c",
+   "exp": "Middleware such as CORBA's ORB acts as a software bus between distributed objects.",
+   "tick": "c",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "8.2",
+   "q": "Which design pattern ensures a class has only one instance with a global point of access?",
+   "opts": {
+    "a": "Factory Method",
+    "b": "Observer",
+    "c": "Adapter",
+    "d": "Singleton"
+   },
+   "ans": "d",
+   "exp": "Singleton restricts instantiation to a single object.",
+   "tick": "d",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "8.2",
+   "q": "\"Software entities should be open for extension but closed for modification\" states the:",
+   "opts": {
+    "a": "Single Responsibility Principle",
+    "b": "Open/Closed Principle",
+    "c": "Liskov Substitution Principle",
+    "d": "Interface Segregation Principle"
+   },
+   "ans": "b",
+   "exp": "OCP lets behaviour be extended (e.g., by subclassing) without editing existing tested code.",
+   "tick": "b",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "8.2",
+   "q": "The heuristic \"Don't add functionality until it is necessary\" is known as:",
+   "opts": {
+    "a": "DRY",
+    "b": "KISS",
+    "c": "YAGNI",
+    "d": "SOLID"
+   },
+   "ans": "c",
+   "exp": "YAGNI (You Aren't Gonna Need It) prevents over-engineering.",
+   "tick": "c",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "8.2",
+   "q": "Which real-time system can never miss a deadline without catastrophic consequences?",
+   "opts": {
+    "a": "Soft real-time",
+    "b": "Firm real-time",
+    "c": "Interactive system",
+    "d": "Hard real-time"
+   },
+   "ans": "d",
+   "exp": "Hard real-time systems (e.g., flight control) treat any missed deadline as system failure.",
+   "tick": "d",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "8.2",
+   "q": "An online auction or reservation system, where a late result is useless but occasional misses are tolerable, is a:",
+   "opts": {
+    "a": "Firm real-time system",
+    "b": "Hard real-time system",
+    "c": "Batch system",
+    "d": "Soft real-time system"
+   },
+   "ans": "a",
+   "exp": "In firm real-time systems a missed deadline is tolerable but the late output has no value.",
+   "tick": "a",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "8.2",
+   "q": "Component-Based Software Engineering focuses on:",
+   "opts": {
+    "a": "Designing software based on a centralized server",
+    "b": "Designing software systems using reusable components",
+    "c": "Creating software without modular decomposition",
+    "d": "Using throwaway prototypes"
+   },
+   "ans": "b",
+   "exp": "CBSE builds systems by qualifying, adapting and composing reusable components.",
+   "tick": "b",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "8.2",
+   "q": "Which CBSE activity modifies or wraps a component to remove architectural mismatches?",
+   "opts": {
+    "a": "Component qualification",
+    "b": "Component composition",
+    "c": "Component adaptation",
+    "d": "Component update"
+   },
+   "ans": "c",
+   "exp": "Adaptation (white/grey/black-box wrapping) makes a component fit the target architecture.",
+   "tick": "c",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "8.2",
+   "q": "Which system organization style uses a central database shared by all sub-systems?",
+   "opts": {
+    "a": "Repository model",
+    "b": "Layered model",
+    "c": "Client-server model",
+    "d": "Pipe-and-filter model"
+   },
+   "ans": "a",
+   "exp": "In the repository style all sub-systems exchange data through a shared data store.",
+   "tick": "a",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "8.2",
+   "q": "Which modular decomposition style transforms inputs to outputs through a chain of functional modules?",
+   "opts": {
+    "a": "Object-oriented decomposition",
+    "b": "Function-oriented pipelining (data-flow)",
+    "c": "Broadcast model",
+    "d": "Manager model"
+   },
+   "ans": "b",
+   "exp": "Pipe-and-filter / data-flow models connect functional transformations in a pipeline.",
+   "tick": "b",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "8.3",
+   "q": "The testing technique in which the code is examined is:",
+   "opts": {
+    "a": "Black-box testing",
+    "b": "White-box testing",
+    "c": "Acceptance testing",
+    "d": "Beta testing"
+   },
+   "ans": "b",
+   "exp": "White-box (glass-box, structural) testing uses knowledge of the internal code and logic.",
+   "tick": "b",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "8.3",
+   "q": "Which of the following is a non-functional testing type?",
+   "opts": {
+    "a": "Black-box testing",
+    "b": "Unit testing",
+    "c": "Performance testing",
+    "d": "Equivalence partitioning"
+   },
+   "ans": "c",
+   "exp": "Performance testing checks a quality attribute (speed, throughput), not a function.",
+   "tick": "c",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "8.3",
+   "q": "Beta testing is done at the:",
+   "opts": {
+    "a": "User's end",
+    "b": "Developer's end",
+    "c": "Both user's and developer's end",
+    "d": "Vendor's laboratory"
+   },
+   "ans": "a",
+   "exp": "Beta testing is carried out by real users in their own environment; alpha is at the developer's site.",
+   "tick": "a",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "8.3",
+   "q": "Unit testing is normally done by:",
+   "opts": {
+    "a": "Users",
+    "b": "Customers",
+    "c": "Independent QA auditors",
+    "d": "Developers"
+   },
+   "ans": "d",
+   "exp": "Developers test their own units/functions, usually with frameworks such as JUnit.",
+   "tick": "d",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "8.3",
+   "q": "Behavioural testing is another name for:",
+   "opts": {
+    "a": "White-box testing",
+    "b": "Black-box testing",
+    "c": "Grey-box testing",
+    "d": "Mutation testing"
+   },
+   "ans": "b",
+   "exp": "Black-box testing checks behaviour against the specification without looking at code.",
+   "tick": "b",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "8.3",
+   "q": "Which of the following is a black-box testing technique?",
+   "opts": {
+    "a": "Basis path testing",
+    "b": "Statement coverage",
+    "c": "Boundary value analysis",
+    "d": "Code path analysis"
+   },
+   "ans": "c",
+   "exp": "BVA derives tests from input ranges in the specification; the others are white-box techniques.",
+   "tick": "c",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "8.3",
+   "q": "Test cases should uncover errors such as:",
+   "opts": {
+    "a": "Nonexistent loop termination",
+    "b": "Comparison of different data types",
+    "c": "Incorrect logical operators or precedence",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "All are typical computation/control errors that unit tests should detect (the source key \"A\" was incorrect).",
+   "tick": "d",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "8.3",
+   "q": "Which of the following is NOT an error condition to be tested when error handling is evaluated?",
+   "opts": {
+    "a": "Error description is unintelligible",
+    "b": "Error noted does not correspond to error encountered",
+    "c": "Error condition causes system intervention prior to error handling",
+    "d": "Error description provides enough information to locate the cause of the error"
+   },
+   "ans": "d",
+   "exp": "Option D describes correct behaviour, not an error; A, B and C are error-handling defects (the source key \"A\" was incorrect).",
+   "tick": "d",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "8.3",
+   "q": "Beta testing is also known as ________ testing.",
+   "opts": {
+    "a": "Field",
+    "b": "Unit",
+    "c": "Functional",
+    "d": "Box"
+   },
+   "ans": "a",
+   "exp": "Beta testing occurs in the field, i.e. the real user environment.",
+   "tick": "a",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "8.3",
+   "q": "Testing that verifies previously tested software still performs correctly after a change is called:",
+   "opts": {
+    "a": "Unit testing",
+    "b": "Stress testing",
+    "c": "Regression testing",
+    "d": "Smoke testing"
+   },
+   "ans": "c",
+   "exp": "Regression testing re-runs earlier tests to catch side-effects of changes.",
+   "tick": "c",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "8.3",
+   "q": "What type of testing is generally used in software maintenance?",
+   "opts": {
+    "a": "Regression testing",
+    "b": "System testing",
+    "c": "Integration testing",
+    "d": "Unit testing"
+   },
+   "ans": "a",
+   "exp": "Every maintenance change must be followed by regression testing.",
+   "tick": "a",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "8.3",
+   "q": "Testing done without planning and documentation is called:",
+   "opts": {
+    "a": "Unit testing",
+    "b": "Regression testing",
+    "c": "Ad-hoc testing",
+    "d": "Smoke testing"
+   },
+   "ans": "c",
+   "exp": "Ad-hoc testing is informal and unscripted.",
+   "tick": "c",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "8.3",
+   "q": "Which testing tool examines a program systematically and automatically without executing it?",
+   "opts": {
+    "a": "Code inspector",
+    "b": "Static analyzer",
+    "c": "Coverage analyzer",
+    "d": "Load generator"
+   },
+   "ans": "b",
+   "exp": "Static analyzers scan code automatically for anomalies without executing it.",
+   "tick": "b",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "8.3",
+   "q": "White-box techniques are also classified as:",
+   "opts": {
+    "a": "Design-based testing",
+    "b": "Error guessing",
+    "c": "Structural testing",
+    "d": "Specification-based testing"
+   },
+   "ans": "c",
+   "exp": "White-box testing is derived from the program structure.",
+   "tick": "c",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "8.3",
+   "q": "Which granularity level of testing checks the behaviour of module cooperation?",
+   "opts": {
+    "a": "Unit testing",
+    "b": "Integration testing",
+    "c": "Acceptance testing",
+    "d": "Regression testing"
+   },
+   "ans": "b",
+   "exp": "Integration testing exercises interfaces and interactions between modules.",
+   "tick": "b",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "8.3",
+   "q": "In top-down integration testing, lower-level modules not yet integrated are replaced by:",
+   "opts": {
+    "a": "Drivers",
+    "b": "Oracles",
+    "c": "Stubs",
+    "d": "Mocks of the main program"
+   },
+   "ans": "c",
+   "exp": "Stubs simulate called lower-level modules; drivers are used in bottom-up integration.",
+   "tick": "c",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "8.3",
+   "q": "A flow graph has 11 edges and 9 nodes. Its cyclomatic complexity is:",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "20"
+   },
+   "ans": "c",
+   "exp": "V(G) = E − N + 2 = 11 − 9 + 2 = 4.",
+   "tick": "c",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "8.3",
+   "q": "A program module contains 5 simple decision (predicate) nodes. The minimum number of independent paths is:",
+   "opts": {
+    "a": "4",
+    "b": "5",
+    "c": "7",
+    "d": "6"
+   },
+   "ans": "d",
+   "exp": "V(G) = P + 1 = 5 + 1 = 6 independent paths.",
+   "tick": "d",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "8.3",
+   "q": "Cyclomatic complexity of a program is primarily used in:",
+   "opts": {
+    "a": "Black-box testing",
+    "b": "White-box (basis path) testing",
+    "c": "Acceptance testing",
+    "d": "Beta testing"
+   },
+   "ans": "b",
+   "exp": "It gives the number of independent paths for basis path testing, a white-box technique.",
+   "tick": "b",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "8.3",
+   "q": "In which test design is each input tested at both ends of its valid range and just outside it?",
+   "opts": {
+    "a": "Boundary value testing",
+    "b": "Equivalence class partitioning",
+    "c": "Decision table testing",
+    "d": "State transition testing"
+   },
+   "ans": "a",
+   "exp": "BVA tests min−1, min, max and max+1 because faults cluster at boundaries.",
+   "tick": "a",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "8.3",
+   "q": "A set of inputs, execution preconditions and expected outcomes is known as a:",
+   "opts": {
+    "a": "Test plan",
+    "b": "Test suite",
+    "c": "Test log",
+    "d": "Test case"
+   },
+   "ans": "d",
+   "exp": "This is the IEEE definition of a test case; a suite is a collection of test cases.",
+   "tick": "d",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "8.3",
+   "q": "Which of the following is NOT a part of a bug report?",
+   "opts": {
+    "a": "Test case",
+    "b": "Output",
+    "c": "Software version",
+    "d": "Lines of code (LOC)"
+   },
+   "ans": "d",
+   "exp": "Bug reports record steps/test case, actual vs expected output, version and severity, not LOC.",
+   "tick": "d",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "8.3",
+   "q": "Which technique is used to evaluate the quality of the test cases themselves?",
+   "opts": {
+    "a": "Mutation analysis",
+    "b": "Validation",
+    "c": "Verification",
+    "d": "Performance analysis"
+   },
+   "ans": "a",
+   "exp": "Mutation testing seeds small faults; a good test suite should \"kill\" the mutants.",
+   "tick": "a",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "8.3",
+   "q": "Which is a way of ensuring that the tests are actually exercising the code?",
+   "opts": {
+    "a": "Control structure testing",
+    "b": "Complex path testing",
+    "c": "Code coverage",
+    "d": "Quality assurance of software"
+   },
+   "ans": "c",
+   "exp": "Code coverage measures which statements/branches the tests executed.",
+   "tick": "c",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "8.3",
+   "q": "Using basic COCOMO for an organic project of 10 KLOC (a = 2.4, b = 1.05), the effort is approximately:",
+   "opts": {
+    "a": "24 PM",
+    "b": "27 PM",
+    "c": "32 PM",
+    "d": "36 PM"
+   },
+   "ans": "b",
+   "exp": "E = 2.4 × 10^1.05 = 2.4 × 11.22 ≈ 26.9 person-months.",
+   "tick": "b",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "8.3",
+   "q": "In basic COCOMO, a project's effort is 91.3 PM and development time is 13.9 months. The average staff size is about:",
+   "opts": {
+    "a": "5",
+    "b": "13",
+    "c": "7",
+    "d": "9"
+   },
+   "ans": "c",
+   "exp": "Staff = E ÷ T = 91.3 ÷ 13.9 ≈ 6.6, i.e. about 7 persons.",
+   "tick": "c",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "8.3",
+   "q": "A system has UFP = 300 and all 14 general system characteristics are rated 3. The adjusted FP is:",
+   "opts": {
+    "a": "300",
+    "b": "321",
+    "c": "405",
+    "d": "279"
+   },
+   "ans": "b",
+   "exp": "ΣF = 14 × 3 = 42; VAF = 0.65 + 0.42 = 1.07; FP = 300 × 1.07 = 321.",
+   "tick": "b",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "8.3",
+   "q": "How many cost drivers are used in intermediate COCOMO?",
+   "opts": {
+    "a": "15",
+    "b": "14",
+    "c": "17",
+    "d": "5"
+   },
+   "ans": "a",
+   "exp": "Intermediate COCOMO uses 15 cost drivers; 14 is the number of FP general system characteristics.",
+   "tick": "a",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "8.3",
+   "q": "Which COCOMO mode applies to a complex project with tight hardware and operational constraints such as air traffic control?",
+   "opts": {
+    "a": "Organic",
+    "b": "Semi-detached",
+    "c": "Detached",
+    "d": "Embedded"
+   },
+   "ans": "d",
+   "exp": "Embedded mode covers tightly constrained, complex systems and has the highest exponent (1.20).",
+   "tick": "d",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "8.3",
+   "q": "Which of the following uses empirically derived formulas to predict effort as a function of LOC or FP?",
+   "opts": {
+    "a": "FP-based estimation only",
+    "b": "Process-based estimation",
+    "c": "COCOMO only",
+    "d": "Both FP-based estimation and COCOMO"
+   },
+   "ans": "d",
+   "exp": "Both are empirical estimation models relating size (LOC or FP) to effort.",
+   "tick": "d",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "8.3",
+   "q": "Which one is NOT a size measure for a software product?",
+   "opts": {
+    "a": "LOC",
+    "b": "Halstead's program length",
+    "c": "Function count",
+    "d": "Cyclomatic complexity"
+   },
+   "ans": "d",
+   "exp": "Cyclomatic complexity measures control-flow complexity, not size.",
+   "tick": "d",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "8.3",
+   "q": "Which of the following is NOT used in measuring the size of software?",
+   "opts": {
+    "a": "KLOC",
+    "b": "Function points",
+    "c": "Size of module",
+    "d": "Halstead length"
+   },
+   "ans": "c",
+   "exp": "KLOC, FP and Halstead length are standard size metrics; \"size of module\" is not a defined metric.",
+   "tick": "c",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "8.3",
+   "q": "The degree to which design specifications are followed during manufacturing of the product is called:",
+   "opts": {
+    "a": "Quality control",
+    "b": "Quality of conformance",
+    "c": "Quality assurance",
+    "d": "Quality of design"
+   },
+   "ans": "b",
+   "exp": "Quality of conformance measures adherence to the design; quality of design is what designers specify.",
+   "tick": "b",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "8.3",
+   "q": "Inspections and testing are which kind of quality cost?",
+   "opts": {
+    "a": "Prevention",
+    "b": "Internal failure",
+    "c": "Appraisal",
+    "d": "External failure"
+   },
+   "ans": "c",
+   "exp": "Appraisal costs are incurred to assess the product's condition (inspection, testing, calibration).",
+   "tick": "c",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "8.3",
+   "q": "The quality cost incurred when an error is detected in a product prior to shipment is:",
+   "opts": {
+    "a": "Internal failure cost",
+    "b": "Prevention cost",
+    "c": "External failure cost",
+    "d": "Appraisal cost"
+   },
+   "ans": "a",
+   "exp": "Rework and repair of defects found before delivery are internal failure costs.",
+   "tick": "a",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "8.3",
+   "q": "Which of the following is NOT an appraisal cost in SQA?",
+   "opts": {
+    "a": "Inter-process inspection",
+    "b": "Equipment calibration and maintenance",
+    "c": "Quality planning",
+    "d": "Testing"
+   },
+   "ans": "c",
+   "exp": "Quality planning is a prevention cost.",
+   "tick": "c",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "8.3",
+   "q": "The primary objective of formal technical reviews is to find ________ during the process so that they do not become defects after release.",
+   "opts": {
+    "a": "Errors",
+    "b": "Equivalent faults",
+    "c": "Failure causes",
+    "d": "Test cases"
+   },
+   "ans": "a",
+   "exp": "FTRs aim to catch errors early, before they propagate into delivered defects.",
+   "tick": "a",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "8.3",
+   "q": "According to the Pareto principle used in statistical SQA, x% of defects can be traced to y% of causes. x and y are:",
+   "opts": {
+    "a": "60, 40",
+    "b": "70, 30",
+    "c": "90, 10",
+    "d": "80, 20"
+   },
+   "ans": "d",
+   "exp": "80% of defects come from 20% of causes (the vital few).",
+   "tick": "d",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "8.3",
+   "q": "Which statement about Six Sigma is correct?",
+   "opts": {
+    "a": "It is a formal technical review guideline",
+    "b": "It refers to six standard deviations and is the most widely used strategy for statistical quality assurance",
+    "c": "It requires exactly six reviewers",
+    "d": "It allows six defects per thousand"
+   },
+   "ans": "b",
+   "exp": "Six Sigma means 3.4 defects per million opportunities and is the leading statistical SQA strategy.",
+   "tick": "b",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "8.3",
+   "q": "Which of the following is NOT one of the three core steps of Six Sigma (as given by Pressman)?",
+   "opts": {
+    "a": "Define",
+    "b": "Measure",
+    "c": "Analyze",
+    "d": "Control"
+   },
+   "ans": "d",
+   "exp": "Define, Measure, Analyze are the core steps; Improve and Control are added for an existing process.",
+   "tick": "d",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "8.3",
+   "q": "CMM stands for:",
+   "opts": {
+    "a": "Capability Management Module",
+    "b": "Conservative Maturity Model",
+    "c": "Capability Maturity Model",
+    "d": "Capability Maturity Module"
+   },
+   "ans": "c",
+   "exp": "CMM (SEI, Carnegie Mellon) is the Capability Maturity Model, succeeded by CMMI.",
+   "tick": "c",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "8.3",
+   "q": "In CMMI, the maturity level at which processes are controlled using statistical and quantitative techniques is:",
+   "opts": {
+    "a": "Level 2 Managed",
+    "b": "Level 3 Defined",
+    "c": "Level 5 Optimizing",
+    "d": "Level 4 Quantitatively Managed"
+   },
+   "ans": "d",
+   "exp": "Level 4 uses quantitative/statistical control; level 5 focuses on continuous improvement.",
+   "tick": "d",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "8.3",
+   "q": "Which ISO standard gives guidelines for applying ISO 9001 to software development, supply and maintenance?",
+   "opts": {
+    "a": "ISO 9000-3",
+    "b": "ISO 9002",
+    "c": "ISO 9004",
+    "d": "ISO 14001"
+   },
+   "ans": "a",
+   "exp": "ISO 9000-3 interprets ISO 9001 for software.",
+   "tick": "a",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "8.3",
+   "q": "According to ISO 9001, inspection and testing comes under which management responsibility?",
+   "opts": {
+    "a": "Document control",
+    "b": "Process control",
+    "c": "Servicing",
+    "d": "Purchasing"
+   },
+   "ans": "b",
+   "exp": "ISO 9001 places in-process inspection and testing under process control.",
+   "tick": "b",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "8.3",
+   "q": "Which of the following is NOT part of an SQA plan?",
+   "opts": {
+    "a": "Evaluations to be performed",
+    "b": "Amount of technical work",
+    "c": "Audits and reviews to be performed",
+    "d": "Documents to be produced by the SQA group"
+   },
+   "ans": "b",
+   "exp": "The amount of technical work is part of the project plan, not the SQA plan.",
+   "tick": "b",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "8.3",
+   "q": "A specification or product that has been formally reviewed and agreed upon, and can be changed only through formal change control, is a:",
+   "opts": {
+    "a": "Version",
+    "b": "Variant",
+    "c": "Baseline",
+    "d": "Release"
+   },
+   "ans": "c",
+   "exp": "A baseline is a formally approved milestone configuration in SCM.",
+   "tick": "c",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "8.3",
+   "q": "Which version identification technique links each component version to the change requests that created it?",
+   "opts": {
+    "a": "Version numbering",
+    "b": "Attribute-based identification",
+    "c": "Release numbering",
+    "d": "Change-oriented identification"
+   },
+   "ans": "d",
+   "exp": "Change-oriented identification extends attribute-based identification with associated change requests.",
+   "tick": "d",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "8.3",
+   "q": "Git and Mercurial are examples of:",
+   "opts": {
+    "a": "Distributed version control systems",
+    "b": "Centralized version control systems",
+    "c": "Static analyzers",
+    "d": "Test automation tools"
+   },
+   "ans": "a",
+   "exp": "Git and Mercurial are distributed; SVN and CVS are centralized.",
+   "tick": "a",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "8.4",
+   "q": "What is the programming style of the object-oriented conceptual model?",
+   "opts": {
+    "a": "Invariant relationships",
+    "b": "Algorithms",
+    "c": "Classes and objects",
+    "d": "Goals expressed in predicate calculus"
+   },
+   "ans": "c",
+   "exp": "OO programming is organized around classes and objects; algorithms characterize procedural style.",
+   "tick": "c",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "8.4",
+   "q": "The essential characteristics of an object that distinguish it from all other kinds of objects, giving crisply defined conceptual boundaries relative to the viewer, is called:",
+   "opts": {
+    "a": "Encapsulation",
+    "b": "Modularity",
+    "c": "Hierarchy",
+    "d": "Abstraction"
+   },
+   "ans": "d",
+   "exp": "This is Booch's definition of abstraction.",
+   "tick": "d",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "8.4",
+   "q": "The process of compartmentalizing the elements of an abstraction that constitute its structure and behaviour is called:",
+   "opts": {
+    "a": "Encapsulation",
+    "b": "Hierarchy",
+    "c": "Modularity",
+    "d": "Entity abstraction"
+   },
+   "ans": "a",
+   "exp": "Booch defines encapsulation as compartmentalizing structure and behaviour, separating interface from implementation.",
+   "tick": "a",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "8.4",
+   "q": "Single inheritance, multiple inheritance and aggregation come under:",
+   "opts": {
+    "a": "Modularity",
+    "b": "Typing",
+    "c": "Hierarchy",
+    "d": "Concurrency"
+   },
+   "ans": "c",
+   "exp": "Hierarchy is a ranking of abstractions: \"is-a\" (inheritance) and \"part-of\" (aggregation).",
+   "tick": "c",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "8.4",
+   "q": "The concept in which a single name may denote objects of many different classes related by a common superclass is:",
+   "opts": {
+    "a": "Monomorphism",
+    "b": "Polymorphism",
+    "c": "Type checking",
+    "d": "Generalization"
+   },
+   "ans": "b",
+   "exp": "Polymorphism allows one name/interface to refer to objects of different related classes.",
+   "tick": "b",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "8.4",
+   "q": "Which programming languages are object-oriented in nature?",
+   "opts": {
+    "a": "Smalltalk and Simula",
+    "b": "FORTRAN and ALGOL",
+    "c": "C and Ada 83",
+    "d": "COBOL and Pascal"
+   },
+   "ans": "a",
+   "exp": "Simula 67 introduced classes and objects; Smalltalk is a pure OO language.",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "8.4",
+   "q": "Inheritance is an example of which type of hierarchy?",
+   "opts": {
+    "a": "Object structure",
+    "b": "Both class and object structure",
+    "c": "Class structure",
+    "d": "None of the mentioned"
+   },
+   "ans": "c",
+   "exp": "Inheritance (\"is-a\") forms the class structure; aggregation (\"part-of\") forms the object structure.",
+   "tick": "c",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "8.4",
+   "q": "A superclass represents ________ abstractions while a subclass represents ________ abstractions.",
+   "opts": {
+    "a": "Specialized, generalized",
+    "b": "Generalized, specialized",
+    "c": "Concrete, abstract",
+    "d": "Logical, physical"
+   },
+   "ans": "b",
+   "exp": "Moving up the hierarchy generalizes; moving down specializes.",
+   "tick": "b",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "8.4",
+   "q": "Choose the INCORRECT statement about objects.",
+   "opts": {
+    "a": "Objects are abstractions of the real world",
+    "b": "Objects can't manage themselves",
+    "c": "Objects encapsulate state and representation information",
+    "d": "Objects have identity"
+   },
+   "ans": "b",
+   "exp": "Objects are self-managing: they encapsulate state and provide operations to manipulate it.",
+   "tick": "b",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "8.4",
+   "q": "Which mechanism allows several objects in a class hierarchy to have different methods with the same name?",
+   "opts": {
+    "a": "Aggregation",
+    "b": "Inheritance",
+    "c": "Polymorphism",
+    "d": "Encapsulation"
+   },
+   "ans": "c",
+   "exp": "Overriding the same method name in different subclasses is polymorphism.",
+   "tick": "c",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "8.4",
+   "q": "Which statement about object-oriented development is true?",
+   "opts": {
+    "a": "OOA develops an object model of the application domain",
+    "b": "OOD develops an object-oriented system model to implement requirements",
+    "c": "Both A and B",
+    "d": "None of the mentioned"
+   },
+   "ans": "c",
+   "exp": "OOA models the problem domain; OOD models the software solution.",
+   "tick": "c",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "8.4",
+   "q": "How is generalization implemented in object-oriented programming languages?",
+   "opts": {
+    "a": "Polymorphism",
+    "b": "Inheritance",
+    "c": "Encapsulation",
+    "d": "Templates"
+   },
+   "ans": "b",
+   "exp": "A general superclass and specialized subclasses are realized via inheritance.",
+   "tick": "b",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "8.4",
+   "q": "Which of the following describes the \"is-a\" relationship?",
+   "opts": {
+    "a": "Aggregation",
+    "b": "Composition",
+    "c": "Dependency",
+    "d": "Inheritance"
+   },
+   "ans": "d",
+   "exp": "Inheritance/generalization models \"is-a-kind-of\"; aggregation models \"has-a\".",
+   "tick": "d",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "8.4",
+   "q": "An object that collects data on request rather than autonomously is known as:",
+   "opts": {
+    "a": "Active object",
+    "b": "Passive object",
+    "c": "Persistent object",
+    "d": "Transient object"
+   },
+   "ans": "b",
+   "exp": "Passive objects act only when their operations are called; active objects have their own thread of control.",
+   "tick": "b",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "8.4",
+   "q": "Which of the following properties is associated with objects?",
+   "opts": {
+    "a": "State",
+    "b": "Behaviour",
+    "c": "Identity",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Every object has state, behaviour and a unique identity.",
+   "tick": "d",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "8.4",
+   "q": "A class is a ________ abstraction, while an object is a ________ abstraction.",
+   "opts": {
+    "a": "Logical, real",
+    "b": "Real, logical",
+    "c": "Hypothetical, logical",
+    "d": "Real, hypothetical"
+   },
+   "ans": "a",
+   "exp": "A class is a logical template; an object is a concrete (real) instance occupying memory.",
+   "tick": "a",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "8.4",
+   "q": "The feature by which one object interacts with another object is:",
+   "opts": {
+    "a": "Data transfer",
+    "b": "Data binding",
+    "c": "Message passing",
+    "d": "Message reading"
+   },
+   "ans": "c",
+   "exp": "Objects communicate by sending messages that invoke each other's methods.",
+   "tick": "c",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "8.4",
+   "q": "Which dynamic model shows how the system interacts with its environment as it is used?",
+   "opts": {
+    "a": "Interaction model",
+    "b": "System context model",
+    "c": "Environmental model",
+    "d": "Deployment model"
+   },
+   "ans": "a",
+   "exp": "Interaction models (use case, sequence diagrams) are dynamic; context models are structural.",
+   "tick": "a",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "8.4",
+   "q": "Which structural model demonstrates the other systems in the environment of the system being developed?",
+   "opts": {
+    "a": "Interaction model",
+    "b": "Sequence model",
+    "c": "System context model",
+    "d": "State model"
+   },
+   "ans": "c",
+   "exp": "A context model shows the system boundary and the external systems around it.",
+   "tick": "c",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "8.4",
+   "q": "Which model describes the static structure of the system using object classes and their relationships?",
+   "opts": {
+    "a": "Sequence model",
+    "b": "Dynamic model",
+    "c": "Subsystem model",
+    "d": "Structural model"
+   },
+   "ans": "d",
+   "exp": "Structural (static) models such as class diagrams show classes and relationships.",
+   "tick": "d",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "8.4",
+   "q": "Which UML diagram shows a complete or partial view of the structure of a modelled system at a specific time?",
+   "opts": {
+    "a": "Object diagram",
+    "b": "Sequence diagram",
+    "c": "Collaboration diagram",
+    "d": "Class diagram"
+   },
+   "ans": "a",
+   "exp": "An object diagram is a snapshot of instances and links at a particular moment.",
+   "tick": "a",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "8.4",
+   "q": "Interaction diagram is a combined term for:",
+   "opts": {
+    "a": "Activity diagram + state chart diagram",
+    "b": "Sequence diagram + collaboration diagram",
+    "c": "Deployment diagram + collaboration diagram",
+    "d": "Class diagram + object diagram"
+   },
+   "ans": "b",
+   "exp": "Sequence and collaboration (communication) diagrams both model object interactions.",
+   "tick": "b",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "8.4",
+   "q": "Which levels of visibility does UML provide for attributes and operations?",
+   "opts": {
+    "a": "Public",
+    "b": "Package",
+    "c": "Protected and private",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "UML visibility: + public, − private, # protected, ~ package.",
+   "tick": "d",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "8.4",
+   "q": "Use case descriptions consist of interactions between:",
+   "opts": {
+    "a": "Product only",
+    "b": "Use cases only",
+    "c": "Actors only",
+    "d": "The product (system) and actors"
+   },
+   "ans": "d",
+   "exp": "A use case describes the dialogue between actors and the system.",
+   "tick": "d",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "8.4",
+   "q": "In a use case diagram, the «include» relationship is:",
+   "opts": {
+    "a": "Optional, with the arrow pointing to the base use case",
+    "b": "Mandatory, with the dashed arrow pointing from the base to the included use case",
+    "c": "Drawn as a solid line with a hollow triangle",
+    "d": "Used only between actors"
+   },
+   "ans": "b",
+   "exp": "Included behaviour is always executed; the dashed «include» arrow goes from base to included use case.",
+   "tick": "b",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "8.4",
+   "q": "Which relationship represents optional behaviour that is inserted into a base use case only under certain conditions?",
+   "opts": {
+    "a": "«extend»",
+    "b": "«include»",
+    "c": "Association",
+    "d": "Realization"
+   },
+   "ans": "a",
+   "exp": "«extend» adds optional behaviour at an extension point; the base use case can complete without it.",
+   "tick": "a",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "8.4",
+   "q": "In RUP, the phase in which the software architecture is described, risks are assessed and the use case model is mostly completed is:",
+   "opts": {
+    "a": "Inception",
+    "b": "Construction",
+    "c": "Elaboration",
+    "d": "Transition"
+   },
+   "ans": "c",
+   "exp": "Elaboration baselines the architecture and plans the project.",
+   "tick": "c",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "8.4",
+   "q": "UML was developed by:",
+   "opts": {
+    "a": "Booch, Rumbaugh and Jacobson",
+    "b": "Gamma, Helm, Johnson and Vlissides",
+    "c": "Boehm and Royce",
+    "d": "Yourdon and DeMarco"
+   },
+   "ans": "a",
+   "exp": "The \"three amigos\" unified their methods into UML, standardized by OMG in 1997.",
+   "tick": "a",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "8.4",
+   "q": "A domain model in UML is illustrated as:",
+   "opts": {
+    "a": "A sequence diagram with messages",
+    "b": "A set of class diagrams with no operations",
+    "c": "A deployment diagram",
+    "d": "A state machine"
+   },
+   "ans": "b",
+   "exp": "Domain models show conceptual classes, attributes and associations, but no operations.",
+   "tick": "b",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "8.4",
+   "q": "The postconditions of an operation contract describe:",
+   "opts": {
+    "a": "Changes in the state of domain objects after the operation",
+    "b": "The algorithm used to perform the operation",
+    "c": "The user interface layout",
+    "d": "Assumptions before the operation"
+   },
+   "ans": "a",
+   "exp": "Postconditions list instances created/deleted, associations formed/broken and attributes modified.",
+   "tick": "a",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "8.4",
+   "q": "In a system sequence diagram, the system is shown as:",
+   "opts": {
+    "a": "A set of internal objects",
+    "b": "A database table",
+    "c": "A black box",
+    "d": "A deployment node"
+   },
+   "ans": "c",
+   "exp": "SSDs treat the system as a single black box receiving system events from actors.",
+   "tick": "c",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "8.4",
+   "q": "Multiplicity \"1..*\" at an association end means:",
+   "opts": {
+    "a": "Zero or one",
+    "b": "Exactly one",
+    "c": "Zero or more",
+    "d": "One or more"
+   },
+   "ans": "d",
+   "exp": "\"1..*\" means at least one and possibly many instances.",
+   "tick": "d",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "8.5",
+   "q": "The typical output artifacts of object-oriented design are:",
+   "opts": {
+    "a": "Use cases and SSDs",
+    "b": "Interaction (sequence) diagrams and design class diagrams",
+    "c": "Domain model and operation contracts",
+    "d": "SRS and test plan"
+   },
+   "ans": "b",
+   "exp": "OOA artifacts (use cases, SSDs, domain model, contracts) are input; sequence diagrams and DCDs are output.",
+   "tick": "b",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "8.5",
+   "q": "CRC cards are an important tool used in the ________ of object-oriented software.",
+   "opts": {
+    "a": "Specification",
+    "b": "Testing",
+    "c": "Design",
+    "d": "Deployment"
+   },
+   "ans": "c",
+   "exp": "Class-Responsibility-Collaboration cards help allocate responsibilities to classes during design.",
+   "tick": "c",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "8.5",
+   "q": "In a CRC card, a \"collaborator\" is:",
+   "opts": {
+    "a": "Another class used to get information or perform actions for the class",
+    "b": "An attribute of the class",
+    "c": "A user of the system",
+    "d": "A test case for the class"
+   },
+   "ans": "a",
+   "exp": "Collaborators are classes the card's class works with to fulfil its responsibilities.",
+   "tick": "a",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "8.5",
+   "q": "A class is divided into which compartments in UML?",
+   "opts": {
+    "a": "Name compartment",
+    "b": "Attribute compartment",
+    "c": "Operation compartment",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "A UML class box has name, attributes and operations compartments.",
+   "tick": "d",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "8.5",
+   "q": "Which is a rule for forming class diagrams?",
+   "opts": {
+    "a": "Class symbols must have at least a name compartment",
+    "b": "Compartments can be in random order",
+    "c": "Attributes and operations can be listed anywhere",
+    "d": "Every class must show all operations"
+   },
+   "ans": "a",
+   "exp": "Only the name compartment is mandatory; compartments follow the fixed order name, attributes, operations.",
+   "tick": "a",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "8.5",
+   "q": "Multiplicity at the target end of an association is:",
+   "opts": {
+    "a": "The number of target instances associated with a number of source instances",
+    "b": "The number of target instances that can be associated with a single source instance",
+    "c": "The total number of classes in the diagram",
+    "d": "The number of attributes of the target class"
+   },
+   "ans": "b",
+   "exp": "Multiplicity counts how many target objects may link to one source object.",
+   "tick": "b",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "8.5",
+   "q": "Which statement about associations is true?",
+   "opts": {
+    "a": "Associations may relate instances of three or more classes",
+    "b": "Association lines may be unlabelled or show an association name",
+    "c": "Both A and B",
+    "d": "None of the mentioned"
+   },
+   "ans": "c",
+   "exp": "UML allows n-ary associations and optional association names.",
+   "tick": "c",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "8.5",
+   "q": "What type of relationship exists between the classes Shape and Square?",
+   "opts": {
+    "a": "Realization",
+    "b": "Aggregation",
+    "c": "Dependency",
+    "d": "Generalization"
+   },
+   "ans": "d",
+   "exp": "A Square is a kind of Shape, which is generalization (inheritance).",
+   "tick": "d",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "8.5",
+   "q": "Composition in a UML class diagram is represented by:",
+   "opts": {
+    "a": "A hollow diamond at the whole end",
+    "b": "A filled diamond at the whole (composite) end",
+    "c": "A dashed line with a hollow triangle",
+    "d": "A dashed arrow"
+   },
+   "ans": "b",
+   "exp": "A filled diamond denotes composition; parts are existence-dependent on the whole.",
+   "tick": "b",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "8.5",
+   "q": "The UML relationship between a whole object and its component parts (parts can exist independently) is:",
+   "opts": {
+    "a": "Aggregation",
+    "b": "Realization",
+    "c": "Dependency",
+    "d": "Generalization"
+   },
+   "ans": "a",
+   "exp": "Aggregation (hollow diamond) is a whole-part relationship where parts may outlive the whole.",
+   "tick": "a",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "8.5",
+   "q": "\"A structural relationship that specifies that objects of one thing are connected to objects of another\" defines:",
+   "opts": {
+    "a": "Aggregation",
+    "b": "Realization",
+    "c": "Association",
+    "d": "Generalization"
+   },
+   "ans": "c",
+   "exp": "This is the UML definition of association.",
+   "tick": "c",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "8.5",
+   "q": "A class implementing the operations of an interface is shown by:",
+   "opts": {
+    "a": "Generalization",
+    "b": "Realization",
+    "c": "Composition",
+    "d": "Association"
+   },
+   "ans": "b",
+   "exp": "Realization is a dashed line with a hollow triangle pointing to the interface.",
+   "tick": "b",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "8.5",
+   "q": "Which of the following diagrams is time-oriented?",
+   "opts": {
+    "a": "Collaboration",
+    "b": "Class",
+    "c": "Activity",
+    "d": "Sequence"
+   },
+   "ans": "d",
+   "exp": "Sequence diagrams arrange messages in temporal order down the page.",
+   "tick": "d",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "8.5",
+   "q": "In a collaboration diagram, the order of messages is shown by:",
+   "opts": {
+    "a": "Vertical position of arrows",
+    "b": "Sequence numbers prefixed to messages",
+    "c": "Colour of links",
+    "d": "Activation bars"
+   },
+   "ans": "b",
+   "exp": "Collaboration diagrams place objects anywhere, so messages carry sequence numbers (1, 1.1, 2...).",
+   "tick": "b",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "8.5",
+   "q": "In a sequence diagram, the thin rectangle drawn on a lifeline is called:",
+   "opts": {
+    "a": "Activation (execution occurrence)",
+    "b": "Lifeline",
+    "c": "Guard",
+    "d": "Fragment"
+   },
+   "ans": "a",
+   "exp": "The activation bar shows the period during which the object is performing an action.",
+   "tick": "a",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "8.5",
+   "q": "A sequence diagram is best described as a diagram that:",
+   "opts": {
+    "a": "Shows messages superimposed on collaborating objects and links",
+    "b": "Shows the change of an object's state over time",
+    "c": "Shows interacting individuals along the top and messages in temporal order down the page",
+    "d": "Shows the deployment of components"
+   },
+   "ans": "c",
+   "exp": "Option A describes a communication diagram and option B a state diagram.",
+   "tick": "c",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "8.5",
+   "q": "An interaction fragment in a sequence diagram is:",
+   "opts": {
+    "a": "A rectangular frame with a pentagonal operator compartment in the upper left corner",
+    "b": "A marked part of an interaction specification",
+    "c": "Used for constructs such as alt, opt and loop",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "Combined fragments are framed regions with operators like alt, opt, loop and par.",
+   "tick": "d",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "8.5",
+   "q": "A message an object sends to itself is called:",
+   "opts": {
+    "a": "Broadcast",
+    "b": "Self-delegation (self-message)",
+    "c": "Return message",
+    "d": "Asynchronous signal"
+   },
+   "ans": "b",
+   "exp": "Self-delegation is shown as an arrow looping back to the same lifeline.",
+   "tick": "b",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "8.5",
+   "q": "Which statement about state diagrams is true?",
+   "opts": {
+    "a": "A transition is a change from one state to another",
+    "b": "Transitions are usually triggered by events",
+    "c": "An event is a noteworthy occurrence at a particular time and has no duration",
+    "d": "All of the mentioned"
+   },
+   "ans": "d",
+   "exp": "All three are standard definitions in UML state machine modelling.",
+   "tick": "d",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "8.5",
+   "q": "In UML state diagrams, states are represented by:",
+   "opts": {
+    "a": "Ellipses",
+    "b": "Diamonds",
+    "c": "Rounded rectangles",
+    "d": "Stick figures"
+   },
+   "ans": "c",
+   "exp": "States are rounded rectangles; the initial state is a filled circle.",
+   "tick": "c",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "8.5",
+   "q": "Fork and join bars, decision diamonds and swimlanes are elements of which diagram?",
+   "opts": {
+    "a": "Activity diagram",
+    "b": "Class diagram",
+    "c": "Deployment diagram",
+    "d": "Object diagram"
+   },
+   "ans": "a",
+   "exp": "Activity diagrams model workflows with concurrency (fork/join) and responsibility lanes.",
+   "tick": "a",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "8.5",
+   "q": "Which is the correct classification of GoF design patterns?",
+   "opts": {
+    "a": "Executional, structural and behavioral",
+    "b": "Creational, executional and behavioral",
+    "c": "Creational, structural and behavioral",
+    "d": "Static, dynamic and hybrid"
+   },
+   "ans": "c",
+   "exp": "The Gang of Four grouped 23 patterns into creational, structural and behavioral.",
+   "tick": "c",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "8.5",
+   "q": "Which design pattern prevents creation of more than one instance of a class?",
+   "opts": {
+    "a": "Factory Method",
+    "b": "Observer",
+    "c": "Adapter",
+    "d": "Singleton"
+   },
+   "ans": "d",
+   "exp": "Singleton uses a private constructor and a static access method returning the single instance.",
+   "tick": "d",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "8.5",
+   "q": "Which design pattern defines a one-to-many dependency among objects so that dependents are notified of state changes?",
+   "opts": {
+    "a": "Facade",
+    "b": "Observer",
+    "c": "Singleton",
+    "d": "Factory Method"
+   },
+   "ans": "b",
+   "exp": "Observer (publish-subscribe) notifies all registered observers when the subject changes.",
+   "tick": "b",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "8.5",
+   "q": "To minimize development cost by reusing methods of another object, which design pattern is chosen?",
+   "opts": {
+    "a": "Adapter",
+    "b": "Singleton",
+    "c": "Delegation",
+    "d": "Immutable"
+   },
+   "ans": "c",
+   "exp": "Delegation forwards calls to another object's existing methods instead of re-implementing them.",
+   "tick": "c",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "8.5",
+   "q": "To avoid multiple inheritance, which design pattern is used?",
+   "opts": {
+    "a": "Player-Role pattern",
+    "b": "Abstraction-Occurrence pattern",
+    "c": "General Hierarchy pattern",
+    "d": "Singleton pattern"
+   },
+   "ans": "a",
+   "exp": "Player-Role lets a player object hold role objects, avoiding inheriting from several role classes.",
+   "tick": "a",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "8.5",
+   "q": "Which of the following correctly distinguishes a pattern from a framework?",
+   "opts": {
+    "a": "A pattern is code; a framework is a concept",
+    "b": "A pattern is a concept supporting reuse of design; a framework is code supporting reuse of detailed design and code",
+    "c": "Both are domain-independent code libraries",
+    "d": "Frameworks are smaller than patterns"
+   },
+   "ans": "b",
+   "exp": "Patterns are abstract descriptions; frameworks are concrete, domain-specific, extensible code.",
+   "tick": "b",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "8.5",
+   "q": "Attribute visibility from object A to object B exists when:",
+   "opts": {
+    "a": "B is passed as a parameter to a method of A",
+    "b": "B is a local variable in a method of A",
+    "c": "B is an attribute of A",
+    "d": "B is a global variable"
+   },
+   "ans": "c",
+   "exp": "Attribute visibility is relatively permanent and lasts as long as A and B exist.",
+   "tick": "c",
+   "practice_book_no": 180
+  },
+  {
+   "n": 181,
+   "sub": "8.5",
+   "q": "Which kinds of visibility are temporary, existing only within the scope of a method?",
+   "opts": {
+    "a": "Parameter and local visibility",
+    "b": "Attribute and global visibility",
+    "c": "Global and parameter visibility",
+    "d": "Attribute and local visibility"
+   },
+   "ans": "a",
+   "exp": "Parameter and local references disappear when the method ends.",
+   "tick": "a",
+   "practice_book_no": 181
+  },
+  {
+   "n": 182,
+   "sub": "8.5",
+   "q": "According to the GRASP Information Expert pattern, a responsibility is assigned to:",
+   "opts": {
+    "a": "The user interface class",
+    "b": "The class that has the information necessary to fulfil it",
+    "c": "The largest class in the system",
+    "d": "A global singleton"
+   },
+   "ans": "b",
+   "exp": "Information Expert gives the job to the class that owns the needed data (e.g., Sale computes its total).",
+   "tick": "b",
+   "practice_book_no": 182
+  },
+  {
+   "n": 183,
+   "sub": "8.5",
+   "q": "Classes and interfaces are part of which UML things?",
+   "opts": {
+    "a": "Behavioral things",
+    "b": "Grouping things",
+    "c": "Annotational things",
+    "d": "Structural things"
+   },
+   "ans": "d",
+   "exp": "Classes, interfaces, components and nodes are structural things; packages are grouping things.",
+   "tick": "d",
+   "practice_book_no": 183
+  },
+  {
+   "n": 184,
+   "sub": "8.6",
+   "q": "________ is the process that groups data and procedures into an entity called an object.",
+   "opts": {
+    "a": "Linear programming",
+    "b": "Structured programming",
+    "c": "Object-oriented system development",
+    "d": "Functional decomposition"
+   },
+   "ans": "c",
+   "exp": "OO development packages data and the procedures operating on it into objects.",
+   "tick": "c",
+   "practice_book_no": 184
+  },
+  {
+   "n": 185,
+   "sub": "8.6",
+   "q": "Which technique analyzes and converts business requirements into specifications and finally into manual procedures?",
+   "opts": {
+    "a": "Object-oriented analysis",
+    "b": "Structured analysis and design technique (SADT)",
+    "c": "Structured design",
+    "d": "Prototyping"
+   },
+   "ans": "b",
+   "exp": "SADT is a traditional structured approach that maps requirements into specifications and procedures.",
+   "tick": "b",
+   "practice_book_no": 185
+  },
+  {
+   "n": 186,
+   "sub": "8.6",
+   "q": "Identifying the same data structure and behaviour and grouping them into a class is called:",
+   "opts": {
+    "a": "Polymorphism",
+    "b": "Identity",
+    "c": "Inheritance",
+    "d": "Classification"
+   },
+   "ans": "d",
+   "exp": "Classification groups objects with common structure and behaviour into classes.",
+   "tick": "d",
+   "practice_book_no": 186
+  },
+  {
+   "n": 187,
+   "sub": "8.6",
+   "q": "In which phase is the design model built based on the analysis model?",
+   "opts": {
+    "a": "Object design",
+    "b": "Requirements",
+    "c": "Deployment",
+    "d": "Analysis"
+   },
+   "ans": "a",
+   "exp": "Object design refines analysis classes into detailed design classes with attributes and methods.",
+   "tick": "a",
+   "practice_book_no": 187
+  },
+  {
+   "n": 188,
+   "sub": "8.6",
+   "q": "When mapping a design class diagram to code, a navigable association with multiplicity 1 becomes:",
+   "opts": {
+    "a": "A local variable",
+    "b": "A reference (pointer) attribute",
+    "c": "A global function",
+    "d": "A separate executable"
+   },
+   "ans": "b",
+   "exp": "The class holds a reference attribute to the associated object; for multiplicity * a collection is used.",
+   "tick": "b",
+   "practice_book_no": 188
+  },
+  {
+   "n": 189,
+   "sub": "8.6",
+   "q": "When creating methods from a collaboration diagram, each message sent by an object becomes:",
+   "opts": {
+    "a": "A new class",
+    "b": "A database table",
+    "c": "A statement (method call) in the sending method's body",
+    "d": "An attribute"
+   },
+   "ans": "c",
+   "exp": "The ordered messages translate into the sequence of calls inside the method body.",
+   "tick": "c",
+   "practice_book_no": 189
+  },
+  {
+   "n": 190,
+   "sub": "8.6",
+   "q": "Classes should generally be implemented in which order?",
+   "opts": {
+    "a": "From least coupled to most coupled",
+    "b": "From most coupled to least coupled",
+    "c": "In alphabetical order",
+    "d": "User interface classes first"
+   },
+   "ans": "a",
+   "exp": "Independent classes are coded and tested first so dependent classes can use them.",
+   "tick": "a",
+   "practice_book_no": 190
+  },
+  {
+   "n": 191,
+   "sub": "8.6",
+   "q": "In which phase is the class diagram improved by adding details such as attributes and methods?",
+   "opts": {
+    "a": "Analysis",
+    "b": "Testing",
+    "c": "Design",
+    "d": "Prototyping"
+   },
+   "ans": "c",
+   "exp": "The design phase elaborates analysis classes with attribute types and methods.",
+   "tick": "c",
+   "practice_book_no": 191
+  },
+  {
+   "n": 192,
+   "sub": "8.6",
+   "q": "Which statement about a C++ destructor is FALSE?",
+   "opts": {
+    "a": "It has the same name as the class preceded by ~",
+    "b": "It takes no arguments and returns no value",
+    "c": "It can be overloaded",
+    "d": "It is called automatically when an object goes out of scope"
+   },
+   "ans": "c",
+   "exp": "Since it takes no parameters, only one destructor is possible, so it cannot be overloaded.",
+   "tick": "c",
+   "practice_book_no": 192
+  },
+  {
+   "n": 193,
+   "sub": "8.6",
+   "q": "In C++, objects are destroyed in which order?",
+   "opts": {
+    "a": "Same order as creation",
+    "b": "Reverse order of creation",
+    "c": "Random order",
+    "d": "Alphabetical order of names"
+   },
+   "ans": "b",
+   "exp": "Destructors run in reverse order of construction (last created, first destroyed).",
+   "tick": "b",
+   "practice_book_no": 193
+  },
+  {
+   "n": 194,
+   "sub": "8.6",
+   "q": "In a derived class object, the order of constructor and destructor calls is:",
+   "opts": {
+    "a": "Base constructor, derived constructor; derived destructor, base destructor",
+    "b": "Derived constructor, base constructor; base destructor, derived destructor",
+    "c": "Base constructor, derived constructor; base destructor, derived destructor",
+    "d": "Only the derived constructor and destructor are called"
+   },
+   "ans": "a",
+   "exp": "The base part is built first and destroyed last.",
+   "tick": "a",
+   "practice_book_no": 194
+  },
+  {
+   "n": 195,
+   "sub": "8.6",
+   "q": "The diamond problem in C++ multiple inheritance is solved using:",
+   "opts": {
+    "a": "Friend functions",
+    "b": "Templates",
+    "c": "Static members",
+    "d": "Virtual base classes"
+   },
+   "ans": "d",
+   "exp": "Declaring `class B : virtual public A` and `class C : virtual public A` gives D only one A subobject.",
+   "tick": "d",
+   "practice_book_no": 195
+  },
+  {
+   "n": 196,
+   "sub": "8.6",
+   "q": "A class with at least one pure virtual function is called:",
+   "opts": {
+    "a": "An abstract class",
+    "b": "A template class",
+    "c": "A friend class",
+    "d": "A concrete class"
+   },
+   "ans": "a",
+   "exp": "Abstract classes (`virtual f() = 0;`) cannot be instantiated and act only as base classes.",
+   "tick": "a",
+   "practice_book_no": 196
+  },
+  {
+   "n": 197,
+   "sub": "8.6",
+   "q": "What happens when a derived class object is assigned by value to a base class object?",
+   "opts": {
+    "a": "A compile error always occurs",
+    "b": "The base object becomes a derived object",
+    "c": "Object slicing: derived-specific members are cut off",
+    "d": "A deep copy of all members is made"
+   },
+   "ans": "c",
+   "exp": "Only the base part is copied; extra derived members are sliced off.",
+   "tick": "c",
+   "practice_book_no": 197
+  },
+  {
+   "n": 198,
+   "sub": "8.6",
+   "q": "Which operator pair is used to create and destroy dynamic objects in C++?",
+   "opts": {
+    "a": "malloc and free only",
+    "b": "new and delete",
+    "c": "create and destroy",
+    "d": "alloc and release"
+   },
+   "ans": "b",
+   "exp": "`new` allocates and calls the constructor; `delete` calls the destructor and frees memory.",
+   "tick": "b",
+   "practice_book_no": 198
+  },
+  {
+   "n": 199,
+   "sub": "8.6",
+   "q": "Which of the following is NOT inherited by a derived class in C++?",
+   "opts": {
+    "a": "Public member functions",
+    "b": "Protected data members",
+    "c": "Friend functions",
+    "d": "Virtual functions"
+   },
+   "ans": "c",
+   "exp": "Friendship is not inherited (nor are constructors).",
+   "tick": "c",
+   "practice_book_no": 199
+  },
+  {
+   "n": 200,
+   "sub": "8.6",
+   "q": "What will the following program print?\n```\nint x = 7;\ntry {\n    if (x % 2 != 0) throw -1;\n    cout << \"Even\";\n}\ncatch (int e) { cout << \"Caught: \" << e; }\n```",
+   "opts": {
+    "a": "Even",
+    "b": "Caught: 7",
+    "c": "Nothing",
+    "d": "Caught: -1"
+   },
+   "ans": "d",
+   "exp": "7 is odd, so -1 is thrown and caught by the int handler, printing \"Caught: -1\".",
+   "tick": "d",
+   "practice_book_no": 200
+  },
+  {
+   "n": 201,
+   "sub": "8.6",
+   "q": "What is an exception?",
+   "opts": {
+    "a": "A problem arising during compile time",
+    "b": "A problem arising during run time",
+    "c": "A syntax error",
+    "d": "A problem in the IDE"
+   },
+   "ans": "b",
+   "exp": "Exceptions are abnormal conditions detected while the program runs.",
+   "tick": "b",
+   "practice_book_no": 201
+  },
+  {
+   "n": 202,
+   "sub": "8.6",
+   "q": "Why do we need to handle exceptions?",
+   "opts": {
+    "a": "To prevent abnormal termination of the program",
+    "b": "To encourage exception-prone programs",
+    "c": "To avoid syntax errors",
+    "d": "To save memory"
+   },
+   "ans": "a",
+   "exp": "Handling lets the program recover or terminate gracefully instead of crashing.",
+   "tick": "a",
+   "practice_book_no": 202
+  },
+  {
+   "n": 203,
+   "sub": "8.6",
+   "q": "If a file that needs to be opened is not found in the target location:",
+   "opts": {
+    "a": "Exceptions are never produced",
+    "b": "An exception is produced only because of a syntax error",
+    "c": "An exception will be produced",
+    "d": "The compiler reports an error"
+   },
+   "ans": "c",
+   "exp": "A missing file is a run-time condition that raises an I/O exception (or error status).",
+   "tick": "c",
+   "practice_book_no": 203
+  },
+  {
+   "n": 204,
+   "sub": "8.6",
+   "q": "Which two blocks are used to check for and handle errors?",
+   "opts": {
+    "a": "Do and while",
+    "b": "Try and catch",
+    "c": "Throw and finally",
+    "d": "If and else"
+   },
+   "ans": "b",
+   "exp": "Code that may fail goes in try; the handler goes in catch.",
+   "tick": "b",
+   "practice_book_no": 204
+  },
+  {
+   "n": 205,
+   "sub": "8.6",
+   "q": "An uncaught exception leads to:",
+   "opts": {
+    "a": "Successful execution of the program",
+    "b": "No effect on the program",
+    "c": "Execution of the next function",
+    "d": "Termination of the program"
+   },
+   "ans": "d",
+   "exp": "If no handler matches, C++ calls std::terminate(), ending the program abnormally.",
+   "tick": "d",
+   "practice_book_no": 205
+  },
+  {
+   "n": 206,
+   "sub": "8.6",
+   "q": "Which handler catches exceptions of any type in C++?",
+   "opts": {
+    "a": "catch(...)",
+    "b": "catch(all)",
+    "c": "catch(void)",
+    "d": "catch(Exception e)"
+   },
+   "ans": "a",
+   "exp": "The ellipsis catch-all must be placed after more specific handlers.",
+   "tick": "a",
+   "practice_book_no": 206
+  },
+  {
+   "n": 207,
+   "sub": "8.6",
+   "q": "In Java, the finally block is used:",
+   "opts": {
+    "a": "Only when an exception occurred",
+    "b": "Only when no exception occurred",
+    "c": "Whenever the programmer explicitly calls it",
+    "d": "To execute code on every run, whether or not an exception occurs"
+   },
+   "ans": "d",
+   "exp": "finally always executes after try/catch, typically to release resources.",
+   "tick": "d",
+   "practice_book_no": 207
+  },
+  {
+   "n": 208,
+   "sub": "8.6",
+   "q": "Multiple catch blocks associated with a try block:",
+   "opts": {
+    "a": "Are mandatory for each try block",
+    "b": "Can be combined into a single catch block (e.g., a base-class or catch-all handler)",
+    "c": "Are not possible for a try block",
+    "d": "Execute all at once"
+   },
+   "ans": "b",
+   "exp": "A try may have several catches, and they can be merged using a common base type or catch(...).",
+   "tick": "b",
+   "practice_book_no": 208
+  },
+  {
+   "n": 209,
+   "sub": "8.6",
+   "q": "A class template in C++ allows:",
+   "opts": {
+    "a": "Defining a class with generic data types",
+    "b": "Defining only virtual functions",
+    "c": "Avoiding constructors",
+    "d": "Multiple inheritance only"
+   },
+   "ans": "a",
+   "exp": "Templates (e.g., `template <class T> class Box`) give type-safe reusable classes.",
+   "tick": "a",
+   "practice_book_no": 209
+  },
+  {
+   "n": 210,
+   "sub": "8.6",
+   "q": "The interface concept (as in Java) was introduced mainly to solve the problem of:",
+   "opts": {
+    "a": "Generalization",
+    "b": "Association",
+    "c": "Dependency",
+    "d": "Multiple inheritance"
+   },
+   "ans": "d",
+   "exp": "Interfaces give multiple-type inheritance without the ambiguities of multiple implementation inheritance (the source key \"D: Dependency\" was wrong).",
+   "tick": "d",
+   "practice_book_no": 210
+  },
+  {
+   "n": 211,
+   "sub": "8.6",
+   "q": "Which UML diagram shows nodes (hardware), artifacts deployed on them and communication paths?",
+   "opts": {
+    "a": "Component diagram",
+    "b": "Deployment diagram",
+    "c": "Package diagram",
+    "d": "Activity diagram"
+   },
+   "ans": "b",
+   "exp": "Deployment diagrams model the physical run-time configuration.",
+   "tick": "b",
+   "practice_book_no": 211
+  },
+  {
+   "n": 212,
+   "sub": "8.6",
+   "q": "In a component diagram, a provided interface is drawn as:",
+   "opts": {
+    "a": "A lollipop (circle on a line)",
+    "b": "A socket (half circle)",
+    "c": "A filled diamond",
+    "d": "A 3D box"
+   },
+   "ans": "a",
+   "exp": "Provided interfaces are lollipops; required interfaces are sockets; nodes are 3D boxes.",
+   "tick": "a",
+   "practice_book_no": 212
+  },
+  {
+   "n": 213,
+   "sub": "8.6",
+   "q": "Which layer of an application encapsulates all interactions with the database?",
+   "opts": {
+    "a": "Presentation layer",
+    "b": "Business layer",
+    "c": "Access layer",
+    "d": "View layer"
+   },
+   "ans": "c",
+   "exp": "The access (persistence) layer isolates the business objects from storage details.",
+   "tick": "c",
+   "practice_book_no": 213
+  },
+  {
+   "n": 214,
+   "sub": "8.6",
+   "q": "In ________ mapping, a single table is used to map multiple non-inheriting classes.",
+   "opts": {
+    "a": "Table-class",
+    "b": "Table-multiple classes",
+    "c": "Table-inherited classes",
+    "d": "Multi-table inherited classes"
+   },
+   "ans": "b",
+   "exp": "Table-multiple-classes mapping stores several unrelated (non-inheriting) classes in one table.",
+   "tick": "b",
+   "practice_book_no": 214
+  },
+  {
+   "n": 215,
+   "sub": "8.6",
+   "q": "A prototype that provides only the model of the user interface is a:",
+   "opts": {
+    "a": "Horizontal prototype",
+    "b": "Vertical prototype",
+    "c": "Evolutionary prototype",
+    "d": "Domain prototype"
+   },
+   "ans": "a",
+   "exp": "A horizontal prototype covers the UI layer broadly; a vertical prototype implements one function through all layers.",
+   "tick": "a",
+   "practice_book_no": 215
+  }
+ ],
+ "file": "Chapter_08_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_08_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_08_MCQ_Without_Answers.pdf"
+}

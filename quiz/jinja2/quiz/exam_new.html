@@ -1,0 +1,70 @@
+{% extends "quiz/base.html" %}
+{% block title %}New mock exam{% endblock %}
+{% block content %}
+<h1>New mock exam</h1>
+<p class="muted">The defaults follow the NTC written exam (Paper I, Section A): 50 MCQs × 1 mark in 45 minutes,
+  20% of a mark deducted per wrong answer and nothing deducted for an unanswered question.</p>
+
+<form method="post" class="stack">
+  {{ csrf_input }}
+  <div class="card">
+    <div class="settings-row">
+      <label class="field">Number of questions
+        <input type="number" name="count" min="1" max="200" value="{{ defaults.count }}">
+      </label>
+      <label class="field">Time limit (minutes)
+        <input type="number" name="minutes" min="1" max="300" value="{{ defaults.minutes }}">
+      </label>
+      <label class="field">Negative marking (% per wrong answer)
+        <input type="number" name="negative" min="0" max="100" value="{{ defaults.negative }}">
+      </label>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="actions" style="justify-content:space-between">
+      <strong>Topics</strong>
+      <span class="small">
+        <button type="button" class="btn-link" id="all">Select all</button> ·
+        <button type="button" class="btn-link" id="none">Clear</button>
+      </span>
+    </div>
+    <p class="muted small">Leave everything unticked to draw from all chapters.</p>
+    {% for ch in chapters %}
+    <details class="chap"{% if preselect == ch.code %} open{% endif %}>
+      <summary>
+        <input type="checkbox" class="chap-box" {% if preselect == ch.code %}checked{% endif %}>
+        <span>{{ ch.title }} <span class="muted small">({{ ch.n }})</span>
+          {% if ch.is_generated %}<span class="badge new">New MCQs</span>{% endif %}</span>
+      </summary>
+      <div class="subs">
+        {% for s in ch.subchapters.all() %}
+        <label class="check"><input type="checkbox" name="sub" value="{{ s.pk }}" {% if preselect == ch.code %}checked{% endif %}>
+          {{ s.code }} {{ s.title }}</label>
+        {% endfor %}
+      </div>
+    </details>
+    {% endfor %}
+  </div>
+  <div><button class="btn" type="submit">Start exam</button></div>
+</form>
+{% endblock %}
+{% block scripts %}
+<script>
+document.querySelectorAll('details.chap').forEach(function (d) {
+  var box = d.querySelector('.chap-box');
+  var subs = d.querySelectorAll('input[name=sub]');
+  box.addEventListener('click', function (e) { e.stopPropagation(); });
+  box.addEventListener('change', function () { subs.forEach(function (s) { s.checked = box.checked; }); });
+  subs.forEach(function (s) {
+    s.addEventListener('change', function () {
+      var n = Array.prototype.filter.call(subs, function (x) { return x.checked; }).length;
+      box.checked = n === subs.length; box.indeterminate = n > 0 && n < subs.length;
+    });
+  });
+});
+function setAll(v) { document.querySelectorAll('.chap-box, input[name=sub]').forEach(function (c) { c.checked = v; c.indeterminate = false; }); }
+document.getElementById('all').onclick = function () { setAll(true); };
+document.getElementById('none').onclick = function () { setAll(false); };
+</script>
+{% endblock %}

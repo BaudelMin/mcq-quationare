@@ -1,0 +1,18 @@
+{% extends "quiz/base.html" %}
+{% from "quiz/_macros.html" import practice_question, practice_script, pager %}
+{% block title %}Search{% endblock %}
+{% block content %}
+<h1>Search questions</h1>
+<form method="get" class="actions" style="margin:1rem 0">
+  <input type="search" name="q" value="{{ term }}" placeholder="e.g. Kirchhoff, TCP, deadlock, RSA" style="flex:1" autofocus>
+  <button class="btn" type="submit">Search</button>
+</form>
+{% if page is not none %}
+  <p class="muted">{{ page.paginator.count }} result{{ '' if page.paginator.count == 1 else 's' }} for “{{ term }}”.</p>
+  {% for q in page.object_list %}
+    {{ practice_question(q, page.start_index() + loop.index0, show_source=True) }}
+  {% endfor %}
+  {{ pager(page, '&q=' ~ term|urlencode) }}
+{% endif %}
+{% endblock %}
+{% block scripts %}{{ practice_script() }}{% endblock %}

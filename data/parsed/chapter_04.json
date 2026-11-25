@@ -1,0 +1,2522 @@
+{
+ "chapter": "04",
+ "title": "Computer Organization and Embedded System",
+ "subchapters": {
+  "4.1": "Control and Central Processing Unit",
+  "4.2": "Computer Arithmetic and Memory System",
+  "4.3": "Input-Output Organization, Pipelining and Multiprocessor",
+  "4.4": "Embedded System Design",
+  "4.5": "Real-Time Operating and Control System",
+  "4.6": "Hardware Description Language and IC Technology"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "4.1",
+   "q": "What is computer architecture?",
+   "opts": {
+    "a": "Set of categories and methods that specify the functioning, organisation and implementation of computer systems",
+    "b": "Set of principles and methods that specify the functioning, organisation and implementation of computer systems",
+    "c": "Set of functions and methods that specify the functioning, organisation and implementation of computer systems",
+    "d": "None of the mentioned"
+   },
+   "ans": "b",
+   "exp": "Computer architecture is the set of rules (principles) and methods describing the functionality, organisation and implementation of a computer system.",
+   "tick": "b",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "4.1",
+   "q": "Which of the following is part of computer organization but NOT computer architecture?",
+   "opts": {
+    "a": "Instruction set",
+    "b": "Addressing modes",
+    "c": "Control signals",
+    "d": "Number of registers"
+   },
+   "ans": "c",
+   "exp": "Control signals are an implementation detail invisible to the programmer; instruction set, addressing modes and register count are architectural attributes.",
+   "tick": "c",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "4.1",
+   "q": "Which statement about Harvard architecture is true?",
+   "opts": {
+    "a": "Instructions and data share the same memory",
+    "b": "It uses a single bus for data and instructions",
+    "c": "It is used in most general-purpose computers' main memory",
+    "d": "It allows simultaneous access to instructions and data"
+   },
+   "ans": "d",
+   "exp": "Separate instruction and data memories with separate buses allow parallel access; a single shared memory and bus is the Von Neumann model.",
+   "tick": "d",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "4.1",
+   "q": "The third generation of computers used:",
+   "opts": {
+    "a": "Vacuum tubes",
+    "b": "Integrated circuits",
+    "c": "Transistors",
+    "d": "Microprocessors (VLSI)"
+   },
+   "ans": "b",
+   "exp": "First generation used vacuum tubes, second transistors, third ICs and fourth LSI/VLSI microprocessors.",
+   "tick": "b",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "4.1",
+   "q": "The control unit controls other units by generating:",
+   "opts": {
+    "a": "Control signals",
+    "b": "Timing signals only",
+    "c": "Transfer signals",
+    "d": "Command signals"
+   },
+   "ans": "a",
+   "exp": "The control unit coordinates all units by issuing control signals synchronized with the clock.",
+   "tick": "a",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "4.1",
+   "q": "The register that holds the address of the next instruction to be fetched is:",
+   "opts": {
+    "a": "IR",
+    "b": "MAR",
+    "c": "PC",
+    "d": "MDR"
+   },
+   "ans": "c",
+   "exp": "The program counter holds the address of the next instruction and is incremented during fetch.",
+   "tick": "c",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "4.1",
+   "q": "The _______ holds the contents of the accessed memory word.",
+   "opts": {
+    "a": "MAR",
+    "b": "MBR",
+    "c": "PC",
+    "d": "IR"
+   },
+   "ans": "b",
+   "exp": "The memory buffer (data) register holds the word read from or to be written to memory; MAR holds the address.",
+   "tick": "b",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "4.1",
+   "q": "Which micro-operations are performed during the fetch phase?",
+   "opts": {
+    "a": "MAR <- PC",
+    "b": "MDR <- M[MAR]",
+    "c": "IR <- MDR",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "Fetch consists of MAR <- PC; MDR <- M[MAR] with PC <- PC + 1; IR <- MDR.",
+   "tick": "d",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "4.1",
+   "q": "The instruction fetch phase ends with:",
+   "opts": {
+    "a": "Placing the data from the address in MAR into MDR",
+    "b": "Placing the address of the data into MAR",
+    "c": "Completing the execution and placing its storage address into MAR",
+    "d": "Placing the instruction from MDR into IR for decoding"
+   },
+   "ans": "d",
+   "exp": "The last fetch micro-operation is IR <- MDR, after which decoding begins.",
+   "tick": "d",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "4.1",
+   "q": "If a processor clock is rated at 1250 million cycles per second, its clock period is:",
+   "opts": {
+    "a": "1.9 × 10^{-10} s",
+    "b": "1.6 × 10^{-9} s",
+    "c": "1.25 × 10^{-10} s",
+    "d": "8 × 10^{-10} s"
+   },
+   "ans": "d",
+   "exp": "T = 1/(1.25 × 10^{9}) = 0.8 × 10^{-9} s = 8 × 10^{-10} s.",
+   "tick": "d",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "4.1",
+   "q": "The time to complete one instruction in a 4 GHz processor with CPI = 2 is:",
+   "opts": {
+    "a": "0.25 ns",
+    "b": "0.5 ns",
+    "c": "1 ns",
+    "d": "2 ns"
+   },
+   "ans": "b",
+   "exp": "Clock period = 1/4 GHz = 0.25 ns; 2 cycles × 0.25 ns = 0.5 ns.",
+   "tick": "b",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "4.1",
+   "q": "At what point in the instruction cycle is an interrupt normally acknowledged?",
+   "opts": {
+    "a": "Immediately after fetch",
+    "b": "After decode",
+    "c": "After the execute phase of the current instruction",
+    "d": "In the middle of execution"
+   },
+   "ans": "c",
+   "exp": "The CPU completes the current instruction and checks the interrupt flag at the end of the instruction cycle, before the next fetch.",
+   "tick": "c",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "4.1",
+   "q": "The two basic phases of executing an instruction are:",
+   "opts": {
+    "a": "Instruction decoding and storage",
+    "b": "Instruction fetch and instruction execution",
+    "c": "Instruction execution and storage",
+    "d": "Instruction fetch and instruction processing"
+   },
+   "ans": "b",
+   "exp": "At the highest level the instruction cycle is a fetch cycle followed by an execute cycle.",
+   "tick": "b",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "4.1",
+   "q": "The set of machine instructions that a CPU can execute is called the:",
+   "opts": {
+    "a": "Instruction set",
+    "b": "Register set",
+    "c": "Sequence set",
+    "d": "User instructions"
+   },
+   "ans": "a",
+   "exp": "The instruction set (ISA) is the collection of machine instructions a processor can execute.",
+   "tick": "a",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "4.1",
+   "q": "ROM is internally made up of:",
+   "opts": {
+    "a": "NAND and OR gates",
+    "b": "NOR gates and decoder",
+    "c": "Decoder and OR gates",
+    "d": "NAND gates and decoder"
+   },
+   "ans": "c",
+   "exp": "A ROM is a decoder (generating all minterms of the address) followed by OR gates programmed for each output bit.",
+   "tick": "c",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "4.1",
+   "q": "The 8-bit encoding format used to store data in IBM mainframes is:",
+   "opts": {
+    "a": "ASCII",
+    "b": "EBCDIC",
+    "c": "ANCI",
+    "d": "USCII"
+   },
+   "ans": "b",
+   "exp": "EBCDIC is an 8-bit code; standard ASCII is a 7-bit code.",
+   "tick": "b",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "4.1",
+   "q": "Which statement about a microprogrammed control unit is correct?",
+   "opts": {
+    "a": "It is faster than a hardwired control unit",
+    "b": "Its control signals are stored as microinstructions in control memory",
+    "c": "It cannot be modified once designed",
+    "d": "It is typically used in RISC processors"
+   },
+   "ans": "b",
+   "exp": "Microprogrammed control stores control words in a control memory (firmware), making it flexible but slower; RISC mostly uses hardwired control.",
+   "tick": "b",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "4.1",
+   "q": "In Mano's microprogrammed computer, the microinstruction is 20 bits with three 3-bit micro-operation fields. How many distinct micro-operations can be specified in total?",
+   "opts": {
+    "a": "21",
+    "b": "24",
+    "c": "8",
+    "d": "27"
+   },
+   "ans": "a",
+   "exp": "Each 3-bit field gives 8 codes, one of which (000) is no-op, so 7 × 3 = 21 micro-operations.",
+   "tick": "a",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "4.1",
+   "q": "In the same 20-bit microinstruction the address field AD is 7 bits. The size of control memory is:",
+   "opts": {
+    "a": "64 × 20",
+    "b": "256 × 20",
+    "c": "128 × 20",
+    "d": "128 × 16"
+   },
+   "ans": "c",
+   "exp": "2^{7} = 128 words, each 20 bits wide.",
+   "tick": "c",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "4.1",
+   "q": "The register that holds the address of the next microinstruction to be read from control memory is:",
+   "opts": {
+    "a": "PC",
+    "b": "SBR",
+    "c": "MAR",
+    "d": "CAR"
+   },
+   "ans": "d",
+   "exp": "The control address register (CAR) addresses the control memory; SBR stores the return address for microsubroutines.",
+   "tick": "d",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "4.1",
+   "q": "Compared with vertical microcode, horizontal microcode has:",
+   "opts": {
+    "a": "Wider microinstructions and more parallelism",
+    "b": "Narrower microinstructions requiring decoders",
+    "c": "Less parallelism and smaller control memory",
+    "d": "Encoded control fields only"
+   },
+   "ans": "a",
+   "exp": "Horizontal microcode uses one bit per control signal, so words are wide, no decoding is needed and many signals can be active together.",
+   "tick": "a",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "4.1",
+   "q": "Mapping in microprogram address sequencing means:",
+   "opts": {
+    "a": "Incrementing CAR by 1",
+    "b": "Returning from a microsubroutine",
+    "c": "Converting the opcode of a machine instruction into the starting address of its microroutine",
+    "d": "Translating virtual to physical addresses"
+   },
+   "ans": "c",
+   "exp": "The mapping logic transforms instruction opcode bits into a control memory address (e.g. 0 xxxx 00 in Mano's design).",
+   "tick": "c",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "4.1",
+   "q": "In Mano's mapping scheme (0 xxxx 00), the opcode 0110 maps to control memory address:",
+   "opts": {
+    "a": "24",
+    "b": "12",
+    "c": "6",
+    "d": "48"
+   },
+   "ans": "a",
+   "exp": "0 0110 00 = 0011000 (binary) = 24.",
+   "tick": "a",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "4.1",
+   "q": "The instruction ADD (with no address field) that pops two operands and pushes the result belongs to:",
+   "opts": {
+    "a": "One-address instruction",
+    "b": "Three-address instruction",
+    "c": "Zero-address instruction",
+    "d": "Two-address instruction"
+   },
+   "ans": "c",
+   "exp": "Stack-organized computers use zero-address instructions; operands are implied at the top of stack.",
+   "tick": "c",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "4.1",
+   "q": "In which addressing mode is the operand specified in the instruction itself?",
+   "opts": {
+    "a": "Direct",
+    "b": "Immediate",
+    "c": "Register indirect",
+    "d": "Implied"
+   },
+   "ans": "b",
+   "exp": "In immediate mode the address field contains the operand, used to initialize registers with constants.",
+   "tick": "b",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "4.1",
+   "q": "How many memory references are needed to fetch the operand in indirect addressing (after the instruction is fetched)?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "3",
+    "d": "2"
+   },
+   "ans": "d",
+   "exp": "One access reads the effective address from M[A], a second reads the operand.",
+   "tick": "d",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "4.1",
+   "q": "An instruction at address 200-201 has address field 500; PC = 202 after fetch and XR = 100. The effective address in relative mode is:",
+   "opts": {
+    "a": "702",
+    "b": "600",
+    "c": "500",
+    "d": "700"
+   },
+   "ans": "a",
+   "exp": "Relative EA = PC + A = 202 + 500 = 702 (600 would be indexed mode).",
+   "tick": "a",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "4.1",
+   "q": "In the same problem, with R1 = 400, the effective address in autodecrement mode is:",
+   "opts": {
+    "a": "400",
+    "b": "401",
+    "c": "399",
+    "d": "500"
+   },
+   "ans": "c",
+   "exp": "Autodecrement first decrements the register (400 - 1 = 399) and then uses it as the effective address.",
+   "tick": "c",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "4.1",
+   "q": "Which addressing mode is mainly used for program relocation in memory?",
+   "opts": {
+    "a": "Base register addressing",
+    "b": "Immediate addressing",
+    "c": "Indirect addressing",
+    "d": "Implied addressing"
+   },
+   "ans": "a",
+   "exp": "EA = BR + A; moving a program only requires changing the base register.",
+   "tick": "a",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "4.1",
+   "q": "A computer has 32-bit instructions and 12-bit addresses. If there are 250 two-address instructions, the maximum number of one-address instructions is:",
+   "opts": {
+    "a": "4096",
+    "b": "24576",
+    "c": "6",
+    "d": "1536"
+   },
+   "ans": "b",
+   "exp": "Opcode = 32 - 24 = 8 bits (256 codes); 6 unused codes × 2^{12} = 24,576 one-address instructions.",
+   "tick": "b",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "4.1",
+   "q": "Which of the following is NOT a characteristic of RISC?",
+   "opts": {
+    "a": "Fixed-length instruction format",
+    "b": "Load/store architecture",
+    "c": "Large number of complex addressing modes",
+    "d": "Large register file"
+   },
+   "ans": "c",
+   "exp": "RISC uses few, simple addressing modes; many complex modes are a CISC feature.",
+   "tick": "c",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "4.1",
+   "q": "In a RISC processor with overlapped register windows, G = 10, L = 10, C = 6 and W = 8. The total number of registers is:",
+   "opts": {
+    "a": "32",
+    "b": "128",
+    "c": "148",
+    "d": "138"
+   },
+   "ans": "d",
+   "exp": "Total = (L + C) × W + G = 16 × 8 + 10 = 138; each window has L + 2C + G = 32 registers.",
+   "tick": "d",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "4.1",
+   "q": "The instruction CMP differs from SUB in that CMP:",
+   "opts": {
+    "a": "Uses only immediate operands",
+    "b": "Sets the status flags without storing the difference",
+    "c": "Always clears the carry flag",
+    "d": "Branches automatically"
+   },
+   "ans": "b",
+   "exp": "Compare performs subtraction only to update the flags; the result is discarded so a following conditional branch can test it.",
+   "tick": "b",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "4.1",
+   "q": "Arithmetic shift right of the 8-bit two's complement number 1011 0100 gives:",
+   "opts": {
+    "a": "1101 1010",
+    "b": "0101 1010",
+    "c": "0110 1000",
+    "d": "1011 0101"
+   },
+   "ans": "a",
+   "exp": "Arithmetic right shift copies the sign bit: -76 becomes -38 = 1101 1010; 0101 1010 is the logical shift result.",
+   "tick": "a",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "4.2",
+   "q": "The range of numbers representable in 8-bit two's complement is:",
+   "opts": {
+    "a": "−127 to +127",
+    "b": "−128 to +127",
+    "c": "−128 to +128",
+    "d": "0 to 255"
+   },
+   "ans": "b",
+   "exp": "n-bit two's complement covers −2^{n−1} to 2^{n−1} − 1, i.e. −128 to +127; signed magnitude gives −127 to +127.",
+   "tick": "b",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "4.2",
+   "q": "In 4-bit two's complement, adding 0110 (+6) and 0101 (+5) gives:",
+   "opts": {
+    "a": "1011 with overflow",
+    "b": "1011 without overflow",
+    "c": "0001 with carry",
+    "d": "1101 with overflow"
+   },
+   "ans": "a",
+   "exp": "6 + 5 = 11 exceeds +7; the result 1011 appears negative, and carry-in to sign (1) XOR carry-out (0) = 1 signals overflow.",
+   "tick": "a",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "4.2",
+   "q": "Overflow in two's complement addition is detected when:",
+   "opts": {
+    "a": "There is a carry out of the MSB",
+    "b": "The carry into the sign bit differs from the carry out of the sign bit",
+    "c": "Both operands are negative",
+    "d": "The result is zero"
+   },
+   "ans": "b",
+   "exp": "V = C_{n} XOR C_{n−1}; a carry out alone is not overflow in two's complement.",
+   "tick": "b",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "4.2",
+   "q": "In Booth's algorithm, when Q_{0}Q_{−1} = 10 the operation performed is:",
+   "opts": {
+    "a": "A <- A + M, then shift",
+    "b": "Only arithmetic shift right",
+    "c": "A <- A − M, then arithmetic shift right",
+    "d": "Logical shift left"
+   },
+   "ans": "c",
+   "exp": "Pair 10 marks the beginning of a run of 1s, so the multiplicand is subtracted before the shift.",
+   "tick": "c",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "4.2",
+   "q": "Using Booth's algorithm with 4-bit operands, 7 × (−3) produces the 8-bit result:",
+   "opts": {
+    "a": "1110 1011",
+    "b": "0001 0101",
+    "c": "1110 1010",
+    "d": "1111 0101"
+   },
+   "ans": "a",
+   "exp": "The product −21 in 8-bit two's complement is 1110 1011 (0001 0101 is +21).",
+   "tick": "a",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "4.2",
+   "q": "Booth's algorithm is most advantageous when the multiplier contains:",
+   "opts": {
+    "a": "Alternating 1s and 0s",
+    "b": "Only zeros",
+    "c": "A single 1",
+    "d": "Long runs of consecutive 1s"
+   },
+   "ans": "d",
+   "exp": "A run of 1s needs only one subtraction and one addition; alternating bits are the worst case.",
+   "tick": "d",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "4.2",
+   "q": "In restoring division, if A − M is negative then:",
+   "opts": {
+    "a": "Q_{0} = 1 and A is unchanged",
+    "b": "Q_{0} = 0 and A is restored by adding M",
+    "c": "Division stops with overflow",
+    "d": "Q is complemented"
+   },
+   "ans": "b",
+   "exp": "A negative partial remainder means the divisor did not fit, so the quotient bit is 0 and A <- A + M restores it.",
+   "tick": "b",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "4.2",
+   "q": "Dividing 7 by 2 with the restoring algorithm (4-bit) gives:",
+   "opts": {
+    "a": "Quotient 0011, remainder 0001",
+    "b": "Quotient 0011, remainder 0000",
+    "c": "Quotient 0010, remainder 0011",
+    "d": "Quotient 0100, remainder 0001"
+   },
+   "ans": "a",
+   "exp": "7 = 2 × 3 + 1, so quotient 0011 and remainder 0001.",
+   "tick": "a",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "4.2",
+   "q": "In IEEE 754 single precision, the number of exponent bits and the bias are:",
+   "opts": {
+    "a": "11 bits, bias 1023",
+    "b": "8 bits, bias 128",
+    "c": "8 bits, bias 127",
+    "d": "7 bits, bias 63"
+   },
+   "ans": "c",
+   "exp": "Single precision has 1 sign, 8 exponent (bias 127) and 23 fraction bits; double uses 11 bits with bias 1023.",
+   "tick": "c",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "4.2",
+   "q": "The IEEE 754 single-precision representation of 5.0 is:",
+   "opts": {
+    "a": "40A00000 (hex)",
+    "b": "40500000 (hex)",
+    "c": "41200000 (hex)",
+    "d": "C0A00000 (hex)"
+   },
+   "ans": "a",
+   "exp": "5 = 1.01 × 2^{2}; E = 129 = 1000 0001; pattern 0 10000001 0100...0 = 40A00000; C0A00000 would be −5.",
+   "tick": "a",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "4.2",
+   "q": "The single-precision pattern C15A0000 (hex) represents:",
+   "opts": {
+    "a": "13.625",
+    "b": "−13.625",
+    "c": "−10.5",
+    "d": "−26.25"
+   },
+   "ans": "b",
+   "exp": "S = 1, E = 130 (true exponent 3), mantissa 1.101101, value = −1101.101 = −13.625.",
+   "tick": "b",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "4.2",
+   "q": "The single-precision pattern 41200000 (hex) represents:",
+   "opts": {
+    "a": "10.0",
+    "b": "2.5",
+    "c": "20.0",
+    "d": "9.0"
+   },
+   "ans": "a",
+   "exp": "S = 0, E = 130 so exponent 3, mantissa 1.01, value 1.01 × 2^{3} = 1010 = 10.",
+   "tick": "a",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "4.2",
+   "q": "In IEEE 754, an exponent field of all 1s with a non-zero fraction represents:",
+   "opts": {
+    "a": "Infinity",
+    "b": "Zero",
+    "c": "A denormalized number",
+    "d": "NaN"
+   },
+   "ans": "d",
+   "exp": "All-ones exponent with zero fraction is ±infinity; with a non-zero fraction it is Not-a-Number.",
+   "tick": "d",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "4.2",
+   "q": "The correct order of steps in floating point addition is:",
+   "opts": {
+    "a": "Normalize, add mantissas, align, compare exponents",
+    "b": "Compare exponents, align mantissas, add mantissas, normalize",
+    "c": "Add exponents, multiply mantissas, normalize",
+    "d": "Align, normalize, compare exponents, add"
+   },
+   "ans": "b",
+   "exp": "The smaller operand's mantissa is shifted right to equalize exponents before adding, and the result is normalized last.",
+   "tick": "b",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "4.2",
+   "q": "In a BCD adder, a correction of 0110 is added when:",
+   "opts": {
+    "a": "The binary sum is greater than 9 or a carry is produced",
+    "b": "The sum is less than 9",
+    "c": "The sum is odd",
+    "d": "Only when a carry is produced"
+   },
+   "ans": "a",
+   "exp": "Correction C = K + Z_{8}Z_{4} + Z_{8}Z_{2}, i.e. whenever the sum is 10 to 19.",
+   "tick": "a",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "4.2",
+   "q": "Adding the BCD digits 8 and 5 gives:",
+   "opts": {
+    "a": "1101",
+    "b": "0001 0101",
+    "c": "0001 0011",
+    "d": "0000 1101"
+   },
+   "ans": "c",
+   "exp": "1000 + 0101 = 1101 (>9); adding 0110 gives 1 0011, i.e. BCD 13 = 0001 0011.",
+   "tick": "c",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "4.2",
+   "q": "Which memory needs periodic refreshing?",
+   "opts": {
+    "a": "SRAM",
+    "b": "DRAM",
+    "c": "EPROM",
+    "d": "Flash"
+   },
+   "ans": "b",
+   "exp": "DRAM stores bits as charge on capacitors that leak, so it must be refreshed every few milliseconds; SRAM uses flip-flops.",
+   "tick": "b",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "4.2",
+   "q": "Cache memory is usually implemented using:",
+   "opts": {
+    "a": "SRAM",
+    "b": "DRAM",
+    "c": "EEPROM",
+    "d": "Magnetic core"
+   },
+   "ans": "a",
+   "exp": "SRAM is faster (no refresh, flip-flop based) and is used for cache, while denser DRAM is used for main memory.",
+   "tick": "a",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "4.2",
+   "q": "Which ROM is erased by exposing the chip to ultraviolet light?",
+   "opts": {
+    "a": "PROM",
+    "b": "EEPROM",
+    "c": "EPROM",
+    "d": "Flash"
+   },
+   "ans": "c",
+   "exp": "EPROM is erased as a whole chip by UV light; EEPROM and flash are erased electrically.",
+   "tick": "c",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "4.2",
+   "q": "Magnetic disk uses which access method?",
+   "opts": {
+    "a": "Sequential",
+    "b": "Random",
+    "c": "Associative",
+    "d": "Direct"
+   },
+   "ans": "d",
+   "exp": "The head jumps to the track (direct) and then waits/searches sequentially to the sector; tape is sequential and RAM is random.",
+   "tick": "d",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "4.2",
+   "q": "Retrieving a word based on part of its content rather than its address is called:",
+   "opts": {
+    "a": "Associative access",
+    "b": "Direct access",
+    "c": "Sequential access",
+    "d": "Indexed access"
+   },
+   "ans": "a",
+   "exp": "Associative (content-addressable) memory compares the key with all words in parallel, as in cache tag lookup and TLBs.",
+   "tick": "a",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "4.2",
+   "q": "A loop executing the same instructions repeatedly is an example of:",
+   "opts": {
+    "a": "Spatial locality",
+    "b": "Sequential locality only",
+    "c": "Temporal locality",
+    "d": "No locality"
+   },
+   "ans": "c",
+   "exp": "Re-accessing the same items within a short time is temporal locality; accessing neighbouring addresses is spatial locality.",
+   "tick": "c",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "4.2",
+   "q": "Main memory access time is 100 ns, cache access time is 10 ns and the hit ratio is 0.92. With simultaneous access, the average access time is:",
+   "opts": {
+    "a": "18 ns",
+    "b": "17.2 ns",
+    "c": "9.2 ns",
+    "d": "92 ns"
+   },
+   "ans": "b",
+   "exp": "T = 0.92 × 10 + 0.08 × 100 = 9.2 + 8 = 17.2 ns (hierarchical access would give 10 + 8 = 18 ns).",
+   "tick": "b",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "4.2",
+   "q": "Hit time is 1 ns, miss rate is 5% and miss penalty is 100 ns. The AMAT is:",
+   "opts": {
+    "a": "5 ns",
+    "b": "6 ns",
+    "c": "105 ns",
+    "d": "1.05 ns"
+   },
+   "ans": "b",
+   "exp": "AMAT = 1 + 0.05 × 100 = 6 ns.",
+   "tick": "b",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "4.2",
+   "q": "A byte-addressable machine has 32-bit addresses, a 64 KB direct-mapped cache and 16-byte blocks. The number of tag bits is:",
+   "opts": {
+    "a": "12",
+    "b": "18",
+    "c": "16",
+    "d": "28"
+   },
+   "ans": "c",
+   "exp": "Offset = 4 bits, lines = 64K/16 = 4096 so index = 12 bits, tag = 32 − 12 − 4 = 16.",
+   "tick": "c",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "4.2",
+   "q": "If the same 64 KB cache is made 4-way set associative, the tag field becomes:",
+   "opts": {
+    "a": "18 bits",
+    "b": "14 bits",
+    "c": "16 bits",
+    "d": "20 bits"
+   },
+   "ans": "a",
+   "exp": "Sets = 4096/4 = 1024 (10 bits), so tag = 32 − 10 − 4 = 18 bits.",
+   "tick": "a",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "4.2",
+   "q": "In a direct-mapped cache with 8 lines, main memory block 29 is placed in line:",
+   "opts": {
+    "a": "3",
+    "b": "5",
+    "c": "29",
+    "d": "7"
+   },
+   "ans": "b",
+   "exp": "Line = block mod lines = 29 mod 8 = 5.",
+   "tick": "b",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "4.2",
+   "q": "Which mapping technique does NOT require a replacement algorithm?",
+   "opts": {
+    "a": "Fully associative",
+    "b": "2-way set associative",
+    "c": "4-way set associative",
+    "d": "Direct mapping"
+   },
+   "ans": "d",
+   "exp": "In direct mapping each block has exactly one possible line, so the occupant is simply overwritten.",
+   "tick": "d",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "4.2",
+   "q": "A 4-line fully associative cache receives A, B, C, A, D, E. Using LRU, which block is replaced when E arrives?",
+   "opts": {
+    "a": "A",
+    "b": "C",
+    "c": "B",
+    "d": "D"
+   },
+   "ans": "c",
+   "exp": "Last uses: B at 2, C at 3, A at 4, D at 5, so B is least recently used (FIFO would evict A).",
+   "tick": "c",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "4.2",
+   "q": "In the write-back policy, the bit that indicates a cache block has been modified is the:",
+   "opts": {
+    "a": "Valid bit",
+    "b": "Dirty bit",
+    "c": "Parity bit",
+    "d": "Tag bit"
+   },
+   "ans": "b",
+   "exp": "The dirty (modified) bit tells the controller to write the block back to memory when it is replaced.",
+   "tick": "b",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "4.2",
+   "q": "A system has 32-bit virtual addresses, 4 KB pages and 4-byte page table entries. The size of a single-level page table is:",
+   "opts": {
+    "a": "4 MB",
+    "b": "1 MB",
+    "c": "4 KB",
+    "d": "16 MB"
+   },
+   "ans": "a",
+   "exp": "Pages = 2^{32}/2^{12} = 2^{20}; 2^{20} × 4 B = 4 MB.",
+   "tick": "a",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "4.2",
+   "q": "The phenomenon where increasing the number of page frames increases page faults under FIFO is called:",
+   "opts": {
+    "a": "Thrashing",
+    "b": "Locality",
+    "c": "Belady's anomaly",
+    "d": "Fragmentation"
+   },
+   "ans": "c",
+   "exp": "For 1,2,3,4,1,2,5,1,2,3,4,5 FIFO gives 9 faults with 3 frames but 10 with 4 frames; LRU and optimal never show this.",
+   "tick": "c",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "4.3",
+   "q": "In programmed I/O, the CPU:",
+   "opts": {
+    "a": "Is interrupted by the device when it is ready",
+    "b": "Transfers data through a DMA controller",
+    "c": "Repeatedly checks the device status until it is ready",
+    "d": "Hands the transfer to an I/O processor"
+   },
+   "ans": "c",
+   "exp": "Programmed I/O is polling: the CPU busy-waits on the status register and the module never interrupts the CPU.",
+   "tick": "c",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "4.3",
+   "q": "Which I/O technique gives the best CPU utilization for transferring a large block from disk to memory?",
+   "opts": {
+    "a": "Programmed I/O",
+    "b": "Interrupt-driven I/O",
+    "c": "Polling with software priority",
+    "d": "Direct memory access"
+   },
+   "ans": "d",
+   "exp": "DMA transfers the block directly between device and memory; the CPU only initializes the DMAC and services one completion interrupt.",
+   "tick": "d",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "4.3",
+   "q": "The DMA controller requests control of the system buses by activating:",
+   "opts": {
+    "a": "Bus Request (BR)",
+    "b": "Bus Grant (BG)",
+    "c": "Interrupt acknowledge",
+    "d": "Memory read"
+   },
+   "ans": "a",
+   "exp": "The DMAC raises BR; the CPU responds with BG after releasing the buses.",
+   "tick": "a",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "4.3",
+   "q": "In which DMA mode does the DMA controller transfer one word and then return the bus to the CPU?",
+   "opts": {
+    "a": "Burst mode",
+    "b": "Cycle stealing mode",
+    "c": "Block mode",
+    "d": "Transparent mode"
+   },
+   "ans": "b",
+   "exp": "Cycle stealing takes one bus cycle at a time, interleaving DMA and CPU bus use; burst mode keeps the bus for the whole block.",
+   "tick": "b",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "4.3",
+   "q": "A DMA controller transfers a 4 KB block over a 32-bit data bus in burst mode with 50 ns per bus cycle. The transfer time is:",
+   "opts": {
+    "a": "204.8 μs",
+    "b": "12.8 μs",
+    "c": "51.2 μs",
+    "d": "102.4 μs"
+   },
+   "ans": "c",
+   "exp": "4096 bytes / 4 bytes per cycle = 1024 cycles × 50 ns = 51.2 μs.",
+   "tick": "c",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "4.3",
+   "q": "In daisy-chain priority interrupt, the highest priority device is the one:",
+   "opts": {
+    "a": "Farthest from the CPU",
+    "b": "Nearest to the CPU on the acknowledge line",
+    "c": "With the highest vector address",
+    "d": "Chosen randomly"
+   },
+   "ans": "b",
+   "exp": "The acknowledge signal reaches the first device in the chain first; it passes it on only if it is not requesting.",
+   "tick": "b",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "4.3",
+   "q": "An interrupt that cannot be disabled by the processor is called:",
+   "opts": {
+    "a": "Vectored interrupt",
+    "b": "Software interrupt",
+    "c": "Maskable interrupt",
+    "d": "Non-maskable interrupt"
+   },
+   "ans": "d",
+   "exp": "NMI is used for critical events such as power failure and cannot be masked.",
+   "tick": "d",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "4.3",
+   "q": "Which statement about isolated (port-mapped) I/O is true?",
+   "opts": {
+    "a": "It uses special IN and OUT instructions and a separate I/O address space",
+    "b": "I/O registers share addresses with memory",
+    "c": "All memory-reference instructions can access I/O devices",
+    "d": "It reduces the memory address space available"
+   },
+   "ans": "a",
+   "exp": "Isolated I/O has separate I/O read/write lines and dedicated instructions; the other options describe memory-mapped I/O.",
+   "tick": "a",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "4.3",
+   "q": "In Flynn's classification, array processors and GPUs belong to:",
+   "opts": {
+    "a": "SISD",
+    "b": "MISD",
+    "c": "SIMD",
+    "d": "MIMD"
+   },
+   "ans": "c",
+   "exp": "One control unit broadcasts a single instruction to many processing elements that operate on different data.",
+   "tick": "c",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "4.3",
+   "q": "Which class of Flynn's taxonomy is mainly of theoretical interest with no practical general-purpose system?",
+   "opts": {
+    "a": "MISD",
+    "b": "SIMD",
+    "c": "SISD",
+    "d": "MIMD"
+   },
+   "ans": "a",
+   "exp": "MISD (multiple instructions on one data stream) has no practical commercial implementation.",
+   "tick": "a",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "4.3",
+   "q": "A multiprocessor system is classified under Flynn's taxonomy as:",
+   "opts": {
+    "a": "SISD",
+    "b": "SIMD",
+    "c": "MISD",
+    "d": "MIMD"
+   },
+   "ans": "d",
+   "exp": "Each processor executes its own program on its own data, i.e. multiple instruction and multiple data streams.",
+   "tick": "d",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "4.3",
+   "q": "A non-pipelined task takes 25 ns. A 5-segment pipeline has a 4 ns clock. The speedup for 100 tasks is approximately:",
+   "opts": {
+    "a": "5.00",
+    "b": "6.01",
+    "c": "6.25",
+    "d": "4.81"
+   },
+   "ans": "b",
+   "exp": "S = (100 × 25)/((5 + 99) × 4) = 2500/416 = 6.01; 6.25 is the limit as n → infinity.",
+   "tick": "b",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "4.3",
+   "q": "The number of clock cycles needed to execute 100 instructions on a 4-stage pipeline (no stalls) is:",
+   "opts": {
+    "a": "400",
+    "b": "104",
+    "c": "100",
+    "d": "103"
+   },
+   "ans": "d",
+   "exp": "k + n − 1 = 4 + 100 − 1 = 103 cycles.",
+   "tick": "d",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "4.3",
+   "q": "A 4-stage pipeline has stage delays 60, 50, 90 and 80 ns with 10 ns latch delay. The pipeline clock period is:",
+   "opts": {
+    "a": "100 ns",
+    "b": "90 ns",
+    "c": "70 ns",
+    "d": "290 ns"
+   },
+   "ans": "a",
+   "exp": "Clock = slowest stage + latch delay = 90 + 10 = 100 ns.",
+   "tick": "a",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "4.3",
+   "q": "The theoretical maximum speedup of a k-stage pipeline (equal stages, many tasks) is:",
+   "opts": {
+    "a": "k − 1",
+    "b": "2k",
+    "c": "k",
+    "d": "log_{2}k"
+   },
+   "ans": "c",
+   "exp": "For n → infinity, S = t_{n}/t_{p} = k t_{p}/t_{p} = k.",
+   "tick": "c",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "4.3",
+   "q": "In a pipeline, 20% of instructions are branches causing 3 stall cycles each. With ideal CPI = 1, the effective CPI is:",
+   "opts": {
+    "a": "1.2",
+    "b": "1.6",
+    "c": "3.0",
+    "d": "0.6"
+   },
+   "ans": "b",
+   "exp": "CPI = 1 + 0.2 × 3 = 1.6.",
+   "tick": "b",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "4.3",
+   "q": "The hazard in \"I1: R1 = R2 + R3; I2: R4 = R1 + R5\" is:",
+   "opts": {
+    "a": "WAR",
+    "b": "WAW",
+    "c": "Structural",
+    "d": "RAW"
+   },
+   "ans": "d",
+   "exp": "I2 reads R1, which I1 writes, so I2 must not read before I1 writes: read after write (true dependence).",
+   "tick": "d",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "4.3",
+   "q": "A structural hazard caused by instruction fetch and data access to a single memory is best solved by:",
+   "opts": {
+    "a": "Branch prediction",
+    "b": "Separate instruction and data memories (caches)",
+    "c": "Register renaming",
+    "d": "Delayed branch"
+   },
+   "ans": "b",
+   "exp": "Resource conflicts disappear when the conflicting resource is duplicated, e.g. split I-cache and D-cache.",
+   "tick": "b",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "4.3",
+   "q": "Operand forwarding (bypassing) is used to reduce:",
+   "opts": {
+    "a": "Data hazards",
+    "b": "Control hazards",
+    "c": "Structural hazards",
+    "d": "Cache misses"
+   },
+   "ans": "a",
+   "exp": "Forwarding sends an ALU result directly to the next instruction's input before write-back, avoiding RAW stalls.",
+   "tick": "a",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "4.3",
+   "q": "Using Amdahl's law, if 80% of a program is parallelizable and run on 4 processors, the speedup is:",
+   "opts": {
+    "a": "3.2",
+    "b": "4",
+    "c": "2.5",
+    "d": "5"
+   },
+   "ans": "c",
+   "exp": "S = 1/(0.2 + 0.8/4) = 1/0.4 = 2.5.",
+   "tick": "c",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "4.3",
+   "q": "In a NUMA multiprocessor:",
+   "opts": {
+    "a": "All processors have equal access time to all memory",
+    "b": "There is no shared memory at all",
+    "c": "Only one processor can access memory",
+    "d": "Access to local memory is faster than access to remote memory"
+   },
+   "ans": "d",
+   "exp": "Memory is physically distributed but logically shared, so access time depends on location; equal access time describes UMA/SMP.",
+   "tick": "d",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "4.3",
+   "q": "The number of crosspoint switches in a crossbar connecting 8 processors to 8 memory modules is:",
+   "opts": {
+    "a": "16",
+    "b": "64",
+    "c": "24",
+    "d": "12"
+   },
+   "ans": "b",
+   "exp": "A crossbar needs N × M = 8 × 8 = 64 switches; 12 is the switch count of an 8 × 8 Omega network.",
+   "tick": "b",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "4.3",
+   "q": "In a binary 3-cube, a message from node 010 to node 111 needs a minimum of:",
+   "opts": {
+    "a": "2 hops",
+    "b": "1 hop",
+    "c": "3 hops",
+    "d": "4 hops"
+   },
+   "ans": "a",
+   "exp": "010 XOR 111 = 101 has two 1s, so the route crosses two dimensions.",
+   "tick": "a",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "4.3",
+   "q": "The MESI protocol is used to solve:",
+   "opts": {
+    "a": "Page replacement",
+    "b": "Bus arbitration",
+    "c": "Cache coherence",
+    "d": "Interrupt priority"
+   },
+   "ans": "c",
+   "exp": "MESI (Modified, Exclusive, Shared, Invalid) is a snoopy write-invalidate cache coherence protocol.",
+   "tick": "c",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "4.3",
+   "q": "The hardware instruction commonly used to implement a binary semaphore in a multiprocessor is:",
+   "opts": {
+    "a": "Compare",
+    "b": "Test-and-set",
+    "c": "Rotate through carry",
+    "d": "No operation"
+   },
+   "ans": "b",
+   "exp": "Test-and-set reads and sets a memory location indivisibly (with the bus locked), giving mutual exclusion.",
+   "tick": "b",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "4.4",
+   "q": "Which of the following is NOT a typical characteristic of an embedded system?",
+   "opts": {
+    "a": "Single-functioned",
+    "b": "Tightly constrained",
+    "c": "Reactive and real-time",
+    "d": "Designed to run many diverse user applications"
+   },
+   "ans": "d",
+   "exp": "Running many diverse applications describes a general-purpose computer; embedded systems are dedicated to one function.",
+   "tick": "d",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "4.4",
+   "q": "The one-time monetary cost of designing an embedded system is called:",
+   "opts": {
+    "a": "Unit cost",
+    "b": "NRE cost",
+    "c": "Maintenance cost",
+    "d": "Recurring cost"
+   },
+   "ans": "b",
+   "exp": "Non-recurring engineering cost covers R&D, prototyping and testing; unit cost is the per-copy manufacturing cost excluding NRE.",
+   "tick": "b",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "4.4",
+   "q": "Technology A has NRE = $2,000 and unit cost = $100; technology B has NRE = $30,000 and unit cost = $30. Above how many units is B cheaper than A?",
+   "opts": {
+    "a": "300",
+    "b": "280",
+    "c": "400",
+    "d": "700"
+   },
+   "ans": "c",
+   "exp": "2000 + 100x = 30000 + 30x gives 70x = 28000, so x = 400.",
+   "tick": "c",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "4.4",
+   "q": "A product with NRE = $30,000 and unit cost = $30 is produced in 1000 units. The per-product cost is:",
+   "opts": {
+    "a": "$60",
+    "b": "$30",
+    "c": "$31",
+    "d": "$90"
+   },
+   "ans": "a",
+   "exp": "Per-product cost = 30000/1000 + 30 = 30 + 30 = $60.",
+   "tick": "a",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "4.4",
+   "q": "Using the triangle market-window model with a product life of 52 weeks, a 4-week delay causes a revenue loss of about:",
+   "opts": {
+    "a": "8%",
+    "b": "15%",
+    "c": "22%",
+    "d": "50%"
+   },
+   "ans": "c",
+   "exp": "Loss = D(3W − D)/(2W^{2}) = 4 × 74/(2 × 676) = 21.9% with W = 26.",
+   "tick": "c",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "4.4",
+   "q": "According to Moore's law (doubling every 18 months), transistor capacity grows in 6 years by a factor of:",
+   "opts": {
+    "a": "4",
+    "b": "8",
+    "c": "12",
+    "d": "16"
+   },
+   "ans": "d",
+   "exp": "72 months / 18 = 4 doublings, 2^{4} = 16.",
+   "tick": "d",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "4.4",
+   "q": "The time required to develop a system to the point that it can be released and sold to customers is:",
+   "opts": {
+    "a": "Time-to-prototype",
+    "b": "Time-to-market",
+    "c": "Turnaround time",
+    "d": "Market window"
+   },
+   "ans": "b",
+   "exp": "Time-to-market includes design, testing/certification and manufacturing setup; time-to-prototype ends at a working version.",
+   "tick": "b",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "4.4",
+   "q": "The ability to change the functionality of a system without incurring heavy NRE cost is called:",
+   "opts": {
+    "a": "Maintainability",
+    "b": "Correctness",
+    "c": "Flexibility",
+    "d": "Safety"
+   },
+   "ans": "c",
+   "exp": "Flexibility is about changing functionality cheaply; maintainability is the ability to modify the system after release.",
+   "tick": "c",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "4.4",
+   "q": "A digital circuit designed to execute exactly one program, containing no program memory, is a:",
+   "opts": {
+    "a": "Single-purpose processor",
+    "b": "General-purpose processor",
+    "c": "Application-specific instruction-set processor",
+    "d": "Microcontroller"
+   },
+   "ans": "a",
+   "exp": "An SPP is custom hardware for one function (e.g. a JPEG codec); GPPs and ASIPs are programmable and have program memory.",
+   "tick": "a",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "4.4",
+   "q": "Microcontrollers and digital signal processors are examples of:",
+   "opts": {
+    "a": "General-purpose processors",
+    "b": "Single-purpose processors",
+    "c": "ASIPs",
+    "d": "PLDs"
+   },
+   "ans": "c",
+   "exp": "They are programmable but optimized for a domain (control or signal processing), which defines an ASIP.",
+   "tick": "c",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "4.4",
+   "q": "Compared with a single-purpose processor, a general-purpose processor offers:",
+   "opts": {
+    "a": "Higher performance and lower power",
+    "b": "Higher flexibility and lower NRE cost",
+    "c": "Smaller size and higher NRE cost",
+    "d": "Longer time-to-market"
+   },
+   "ans": "b",
+   "exp": "A GPP is off-the-shelf and programmable, giving flexibility, low NRE and short time-to-market, but lower efficiency.",
+   "tick": "b",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "4.4",
+   "q": "The minimum requirement for a circuit to be called a processor is the presence of:",
+   "opts": {
+    "a": "Cache and MMU",
+    "b": "Program memory and ALU",
+    "c": "Controller and datapath",
+    "d": "Registers and I/O ports"
+   },
+   "ans": "c",
+   "exp": "Every processor (GPP, ASIP or SPP) consists of a controller and a datapath.",
+   "tick": "c",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "4.4",
+   "q": "In custom single-purpose processor design, the algorithm is first converted into a/an:",
+   "opts": {
+    "a": "FSMD (finite state machine with datapath)",
+    "b": "Netlist of transistors",
+    "c": "Assembly program",
+    "d": "Truth table only"
+   },
+   "ans": "a",
+   "exp": "The FSMD captures states with datapath operations; it is then split into a datapath and a pure FSM controller.",
+   "tick": "a",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "4.4",
+   "q": "Using one subtractor with multiplexers instead of two subtractors in the GCD datapath is an example of:",
+   "opts": {
+    "a": "State minimization",
+    "b": "Functional unit sharing (datapath optimization)",
+    "c": "State encoding",
+    "d": "Program optimization"
+   },
+   "ans": "b",
+   "exp": "Operations in different states can share a functional unit, reducing datapath size.",
+   "tick": "b",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "4.4",
+   "q": "Merging equivalent states of an FSM into a single state is called:",
+   "opts": {
+    "a": "State encoding",
+    "b": "Datapath sharing",
+    "c": "State minimization",
+    "d": "Pipelining"
+   },
+   "ans": "c",
+   "exp": "State minimization merges equivalent states; state encoding assigns binary codes to states.",
+   "tick": "c",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "4.4",
+   "q": "Using the repeated-subtraction GCD algorithm, GCD(42, 8) is:",
+   "opts": {
+    "a": "4",
+    "b": "8",
+    "c": "1",
+    "d": "2"
+   },
+   "ans": "d",
+   "exp": "(42,8) → ... → (2,8) → (2,6) → (2,4) → (2,2), so the GCD is 2.",
+   "tick": "d",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "4.4",
+   "q": "A circuit that resets the system if the software fails to restart it periodically is a:",
+   "opts": {
+    "a": "Real-time clock",
+    "b": "Watchdog timer",
+    "c": "Prescaler",
+    "d": "Counter"
+   },
+   "ans": "b",
+   "exp": "Software must \"kick\" the watchdog regularly; a hang lets it time out and reset the processor.",
+   "tick": "b",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "4.4",
+   "q": "A 16-bit timer is clocked at 1 MHz in overflow mode. The reload value for a 10 ms interval is:",
+   "opts": {
+    "a": "55,536",
+    "b": "10,000",
+    "c": "65,535",
+    "d": "45,536"
+   },
+   "ans": "a",
+   "exp": "10 ms / 1 μs = 10,000 counts; 65,536 − 10,000 = 55,536.",
+   "tick": "a",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "4.4",
+   "q": "A UART operating at 9600 baud with 8N1 framing transfers how many characters per second?",
+   "opts": {
+    "a": "1200",
+    "b": "1067",
+    "c": "960",
+    "d": "9600"
+   },
+   "ans": "c",
+   "exp": "Each character uses 1 start + 8 data + 1 stop = 10 bits; 9600/10 = 960.",
+   "tick": "c",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "4.4",
+   "q": "An 8-bit ADC with V_{ref} = 5 V receives 3 V. Its digital output (using V_{in} × 2^{n}/V_{ref}) is:",
+   "opts": {
+    "a": "128",
+    "b": "153",
+    "c": "192",
+    "d": "255"
+   },
+   "ans": "b",
+   "exp": "3 × 256/5 = 153.6, truncated to 153 (1001 1001); the step size is 19.53 mV.",
+   "tick": "b",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "4.4",
+   "q": "A stepper motor with a step angle of 1.8° needs how many full steps per revolution?",
+   "opts": {
+    "a": "100",
+    "b": "180",
+    "c": "360",
+    "d": "200"
+   },
+   "ans": "d",
+   "exp": "360/1.8 = 200 steps (400 in half-step mode).",
+   "tick": "d",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "4.4",
+   "q": "A PWM signal of 5 V amplitude with 25% duty cycle has an average voltage of:",
+   "opts": {
+    "a": "1.25 V",
+    "b": "2.5 V",
+    "c": "3.75 V",
+    "d": "0.25 V"
+   },
+   "ans": "a",
+   "exp": "Average = duty × amplitude = 0.25 × 5 = 1.25 V.",
+   "tick": "a",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "4.4",
+   "q": "Which memory has the highest write ability?",
+   "opts": {
+    "a": "Mask ROM",
+    "b": "EPROM",
+    "c": "SRAM",
+    "d": "PROM"
+   },
+   "ans": "c",
+   "exp": "The processor can write RAM and registers quickly; mask ROM is written only during fabrication.",
+   "tick": "c",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "4.4",
+   "q": "Which memory has the lowest storage permanence?",
+   "opts": {
+    "a": "DRAM",
+    "b": "SRAM",
+    "c": "Flash",
+    "d": "Mask ROM"
+   },
+   "ans": "a",
+   "exp": "DRAM begins losing bits immediately unless refreshed; SRAM holds data as long as power is on.",
+   "tick": "a",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "4.4",
+   "q": "How many 4K × 8 chips are needed to build an 8K × 16 memory?",
+   "opts": {
+    "a": "2",
+    "b": "8",
+    "c": "4",
+    "d": "16"
+   },
+   "ans": "c",
+   "exp": "(8K/4K) × (16/8) = 2 × 2 = 4 chips, with A12 driving a 1-to-2 decoder.",
+   "tick": "c",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "4.4",
+   "q": "NVRAM (battery-backed RAM) falls in which range of storage permanence?",
+   "opts": {
+    "a": "High end",
+    "b": "Middle range",
+    "c": "Lower range",
+    "d": "Low end"
+   },
+   "ans": "b",
+   "exp": "NVRAM holds bits for days to years after external power is removed, placing it in the middle range.",
+   "tick": "b",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "4.5",
+   "q": "The correctness of a real-time system depends on:",
+   "opts": {
+    "a": "Only the logical result of computation",
+    "b": "Only the speed of the processor",
+    "c": "Both the logical result and the time at which it is produced",
+    "d": "Only the amount of memory"
+   },
+   "ans": "c",
+   "exp": "A correct value delivered after its deadline is a failure in a real-time system.",
+   "tick": "c",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "4.5",
+   "q": "An airbag controller in a car is an example of a:",
+   "opts": {
+    "a": "Hard real-time system",
+    "b": "Soft real-time system",
+    "c": "Batch processing system",
+    "d": "Time-sharing system"
+   },
+   "ans": "a",
+   "exp": "Missing the deployment deadline could be fatal, so the deadline must never be missed.",
+   "tick": "a",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "4.5",
+   "q": "The most important property of an RTOS is:",
+   "opts": {
+    "a": "Maximum average throughput",
+    "b": "Rich graphical interface",
+    "c": "Fair sharing of CPU among users",
+    "d": "Deterministic, bounded response time"
+   },
+   "ans": "d",
+   "exp": "An RTOS must guarantee predictable latencies so deadlines are met; throughput and fairness are GPOS goals.",
+   "tick": "d",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "4.5",
+   "q": "Which of the following is shared among threads of the same process?",
+   "opts": {
+    "a": "Program counter",
+    "b": "Stack",
+    "c": "Code and global data (address space)",
+    "d": "Register set"
+   },
+   "ans": "c",
+   "exp": "Threads share the process's code, data and open files but each has its own PC, registers and stack.",
+   "tick": "c",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "4.5",
+   "q": "A task waiting for a semaphore to be released is in the:",
+   "opts": {
+    "a": "Ready state",
+    "b": "Blocked (waiting) state",
+    "c": "Running state",
+    "d": "Terminated state"
+   },
+   "ans": "b",
+   "exp": "A task waiting for an event or resource cannot run and is placed in the blocked state until the event occurs.",
+   "tick": "b",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "4.5",
+   "q": "In cooperative multitasking:",
+   "opts": {
+    "a": "The OS forcibly interrupts tasks at every time slice",
+    "b": "Tasks run truly in parallel on several CPUs",
+    "c": "Higher-priority tasks always preempt lower ones",
+    "d": "Each task must voluntarily give up the CPU"
+   },
+   "ans": "d",
+   "exp": "Cooperative (non-preemptive) multitasking relies on tasks yielding; a misbehaving task can hang the system.",
+   "tick": "d",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "4.5",
+   "q": "Which statement correctly distinguishes multiprocessing from multitasking?",
+   "opts": {
+    "a": "Multiprocessing gives true parallelism using several CPUs; multitasking time-shares a single CPU",
+    "b": "Multitasking requires multiple CPUs",
+    "c": "Multiprocessing is possible only on one core",
+    "d": "Both are identical"
+   },
+   "ans": "a",
+   "exp": "Multitasking simulates parallelism by fast switching, whereas multiprocessing executes simultaneously on multiple processors.",
+   "tick": "a",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "4.5",
+   "q": "Processes P1 = 24 ms, P2 = 3 ms and P3 = 3 ms arrive at t = 0 in that order. The average waiting time under FCFS is:",
+   "opts": {
+    "a": "3 ms",
+    "b": "17 ms",
+    "c": "5.67 ms",
+    "d": "10 ms"
+   },
+   "ans": "b",
+   "exp": "Waiting times 0, 24 and 27; average = 51/3 = 17 ms (SJF would give 3 ms).",
+   "tick": "b",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "4.5",
+   "q": "For the same processes (24, 3, 3 ms) under round robin with quantum 4 ms, the average waiting time is:",
+   "opts": {
+    "a": "17 ms",
+    "b": "3 ms",
+    "c": "5.67 ms",
+    "d": "7 ms"
+   },
+   "ans": "c",
+   "exp": "Schedule P1(0-4), P2(4-7), P3(7-10), P1(10-30); waits 6, 4 and 7 give 17/3 = 5.67 ms.",
+   "tick": "c",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "4.5",
+   "q": "In Rate Monotonic Scheduling, priority is assigned:",
+   "opts": {
+    "a": "Dynamically by nearest deadline",
+    "b": "Statically, higher priority to tasks with shorter periods",
+    "c": "Statically, higher priority to tasks with longer execution times",
+    "d": "In order of arrival"
+   },
+   "ans": "b",
+   "exp": "RMS is fixed priority based on rate: the shorter the period, the higher the priority; EDF is the dynamic scheme.",
+   "tick": "b",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "4.5",
+   "q": "The Liu-Layland utilization bound for RMS with 3 tasks is approximately:",
+   "opts": {
+    "a": "0.693",
+    "b": "0.828",
+    "c": "1.000",
+    "d": "0.780"
+   },
+   "ans": "d",
+   "exp": "n(2^{1/n} − 1) = 3(1.26 − 1) = 0.780; 0.828 is for 2 tasks and 0.693 is the limit for infinitely many.",
+   "tick": "d",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "4.5",
+   "q": "Tasks with (C, T) = (1, 4), (1, 5) and (2, 10) have total CPU utilization:",
+   "opts": {
+    "a": "0.65",
+    "b": "0.45",
+    "c": "0.85",
+    "d": "1.25"
+   },
+   "ans": "a",
+   "exp": "U = 1/4 + 1/5 + 2/10 = 0.25 + 0.2 + 0.2 = 0.65, which is below the 3-task RMS bound 0.780.",
+   "tick": "a",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "4.5",
+   "q": "A set of independent periodic tasks on a single processor is schedulable under EDF if and only if:",
+   "opts": {
+    "a": "U ≤ 0.693",
+    "b": "U ≤ n(2^{1/n} − 1)",
+    "c": "U ≤ 1",
+    "d": "U ≤ 0.5"
+   },
+   "ans": "c",
+   "exp": "EDF is optimal on a uniprocessor and can use up to 100% of the CPU.",
+   "tick": "c",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "4.5",
+   "q": "A counting semaphore is initialized to 7. Then 20 P (wait) and 15 V (signal) operations are performed. Its final value is:",
+   "opts": {
+    "a": "2",
+    "b": "12",
+    "c": "42",
+    "d": "−2"
+   },
+   "ans": "a",
+   "exp": "Final value = 7 − 20 + 15 = 2.",
+   "tick": "a",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "4.5",
+   "q": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+   "opts": {
+    "a": "Mutual exclusion",
+    "b": "Hold and wait",
+    "c": "Circular wait",
+    "d": "Preemption of resources"
+   },
+   "ans": "d",
+   "exp": "The condition is NO preemption; allowing preemption breaks deadlock.",
+   "tick": "d",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "4.5",
+   "q": "A high-priority task blocked by a medium-priority task because a low-priority task holds a shared mutex is the problem of:",
+   "opts": {
+    "a": "Starvation by aging",
+    "b": "Priority inversion",
+    "c": "Thrashing",
+    "d": "Convoy effect"
+   },
+   "ans": "b",
+   "exp": "This is priority inversion, solved by priority inheritance or priority ceiling protocols.",
+   "tick": "b",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "4.5",
+   "q": "Unlike a binary semaphore, a mutex:",
+   "opts": {
+    "a": "Can take values greater than 1",
+    "b": "Can be released only by the task that acquired it (ownership)",
+    "c": "Cannot be used for mutual exclusion",
+    "d": "Is used only inside ISRs"
+   },
+   "ans": "b",
+   "exp": "A mutex has an owner, which enables priority inheritance and recursive locking; a binary semaphore may be given by any task or ISR.",
+   "tick": "b",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "4.5",
+   "q": "Software that translates OS read/write requests into low-level commands for a specific hardware device is a:",
+   "opts": {
+    "a": "Compiler",
+    "b": "Loader",
+    "c": "Device driver",
+    "d": "Scheduler"
+   },
+   "ans": "c",
+   "exp": "A device driver acts as the intermediary between the OS and the hardware, also handling device interrupts.",
+   "tick": "c",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "4.5",
+   "q": "Which is an example of a closed-loop control system?",
+   "opts": {
+    "a": "Automatic oven temperature control using a thermostat",
+    "b": "Electric toaster with a fixed timer",
+    "c": "A pressure display read by a plant operator who adjusts a valve",
+    "d": "A traffic light with fixed timing"
+   },
+   "ans": "a",
+   "exp": "The oven measures temperature and feeds it back to correct the heater; the others have no automatic feedback.",
+   "tick": "a",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "4.5",
+   "q": "The main advantage of closed-loop over open-loop control is:",
+   "opts": {
+    "a": "Lower cost and fewer components",
+    "b": "No possibility of instability",
+    "c": "Reduced effect of disturbances and smaller tracking error",
+    "d": "No need for sensors"
+   },
+   "ans": "c",
+   "exp": "Feedback corrects errors caused by disturbances and parameter changes, at the cost of sensors and possible instability.",
+   "tick": "c",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "4.5",
+   "q": "The time taken by the response to rise from 10% to 90% of its final value is the:",
+   "opts": {
+    "a": "Settling time",
+    "b": "Peak time",
+    "c": "Rise time",
+    "d": "Delay time"
+   },
+   "ans": "c",
+   "exp": "Rise time is the 10%-90% interval; settling time is when the output stays within a 2% or 5% band.",
+   "tick": "c",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "4.5",
+   "q": "In a PID controller, the term that eliminates steady-state error is the:",
+   "opts": {
+    "a": "Proportional term",
+    "b": "Integral term",
+    "c": "Derivative term",
+    "d": "Feed-forward term"
+   },
+   "ans": "b",
+   "exp": "The integral accumulates error until it is driven to zero; P alone leaves an offset and D does not affect steady state.",
+   "tick": "b",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "4.5",
+   "q": "Increasing the derivative gain K_{d} mainly:",
+   "opts": {
+    "a": "Reduces overshoot and improves damping",
+    "b": "Eliminates steady-state error",
+    "c": "Increases rise time drastically",
+    "d": "Removes measurement noise"
+   },
+   "ans": "a",
+   "exp": "Derivative action reacts to the rate of change of error, damping the response; it actually amplifies noise.",
+   "tick": "a",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "4.5",
+   "q": "Using Ziegler-Nichols ultimate-gain tuning with K_{u} = 10 and P_{u} = 2 s, the PID proportional gain and derivative time are:",
+   "opts": {
+    "a": "K_{p} = 5, T_{d} = 0.5 s",
+    "b": "K_{p} = 4.5, T_{d} = 1 s",
+    "c": "K_{p} = 10, T_{d} = 2 s",
+    "d": "K_{p} = 6, T_{d} = 0.25 s"
+   },
+   "ans": "d",
+   "exp": "K_{p} = 0.6K_{u} = 6 and T_{d} = P_{u}/8 = 0.25 s (T_{i} = P_{u}/2 = 1 s).",
+   "tick": "d",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "4.5",
+   "q": "Integral windup in a PID controller occurs when:",
+   "opts": {
+    "a": "The derivative term is too large",
+    "b": "The sampling period is too short",
+    "c": "The actuator saturates while the integral keeps accumulating error",
+    "d": "The proportional gain is zero"
+   },
+   "ans": "c",
+   "exp": "During saturation the integral grows without effect, causing large overshoot later; clamping (anti-windup) prevents it.",
+   "tick": "c",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "4.6",
+   "q": "VHDL stands for:",
+   "opts": {
+    "a": "Very High Density Logic",
+    "b": "VHSIC Hardware Description Language",
+    "c": "Variable Hardware Design Language",
+    "d": "Virtual Hardware Description Logic"
+   },
+   "ans": "b",
+   "exp": "VHDL = VHSIC Hardware Description Language, where VHSIC means Very High Speed Integrated Circuit.",
+   "tick": "b",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "4.6",
+   "q": "In VHDL, the part of a design that describes its external interface (ports) is the:",
+   "opts": {
+    "a": "Architecture",
+    "b": "Package",
+    "c": "Entity",
+    "d": "Process"
+   },
+   "ans": "c",
+   "exp": "The entity declares the name, ports and generics; the architecture describes the internal behaviour or structure.",
+   "tick": "c",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "4.6",
+   "q": "In VHDL, comments begin with:",
+   "opts": {
+    "a": "//",
+    "b": "#",
+    "c": "/*",
+    "d": "--"
+   },
+   "ans": "d",
+   "exp": "Two adjacent hyphens start a comment that runs to the end of the line.",
+   "tick": "d",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "4.6",
+   "q": "Which statement about VHDL is true?",
+   "opts": {
+    "a": "Keywords and identifiers are case insensitive",
+    "b": "It can only simulate, not synthesize, designs",
+    "c": "All statements in an architecture execute sequentially",
+    "d": "It is a programming language for microcontrollers"
+   },
+   "ans": "a",
+   "exp": "VHDL is case insensitive, is both simulatable and synthesizable, and statements in an architecture are concurrent.",
+   "tick": "a",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "4.6",
+   "q": "How many values does the IEEE std_logic type have?",
+   "opts": {
+    "a": "2",
+    "b": "4",
+    "c": "9",
+    "d": "16"
+   },
+   "ans": "c",
+   "exp": "U, X, 0, 1, Z, W, L, H and - (don't care).",
+   "tick": "c",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "4.6",
+   "q": "The std_logic value 'Z' represents:",
+   "opts": {
+    "a": "Uninitialized",
+    "b": "Forcing unknown",
+    "c": "Don't care",
+    "d": "High impedance"
+   },
+   "ans": "d",
+   "exp": "'Z' models a tri-state output in high-impedance state; 'U' is uninitialized and 'X' forcing unknown.",
+   "tick": "d",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "4.6",
+   "q": "Which assignment operator is used for a VHDL variable?",
+   "opts": {
+    "a": "<=",
+    "b": ":=",
+    "c": "=>",
+    "d": "=="
+   },
+   "ans": "b",
+   "exp": "Variables use := and update immediately; signals use <= and update after a delta delay; => is used in port maps and case choices.",
+   "tick": "b",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "4.6",
+   "q": "A port that is an output but whose value can also be read inside the architecture is declared with mode:",
+   "opts": {
+    "a": "buffer",
+    "b": "in",
+    "c": "out",
+    "d": "linkage"
+   },
+   "ans": "a",
+   "exp": "Mode buffer allows reading back the output internally (in VHDL-93 an out port cannot be read); inout is used for bidirectional buses.",
+   "tick": "a",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "4.6",
+   "q": "A VHDL process is executed whenever:",
+   "opts": {
+    "a": "The simulation starts only",
+    "b": "A signal in its sensitivity list changes",
+    "c": "Any variable in the design changes",
+    "d": "A constant is updated"
+   },
+   "ans": "b",
+   "exp": "The sensitivity list defines the signals that trigger the process (or wait statements are used instead).",
+   "tick": "b",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "4.6",
+   "q": "Which of the following is a concurrent statement in VHDL?",
+   "opts": {
+    "a": "if-then-else",
+    "b": "case-when",
+    "c": "for loop",
+    "d": "with-select (selected signal assignment)"
+   },
+   "ans": "d",
+   "exp": "with-select and when-else are concurrent; if, case and loop statements are sequential and allowed only inside processes or subprograms.",
+   "tick": "d",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "4.6",
+   "q": "Describing a design as interconnected components using port map is the:",
+   "opts": {
+    "a": "Structural modelling style",
+    "b": "Dataflow modelling style",
+    "c": "Behavioural modelling style",
+    "d": "Algorithmic style"
+   },
+   "ans": "a",
+   "exp": "Structural style instantiates components and wires them; dataflow uses concurrent equations; behavioural uses processes.",
+   "tick": "a",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "4.6",
+   "q": "In a combinational process, omitting an input signal from the sensitivity list or not assigning an output in every branch may cause:",
+   "opts": {
+    "a": "Faster hardware",
+    "b": "Synthesis of unintended latches",
+    "c": "Automatic pipelining",
+    "d": "A compile error always"
+   },
+   "ans": "b",
+   "exp": "Incomplete assignment means the output must hold its old value, so the synthesizer infers memory (a latch).",
+   "tick": "b",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "4.6",
+   "q": "In the D flip-flop code below, what kind of reset is implemented?\n```\nprocess (clk, rst)\nbegin\n    if rst = '1' then Q <= '0';\n    elsif rising_edge(clk) then Q <= D;\n    end if;\nend process;\n```",
+   "opts": {
+    "a": "Synchronous reset",
+    "b": "No reset",
+    "c": "Asynchronous reset",
+    "d": "Clock-gated reset"
+   },
+   "ans": "c",
+   "exp": "rst is tested before and independently of the clock edge and is in the sensitivity list, so it acts immediately (asynchronous).",
+   "tick": "c",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "4.6",
+   "q": "For 4-bit signed operands a = 0111 and b = 0001 in VHDL numeric_std, a + b gives:",
+   "opts": {
+    "a": "1000 with signed overflow",
+    "b": "1000 without overflow",
+    "c": "01000 (5 bits)",
+    "d": "0110"
+   },
+   "ans": "a",
+   "exp": "The n-bit sum wraps to 1000 (−8); two positive operands giving a negative result indicates overflow.",
+   "tick": "a",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "4.6",
+   "q": "To capture the carry when adding two 4-bit unsigned numbers in VHDL, one should:",
+   "opts": {
+    "a": "Use std_logic_vector without conversion",
+    "b": "Declare the result as boolean",
+    "c": "Use a variable instead of a signal",
+    "d": "Extend both operands by one bit, e.g. ('0' & a) + ('0' & b)"
+   },
+   "ans": "d",
+   "exp": "numeric_std returns a result as wide as the widest operand, so widening to 5 bits keeps the carry as bit 4.",
+   "tick": "d",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "4.6",
+   "q": "In a Moore machine the output depends on:",
+   "opts": {
+    "a": "Present inputs only",
+    "b": "Present state only",
+    "c": "Present state and present inputs",
+    "d": "Next state only"
+   },
+   "ans": "b",
+   "exp": "Moore outputs are a function of state alone (glitch-free); Mealy outputs depend on state and inputs.",
+   "tick": "b",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "4.6",
+   "q": "In VHDL, pipelining is implemented by:",
+   "opts": {
+    "a": "Using variables instead of signals",
+    "b": "Removing the clock from the design",
+    "c": "Inserting clocked registers between logic stages",
+    "d": "Writing all logic in one combinational process"
+   },
+   "ans": "c",
+   "exp": "Registers (flip-flops) between stages hold intermediate results and advance them each clock cycle.",
+   "tick": "c",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "4.6",
+   "q": "A combinational path consists of a multiplier (8 ns) followed by an adder (4 ns). After splitting it into a 2-stage pipeline (ignoring register delay), the maximum clock frequency is:",
+   "opts": {
+    "a": "83.3 MHz",
+    "b": "250 MHz",
+    "c": "62.5 MHz",
+    "d": "125 MHz"
+   },
+   "ans": "d",
+   "exp": "The clock is limited by the slowest stage, 8 ns, giving 125 MHz; unpipelined it would be 12 ns (83.3 MHz).",
+   "tick": "d",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "4.6",
+   "q": "Which IC technology has the highest NRE cost but the best performance, power and size?",
+   "opts": {
+    "a": "Full-custom ASIC",
+    "b": "Gate array",
+    "c": "FPGA",
+    "d": "CPLD"
+   },
+   "ans": "a",
+   "exp": "Every layer is optimized in full-custom design, giving the best metrics at the highest NRE and longest time-to-market.",
+   "tick": "a",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "4.6",
+   "q": "In a gate array (semi-custom) ASIC, the layers customized for a particular design are:",
+   "opts": {
+    "a": "All layers",
+    "b": "None, it is field programmable",
+    "c": "Only the metal interconnect layers",
+    "d": "Only the diffusion layers"
+   },
+   "ans": "c",
+   "exp": "Transistors are prefabricated in an array; only the routing (metal) layers are designed, reducing NRE and turnaround time.",
+   "tick": "c",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "4.6",
+   "q": "A PAL device has:",
+   "opts": {
+    "a": "Programmable AND array and fixed OR array",
+    "b": "Fixed AND array and programmable OR array",
+    "c": "Programmable AND and programmable OR arrays",
+    "d": "Only lookup tables"
+   },
+   "ans": "a",
+   "exp": "PAL = programmable AND, fixed OR; PLA has both programmable; PROM has a fixed AND (decoder) and programmable OR.",
+   "tick": "a",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "4.6",
+   "q": "How many configuration bits are stored in a 4-input lookup table (LUT) of an FPGA?",
+   "opts": {
+    "a": "4",
+    "b": "8",
+    "c": "16",
+    "d": "32"
+   },
+   "ans": "c",
+   "exp": "A k-input LUT stores 2^{k} bits, so a 4-input LUT has 16 bits and can realize any function of 4 variables.",
+   "tick": "c",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "4.6",
+   "q": "Which statement about FPGAs and CPLDs is correct?",
+   "opts": {
+    "a": "CPLDs have higher logic capacity than FPGAs",
+    "b": "FPGAs are typically SRAM-based and must be configured at power-up, while CPLDs are non-volatile",
+    "c": "FPGAs have more predictable timing than CPLDs",
+    "d": "CPLDs are built from LUT-based logic blocks"
+   },
+   "ans": "b",
+   "exp": "Most FPGAs store configuration in volatile SRAM; CPLDs use EEPROM/flash, are instant-on and have predictable timing.",
+   "tick": "b",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "4.6",
+   "q": "For a low-volume product that must reach the market quickly and may need design changes, the most suitable IC technology is:",
+   "opts": {
+    "a": "Full-custom ASIC",
+    "b": "Standard cell ASIC",
+    "c": "Gate array",
+    "d": "FPGA"
+   },
+   "ans": "d",
+   "exp": "FPGAs have negligible NRE, shortest time-to-market and are reprogrammable; their higher unit cost matters little at low volume.",
+   "tick": "d",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "4.6",
+   "q": "The step that converts an HDL description into a gate-level netlist is called:",
+   "opts": {
+    "a": "Synthesis",
+    "b": "Simulation",
+    "c": "Place and route",
+    "d": "Bitstream generation"
+   },
+   "ans": "a",
+   "exp": "Synthesis maps RTL code to gates; place and route then positions and connects them on the target device.",
+   "tick": "a",
+   "practice_book_no": 167
+  }
+ ],
+ "file": "Chapter_04_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_04_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_04_MCQ_Without_Answers.pdf"
+}

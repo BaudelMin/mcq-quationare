@@ -1,0 +1,4247 @@
+{
+ "chapter": "03",
+ "title": "Programming Language and Its Applications",
+ "subchapters": {
+  "3.1": "Introduction to C Programming",
+  "3.2": "Pointers, Structures and Data Files in C",
+  "3.3": "C++ Language Constructs with Objects and Classes",
+  "3.4": "Operator Overloading and Inheritance",
+  "3.5": "Polymorphism, Virtual Functions and File Handling in C++",
+  "3.6": "Templates, STL and Exception Handling"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "3.1",
+   "q": "Which of the following is NOT a valid variable declaration in C?",
+   "opts": {
+    "a": "int _a3;",
+    "b": "int a_3;",
+    "c": "int 3_a;",
+    "d": "int _3a;"
+   },
+   "ans": "c",
+   "exp": "An identifier cannot begin with a digit; it must start with a letter or underscore.",
+   "tick": "c",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "3.1",
+   "q": "Which of the following cannot be used as a variable name in C?",
+   "opts": {
+    "a": "true",
+    "b": "volatile",
+    "c": "friend",
+    "d": "export"
+   },
+   "ans": "b",
+   "exp": "volatile is one of the 32 C keywords; true, friend and export are not C keywords.",
+   "tick": "b",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "3.1",
+   "q": "Which of the following is a valid C declaration?",
+   "opts": {
+    "a": "int my_num = 100,000;",
+    "b": "int my num = 1000;",
+    "c": "int $my_num = 10000;",
+    "d": "int my_num = 100000;"
+   },
+   "ans": "d",
+   "exp": "Commas inside numeric constants, spaces in identifiers and the $ character are not allowed.",
+   "tick": "d",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "3.1",
+   "q": "What is `short int` in C?",
+   "opts": {
+    "a": "A basic data type of C",
+    "b": "Only a qualifier",
+    "c": "short is a qualifier and int is the basic data type",
+    "d": "A derived data type"
+   },
+   "ans": "c",
+   "exp": "short is a size qualifier applied to the basic type int.",
+   "tick": "c",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int y = 10000;\n    int y = 34;\n    printf(\"Hello World! %d\\n\", y);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Hello World! 34",
+    "b": "Compile-time error",
+    "c": "Hello World! 10000",
+    "d": "Hello World! followed by a junk value"
+   },
+   "ans": "b",
+   "exp": "The variable y is redefined in the same scope, which is a compile-time error.",
+   "tick": "b",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    float x = 'a';\n    printf(\"%f\", x);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "a",
+    "b": "97.000000",
+    "c": "a.000000",
+    "d": "Run-time error"
+   },
+   "ans": "b",
+   "exp": "The character 'a' has ASCII value 97, which is converted to float and printed with six decimals.",
+   "tick": "b",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int const k = 5;\n    k++;\n    printf(\"k is %d\", k);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "k is 6",
+    "b": "Error because const cannot follow int",
+    "c": "Error because a constant variable cannot be changed",
+    "d": "k is 5"
+   },
+   "ans": "c",
+   "exp": "`int const` is the same as `const int`; incrementing a read-only variable is a compile-time error.",
+   "tick": "c",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "3.1",
+   "q": "Which statement about the size of data types is correct?",
+   "opts": {
+    "a": "char < int < double (generally)",
+    "b": "int > char > float",
+    "c": "char > int > float",
+    "d": "double > char > int"
+   },
+   "ans": "a",
+   "exp": "sizeof(char) is 1 and is never larger than int, while double is usually the largest of the three.",
+   "tick": "a",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int x = 5 % 2 * 3 / 2;\n    printf(\"Value of x is %d\", x);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Value of x is 2",
+    "b": "Value of x is 3",
+    "c": "Value of x is 1",
+    "d": "Compile-time error"
+   },
+   "ans": "c",
+   "exp": "%, * and / associate left to right: 5%2 = 1, 1*3 = 3, 3/2 = 1 (integer division).",
+   "tick": "c",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int a = 10, b = 5, c = 5;\n    int d;\n    d = a == (b + c);\n    printf(\"%d\", d);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1",
+    "b": "10",
+    "c": "5",
+    "d": "Syntax error"
+   },
+   "ans": "a",
+   "exp": "b + c = 10, so a == 10 is true and a true relational expression evaluates to 1.",
+   "tick": "a",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int b = 6, c = 7;\n    int a = ++b + c--;\n    printf(\"%d %d %d\", a, b, c);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "13 7 6",
+    "b": "14 7 7",
+    "c": "13 6 6",
+    "d": "14 7 6"
+   },
+   "ans": "d",
+   "exp": "++b makes b = 7 and supplies 7; c-- supplies 7 then c becomes 6; a = 7 + 7 = 14.",
+   "tick": "d",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "3.1",
+   "q": "Which of the following operators has right-to-left associativity?",
+   "opts": {
+    "a": "<=",
+    "b": "+=",
+    "c": "<<",
+    "d": "=="
+   },
+   "ans": "b",
+   "exp": "Assignment operators (including compound ones like +=) associate right to left.",
+   "tick": "b",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "3.1",
+   "q": "The statement `e = a * b + c / d * f;` is equivalent to:",
+   "opts": {
+    "a": "e = (a * (b + (c / (d * f))));",
+    "b": "e = ((a * b) + (c / (d * f)));",
+    "c": "e = ((a * b) + ((c / d) * f));",
+    "d": "e = (a * (b + ((c / d) * f)));"
+   },
+   "ans": "c",
+   "exp": "* and / bind tighter than + and associate left to right, so c / d is computed before multiplying by f.",
+   "tick": "c",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int a = 0, b = 5;\n    if (a && ++b)\n        printf(\"Yes \");\n    printf(\"%d\", b);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Yes 6",
+    "b": "5",
+    "c": "6",
+    "d": "Yes 5"
+   },
+   "ans": "b",
+   "exp": "Since a is 0, && short-circuits and ++b is never evaluated; the if body is skipped.",
+   "tick": "b",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "3.1",
+   "q": "What is the output of `printf(\"%d\", 5 > 3 > 1);`?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "3",
+    "d": "Compile-time error"
+   },
+   "ans": "a",
+   "exp": "5 > 3 gives 1, then 1 > 1 gives 0; relational operators do not chain as in algebra.",
+   "tick": "a",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    printf(\"%d %d %d\", 5 & 3, 5 | 3, 5 ^ 3);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1 7 6",
+    "b": "1 7 2",
+    "c": "0 8 6",
+    "d": "3 5 1"
+   },
+   "ans": "a",
+   "exp": "0101 & 0011 = 0001 (1), 0101 | 0011 = 0111 (7), 0101 ^ 0011 = 0110 (6).",
+   "tick": "a",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\n#define SQ(x) x*x\nint main() {\n    printf(\"%d\", SQ(2+3));\n    return 0;\n}\n```",
+   "opts": {
+    "a": "25",
+    "b": "13",
+    "c": "11",
+    "d": "10"
+   },
+   "ans": "c",
+   "exp": "The macro expands textually to 2+3*2+3 = 2 + 6 + 3 = 11.",
+   "tick": "c",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "3.1",
+   "q": "What is the output of `printf(\"[%-6d]\", 42);`?",
+   "opts": {
+    "a": "[ 42]",
+    "b": "[42 ]",
+    "c": "[000042]",
+    "d": "[42]"
+   },
+   "ans": "b",
+   "exp": "The - flag left-justifies 42 in a field of width 6, padding with four spaces on the right.",
+   "tick": "b",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "3.1",
+   "q": "Given `int a, b; scanf(\"%3d %4d\", &a, &b);` with input `12345 6789`, the values stored are:",
+   "opts": {
+    "a": "a = 123, b = 45",
+    "b": "a = 12345, b = 6789",
+    "c": "a = 123, b = 6789",
+    "d": "a = 12, b = 345"
+   },
+   "ans": "a",
+   "exp": "%3d takes only \"123\"; the remaining \"45\" is read by %4d before the space.",
+   "tick": "a",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int x = 5;\n    if (x < 1)\n        printf(\"hello\");\n    if (x == 5)\n        printf(\"hi\");\n    else\n        printf(\"no\");\n    return 0;\n}\n```",
+   "opts": {
+    "a": "hello",
+    "b": "hellohi",
+    "c": "no",
+    "d": "hi"
+   },
+   "ans": "d",
+   "exp": "The first if fails; the second if is true so \"hi\" is printed and its else is skipped.",
+   "tick": "d",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint x;\nint main() {\n    if (x)\n        printf(\"hi\");\n    else\n        printf(\"how are u\");\n    return 0;\n}\n```",
+   "opts": {
+    "a": "hi",
+    "b": "how are u",
+    "c": "Compile-time error",
+    "d": "Garbage output"
+   },
+   "ans": "b",
+   "exp": "A global int is automatically initialized to 0, so the condition is false.",
+   "tick": "b",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int n = 2;\n    switch (n) {\n        case 1: printf(\"A\");\n        case 2: printf(\"B\");\n        case 3: printf(\"C\"); break;\n        default: printf(\"D\");\n    }\n    return 0;\n}\n```",
+   "opts": {
+    "a": "B",
+    "b": "BCD",
+    "c": "BC",
+    "d": "ABC"
+   },
+   "ans": "c",
+   "exp": "Execution starts at case 2 and falls through to case 3 until break.",
+   "tick": "c",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "3.1",
+   "q": "Which data type CANNOT be used as a switch expression?",
+   "opts": {
+    "a": "char",
+    "b": "long",
+    "c": "int",
+    "d": "float"
+   },
+   "ans": "d",
+   "exp": "The switch expression must be of an integral type; floating values are not allowed.",
+   "tick": "d",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    double k;\n    for (k = 0.0; k < 3.0; k++)\n        printf(\"Hello \");\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Hello printed infinitely",
+    "b": "Hello printed twice",
+    "c": "Hello printed thrice",
+    "d": "Run-time error"
+   },
+   "ans": "c",
+   "exp": "k takes values 0.0, 1.0 and 2.0; a double loop counter is legal.",
+   "tick": "c",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int k = 0;\n    for (k < 3; k++)\n        printf(\"Hello\");\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Compile-time error",
+    "b": "Hello printed thrice",
+    "c": "Nothing",
+    "d": "Varies"
+   },
+   "ans": "a",
+   "exp": "A for header needs two semicolons; `for (k < 3; k++)` is a syntax error.",
+   "tick": "a",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int i = 10;\n    do {\n        printf(\"%d \", i);\n        i++;\n    } while (i < 5);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Nothing",
+    "b": "10",
+    "c": "10 11 12 13 14",
+    "d": "Infinite loop"
+   },
+   "ans": "b",
+   "exp": "do-while is exit-controlled, so the body runs once before the false condition is tested.",
+   "tick": "b",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int i;\n    for (i = 1; i <= 7; i++) {\n        if (i % 2 == 0) continue;\n        if (i == 7) break;\n        printf(\"%d\", i);\n    }\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1357",
+    "b": "246",
+    "c": "135",
+    "d": "1234567"
+   },
+   "ans": "c",
+   "exp": "Even values are skipped by continue; at i = 7 the loop breaks before printing.",
+   "tick": "c",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int i;\n    for (i = 0; i < 5; i++);\n    printf(\"%d\", i);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "01234",
+    "b": "4",
+    "c": "0",
+    "d": "5"
+   },
+   "ans": "d",
+   "exp": "The semicolon makes the loop body empty; the loop ends when i becomes 5, which is printed once.",
+   "tick": "d",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "3.1",
+   "q": "Which keyword skips the rest of the current iteration only?",
+   "opts": {
+    "a": "break",
+    "b": "return",
+    "c": "continue",
+    "d": "goto"
+   },
+   "ans": "c",
+   "exp": "continue transfers control to the next iteration without terminating the loop.",
+   "tick": "c",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    printf(\"before continue \");\n    continue;\n    printf(\"after continue\\n\");\n    return 0;\n}\n```",
+   "opts": {
+    "a": "before continue after continue",
+    "b": "before continue",
+    "c": "after continue",
+    "d": "Compile-time error"
+   },
+   "ans": "d",
+   "exp": "continue may appear only inside a loop; using it elsewhere is a compile-time error.",
+   "tick": "d",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "3.1",
+   "q": "Which loop is most suitable when the body must execute first and the condition is tested afterwards?",
+   "opts": {
+    "a": "do-while loop",
+    "b": "while loop",
+    "c": "for loop",
+    "d": "None of these"
+   },
+   "ans": "a",
+   "exp": "do-while is exit-controlled and guarantees at least one execution.",
+   "tick": "a",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "3.1",
+   "q": "The infinite loop `for(;;)` can be terminated by:",
+   "opts": {
+    "a": "continue",
+    "b": "break",
+    "c": "a semicolon",
+    "d": "It can never be terminated"
+   },
+   "ans": "b",
+   "exp": "break exits the nearest enclosing loop; return or exit() would also work but continue would not.",
+   "tick": "b",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nvoid foo();\nint main() {\n    printf(\"1 \");\n    foo();\n    return 0;\n}\nvoid foo() {\n    printf(\"2 \");\n}\n```",
+   "opts": {
+    "a": "1 2",
+    "b": "Compile-time error",
+    "c": "1 2 1 2",
+    "d": "2 1"
+   },
+   "ans": "a",
+   "exp": "The prototype allows foo to be defined after main; main prints 1 then calls foo which prints 2.",
+   "tick": "a",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nvoid foo() {\n    return 1;\n}\nint main() {\n    int x = 0;\n    x = foo();\n    printf(\"%d\", x);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1",
+    "b": "0",
+    "c": "Compile-time error",
+    "d": "Run-time error"
+   },
+   "ans": "c",
+   "exp": "A void function cannot return a value, and its result cannot be assigned to x.",
+   "tick": "c",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "3.1",
+   "q": "What is the return type of the library function sqrt()?",
+   "opts": {
+    "a": "int",
+    "b": "float",
+    "c": "double",
+    "d": "Depends on the argument type"
+   },
+   "ans": "c",
+   "exp": "sqrt() (and pow()) in math.h take and return double.",
+   "tick": "c",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "3.1",
+   "q": "Which keyword is used to come out of a recursive function call?",
+   "opts": {
+    "a": "break",
+    "b": "continue",
+    "c": "exit only",
+    "d": "return"
+   },
+   "ans": "d",
+   "exp": "return passes control back to the caller, ending the current recursive call.",
+   "tick": "d",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nvoid f(void) {\n    static int c = 0;\n    c++;\n    printf(\"%d\", c);\n}\nint main() {\n    f(); f(); f();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "111",
+    "b": "123",
+    "c": "000",
+    "d": "012"
+   },
+   "ans": "b",
+   "exp": "A static local is initialized only once and keeps its value between calls: 1, 2, 3.",
+   "tick": "b",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint f(int n) {\n    if (n <= 1) return 1;\n    return n * f(n - 1);\n}\nint main() {\n    printf(\"%d\", f(4));\n    return 0;\n}\n```",
+   "opts": {
+    "a": "10",
+    "b": "4",
+    "c": "120",
+    "d": "24"
+   },
+   "ans": "d",
+   "exp": "f(4) = 4 × 3 × 2 × 1 = 24.",
+   "tick": "d",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nvoid swap(int p, int q) { int t = p; p = q; q = t; }\nint main() {\n    int x = 2, y = 3;\n    swap(x, y);\n    printf(\"%d %d\", x, y);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "3 2",
+    "b": "2 3",
+    "c": "2 2",
+    "d": "3 3"
+   },
+   "ans": "b",
+   "exp": "Arguments are passed by value, so swapping the copies does not affect x and y.",
+   "tick": "b",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "3.1",
+   "q": "Global variables have which linkage by default?",
+   "opts": {
+    "a": "Internal",
+    "b": "No linkage",
+    "c": "External",
+    "d": "Register"
+   },
+   "ans": "c",
+   "exp": "Global variables (and functions) are external by default and can be referenced from other files using extern.",
+   "tick": "c",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "3.1",
+   "q": "What are the elements of the array after `int array[5] = {5};`?",
+   "opts": {
+    "a": "5, 5, 5, 5, 5",
+    "b": "5, garbage, garbage, garbage, garbage",
+    "c": "5, 0, 0, 0, 0",
+    "d": "garbage, garbage, garbage, garbage, 5"
+   },
+   "ans": "c",
+   "exp": "When an initializer list is shorter than the array, the remaining elements are set to zero.",
+   "tick": "c",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int a[2][3] = {1, 2, 3, 4, 5};\n    int i, j;\n    for (i = 0; i < 2; i++)\n        for (j = 0; j < 3; j++)\n            printf(\"%d \", a[i][j]);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1 2 3 4 5 0",
+    "b": "1 2 3 4 5 junk",
+    "c": "1 2 3 4 5 5",
+    "d": "Run-time error"
+   },
+   "ans": "a",
+   "exp": "The missing sixth element a[1][2] is initialized to 0.",
+   "tick": "a",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int a[2][3] = {1, 2, 3, , 4, 5};\n    printf(\"%d\", a[1][0]);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "0",
+    "b": "Compile-time error",
+    "c": "4",
+    "d": "Junk value"
+   },
+   "ans": "b",
+   "exp": "An empty position between commas in an initializer list is a syntax error.",
+   "tick": "b",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "3.1",
+   "q": "An array in C CANNOT be initialized by which statement?",
+   "opts": {
+    "a": "char a[] = \"Hello\";",
+    "b": "char a[6] = {0};",
+    "c": "char a[6]; a = \"Hello\";",
+    "d": "char a[6] = \"Hello\";"
+   },
+   "ans": "c",
+   "exp": "An array name is not a modifiable lvalue, so a whole string cannot be assigned to it after declaration.",
+   "tick": "c",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "3.1",
+   "q": "For `int a[10][20];` stored in row-major order with base address 2000 and 4-byte int, the address of a[2][5] is:",
+   "opts": {
+    "a": "2045",
+    "b": "2180",
+    "c": "2108",
+    "d": "2220"
+   },
+   "ans": "b",
+   "exp": "Address = 2000 + (2 × 20 + 5) × 4 = 2000 + 180 = 2180.",
+   "tick": "b",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "3.1",
+   "q": "What does `int (*a)[7];` declare?",
+   "opts": {
+    "a": "An array a of 7 pointers",
+    "b": "A pointer a to an array of 7 ints",
+    "c": "A function returning a pointer",
+    "d": "A ragged array"
+   },
+   "ans": "b",
+   "exp": "The parentheses bind * to a first, so a is a pointer to an array of 7 integers.",
+   "tick": "b",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\n#include <string.h>\nint main() {\n    char s[] = \"Nepal\";\n    printf(\"%d %d %c\", (int)sizeof(s), (int)strlen(s), s[2]);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "5 5 e",
+    "b": "6 6 p",
+    "c": "5 6 p",
+    "d": "6 5 p"
+   },
+   "ans": "d",
+   "exp": "sizeof counts the terminating '\\0' (6), strlen does not (5), and s[2] is 'p'.",
+   "tick": "d",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "3.1",
+   "q": "Which function is used to join two strings?",
+   "opts": {
+    "a": "strcpy()",
+    "b": "strcat()",
+    "c": "strcmp()",
+    "d": "strncon()"
+   },
+   "ans": "b",
+   "exp": "strcat(s1, s2) appends s2 to the end of s1.",
+   "tick": "b",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "3.1",
+   "q": "What is the value returned by `strcmp(\"abc\", \"abd\")`?",
+   "opts": {
+    "a": "A negative value",
+    "b": "Zero",
+    "c": "A positive value",
+    "d": "3"
+   },
+   "ans": "a",
+   "exp": "The first mismatch is 'c' (99) versus 'd' (100); since s1 is smaller, the result is negative.",
+   "tick": "a",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "3.1",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    char a[10][5] = {\"hi\", \"hello\", \"fellows\"};\n    printf(\"%s\", a[2]);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "fellows",
+    "b": "fello",
+    "c": "fellow",
+    "d": "fell"
+   },
+   "ans": "b",
+   "exp": "Each row holds only 5 characters, so \"fellows\" is truncated to \"fello\"; the next row is all zeros, which ends the printed string.",
+   "tick": "b",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "3.1",
+   "q": "What is the output of `printf(\"%d\", printf(\"abc\"));`?",
+   "opts": {
+    "a": "abc3",
+    "b": "3abc",
+    "c": "abc",
+    "d": "3"
+   },
+   "ans": "a",
+   "exp": "The inner printf prints \"abc\" first and returns 3, which the outer printf then prints.",
+   "tick": "a",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "3.2",
+   "q": "What is printed by the following code?\n```\nint a = 10;\nint *p = &a;\nprintf(\"%p\", (void *)p);\n```",
+   "opts": {
+    "a": "10",
+    "b": "0",
+    "c": "Address of a",
+    "d": "Undefined"
+   },
+   "ans": "c",
+   "exp": "p holds the address of a, and %p prints that address.",
+   "tick": "c",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\nint a = 10;\nint *p = &a;\nint **q = &p;\nprintf(\"%d\", **q);\n```",
+   "opts": {
+    "a": "Address of p",
+    "b": "10",
+    "c": "Address of a",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "*q is p, and **q is *p, which is the value of a (10).",
+   "tick": "b",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "3.2",
+   "q": "What is the correct way to declare a pointer to a character?",
+   "opts": {
+    "a": "char str*;",
+    "b": "char *str();",
+    "c": "char *str;",
+    "d": "char (*str)();"
+   },
+   "ans": "c",
+   "exp": "`char *str;` declares a pointer to char; the others declare functions or are invalid.",
+   "tick": "c",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\nint arr[5] = {1, 2, 3, 4, 5};\nint *p = arr;\nprintf(\"%d\", *(p + 3));\n```",
+   "opts": {
+    "a": "3",
+    "b": "5",
+    "c": "Undefined",
+    "d": "4"
+   },
+   "ans": "d",
+   "exp": "p + 3 points to arr[3], which holds 4.",
+   "tick": "d",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint x = 0;\nint main() {\n    int *ptr = &x;\n    printf(\"%p\\n\", (void *)ptr);\n    x++;\n    printf(\"%p\\n\", (void *)ptr);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Same address printed twice",
+    "b": "Different addresses",
+    "c": "Compile-time error",
+    "d": "Varies"
+   },
+   "ans": "a",
+   "exp": "Incrementing x changes its value, not its address, and ptr itself is not modified.",
+   "tick": "a",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "3.2",
+   "q": "Which of the following does NOT initialize ptr to null (given int a = 0;)?",
+   "opts": {
+    "a": "int *ptr = NULL;",
+    "b": "int *ptr = &a;",
+    "c": "int *ptr = 0;",
+    "d": "int *ptr = (int *)0;"
+   },
+   "ans": "b",
+   "exp": "&a is the valid address of a, so ptr is not null.",
+   "tick": "b",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "3.2",
+   "q": "Which is the valid way to declare a pointer to an integer array of size 5?",
+   "opts": {
+    "a": "int *arr[5];",
+    "b": "int **arr[5];",
+    "c": "int arr*[5];",
+    "d": "int (*arr)[5];"
+   },
+   "ans": "d",
+   "exp": "The parentheses make arr a pointer to an array of 5 ints; `int *arr[5]` is an array of 5 pointers.",
+   "tick": "d",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nvoid foo(int *);\nint main() {\n    int i = 10, *p = &i;\n    foo(p++);\n    return 0;\n}\nvoid foo(int *p) {\n    printf(\"%d\\n\", *p);\n}\n```",
+   "opts": {
+    "a": "Some garbage value",
+    "b": "Compile-time error",
+    "c": "10",
+    "d": "Segmentation fault"
+   },
+   "ans": "c",
+   "exp": "Post-increment passes the old value of p (address of i) to foo, so *p is 10.",
+   "tick": "c",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nvoid foo(int *p) {\n    int j = 11;\n    p = &j;\n    printf(\"%d \", *p);\n}\nint main() {\n    int i = 10;\n    int *p = &i;\n    foo(p);\n    printf(\"%d \", *p);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "11 11",
+    "b": "11 10",
+    "c": "10 10",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "foo changes only its local copy of the pointer; main's p still points to i.",
+   "tick": "b",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "3.2",
+   "q": "Which of the following is true about pointer arithmetic in C?",
+   "opts": {
+    "a": "Addition and subtraction of integers can be performed on pointers",
+    "b": "Multiplication and division can be performed on pointers",
+    "c": "Two pointers can be added together",
+    "d": "Bitwise AND/OR can be performed on pointers"
+   },
+   "ans": "a",
+   "exp": "Only integer addition/subtraction, pointer subtraction and comparison are allowed.",
+   "tick": "a",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "3.2",
+   "q": "If `int *p` holds address 1000 and sizeof(int) is 4, what is the value of `p + 3`?",
+   "opts": {
+    "a": "1003",
+    "b": "1012",
+    "c": "1004",
+    "d": "1030"
+   },
+   "ans": "b",
+   "exp": "p + 3 = 1000 + 3 × 4 = 1012 because pointer arithmetic scales by the element size.",
+   "tick": "b",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\nint a[] = {10, 20, 30};\nint *p = a;\nint x = *p++;\nprintf(\"%d %d\", x, *p);\n```",
+   "opts": {
+    "a": "10 20",
+    "b": "11 10",
+    "c": "20 20",
+    "d": "10 10"
+   },
+   "ans": "a",
+   "exp": "*p++ yields a[0] (10) and then advances p to a[1] (20).",
+   "tick": "a",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\nint a[] = {5, 10, 15};\nint *p = a;\n++*p;\n(*p)++;\nprintf(\"%d\", a[0]);\n```",
+   "opts": {
+    "a": "5",
+    "b": "10",
+    "c": "7",
+    "d": "6"
+   },
+   "ans": "c",
+   "exp": "Both ++*p and (*p)++ increment the value a[0]: 5 → 6 → 7.",
+   "tick": "c",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    char *s = \"hello\";\n    char *p = s;\n    printf(\"%c\\t%c\", *p, s[1]);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "e h",
+    "b": "h h",
+    "c": "h e",
+    "d": "Compile-time error"
+   },
+   "ans": "c",
+   "exp": "*p is the first character 'h' and s[1] is 'e'.",
+   "tick": "c",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "3.2",
+   "q": "What is the output of `printf(\"%s\", \"Kathmandu\" + 4);`?",
+   "opts": {
+    "a": "Kath",
+    "b": "mandu",
+    "c": "hmandu",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "A string literal decays to a pointer; adding 4 skips \"Kath\" and printing starts at 'm'.",
+   "tick": "b",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\nint a[5] = {1, 2, 3, 4, 5};\nint *p = &a[1], *q = &a[4];\nprintf(\"%d\", (int)(q - p));\n```",
+   "opts": {
+    "a": "12",
+    "b": "4",
+    "c": "3",
+    "d": "16"
+   },
+   "ans": "c",
+   "exp": "Subtracting pointers into the same array gives the number of elements between them, 4 - 1 = 3.",
+   "tick": "c",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint mul(int a, int b, int c) { return a * b * c; }\nint main() {\n    int (*fp)(int, int, int);\n    fp = mul;\n    printf(\"The product is:%d\", fp(2, 3, 4));\n    return 0;\n}\n```",
+   "opts": {
+    "a": "The product is:24",
+    "b": "Run-time error",
+    "c": "The product is:9",
+    "d": "Compile-time error"
+   },
+   "ans": "a",
+   "exp": "fp points to mul, so fp(2, 3, 4) returns 2 × 3 × 4 = 24.",
+   "tick": "a",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "3.2",
+   "q": "Which is the correct syntax to pass a function pointer as an argument?",
+   "opts": {
+    "a": "void pass(*fptr(int, float, char)){}",
+    "b": "void pass(int (*fptr)(int, float, char)){}",
+    "c": "void pass(int (*fptr)){}",
+    "d": "void pass(*fptr){}"
+   },
+   "ans": "b",
+   "exp": "The parameter must be declared as a pointer to a function with its return type and parameter list.",
+   "tick": "b",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nint main() {\n    int a = 5;\n    void *p = &a;\n    printf(\"%d\", *(int *)p);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Address of a",
+    "b": "Compile-time error",
+    "c": "Garbage",
+    "d": "5"
+   },
+   "ans": "d",
+   "exp": "The void pointer is cast to int * before dereferencing, giving the value 5.",
+   "tick": "d",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "3.2",
+   "q": "A pointer that is declared but not initialized is called a:",
+   "opts": {
+    "a": "Wild pointer",
+    "b": "Null pointer",
+    "c": "Void pointer",
+    "d": "Function pointer"
+   },
+   "ans": "a",
+   "exp": "An uninitialized (wild/bad) pointer points to an unknown location and may crash the program.",
+   "tick": "a",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "3.2",
+   "q": "Which of the following is a collection of different data types?",
+   "opts": {
+    "a": "string",
+    "b": "array",
+    "c": "structure",
+    "d": "char"
+   },
+   "ans": "c",
+   "exp": "A structure groups members of the same or different data types.",
+   "tick": "c",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "3.2",
+   "q": "Which operator connects a structure variable to its member?",
+   "opts": {
+    "a": "->",
+    "b": ".",
+    "c": "<-",
+    "d": "::"
+   },
+   "ans": "b",
+   "exp": "The dot operator is used with a structure variable; -> is used with a pointer to structure.",
+   "tick": "b",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "3.2",
+   "q": "Given `struct temp { int b; } *my_struct;`, which is an INCORRECT way to access b?",
+   "opts": {
+    "a": "(*my_struct).b = 10;",
+    "b": "my_struct->b = 10;",
+    "c": "*my_struct.b = 10;",
+    "d": "Both A and B are incorrect"
+   },
+   "ans": "c",
+   "exp": ". has higher precedence than *, so *my_struct.b means *(my_struct.b), which is invalid.",
+   "tick": "c",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "3.2",
+   "q": "Which of the following cannot be a member of a C structure?",
+   "opts": {
+    "a": "Another structure",
+    "b": "An array",
+    "c": "A pointer",
+    "d": "A function"
+   },
+   "ans": "d",
+   "exp": "A C structure cannot contain functions (only function pointers); C++ classes can.",
+   "tick": "d",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "3.2",
+   "q": "A user-defined data type can be created using:",
+   "opts": {
+    "a": "struct",
+    "b": "enum",
+    "c": "typedef",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "struct, union, enum and typedef all create user-defined types or type names.",
+   "tick": "d",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "3.2",
+   "q": "The presence of code like `s.t.b = 10` indicates:",
+   "opts": {
+    "a": "A syntax error",
+    "b": "A nested structure",
+    "c": "A double data type",
+    "d": "An ordinary variable name"
+   },
+   "ans": "b",
+   "exp": "b is a member of structure t, which itself is a member of structure s.",
+   "tick": "b",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nstruct P { int x; };\nint main() {\n    struct P a = {5}, b;\n    b = a;\n    b.x = 10;\n    printf(\"%d %d\", a.x, b.x);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "10 10",
+    "b": "5 10",
+    "c": "5 5",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "Structure assignment copies the members; changing b afterwards does not affect a.",
+   "tick": "b",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "3.2",
+   "q": "What is the output of this code?\n```\n#include <stdio.h>\nstruct S { int v; };\nvoid change(struct S s) { s.v = 100; }\nint main() {\n    struct S t = {7};\n    change(t);\n    printf(\"%d\", t.v);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "100",
+    "b": "0",
+    "c": "7",
+    "d": "Garbage"
+   },
+   "ans": "c",
+   "exp": "The structure is passed by value, so only the local copy is modified.",
+   "tick": "c",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "3.2",
+   "q": "On a system where int is 4 bytes and double is 8 bytes (8-byte aligned), what is the size of `union U` `{ int i; double d; char c; };`?",
+   "opts": {
+    "a": "13",
+    "b": "16",
+    "c": "4",
+    "d": "8"
+   },
+   "ans": "d",
+   "exp": "A union's size is the size of its largest member (8 bytes), already aligned.",
+   "tick": "d",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "3.2",
+   "q": "On a typical system with 4-byte int, what is sizeof(struct test { int k; char c; })?",
+   "opts": {
+    "a": "5",
+    "b": "8",
+    "c": "4",
+    "d": "6"
+   },
+   "ans": "b",
+   "exp": "4 + 1 = 5 bytes, padded up to a multiple of 4 (int alignment), giving 8.",
+   "tick": "b",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "3.2",
+   "q": "What is the purpose of a union in C?",
+   "opts": {
+    "a": "To combine multiple structures",
+    "b": "To declare a variable",
+    "c": "To share the same memory location among different members",
+    "d": "To create an array of structures"
+   },
+   "ans": "c",
+   "exp": "All members of a union share one memory location, saving memory.",
+   "tick": "c",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "3.2",
+   "q": "Which operation is illegal on structures in C?",
+   "opts": {
+    "a": "Pointer to a structure variable",
+    "b": "Comparing two structure variables with ==",
+    "c": "Assigning one structure variable to another of the same type",
+    "d": "Dynamic allocation of a structure"
+   },
+   "ans": "b",
+   "exp": "C does not define relational or equality operators for structures; members must be compared individually.",
+   "tick": "b",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "3.2",
+   "q": "Which function is used to open a file in C?",
+   "opts": {
+    "a": "open()",
+    "b": "fopen()",
+    "c": "fwrite()",
+    "d": "fclose()"
+   },
+   "ans": "b",
+   "exp": "fopen() opens or creates a file and returns a FILE pointer (NULL on failure).",
+   "tick": "b",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "3.2",
+   "q": "Which is the correct prototype of fopen()?",
+   "opts": {
+    "a": "FILE *fopen(const char *filename, const char *mode);",
+    "b": "FILE *fopen(const char *filename);",
+    "c": "FILE *open(const char *filename, const char *mode);",
+    "d": "FILE fopen(const char *filename);"
+   },
+   "ans": "a",
+   "exp": "fopen takes the file name and the mode string and returns a pointer to FILE.",
+   "tick": "a",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "3.2",
+   "q": "What is the function of the mode \"w+\"?",
+   "opts": {
+    "a": "Create a text file for writing, keep previous contents",
+    "b": "Create a text file for update (read and write), discarding previous contents",
+    "c": "Open a text file for reading only",
+    "d": "Create a text file for update, keeping previous contents"
+   },
+   "ans": "b",
+   "exp": "\"w+\" opens for both reading and writing and truncates an existing file to zero length.",
+   "tick": "b",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "3.2",
+   "q": "If the mode string includes b after the initial letter (e.g. \"rb\"), it indicates:",
+   "opts": {
+    "a": "A text file",
+    "b": "A big text file",
+    "c": "A buffered file",
+    "d": "A binary file"
+   },
+   "ans": "d",
+   "exp": "The b flag opens the file in binary mode with no character translation.",
+   "tick": "d",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "3.2",
+   "q": "Choose the correct statement about fscanf() and scanf().",
+   "opts": {
+    "a": "fscanf() reads only from standard input whereas scanf() reads from a specified stream",
+    "b": "fscanf() reads from a specified stream whereas scanf() reads only from standard input",
+    "c": "There is no difference between them",
+    "d": "Both read only from files"
+   },
+   "ans": "b",
+   "exp": "fscanf takes a FILE pointer as its first argument; scanf always reads stdin.",
+   "tick": "b",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "3.2",
+   "q": "The ______ function reads at most one less than the number of characters specified by size from the given stream and stores them in a string.",
+   "opts": {
+    "a": "fgetc()",
+    "b": "fputs()",
+    "c": "fgets()",
+    "d": "gets()"
+   },
+   "ans": "c",
+   "exp": "fgets(str, n, fp) reads up to n-1 characters (stopping at newline) and appends '\\0'.",
+   "tick": "c",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "3.2",
+   "q": "What does fputs() do?",
+   "opts": {
+    "a": "Writes a string to a file",
+    "b": "Reads a line from a file",
+    "c": "Writes a character to a file",
+    "d": "Reads a character from a file"
+   },
+   "ans": "a",
+   "exp": "fputs(str, fp) writes the string str (without adding a newline) to the stream.",
+   "tick": "a",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "3.2",
+   "q": "Which function returns the current file position for a stream as a long value?",
+   "opts": {
+    "a": "fseek()",
+    "b": "fsetpos()",
+    "c": "rewind()",
+    "d": "ftell()"
+   },
+   "ans": "d",
+   "exp": "ftell(fp) returns the current byte offset from the beginning of the file.",
+   "tick": "d",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "3.2",
+   "q": "What is the purpose of fseek() in C?",
+   "opts": {
+    "a": "It reads a line from a file",
+    "b": "It sets the file position indicator to a specific location",
+    "c": "It writes a line to a file",
+    "d": "It tests for end-of-file"
+   },
+   "ans": "b",
+   "exp": "fseek(fp, offset, origin) moves the file position for random access.",
+   "tick": "b",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "3.2",
+   "q": "Which statement moves the file pointer 10 bytes backward from its current position?",
+   "opts": {
+    "a": "fseek(fp, 10, SEEK_SET);",
+    "b": "fseek(fp, -10, SEEK_END);",
+    "c": "fseek(fp, -10, SEEK_CUR);",
+    "d": "fseek(fp, 10, SEEK_CUR);"
+   },
+   "ans": "c",
+   "exp": "A negative offset relative to SEEK_CUR moves backward from the current position.",
+   "tick": "c",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "3.2",
+   "q": "Which pair of statements gives the size of an open file in bytes?",
+   "opts": {
+    "a": "rewind(fp); n = ftell(fp);",
+    "b": "fseek(fp, 0, SEEK_END); n = ftell(fp);",
+    "c": "fseek(fp, 0, SEEK_SET); n = feof(fp);",
+    "d": "n = fgetc(fp);"
+   },
+   "ans": "b",
+   "exp": "After seeking to the end, ftell returns the offset of the end, which equals the file size.",
+   "tick": "b",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "3.2",
+   "q": "Which function is used to check whether the end of a file has been reached?",
+   "opts": {
+    "a": "feof()",
+    "b": "fseek()",
+    "c": "fgetpos()",
+    "d": "ftell()"
+   },
+   "ans": "a",
+   "exp": "feof(fp) returns non-zero once the end-of-file indicator is set.",
+   "tick": "a",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "3.2",
+   "q": "What does fopen() return if the file cannot be opened?",
+   "opts": {
+    "a": "EOF",
+    "b": "0 as an int",
+    "c": "NULL",
+    "d": "-1"
+   },
+   "ans": "c",
+   "exp": "fopen returns a NULL pointer on failure, which should always be checked.",
+   "tick": "c",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "3.2",
+   "q": "Which mode is used for random access read-and-write on an existing file without destroying its contents?",
+   "opts": {
+    "a": "\"r+\"",
+    "b": "\"w\"",
+    "c": "\"a\"",
+    "d": "\"w+\""
+   },
+   "ans": "a",
+   "exp": "\"r+\" opens an existing file for update without truncation; \"w\" and \"w+\" erase it.",
+   "tick": "a",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "3.2",
+   "q": "Which function writes a block of binary data (e.g. a structure) to a file?",
+   "opts": {
+    "a": "fprintf()",
+    "b": "fputs()",
+    "c": "fputc()",
+    "d": "fwrite()"
+   },
+   "ans": "d",
+   "exp": "fwrite(&rec, sizeof(rec), n, fp) writes n raw blocks of the given size.",
+   "tick": "d",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "3.3",
+   "q": "What is the main use of a namespace in C++?",
+   "opts": {
+    "a": "To encapsulate data only",
+    "b": "To mark the beginning of the program",
+    "c": "To structure a program into logical units and avoid name conflicts",
+    "d": "To allocate memory dynamically"
+   },
+   "ans": "c",
+   "exp": "Namespaces group related identifiers and localize names so that identical names in different modules do not clash.",
+   "tick": "c",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "3.3",
+   "q": "What is the general syntax for accessing a variable inside a namespace?",
+   "opts": {
+    "a": "namespace,variable",
+    "b": "namespace::variable",
+    "c": "namespace#variable",
+    "d": "namespace$variable"
+   },
+   "ans": "b",
+   "exp": "The scope resolution operator :: qualifies a name with its namespace.",
+   "tick": "b",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "3.3",
+   "q": "Which keyword lets a program use names from a namespace without qualifying them?",
+   "opts": {
+    "a": "using",
+    "b": "const",
+    "c": "static",
+    "d": "extern"
+   },
+   "ans": "a",
+   "exp": "`using namespace std;` or `using first::x;` brings names into the current scope.",
+   "tick": "a",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nnamespace first  { int var = 5; }\nnamespace second { double var = 3.1416; }\nint main() {\n    int a;\n    a = first::var + second::var;\n    cout << a;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "8.1416",
+    "b": "9",
+    "c": "8",
+    "d": "Compile-time error"
+   },
+   "ans": "c",
+   "exp": "5 + 3.1416 = 8.1416, which is truncated to 8 when assigned to the int a.",
+   "tick": "c",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nnamespace first  { int x = 5;  int y = 10; }\nnamespace second { double x = 3.1416; double y = 2.7183; }\nint main() {\n    using first::x;\n    using second::y;\n    bool a, b;\n    a = x > y;\n    b = first::y < second::x;\n    cout << a << b;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "11",
+    "b": "01",
+    "c": "00",
+    "d": "10"
+   },
+   "ans": "d",
+   "exp": "a = 5 > 2.7183 = true (1); b = 10 < 3.1416 = false (0), so \"10\" is printed.",
+   "tick": "d",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "3.3",
+   "q": "An inline function is expanded during:",
+   "opts": {
+    "a": "Compile time",
+    "b": "Run time",
+    "c": "Linking only",
+    "d": "It is never expanded"
+   },
+   "ans": "a",
+   "exp": "The compiler substitutes the function body at the call site during compilation.",
+   "tick": "a",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "3.3",
+   "q": "In which of the following cases may a function NOT be made inline by the compiler? (i) it has static variables (ii) it uses global variables (iii) it contains loops (iv) it is recursive",
+   "opts": {
+    "a": "i and iv only",
+    "b": "iii and iv only",
+    "c": "i, iii and iv",
+    "d": "ii, iii and iv"
+   },
+   "ans": "c",
+   "exp": "Static variables, loops (also switch/goto) and recursion typically prevent inlining; using globals does not.",
+   "tick": "c",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "3.3",
+   "q": "What is the main advantage of an inline function?",
+   "opts": {
+    "a": "It allows recursion",
+    "b": "It reduces the function call overhead",
+    "c": "It reduces the size of the program",
+    "d": "It allows default arguments"
+   },
+   "ans": "b",
+   "exp": "Expanding the body in place avoids the cost of call and return, though code size may grow.",
+   "tick": "b",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "3.3",
+   "q": "Where are default argument values normally specified?",
+   "opts": {
+    "a": "In the function call",
+    "b": "Only in the function body",
+    "c": "In the function declaration (prototype)",
+    "d": "In a separate header only"
+   },
+   "ans": "c",
+   "exp": "Defaults are supplied when the function is declared, so the compiler can fill them in at each call.",
+   "tick": "c",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "3.3",
+   "q": "Where should default parameters appear in a parameter list?",
+   "opts": {
+    "a": "Leftmost side",
+    "b": "Anywhere",
+    "c": "Middle",
+    "d": "Rightmost side"
+   },
+   "ans": "d",
+   "exp": "A parameter can have a default only if every parameter to its right also has one.",
+   "tick": "d",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint func(int m = 10, int n) {\n    return m + n;\n}\nint main() {\n    cout << func(5);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "15",
+    "b": "10",
+    "c": "5",
+    "d": "Compile-time error"
+   },
+   "ans": "d",
+   "exp": "m has a default but n (to its right) does not, which violates the right-to-left rule.",
+   "tick": "d",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint add(int a, int b = 2, int c = 3) { return a + b + c; }\nint main() {\n    cout << add(1) << \" \" << add(1, 5) << \" \" << add(1, 5, 7);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "6 9 13",
+    "b": "1 6 13",
+    "c": "6 8 13",
+    "d": "Compile-time error"
+   },
+   "ans": "a",
+   "exp": "add(1) = 1+2+3 = 6, add(1,5) = 1+5+3 = 9, add(1,5,7) = 13.",
+   "tick": "a",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "3.3",
+   "q": "When both a user value and a default value are available for a parameter, which is used?",
+   "opts": {
+    "a": "The default value",
+    "b": "The user-supplied value",
+    "c": "Their sum",
+    "d": "It is a compile-time error"
+   },
+   "ans": "b",
+   "exp": "A default is used only when the caller omits that argument.",
+   "tick": "b",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "3.3",
+   "q": "Which pair of declarations is a valid example of function overloading?",
+   "opts": {
+    "a": "int add(int x, int y); and float add(int x, int y);",
+    "b": "int add(int x, int y); and int sum(int x, int y);",
+    "c": "int add(int x, int y); and int add(int x, int y, int z);",
+    "d": "int add(int x, int y); and int add(int a, int b);"
+   },
+   "ans": "c",
+   "exp": "Overloads must differ in the parameter list; different return type alone or renamed parameters are not enough.",
+   "tick": "c",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nvoid show(int x)    { cout << \"int \"; }\nvoid show(double x) { cout << \"double \"; }\nint main() {\n    show('A');\n    show(5.0f);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "int int",
+    "b": "double double",
+    "c": "int double",
+    "d": "Compile-time error (ambiguous)"
+   },
+   "ans": "c",
+   "exp": "char is promoted to int and float is promoted to double; promotions beat conversions.",
+   "tick": "c",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nvoid copy(int &a, int &b, int &c) { a *= 2; b *= 2; c *= 2; }\nint main() {\n    int x = 1, y = 3, z = 7;\n    copy(x, y, z);\n    cout << \"x=\" << x << \", y=\" << y << \", z=\" << z;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "x=1, y=3, z=7",
+    "b": "x=2, y=6, z=14",
+    "c": "x=2, y=4, z=9",
+    "d": "x=2, y=5, z=10"
+   },
+   "ans": "b",
+   "exp": "Reference parameters are aliases, so each variable in main is doubled.",
+   "tick": "b",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint &max(int &x, int &y) { return (x > y) ? x : y; }\nint main() {\n    int a = 34, b = 45;\n    max(a, b) = -1;\n    cout << a << \" \" << b;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "34 -1",
+    "b": "-1 45",
+    "c": "34 45",
+    "d": "Compile-time error"
+   },
+   "ans": "a",
+   "exp": "max returns a reference to b (the larger), so assigning -1 to the call changes b.",
+   "tick": "a",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "3.3",
+   "q": "Which is the correct syntax for a function returning an int reference?",
+   "opts": {
+    "a": "int func&();",
+    "b": "int& func();",
+    "c": "&int func();",
+    "d": "int func(&);"
+   },
+   "ans": "b",
+   "exp": "The & follows the return type: `int& func();`.",
+   "tick": "b",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "3.3",
+   "q": "How is a reference different from a pointer?",
+   "opts": {
+    "a": "A reference cannot be null",
+    "b": "A reference cannot be reseated once initialized",
+    "c": "A reference needs no explicit dereferencing",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "References are aliases bound permanently at initialization and used like ordinary variables.",
+   "tick": "d",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    int a = 5;\n    int &r = a;\n    r++;\n    a += 10;\n    cout << a << \" \" << r;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "6 16",
+    "b": "15 16",
+    "c": "16 16",
+    "d": "16 6"
+   },
+   "ans": "c",
+   "exp": "r is an alias of a: r++ makes a 6, then a += 10 makes 16, and r shows the same value.",
+   "tick": "c",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "3.3",
+   "q": "By default, the members of a C++ class are:",
+   "opts": {
+    "a": "public",
+    "b": "protected",
+    "c": "private",
+    "d": "public and protected"
+   },
+   "ans": "c",
+   "exp": "Class members are private unless specified; struct members are public by default.",
+   "tick": "c",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "3.3",
+   "q": "How many access specifiers are there in C++?",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "4",
+    "d": "3"
+   },
+   "ans": "d",
+   "exp": "private, protected and public.",
+   "tick": "d",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "3.3",
+   "q": "Which operator does a pointer to an object use to access its members?",
+   "opts": {
+    "a": ".",
+    "b": "::",
+    "c": "->",
+    "d": ":"
+   },
+   "ans": "c",
+   "exp": "The arrow operator is used with pointers; p->f() is equivalent to (*p).f().",
+   "tick": "c",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "3.3",
+   "q": "Which is a valid way to define a member function outside the class?",
+   "opts": {
+    "a": "void MyClass::myFunction() {}",
+    "b": "MyClass::void myFunction() {}",
+    "c": "void myFunction()::MyClass {}",
+    "d": "void MyClass.myFunction() {}"
+   },
+   "ans": "a",
+   "exp": "The return type comes first, followed by ClassName::functionName.",
+   "tick": "a",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass A { int x; };\nint main() {\n    A obj;\n    obj.x = 5;\n    cout << obj.x;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "5",
+    "b": "Compile-time error",
+    "c": "Garbage value",
+    "d": "0"
+   },
+   "ans": "b",
+   "exp": "x is private by default, so it cannot be accessed through an object outside the class.",
+   "tick": "b",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "3.3",
+   "q": "What is the role of a constructor?",
+   "opts": {
+    "a": "To destroy an object",
+    "b": "To modify data whenever required",
+    "c": "To initialize the data members of an object when it is created",
+    "d": "To call private functions from outside"
+   },
+   "ans": "c",
+   "exp": "A constructor runs automatically at object creation to initialize it.",
+   "tick": "c",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "3.3",
+   "q": "What happens if the programmer does not define any constructor in a class?",
+   "opts": {
+    "a": "Compilation error",
+    "b": "The compiler provides a default constructor",
+    "c": "Objects cannot be created",
+    "d": "Segmentation fault"
+   },
+   "ans": "b",
+   "exp": "The compiler supplies an implicit default constructor (and copy constructor) when none is declared.",
+   "tick": "b",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "3.3",
+   "q": "How many parameters does a default constructor require?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "Any number"
+   },
+   "ans": "a",
+   "exp": "A default constructor can be called with no arguments.",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "3.3",
+   "q": "What is a copy constructor?",
+   "opts": {
+    "a": "A constructor that deletes copies of an object",
+    "b": "A constructor that initializes an object with the values of another object of the same class",
+    "c": "A constructor that compares two objects",
+    "d": "A constructor that moves data to a file"
+   },
+   "ans": "b",
+   "exp": "It takes a reference to an object of the same class, e.g. A(const A &obj).",
+   "tick": "b",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "3.3",
+   "q": "Given `class A { int a; public: A(int i) { a = i; } };`, which statement is an explicit call to the constructor?",
+   "opts": {
+    "a": "A a(5);",
+    "b": "A a;",
+    "c": "A a = A(5);",
+    "d": "A a = A();"
+   },
+   "ans": "c",
+   "exp": "`A a = A(5);` names the constructor explicitly; `A a(5);` is the implicit form, and the others need a default constructor.",
+   "tick": "c",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass T {\n    int id;\npublic:\n    T(int i) { id = i; cout << \"C\" << id << \" \"; }\n    ~T() { cout << \"D\" << id << \" \"; }\n};\nint main() {\n    T a(1), b(2);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "C1 C2 D1 D2",
+    "b": "C1 D1 C2 D2",
+    "c": "C2 C1 D1 D2",
+    "d": "C1 C2 D2 D1"
+   },
+   "ans": "d",
+   "exp": "Objects are destroyed in reverse order of their construction.",
+   "tick": "d",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "3.3",
+   "q": "What is the correct syntax of the destructor of class A?",
+   "opts": {
+    "a": "A() {}",
+    "b": "~A() {}",
+    "c": "~A(int) {}",
+    "d": "void ~A() {}"
+   },
+   "ans": "b",
+   "exp": "A destructor is the class name preceded by ~, with no parameters and no return type.",
+   "tick": "b",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "3.3",
+   "q": "How many destructors can a class have?",
+   "opts": {
+    "a": "Only one",
+    "b": "Two",
+    "c": "As many as constructors",
+    "d": "None"
+   },
+   "ans": "a",
+   "exp": "A destructor takes no arguments, so it cannot be overloaded; each class has exactly one.",
+   "tick": "a",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "3.3",
+   "q": "What is a key difference between constructors and destructors?",
+   "opts": {
+    "a": "Constructors have a return type, destructors do not",
+    "b": "Constructors can take parameters, destructors cannot",
+    "c": "Destructors can be overloaded, constructors cannot",
+    "d": "Only destructors are called automatically"
+   },
+   "ans": "b",
+   "exp": "Constructors may have parameters (and be overloaded); destructors take none.",
+   "tick": "b",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass E {\n    int r, m;\npublic:\n    E() { r = m = 0; }\n    E(int x, int y) { r = x; m = y; }\n    E(E &t) { r = t.r + 1; m = t.m + 1; }\n    void show() { cout << r << \"+\" << m << \"i \"; }\n};\nint main() {\n    E e1, e2(1, 2);\n    E e3 = e2;\n    e3.show();\n    e3 = e1;\n    e3.show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1+2i 0+0i",
+    "b": "2+3i 1+1i",
+    "c": "2+3i 0+0i",
+    "d": "1+2i 1+1i"
+   },
+   "ans": "c",
+   "exp": "`E e3 = e2;` calls the copy constructor (2+3i); `e3 = e1;` is plain assignment, copying 0+0i.",
+   "tick": "c",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "3.3",
+   "q": "Which data members MUST be initialized using a constructor initialization list?",
+   "opts": {
+    "a": "static members",
+    "b": "const and reference members",
+    "c": "public members",
+    "d": "array members"
+   },
+   "ans": "b",
+   "exp": "const and reference members cannot be assigned after creation, so they must be initialized in the list.",
+   "tick": "b",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    int *p = new int(25);\n    *p += 5;\n    cout << *p;\n    delete p;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "25",
+    "b": "5",
+    "c": "30",
+    "d": "Address of the allocated int"
+   },
+   "ans": "c",
+   "exp": "new int(25) allocates and initializes the int to 25; adding 5 gives 30.",
+   "tick": "c",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "3.3",
+   "q": "Memory allocated with `p = new int[10];` should be released with:",
+   "opts": {
+    "a": "delete p;",
+    "b": "free(p);",
+    "c": "delete [] p;",
+    "d": "delete p[10];"
+   },
+   "ans": "c",
+   "exp": "Arrays allocated with new[] must be released with delete[].",
+   "tick": "c",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "3.3",
+   "q": "Which pointer refers to the object that invoked the member function?",
+   "opts": {
+    "a": "Null pointer",
+    "b": "this pointer",
+    "c": "Void pointer",
+    "d": "Base pointer"
+   },
+   "ans": "b",
+   "exp": "this holds the address of the calling object inside non-static member functions.",
+   "tick": "b",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "3.3",
+   "q": "The this pointer is accessible:",
+   "opts": {
+    "a": "Within all member functions including static ones",
+    "b": "Only within functions returning void",
+    "c": "Only within non-static member functions",
+    "d": "Only within constructors"
+   },
+   "ans": "c",
+   "exp": "Static member functions are not tied to an object, so they have no this pointer.",
+   "tick": "c",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "3.3",
+   "q": "Which statement about the this pointer is INCORRECT?",
+   "opts": {
+    "a": "this can be used to return the current object from a member function",
+    "b": "this is a constant pointer",
+    "c": "this is implicitly passed to all non-static member functions",
+    "d": "this can be NULL in a normal member function call"
+   },
+   "ans": "d",
+   "exp": "In any valid call on an object, this points to that object and is never NULL.",
+   "tick": "d",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "3.3",
+   "q": "In which situation is the this pointer most useful?",
+   "opts": {
+    "a": "When a member variable and a parameter have the same name",
+    "b": "Inside static member functions",
+    "c": "When overloading the sizeof operator",
+    "d": "When declaring global variables"
+   },
+   "ans": "a",
+   "exp": "`this->x = x;` distinguishes the data member from the parameter.",
+   "tick": "a",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Counter {\n    static int c;\npublic:\n    Counter() { c++; }\n    static int get() { return c; }\n};\nint Counter::c = 0;\nint main() {\n    Counter a, b, d[3];\n    cout << Counter::get();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "5"
+   },
+   "ans": "d",
+   "exp": "The constructor runs for a, b and each of the 3 array elements, so the shared counter becomes 5.",
+   "tick": "d",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "3.3",
+   "q": "What is the correct way to define a static data member count of class MyClass outside the class?",
+   "opts": {
+    "a": "static int MyClass::count = 0;",
+    "b": "int MyClass::count = 0;",
+    "c": "MyClass::count = 0;",
+    "d": "static MyClass::count = 0;"
+   },
+   "ans": "b",
+   "exp": "The definition repeats the type and qualifies the name with the class, without the static keyword.",
+   "tick": "b",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "3.3",
+   "q": "What is the default value of a static data member if not explicitly initialized?",
+   "opts": {
+    "a": "0",
+    "b": "Garbage",
+    "c": "Undefined",
+    "d": "Compiler dependent"
+   },
+   "ans": "a",
+   "exp": "Static storage is zero-initialized.",
+   "tick": "a",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "3.3",
+   "q": "How is a member function declared as const?",
+   "opts": {
+    "a": "const placed before the return type",
+    "b": "const placed after the parameter list",
+    "c": "const placed before the function name",
+    "d": "const placed after the class name"
+   },
+   "ans": "b",
+   "exp": "For example, `void show() const;` — the const after the parameters applies to the object.",
+   "tick": "b",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "3.3",
+   "q": "Which statement about const objects is true?",
+   "opts": {
+    "a": "They can call any member function",
+    "b": "They can call only const member functions",
+    "c": "They cannot call any member function",
+    "d": "Their members can be modified by any function"
+   },
+   "ans": "b",
+   "exp": "Only const member functions guarantee not to modify the object, so only they may be called on a const object.",
+   "tick": "b",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "3.3",
+   "q": "A const member function can modify which kind of data member?",
+   "opts": {
+    "a": "static members only through this",
+    "b": "public members",
+    "c": "mutable members",
+    "d": "None at all"
+   },
+   "ans": "c",
+   "exp": "Members declared mutable may be changed even inside const member functions.",
+   "tick": "c",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "3.3",
+   "q": "What is a friend function in C++?",
+   "opts": {
+    "a": "A function that can access only public members of a class",
+    "b": "A non-member function that can access private, protected and public members of a class",
+    "c": "A function that cannot access any member of a class",
+    "d": "A member function that is called automatically"
+   },
+   "ans": "b",
+   "exp": "A friend is not a member but is granted full access to the class's members.",
+   "tick": "b",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "3.3",
+   "q": "How many member functions does this class have (excluding constructors and destructors)?\n```\nclass Box {\n    int capacity;\npublic:\n    void print();\n    friend void show();\n    bool compare();\n    friend bool lost();\n};\n```",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "b",
+   "exp": "Only print and compare are members; show and lost are friend (non-member) functions.",
+   "tick": "b",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "3.3",
+   "q": "Pick the correct statement about friend functions.",
+   "opts": {
+    "a": "They are in the scope of the class",
+    "b": "They are called using an object and the dot operator",
+    "c": "They can be invoked like a normal function",
+    "d": "They can access only protected members"
+   },
+   "ans": "c",
+   "exp": "A friend function is outside the class scope and is called directly, e.g. compute(e).",
+   "tick": "c",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "3.3",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass sample {\n    int a, b;\npublic:\n    void test() { a = 100; b = 200; }\n    friend int compute(sample e1);\n};\nint compute(sample e1) { return int(e1.a + e1.b) - 5; }\nint main() {\n    sample e;\n    e.test();\n    cout << compute(e);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "100",
+    "b": "300",
+    "c": "200",
+    "d": "295"
+   },
+   "ans": "d",
+   "exp": "The friend function reads the private members: 100 + 200 - 5 = 295.",
+   "tick": "d",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "3.3",
+   "q": "If class B is declared as a friend of class A, then:",
+   "opts": {
+    "a": "A can access B's private members",
+    "b": "Both classes can access each other's private members",
+    "c": "Member functions of B can access A's private members",
+    "d": "Classes derived from B can also access A's private members"
+   },
+   "ans": "c",
+   "exp": "Friendship is one-directional and not inherited; only B's own member functions get access to A.",
+   "tick": "c",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "3.4",
+   "q": "What is operator overloading in C++?",
+   "opts": {
+    "a": "Defining new operator symbols in the language",
+    "b": "Providing an additional meaning for an existing operator to work with user-defined types",
+    "c": "Using operators to change values of variables",
+    "d": "Creating functions with the same name but different parameters"
+   },
+   "ans": "b",
+   "exp": "Operator overloading redefines existing operators for objects; new symbols cannot be created.",
+   "tick": "b",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "3.4",
+   "q": "Which of the following operators CANNOT be overloaded?",
+   "opts": {
+    "a": "[]",
+    "b": "new",
+    "c": "sizeof",
+    "d": "*"
+   },
+   "ans": "c",
+   "exp": "sizeof, ::, ., .*, ?: and typeid cannot be overloaded.",
+   "tick": "c",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "3.4",
+   "q": "Which of the following operators CAN be overloaded?",
+   "opts": {
+    "a": "++",
+    "b": "?:",
+    "c": "::",
+    "d": "."
+   },
+   "ans": "a",
+   "exp": "Increment can be overloaded (prefix and postfix); the other three are on the non-overloadable list.",
+   "tick": "a",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "3.4",
+   "q": "What must be true for an overloaded operator function?",
+   "opts": {
+    "a": "It must return void",
+    "b": "It must be a friend function",
+    "c": "At least one operand must be of a user-defined type",
+    "d": "It must be a member function"
+   },
+   "ans": "c",
+   "exp": "Operators cannot be redefined for built-in types only; at least one operand must be a class/enum type.",
+   "tick": "c",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "3.4",
+   "q": "Which is NOT a valid reason for using operator overloading?",
+   "opts": {
+    "a": "To make user-defined types behave like built-in types",
+    "b": "To increase the complexity of the code",
+    "c": "To provide intuitive syntax for operations on objects",
+    "d": "To improve readability"
+   },
+   "ans": "b",
+   "exp": "Overloading is meant to simplify and clarify code, not complicate it.",
+   "tick": "b",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "3.4",
+   "q": "What is the correct syntax for overloading the + operator for class A as a member?",
+   "opts": {
+    "a": "A operator+(const A &rhs) {}",
+    "b": "A operator[+](A rhs) {}",
+    "c": "int +(A rhs) {}",
+    "d": "A plus+(A rhs) {}"
+   },
+   "ans": "a",
+   "exp": "The function name is the keyword operator followed by the symbol.",
+   "tick": "a",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "3.4",
+   "q": "A binary operator overloaded through a friend function takes how many explicit object arguments at most?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "3"
+   },
+   "ans": "c",
+   "exp": "A friend has no this pointer, so both operands are passed explicitly.",
+   "tick": "c",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "3.4",
+   "q": "A binary operator overloaded as a member function takes how many explicit arguments?",
+   "opts": {
+    "a": "1",
+    "b": "0",
+    "c": "2",
+    "d": "3"
+   },
+   "ans": "a",
+   "exp": "The left operand is the invoking object (this); only the right operand is passed.",
+   "tick": "a",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass complex {\n    int i, j;\npublic:\n    complex() {}\n    complex(int a, int b) { i = a; j = b; }\n    complex operator+(complex c) {\n        complex temp;\n        temp.i = this->i + c.i;\n        temp.j = this->j + c.j;\n        return temp;\n    }\n    void show() { cout << \"Complex Number: \" << i << \" + i\" << j << endl; }\n};\nint main() {\n    complex c1(1, 2), c2(3, 4);\n    complex c3 = c1 + c2;\n    c3.show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Complex Number: 2 + i2",
+    "b": "Error",
+    "c": "Complex Number: 4 + i6",
+    "d": "Complex Number: 1 + i2"
+   },
+   "ans": "c",
+   "exp": "c1.operator+(c2) adds real parts 1+3 = 4 and imaginary parts 2+4 = 6.",
+   "tick": "c",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "3.4",
+   "q": "Which statement about operator overloading is correct?",
+   "opts": {
+    "a": "Only arithmetic operators can be overloaded",
+    "b": "Precedence of an operator changes after overloading",
+    "c": "Precedence and associativity of operators do not change",
+    "d": "The number of operands can be changed"
+   },
+   "ans": "c",
+   "exp": "Overloading changes only the meaning for user-defined types, not precedence, associativity or arity.",
+   "tick": "c",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "3.4",
+   "q": "Which keyword distinguishes the postfix increment from the prefix increment when overloading?",
+   "opts": {
+    "a": "void",
+    "b": "int",
+    "c": "float",
+    "d": "null"
+   },
+   "ans": "b",
+   "exp": "The postfix form is declared as operator++(int) with a dummy int parameter.",
+   "tick": "b",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Counter {\n    int c;\npublic:\n    Counter(int x = 0) : c(x) {}\n    Counter operator++() { ++c; return *this; }\n    Counter operator++(int) { Counter t = *this; c++; return t; }\n    int get() { return c; }\n};\nint main() {\n    Counter a(5), b, d;\n    b = ++a;\n    d = a++;\n    cout << a.get() << \" \" << b.get() << \" \" << d.get();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "7 6 7",
+    "b": "6 6 6",
+    "c": "7 7 6",
+    "d": "7 6 6"
+   },
+   "ans": "d",
+   "exp": "++a makes a 6 and b 6; a++ returns the old value 6 to d and makes a 7.",
+   "tick": "d",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Num {\n    int v;\npublic:\n    Num(int x) : v(x) {}\n    void operator-() { v = -v; }\n    void show() { cout << v; }\n};\nint main() {\n    Num n(8);\n    -n;\n    -n;\n    -n;\n    n.show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "8",
+    "b": "-8",
+    "c": "24",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "Each unary minus negates v; three negations give -8.",
+   "tick": "b",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "3.4",
+   "q": "To support the expression `2 + obj` where obj is a class object, operator+ should be overloaded as:",
+   "opts": {
+    "a": "A member function with one int argument",
+    "b": "A member function with no arguments",
+    "c": "A friend (non-member) function taking (int, class)",
+    "d": "It is impossible in C++"
+   },
+   "ans": "c",
+   "exp": "With a member function the left operand must be an object; a non-member/friend accepts a basic type on the left.",
+   "tick": "c",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "3.4",
+   "q": "Unary operator overloading through a member function takes how many explicit arguments?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "Depends on the operator"
+   },
+   "ans": "a",
+   "exp": "The single operand is the invoking object accessed through this (postfix ++/-- only adds a dummy int).",
+   "tick": "a",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "3.4",
+   "q": "Which operators can be overloaded only as member functions?",
+   "opts": {
+    "a": "+ and -",
+    "b": "<< and >>",
+    "c": "== and !=",
+    "d": "=, [], () and ->"
+   },
+   "ans": "d",
+   "exp": "Assignment, subscript, function call and arrow must be non-static member functions.",
+   "tick": "d",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "3.4",
+   "q": "Conversion from a basic type to a class type is performed using:",
+   "opts": {
+    "a": "A casting operator function in the class",
+    "b": "A destructor",
+    "c": "A one-argument constructor in the class",
+    "d": "A friend function only"
+   },
+   "ans": "c",
+   "exp": "A constructor taking a single basic-type argument converts that value into an object.",
+   "tick": "c",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "3.4",
+   "q": "Conversion from a class type to a basic type is performed using:",
+   "opts": {
+    "a": "An overloaded casting operator such as operator float()",
+    "b": "A one-argument constructor",
+    "c": "The copy constructor",
+    "d": "The assignment operator only"
+   },
+   "ans": "a",
+   "exp": "The casting operator function in the source class returns a value of the basic type.",
+   "tick": "a",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "3.4",
+   "q": "Which is the correct form of a conversion (casting) operator function?",
+   "opts": {
+    "a": "float operator() const;",
+    "b": "operator float() const;",
+    "c": "float convert() operator;",
+    "d": "operator float(int) const;"
+   },
+   "ans": "b",
+   "exp": "It has no declared return type and no parameters: `operator typeName()`.",
+   "tick": "b",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\n#include <cmath>\nusing namespace std;\nclass Complex {\n    int r, m;\npublic:\n    Complex(int a, int b) : r(a), m(b) {}\n    operator float() { return sqrt(r * r + m * m); }\n};\nint main() {\n    Complex c(3, 4);\n    float mag = c;\n    cout << mag;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "7",
+    "b": "25",
+    "c": "5",
+    "d": "Compile-time error"
+   },
+   "ans": "c",
+   "exp": "Assigning the object to a float invokes operator float(), which returns √(9 + 16) = 5.",
+   "tick": "c",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Complex {\n    int r, m;\npublic:\n    Complex() { r = m = 0; }\n    Complex(int a) { r = a; m = 0; }\n    void display() { cout << r << \" \" << m; }\n};\nint main() {\n    Complex c1;\n    c1 = 9;\n    c1.display();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "9 0",
+    "b": "0 9",
+    "c": "0 0",
+    "d": "Compile-time error"
+   },
+   "ans": "a",
+   "exp": "`c1 = 9` uses the one-argument constructor to build Complex(9), giving real 9 and imaginary 0.",
+   "tick": "a",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "3.4",
+   "q": "In the statement `objA = objB;` where objA is of class A and objB of class B, which class is the destination?",
+   "opts": {
+    "a": "Class B",
+    "b": "Class A",
+    "c": "Both",
+    "d": "Neither"
+   },
+   "ans": "b",
+   "exp": "The left-hand object receives the converted value, so A is the destination and B the source.",
+   "tick": "b",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "3.4",
+   "q": "For conversion from class B (source) to class A (destination) using a constructor, the constructor is defined in:",
+   "opts": {
+    "a": "Class B, taking an A object",
+    "b": "Class A, taking a B object as argument",
+    "c": "A friend function of both",
+    "d": "The global scope"
+   },
+   "ans": "b",
+   "exp": "The conversion constructor belongs to the destination class and takes the source object.",
+   "tick": "b",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "3.4",
+   "q": "What is the effect of declaring a constructor as `explicit XYZ(int m);`?",
+   "opts": {
+    "a": "Objects cannot be created",
+    "b": "`XYZ obj = 45;` becomes illegal while `XYZ obj(45);` is allowed",
+    "c": "The constructor becomes private",
+    "d": "It makes the constructor virtual"
+   },
+   "ans": "b",
+   "exp": "explicit prevents the constructor from being used for implicit conversions.",
+   "tick": "b",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "3.4",
+   "q": "The process of a double being automatically converted to an int by the compiler in `int x = 3.7;` is called:",
+   "opts": {
+    "a": "Explicit conversion",
+    "b": "Typecasting",
+    "c": "Implicit conversion",
+    "d": "Overloading"
+   },
+   "ans": "c",
+   "exp": "The compiler performs it automatically (truncating to 3) without a cast operator.",
+   "tick": "c",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "3.4",
+   "q": "Which of the following is a C++ cast operator for explicit, compile-time checked conversion?",
+   "opts": {
+    "a": "convert<int>",
+    "b": "cast<int>",
+    "c": "static_cast<int>",
+    "d": "to_int"
+   },
+   "ans": "c",
+   "exp": "static_cast performs well-defined compile-time conversions such as float to int.",
+   "tick": "c",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "3.4",
+   "q": "What is inheritance in C++?",
+   "opts": {
+    "a": "Wrapping data into a single class",
+    "b": "Deriving new classes from existing classes",
+    "c": "Overloading of classes",
+    "d": "Classes with the same names"
+   },
+   "ans": "b",
+   "exp": "Inheritance creates derived classes that acquire the properties of base classes.",
+   "tick": "b",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "3.4",
+   "q": "Which access specifier makes base-class members inaccessible directly in the derived class?",
+   "opts": {
+    "a": "private",
+    "b": "protected",
+    "c": "public",
+    "d": "Both protected and public"
+   },
+   "ans": "a",
+   "exp": "Private members are never directly accessible in derived classes, whatever the derivation mode.",
+   "tick": "a",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "3.4",
+   "q": "What is the default visibility mode when a class is derived as `class D : B { };`?",
+   "opts": {
+    "a": "public",
+    "b": "protected",
+    "c": "private",
+    "d": "virtual"
+   },
+   "ans": "c",
+   "exp": "For classes the default derivation is private (for struct it is public).",
+   "tick": "c",
+   "practice_book_no": 180
+  },
+  {
+   "n": 181,
+   "sub": "3.4",
+   "q": "In public derivation, a protected member of the base class becomes ______ in the derived class.",
+   "opts": {
+    "a": "private",
+    "b": "public",
+    "c": "inaccessible",
+    "d": "protected"
+   },
+   "ans": "d",
+   "exp": "Public derivation preserves the access level of public and protected members.",
+   "tick": "d",
+   "practice_book_no": 181
+  },
+  {
+   "n": 182,
+   "sub": "3.4",
+   "q": "In private derivation, the public members of the base class become:",
+   "opts": {
+    "a": "private members of the derived class",
+    "b": "public members of the derived class",
+    "c": "protected members of the derived class",
+    "d": "inaccessible"
+   },
+   "ans": "a",
+   "exp": "Private derivation places both public and protected base members in the private section of the derived class.",
+   "tick": "a",
+   "practice_book_no": 182
+  },
+  {
+   "n": 183,
+   "sub": "3.4",
+   "q": "Which is the correct syntax for declaring a derived class in C++?",
+   "opts": {
+    "a": "class Derived extends Base {};",
+    "b": "class Derived : public Base {};",
+    "c": "class Derived inherits Base {};",
+    "d": "class Derived implements Base {};"
+   },
+   "ans": "b",
+   "exp": "C++ uses a colon followed by the visibility mode and base class name.",
+   "tick": "b",
+   "practice_book_no": 183
+  },
+  {
+   "n": 184,
+   "sub": "3.4",
+   "q": "What is meant by multiple inheritance?",
+   "opts": {
+    "a": "Deriving a base class from a derived class",
+    "b": "Deriving many classes from one base",
+    "c": "Deriving a derived class from more than one base class",
+    "d": "A chain of derivations"
+   },
+   "ans": "c",
+   "exp": "Multiple inheritance means one derived class has two or more direct base classes.",
+   "tick": "c",
+   "practice_book_no": 184
+  },
+  {
+   "n": 185,
+   "sub": "3.4",
+   "q": "Hybrid inheritance is:",
+   "opts": {
+    "a": "A combination of two or more types of inheritance",
+    "b": "Only single inheritance",
+    "c": "Only multiple inheritance",
+    "d": "Inheritance from a template"
+   },
+   "ans": "a",
+   "exp": "Hybrid inheritance mixes forms such as multilevel and multiple, e.g. the diamond.",
+   "tick": "a",
+   "practice_book_no": 185
+  },
+  {
+   "n": 186,
+   "sub": "3.4",
+   "q": "What is the order of constructor calls when an object of class B is created, where B is derived from A?",
+   "opts": {
+    "a": "Constructor of A followed by B",
+    "b": "Constructor of B followed by A",
+    "c": "Constructor of A only",
+    "d": "Constructor of B only"
+   },
+   "ans": "a",
+   "exp": "The base part is constructed first, then the derived part.",
+   "tick": "a",
+   "practice_book_no": 186
+  },
+  {
+   "n": 187,
+   "sub": "3.4",
+   "q": "What is the order of destructor calls when an object of class B (derived from A) is destroyed?",
+   "opts": {
+    "a": "Destructor of A followed by B",
+    "b": "Destructor of A only",
+    "c": "Destructor of B followed by A",
+    "d": "Destructor of B only"
+   },
+   "ans": "c",
+   "exp": "Destruction runs in reverse order of construction.",
+   "tick": "c",
+   "practice_book_no": 187
+  },
+  {
+   "n": 188,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass A { public: A() { cout << \"A\"; } ~A() { cout << \"a\"; } };\nclass B : public A { public: B() { cout << \"B\"; } ~B() { cout << \"b\"; } };\nclass C : public B { public: C() { cout << \"C\"; } ~C() { cout << \"c\"; } };\nint main() {\n    C obj;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "CBAabc",
+    "b": "ABCabc",
+    "c": "ABCcba",
+    "d": "CBAcba"
+   },
+   "ans": "c",
+   "exp": "Multilevel construction goes A, B, C and destruction goes in reverse: c, b, a.",
+   "tick": "c",
+   "practice_book_no": 188
+  },
+  {
+   "n": 189,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass X { public: X() { cout << \"X\"; } };\nclass Y { public: Y() { cout << \"Y\"; } };\nclass Z : public Y, public X {\npublic:\n    Z() : X(), Y() { cout << \"Z\"; }\n};\nint main() {\n    Z z;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "XYZ",
+    "b": "YXZ",
+    "c": "ZYX",
+    "d": "ZXY"
+   },
+   "ans": "b",
+   "exp": "Base constructors run in the order the bases are declared (Y then X), regardless of the initialization list order.",
+   "tick": "b",
+   "practice_book_no": 189
+  },
+  {
+   "n": 190,
+   "sub": "3.4",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Base {\npublic:\n    void show() { cout << \"Base \"; }\n};\nclass Derived : public Base {\npublic:\n    void show() { cout << \"Derived \"; }\n};\nint main() {\n    Derived d;\n    d.show();\n    d.Base::show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Derived Base",
+    "b": "Base Base",
+    "c": "Derived Derived",
+    "d": "Compile-time error"
+   },
+   "ans": "a",
+   "exp": "The derived show hides the base one; the base version is still reachable with Base::.",
+   "tick": "a",
+   "practice_book_no": 190
+  },
+  {
+   "n": 191,
+   "sub": "3.4",
+   "q": "How is ambiguity resolved when two base classes have a member function with the same name?",
+   "opts": {
+    "a": "Using the virtual keyword on the function",
+    "b": "Using the scope resolution operator, e.g. obj.Base1::display()",
+    "c": "Using the friend keyword",
+    "d": "It cannot be resolved"
+   },
+   "ans": "b",
+   "exp": "Qualifying the call with the base-class name tells the compiler which version to use.",
+   "tick": "b",
+   "practice_book_no": 191
+  },
+  {
+   "n": 192,
+   "sub": "3.4",
+   "q": "In multipath (diamond) inheritance, how is the duplication of the grandparent's members avoided?",
+   "opts": {
+    "a": "By using friend classes",
+    "b": "By using private inheritance",
+    "c": "By declaring the grandparent as a virtual base class",
+    "d": "By using templates"
+   },
+   "ans": "c",
+   "exp": "`class B : virtual public A` and `class C : virtual public A` make D inherit a single shared copy of A.",
+   "tick": "c",
+   "practice_book_no": 192
+  },
+  {
+   "n": 193,
+   "sub": "3.4",
+   "q": "In the case of virtual inheritance, which constructor is called first?",
+   "opts": {
+    "a": "The constructor of the virtual base class",
+    "b": "The constructor of the most derived class",
+    "c": "The constructor of the first non-virtual base",
+    "d": "The order is undefined"
+   },
+   "ans": "a",
+   "exp": "Virtual base classes are constructed before any non-virtual bases.",
+   "tick": "a",
+   "practice_book_no": 193
+  },
+  {
+   "n": 194,
+   "sub": "3.4",
+   "q": "Which keyword is used in C++ to call the base-class constructor from the derived-class constructor?",
+   "opts": {
+    "a": "super",
+    "b": "base",
+    "c": "this",
+    "d": "None; the base constructor is named in the initialization list"
+   },
+   "ans": "d",
+   "exp": "C++ has no super keyword; e.g. `Derived(int x) : Base(x) {}`.",
+   "tick": "d",
+   "practice_book_no": 194
+  },
+  {
+   "n": 195,
+   "sub": "3.4",
+   "q": "In a multilevel hierarchy A → B → C, constructors execute:",
+   "opts": {
+    "a": "From the most derived class to the base class",
+    "b": "In random order",
+    "c": "From the base class to the most derived class",
+    "d": "Only for the most derived class"
+   },
+   "ans": "c",
+   "exp": "Construction proceeds A, then B, then C.",
+   "tick": "c",
+   "practice_book_no": 195
+  },
+  {
+   "n": 196,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass base {\npublic:\n    void show() { cout << \"base\"; }\n};\nclass derived : public base {\npublic:\n    void show() { cout << \"derived\"; }\n};\nint main() {\n    base *b;\n    derived d;\n    b = &d;\n    b->show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "derived",
+    "b": "base",
+    "c": "basederived",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "show is not virtual, so the call is bound at compile time from the pointer type (base).",
+   "tick": "b",
+   "practice_book_no": 196
+  },
+  {
+   "n": 197,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Base {\npublic:\n    virtual void show() { cout << \"Base \"; }\n};\nclass D1 : public Base {\npublic:\n    void show() { cout << \"D1 \"; }\n};\nclass D2 : public Base {\npublic:\n    void show() { cout << \"D2 \"; }\n};\nint main() {\n    Base *b;\n    D1 d1;\n    D2 d2;\n    b = &d1; b->show();\n    b = &d2; b->show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Base Base",
+    "b": "D1 Base",
+    "c": "D1 D2",
+    "d": "D2 D1"
+   },
+   "ans": "c",
+   "exp": "show is virtual, so the version of the object actually pointed to is called each time.",
+   "tick": "c",
+   "practice_book_no": 197
+  },
+  {
+   "n": 198,
+   "sub": "3.5",
+   "q": "Run-time polymorphism in C++ is achieved through:",
+   "opts": {
+    "a": "Function overloading",
+    "b": "Operator overloading",
+    "c": "Templates",
+    "d": "Virtual functions"
+   },
+   "ans": "d",
+   "exp": "Virtual functions called via base pointers or references are resolved at run time; the others are compile-time mechanisms.",
+   "tick": "d",
+   "practice_book_no": 198
+  },
+  {
+   "n": 199,
+   "sub": "3.5",
+   "q": "Early binding is also known as:",
+   "opts": {
+    "a": "Dynamic binding",
+    "b": "Static binding",
+    "c": "Late binding",
+    "d": "Run-time binding"
+   },
+   "ans": "b",
+   "exp": "Early (static) binding links the call to the function at compile time.",
+   "tick": "b",
+   "practice_book_no": 199
+  },
+  {
+   "n": 200,
+   "sub": "3.5",
+   "q": "Which is used to create a pure virtual function?",
+   "opts": {
+    "a": "$",
+    "b": "=0",
+    "c": "&",
+    "d": "!"
+   },
+   "ans": "b",
+   "exp": "Writing `= 0` after the declaration makes the virtual function pure.",
+   "tick": "b",
+   "practice_book_no": 200
+  },
+  {
+   "n": 201,
+   "sub": "3.5",
+   "q": "Which is the correct syntax of a pure virtual function?",
+   "opts": {
+    "a": "pure virtual void func();",
+    "b": "virtual void func() pure;",
+    "c": "virtual void func() = 0;",
+    "d": "virtual void func();"
+   },
+   "ans": "c",
+   "exp": "The pure specifier = 0 follows the declaration of a virtual function.",
+   "tick": "c",
+   "practice_book_no": 201
+  },
+  {
+   "n": 202,
+   "sub": "3.5",
+   "q": "What is meant by a pure virtual function?",
+   "opts": {
+    "a": "A function with no definition of its own in the base class",
+    "b": "A function that has a definition of its own",
+    "c": "A function with no return type",
+    "d": "A function that cannot be overridden"
+   },
+   "ans": "a",
+   "exp": "A pure virtual function has no body in the base class and must be overridden in concrete derived classes.",
+   "tick": "a",
+   "practice_book_no": 202
+  },
+  {
+   "n": 203,
+   "sub": "3.5",
+   "q": "Pick the correct statement.",
+   "opts": {
+    "a": "We can create an instance of an abstract base class",
+    "b": "We cannot create an instance of an abstract base class",
+    "c": "Abstract classes cannot have pointers",
+    "d": "Abstract classes cannot have data members"
+   },
+   "ans": "b",
+   "exp": "Objects of abstract classes cannot be created, but pointers and references to them can.",
+   "tick": "b",
+   "practice_book_no": 203
+  },
+  {
+   "n": 204,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass A {\n    int a;\npublic:\n    virtual void func() = 0;\n};\nclass B : public A {\npublic:\n    void func() { cout << \"Class B\" << endl; }\n};\nint main() {\n    B b;\n    b.func();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Class B",
+    "b": "Compile-time error",
+    "c": "Segmentation fault",
+    "d": "No output"
+   },
+   "ans": "a",
+   "exp": "B overrides the pure virtual function, so B is concrete and can be instantiated.",
+   "tick": "a",
+   "practice_book_no": 204
+  },
+  {
+   "n": 205,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass A {\n    int a;\npublic:\n    virtual void func() = 0;\n};\nclass B : public A {\npublic:\n    void func() { cout << \"Class B\" << endl; }\n};\nint main() {\n    A a;\n    a.func();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Class B",
+    "b": "No output",
+    "c": "Segmentation fault",
+    "d": "Compile-time error"
+   },
+   "ans": "d",
+   "exp": "A is abstract (it has a pure virtual function), so declaring an object of A is an error.",
+   "tick": "d",
+   "practice_book_no": 205
+  },
+  {
+   "n": 206,
+   "sub": "3.5",
+   "q": "Pick the correct statement about virtual and pure virtual functions.",
+   "opts": {
+    "a": "They are the same",
+    "b": "Both must have an implementation in the base class",
+    "c": "A pure virtual function has no implementation in the base class, whereas a virtual function has one",
+    "d": "A base class cannot contain pure virtual functions"
+   },
+   "ans": "c",
+   "exp": "A virtual function is defined in the base and may be overridden; a pure virtual one is only declared there.",
+   "tick": "c",
+   "practice_book_no": 206
+  },
+  {
+   "n": 207,
+   "sub": "3.5",
+   "q": "If a derived class does not override a pure virtual function of its base class, then:",
+   "opts": {
+    "a": "The derived class also becomes abstract",
+    "b": "A run-time error occurs",
+    "c": "The base version is called automatically",
+    "d": "The function becomes static"
+   },
+   "ans": "a",
+   "exp": "The derived class inherits an unimplemented pure virtual function, so it remains abstract.",
+   "tick": "a",
+   "practice_book_no": 207
+  },
+  {
+   "n": 208,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Base {\npublic:\n    Base()  { cout << \"CB \"; }\n    ~Base() { cout << \"DB \"; }\n};\nclass Derived : public Base {\npublic:\n    Derived()  { cout << \"CD \"; }\n    ~Derived() { cout << \"DD \"; }\n};\nint main() {\n    Base *b = new Derived;\n    delete b;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "CB CD DD DB",
+    "b": "CD CB DB DD",
+    "c": "CB CD DB",
+    "d": "CB DB"
+   },
+   "ans": "c",
+   "exp": "Without a virtual destructor, deleting through a Base pointer runs only ~Base (formally undefined behaviour).",
+   "tick": "c",
+   "practice_book_no": 208
+  },
+  {
+   "n": 209,
+   "sub": "3.5",
+   "q": "How does the output of the previous program change if the base destructor is declared `virtual` `~Base()`?",
+   "opts": {
+    "a": "CB CD DD DB",
+    "b": "CB CD DB DD",
+    "c": "CD CB DD DB",
+    "d": "No change"
+   },
+   "ans": "a",
+   "exp": "With a virtual destructor, the derived destructor runs first, followed by the base destructor.",
+   "tick": "a",
+   "practice_book_no": 209
+  },
+  {
+   "n": 210,
+   "sub": "3.5",
+   "q": "Which of the following CANNOT be declared virtual?",
+   "opts": {
+    "a": "Destructor",
+    "b": "Ordinary member function",
+    "c": "Constructor",
+    "d": "Overloaded operator member function"
+   },
+   "ans": "c",
+   "exp": "The object's type is being established during construction, so constructors cannot be virtual.",
+   "tick": "c",
+   "practice_book_no": 210
+  },
+  {
+   "n": 211,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass Base {\npublic:\n    virtual void show() { cout << \"Base \"; }\n};\nclass Der : public Base {\npublic:\n    void show() { cout << \"Der \"; }\n};\nint main() {\n    Der d;\n    Base b = d;\n    Base &r = d;\n    b.show();\n    r.show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Der Der",
+    "b": "Base Der",
+    "c": "Base Base",
+    "d": "Der Base"
+   },
+   "ans": "b",
+   "exp": "b is a sliced Base object (static type and dynamic type Base), while the reference r refers to the Der object.",
+   "tick": "b",
+   "practice_book_no": 211
+  },
+  {
+   "n": 212,
+   "sub": "3.5",
+   "q": "Which class is the virtual base class at the root of the C++ stream hierarchy?",
+   "opts": {
+    "a": "istream",
+    "b": "streambuf",
+    "c": "iostream",
+    "d": "ios"
+   },
+   "ans": "d",
+   "exp": "ios is inherited virtually by istream and ostream so that iostream has a single copy of it.",
+   "tick": "d",
+   "practice_book_no": 212
+  },
+  {
+   "n": 213,
+   "sub": "3.5",
+   "q": "Which header file is used for reading and writing files in C++?",
+   "opts": {
+    "a": "<iostream>",
+    "b": "<file>",
+    "c": "<fstream>",
+    "d": "<fe>"
+   },
+   "ans": "c",
+   "exp": "<fstream> declares ifstream, ofstream and fstream.",
+   "tick": "c",
+   "practice_book_no": 213
+  },
+  {
+   "n": 214,
+   "sub": "3.5",
+   "q": "Which class is used to create an output file stream?",
+   "opts": {
+    "a": "ifstream",
+    "b": "ofstream",
+    "c": "iostream",
+    "d": "fsstream"
+   },
+   "ans": "b",
+   "exp": "ofstream objects write to files.",
+   "tick": "b",
+   "practice_book_no": 214
+  },
+  {
+   "n": 215,
+   "sub": "3.5",
+   "q": "Which class supports both input and output operations on a file?",
+   "opts": {
+    "a": "fstream",
+    "b": "ifstream",
+    "c": "ofstream",
+    "d": "istream"
+   },
+   "ans": "a",
+   "exp": "fstream derives from iostream and supports simultaneous reading and writing.",
+   "tick": "a",
+   "practice_book_no": 215
+  },
+  {
+   "n": 216,
+   "sub": "3.5",
+   "q": "Which operator is used to insert data into a file stream?",
+   "opts": {
+    "a": ">>",
+    "b": "<",
+    "c": "<<",
+    "d": ">"
+   },
+   "ans": "c",
+   "exp": "The insertion operator << writes to an output stream such as an ofstream.",
+   "tick": "c",
+   "practice_book_no": 216
+  },
+  {
+   "n": 217,
+   "sub": "3.5",
+   "q": "Which operator is used with an input stream?",
+   "opts": {
+    "a": "<<",
+    "b": ">>",
+    "c": "<",
+    "d": ">"
+   },
+   "ans": "b",
+   "exp": "The extraction operator >> reads from cin or an ifstream.",
+   "tick": "b",
+   "practice_book_no": 217
+  },
+  {
+   "n": 218,
+   "sub": "3.5",
+   "q": "Where does `cin >>` stop extracting a string?",
+   "opts": {
+    "a": "At a blank space (whitespace)",
+    "b": "At the character (",
+    "c": "At the character <",
+    "d": "Only at end of file"
+   },
+   "ans": "a",
+   "exp": "The >> operator skips leading whitespace and stops at the next whitespace character.",
+   "tick": "a",
+   "practice_book_no": 218
+  },
+  {
+   "n": 219,
+   "sub": "3.5",
+   "q": "Which function is used to read a string containing blank spaces?",
+   "opts": {
+    "a": "inline",
+    "b": "putline",
+    "c": "setline",
+    "d": "getline"
+   },
+   "ans": "d",
+   "exp": "cin.getline(str, n) or getline(cin, s) reads the whole line including spaces.",
+   "tick": "d",
+   "practice_book_no": 219
+  },
+  {
+   "n": 220,
+   "sub": "3.5",
+   "q": "What does this code print if the user types `software`?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    char line[100];\n    cin.getline(line, 100, 't');\n    cout << line;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "software",
+    "b": "sof",
+    "c": "t",
+    "d": "100"
+   },
+   "ans": "b",
+   "exp": "The third argument is the delimiter; reading stops at the first 't', which is discarded, leaving \"sof\".",
+   "tick": "b",
+   "practice_book_no": 220
+  },
+  {
+   "n": 221,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    char str[30] = \"HELLO WELCOME TO KEC\";\n    cout.write(str, 8);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "HELLO WELCOME TO KEC",
+    "b": "HELLO",
+    "c": "HELLO WE",
+    "d": "HELLO WEL"
+   },
+   "ans": "c",
+   "exp": "write(str, 8) outputs exactly 8 characters: \"HELLO WE\".",
+   "tick": "c",
+   "practice_book_no": 221
+  },
+  {
+   "n": 222,
+   "sub": "3.5",
+   "q": "What is printed by `cout.put(65);`?",
+   "opts": {
+    "a": "65",
+    "b": "A",
+    "c": "a",
+    "d": "Nothing"
+   },
+   "ans": "b",
+   "exp": "put writes a single character; 65 is the ASCII code of 'A'.",
+   "tick": "b",
+   "practice_book_no": 222
+  },
+  {
+   "n": 223,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    cout.width(6);\n    cout.fill('#');\n    cout << 456 << endl;\n    cout << 78 << endl;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "###456 then ####78",
+    "b": "456### then 78####",
+    "c": "###456 then 78",
+    "d": "456 then 78"
+   },
+   "ans": "c",
+   "exp": "width applies only to the next output item, so 78 is printed without padding (fill persists but width does not).",
+   "tick": "c",
+   "practice_book_no": 223
+  },
+  {
+   "n": 224,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\n#include <iomanip>\nusing namespace std;\nint main() {\n    cout << setw(5) << setfill('*') << 42;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "42***",
+    "b": "***42",
+    "c": "*42",
+    "d": "42"
+   },
+   "ans": "b",
+   "exp": "The value is right-justified in a field of 5, padded with three asterisks on the left.",
+   "tick": "b",
+   "practice_book_no": 224
+  },
+  {
+   "n": 225,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\n#include <iomanip>\nusing namespace std;\nint main() {\n    cout << fixed << setprecision(2) << 3.14159;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "3.1",
+    "b": "3.14159",
+    "c": "3.142",
+    "d": "3.14"
+   },
+   "ans": "d",
+   "exp": "With fixed notation, precision 2 means two digits after the decimal point.",
+   "tick": "d",
+   "practice_book_no": 225
+  },
+  {
+   "n": 226,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    float x = 5.5005, y = 66.769;\n    cout.precision(3);\n    cout << x << \" \" << y;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "5.5 66.8",
+    "b": "5.501 66.769",
+    "c": "5.50 66.77",
+    "d": "5.500 66.769"
+   },
+   "ans": "a",
+   "exp": "In general format precision is the number of significant digits: 5.50 (trailing zero dropped) and 66.8.",
+   "tick": "a",
+   "practice_book_no": 226
+  },
+  {
+   "n": 227,
+   "sub": "3.5",
+   "q": "What is the output of `cout << hex << 255;`?",
+   "opts": {
+    "a": "255",
+    "b": "377",
+    "c": "ff",
+    "d": "0xff"
+   },
+   "ans": "c",
+   "exp": "The hex manipulator prints integers in base 16 without a prefix unless showbase is set.",
+   "tick": "c",
+   "practice_book_no": 227
+  },
+  {
+   "n": 228,
+   "sub": "3.5",
+   "q": "Which manipulator sets the minimum field width for the next output?",
+   "opts": {
+    "a": "setfill",
+    "b": "setw",
+    "c": "setwidth",
+    "d": "setheight"
+   },
+   "ans": "b",
+   "exp": "setw(n) is the iomanip equivalent of width(n).",
+   "tick": "b",
+   "practice_book_no": 228
+  },
+  {
+   "n": 229,
+   "sub": "3.5",
+   "q": "Which flag is used to left-justify output in C++?",
+   "opts": {
+    "a": "ios::scientific",
+    "b": "ios::right",
+    "c": "ios::fixed",
+    "d": "ios::left"
+   },
+   "ans": "d",
+   "exp": "ios::left is set in the ios::adjustfield group, e.g. cout.setf(ios::left, ios::adjustfield).",
+   "tick": "d",
+   "practice_book_no": 229
+  },
+  {
+   "n": 230,
+   "sub": "3.5",
+   "q": "What is the default opening mode of a file opened with an ifstream object?",
+   "opts": {
+    "a": "ios::in",
+    "b": "ios::out",
+    "c": "ios::app",
+    "d": "ios::trunc"
+   },
+   "ans": "a",
+   "exp": "ifstream opens files for input by default; ofstream defaults to ios::out.",
+   "tick": "a",
+   "practice_book_no": 230
+  },
+  {
+   "n": 231,
+   "sub": "3.5",
+   "q": "By default, files in C++ are opened in ______ mode.",
+   "opts": {
+    "a": "Binary",
+    "b": "Text",
+    "c": "ISCII",
+    "d": "Append"
+   },
+   "ans": "b",
+   "exp": "Text mode is the default; ios::binary must be specified for binary mode.",
+   "tick": "b",
+   "practice_book_no": 231
+  },
+  {
+   "n": 232,
+   "sub": "3.5",
+   "q": "Which mode opens a file so that all output is written at the end of the existing contents?",
+   "opts": {
+    "a": "ios::trunc",
+    "b": "ios::in",
+    "c": "ios::app",
+    "d": "ios::ate"
+   },
+   "ans": "c",
+   "exp": "ios::app forces every write to the end of the file.",
+   "tick": "c",
+   "practice_book_no": 232
+  },
+  {
+   "n": 233,
+   "sub": "3.5",
+   "q": "Which function moves the get (input) file pointer?",
+   "opts": {
+    "a": "seekp()",
+    "b": "tellg()",
+    "c": "tellp()",
+    "d": "seekg()"
+   },
+   "ans": "d",
+   "exp": "seekg positions the get pointer; seekp positions the put pointer.",
+   "tick": "d",
+   "practice_book_no": 233
+  },
+  {
+   "n": 234,
+   "sub": "3.5",
+   "q": "Which constant is used to move the file pointer relative to the start of a file?",
+   "opts": {
+    "a": "ios::beg",
+    "b": "ios::start",
+    "c": "ios::cur",
+    "d": "ios::first"
+   },
+   "ans": "a",
+   "exp": "The reference positions are ios::beg, ios::cur and ios::end.",
+   "tick": "a",
+   "practice_book_no": 234
+  },
+  {
+   "n": 235,
+   "sub": "3.5",
+   "q": "Which of the following is NOT a valid seek reference position?",
+   "opts": {
+    "a": "ios::beg",
+    "b": "ios::cur",
+    "c": "ios::set",
+    "d": "ios::end"
+   },
+   "ans": "c",
+   "exp": "ios::set does not exist (SEEK_SET is the C equivalent).",
+   "tick": "c",
+   "practice_book_no": 235
+  },
+  {
+   "n": 236,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\n#include <fstream>\nusing namespace std;\nint main() {\n    ofstream fout(\"Test.txt\");\n    fout << \"I am Ram\";\n    fout.seekp(3);\n    fout << \"is\";\n    cout << fout.tellp();\n    fout.close();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "8",
+    "b": "3",
+    "c": "5",
+    "d": "10"
+   },
+   "ans": "c",
+   "exp": "The put pointer moves to 3, two characters are written, so tellp() returns 5.",
+   "tick": "c",
+   "practice_book_no": 236
+  },
+  {
+   "n": 237,
+   "sub": "3.5",
+   "q": "What does the file test.txt contain after this program runs?\n```\n#include <fstream>\nusing namespace std;\nint main() {\n    long pos;\n    ofstream outfile;\n    outfile.open(\"test.txt\");\n    outfile.write(\"This is an apple\", 16);\n    pos = outfile.tellp();\n    outfile.seekp(pos - 7);\n    outfile.write(\" sam\", 4);\n    outfile.close();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "This is an apple",
+    "b": "This is a sample",
+    "c": "sample",
+    "d": "This is an sample"
+   },
+   "ans": "b",
+   "exp": "pos is 16, so writing \" sam\" at byte 9 overwrites \"n ap\", turning \"an apple\" into \"a sample\".",
+   "tick": "b",
+   "practice_book_no": 237
+  },
+  {
+   "n": 238,
+   "sub": "3.5",
+   "q": "What is the output of this code?\n```\n#include <iostream>\n#include <fstream>\nusing namespace std;\nint main() {\n    ofstream outfile(\"test.txt\");\n    for (int n = 0; n < 100; n++) {\n        outfile << n;\n        outfile.flush();\n    }\n    cout << \"Done\";\n    outfile.close();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "Error",
+    "b": "Runtime error",
+    "c": "Done",
+    "d": "DoneDoneDone"
+   },
+   "ans": "c",
+   "exp": "The numbers go to the file; only \"Done\" is written to the console, once.",
+   "tick": "c",
+   "practice_book_no": 238
+  },
+  {
+   "n": 239,
+   "sub": "3.5",
+   "q": "Which stream function returns true if the file was opened successfully?",
+   "opts": {
+    "a": "eof()",
+    "b": "is_open()",
+    "c": "bad()",
+    "d": "clear()"
+   },
+   "ans": "b",
+   "exp": "is_open() reports whether the stream is attached to an open file.",
+   "tick": "b",
+   "practice_book_no": 239
+  },
+  {
+   "n": 240,
+   "sub": "3.5",
+   "q": "Which function returns true when no error flag (eof, fail, bad) is set on a stream?",
+   "opts": {
+    "a": "good()",
+    "b": "fail()",
+    "c": "bad()",
+    "d": "eof()"
+   },
+   "ans": "a",
+   "exp": "good() is true only when the stream is in a fully valid state.",
+   "tick": "a",
+   "practice_book_no": 240
+  },
+  {
+   "n": 241,
+   "sub": "3.6",
+   "q": "What is a function template?",
+   "opts": {
+    "a": "A function that can work with multiple data types using a generic type",
+    "b": "A function used to create new classes",
+    "c": "A function that takes any number of arguments",
+    "d": "A function defined inside a class"
+   },
+   "ans": "a",
+   "exp": "A function template defines a family of functions parameterized by type.",
+   "tick": "a",
+   "practice_book_no": 241
+  },
+  {
+   "n": 242,
+   "sub": "3.6",
+   "q": "Which keyword is used to define a template in C++?",
+   "opts": {
+    "a": "function",
+    "b": "generic",
+    "c": "template",
+    "d": "typedef"
+   },
+   "ans": "c",
+   "exp": "Templates begin with `template <class T>` or `template <typename T>`.",
+   "tick": "c",
+   "practice_book_no": 242
+  },
+  {
+   "n": 243,
+   "sub": "3.6",
+   "q": "Which symbols enclose the template parameter list?",
+   "opts": {
+    "a": "( )",
+    "b": "< >",
+    "c": "[ ]",
+    "d": "{ }"
+   },
+   "ans": "b",
+   "exp": "Template parameters are listed inside angle brackets, e.g. template <class T>.",
+   "tick": "b",
+   "practice_book_no": 243
+  },
+  {
+   "n": 244,
+   "sub": "3.6",
+   "q": "Which of the following correctly defines a function template?",
+   "opts": {
+    "a": "void f(T arg) template <class T>",
+    "b": "template void f(T arg)",
+    "c": "template <typename T> void f(T arg) { }",
+    "d": "template (T) void f(T arg) { }"
+   },
+   "ans": "c",
+   "exp": "The template header comes first; class and typename are interchangeable in it.",
+   "tick": "c",
+   "practice_book_no": 244
+  },
+  {
+   "n": 245,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T>\nT sum(T a, T b) { return a + b; }\nint main() {\n    cout << sum(10, 20) << \" \" << sum(11.5, 13.1);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "30 24",
+    "b": "30 24.6",
+    "c": "30.0 24.6",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "The template is instantiated for int (30) and double (24.6).",
+   "tick": "b",
+   "practice_book_no": 245
+  },
+  {
+   "n": 246,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T>\nT add(T a, T b) { return a + b; }\nint main() {\n    cout << add<int>(2.5, 3.7);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "6.2",
+    "b": "6",
+    "c": "5",
+    "d": "Compile-time error"
+   },
+   "ans": "c",
+   "exp": "With T explicitly int, 2.5 and 3.7 are converted to 2 and 3, so the result is 5.",
+   "tick": "c",
+   "practice_book_no": 246
+  },
+  {
+   "n": 247,
+   "sub": "3.6",
+   "q": "What happens with the call `sum(10, 2.5)` for `template <class T> T sum(T a, T b)`?",
+   "opts": {
+    "a": "It returns 12.5",
+    "b": "It returns 12",
+    "c": "Compile-time error: conflicting deduction of T",
+    "d": "Run-time error"
+   },
+   "ans": "c",
+   "exp": "T would have to be both int and double; deduction fails unless the type is specified explicitly.",
+   "tick": "c",
+   "practice_book_no": 247
+  },
+  {
+   "n": 248,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T>\nvoid f(T x) { cout << \"T \"; }\nvoid f(int x) { cout << \"int \"; }\nint main() {\n    f(5);\n    f(5.5);\n    f('c');\n    return 0;\n}\n```",
+   "opts": {
+    "a": "int T T",
+    "b": "T T T",
+    "c": "int int int",
+    "d": "int T int"
+   },
+   "ans": "a",
+   "exp": "The exact-match ordinary function wins for 5; for 5.5 and 'c' the template gives exact matches (T = double, T = char).",
+   "tick": "a",
+   "practice_book_no": 248
+  },
+  {
+   "n": 249,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T>\nT find_max(T a, T b) { return (a > b) ? a : b; }\nint main() {\n    cout << find_max(15, 12) << \" \" << find_max('a', 'z');\n    return 0;\n}\n```",
+   "opts": {
+    "a": "15 a",
+    "b": "12 z",
+    "c": "15 122",
+    "d": "15 z"
+   },
+   "ans": "d",
+   "exp": "For int the larger is 15; for char the larger is 'z', printed as a character.",
+   "tick": "d",
+   "practice_book_no": 249
+  },
+  {
+   "n": 250,
+   "sub": "3.6",
+   "q": "What is the purpose of template specialization?",
+   "opts": {
+    "a": "To make the template more efficient for all types",
+    "b": "To let the template handle a specific data type differently",
+    "c": "To allow more parameters",
+    "d": "To prevent instantiation"
+   },
+   "ans": "b",
+   "exp": "A specialization such as template <> void f<char>(char) supplies a custom version for one type.",
+   "tick": "b",
+   "practice_book_no": 250
+  },
+  {
+   "n": 251,
+   "sub": "3.6",
+   "q": "How do you declare an object of a class template in C++?",
+   "opts": {
+    "a": "ClassName objectName<T>;",
+    "b": "T ClassName objectName;",
+    "c": "ClassName<type> objectName;",
+    "d": "template ClassName objectName;"
+   },
+   "ans": "c",
+   "exp": "The template argument is given in angle brackets after the class name, e.g. numbers<int> obj;",
+   "tick": "c",
+   "practice_book_no": 251
+  },
+  {
+   "n": 252,
+   "sub": "3.6",
+   "q": "What is the correct syntax for defining a member function of a class template outside the class?",
+   "opts": {
+    "a": "template <typename T> void ClassName<T>::functionName() { }",
+    "b": "void ClassName<T>::functionName() { }",
+    "c": "ClassName<T>::template void functionName() { }",
+    "d": "template void ClassName::functionName() { }"
+   },
+   "ans": "a",
+   "exp": "The full template header is repeated and the class name is qualified with <T>.",
+   "tick": "a",
+   "practice_book_no": 252
+  },
+  {
+   "n": 253,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T>\nclass numbers {\n    T a, b;\npublic:\n    numbers(T x, T y) { a = x; b = y; }\n    T getmax() { return (a > b) ? a : b; }\n};\nint main() {\n    numbers<int> o1(5, 9);\n    numbers<float> o2(3.4, 1.5);\n    cout << o1.getmax() << \" \" << o2.getmax();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "9 1.5",
+    "b": "5 3.4",
+    "c": "9 3",
+    "d": "9 3.4"
+   },
+   "ans": "d",
+   "exp": "The int instance returns 9 and the float instance returns 3.4.",
+   "tick": "d",
+   "practice_book_no": 253
+  },
+  {
+   "n": 254,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T1, class T2>\nclass Record {\n    T1 a; T2 b;\npublic:\n    Record(T1 x, T2 y) { a = x; b = y; }\n    void show() { cout << a << \" and \" << b << endl; }\n};\nint main() {\n    Record<int, char> r(1, 'A');\n    r.show();\n    return 0;\n}\n```",
+   "opts": {
+    "a": "1 and 65",
+    "b": "1 and A",
+    "c": "A and 1",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "T1 = int stores 1 and T2 = char stores 'A', printed as a character.",
+   "tick": "b",
+   "practice_book_no": 254
+  },
+  {
+   "n": 255,
+   "sub": "3.6",
+   "q": "In `template <class T, int size> class Array { T a[size]; };`, size is called a:",
+   "opts": {
+    "a": "Non-type template argument",
+    "b": "Default argument",
+    "c": "Type parameter",
+    "d": "Friend parameter"
+   },
+   "ans": "a",
+   "exp": "size is a constant value (not a type) supplied at compile time.",
+   "tick": "a",
+   "practice_book_no": 255
+  },
+  {
+   "n": 256,
+   "sub": "3.6",
+   "q": "Given `template <class T = int, int size = 10> class Array { };`, the declaration `Array<> a;` creates:",
+   "opts": {
+    "a": "An error",
+    "b": "A float array of size 10",
+    "c": "An int array of size 0",
+    "d": "An int array of size 10"
+   },
+   "ans": "d",
+   "exp": "Empty angle brackets use all the default template arguments.",
+   "tick": "d",
+   "practice_book_no": 256
+  },
+  {
+   "n": 257,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\ntemplate <class T>\nclass C {\npublic:\n    static int count;\n    C() { count++; }\n};\ntemplate <class T> int C<T>::count = 0;\nint main() {\n    C<int> a, b;\n    C<double> d;\n    cout << C<int>::count << \" \" << C<double>::count;\n    return 0;\n}\n```",
+   "opts": {
+    "a": "3 3",
+    "b": "2 1",
+    "c": "1 2",
+    "d": "0 0"
+   },
+   "ans": "b",
+   "exp": "Each instantiation is a separate class with its own static member: two int objects and one double object.",
+   "tick": "b",
+   "practice_book_no": 257
+  },
+  {
+   "n": 258,
+   "sub": "3.6",
+   "q": "What is the Standard Template Library in C++?",
+   "opts": {
+    "a": "A library of generic containers, algorithms and iterators",
+    "b": "A library of advanced debugging tools",
+    "c": "A library only for string handling",
+    "d": "A library of graphics routines"
+   },
+   "ans": "a",
+   "exp": "The STL is built from templates and provides containers, algorithms and iterators.",
+   "tick": "a",
+   "practice_book_no": 258
+  },
+  {
+   "n": 259,
+   "sub": "3.6",
+   "q": "Which of the following is a container class in the STL?",
+   "opts": {
+    "a": "sort",
+    "b": "transform",
+    "c": "vector",
+    "d": "find"
+   },
+   "ans": "c",
+   "exp": "vector is a sequence container; sort, transform and find are algorithms.",
+   "tick": "c",
+   "practice_book_no": 259
+  },
+  {
+   "n": 260,
+   "sub": "3.6",
+   "q": "What is the correct syntax for creating a vector of ints?",
+   "opts": {
+    "a": "MyVector<int> vector;",
+    "b": "vector myVector<int>;",
+    "c": "vector<int> myVector;",
+    "d": "int vector<myVector>;"
+   },
+   "ans": "c",
+   "exp": "The element type is supplied as the template argument: vector<int>.",
+   "tick": "c",
+   "practice_book_no": 260
+  },
+  {
+   "n": 261,
+   "sub": "3.6",
+   "q": "Which of the following is a derived container (container adaptor) in the STL?",
+   "opts": {
+    "a": "list",
+    "b": "map",
+    "c": "deque",
+    "d": "stack"
+   },
+   "ans": "d",
+   "exp": "stack, queue and priority_queue are adaptors built on sequence containers.",
+   "tick": "d",
+   "practice_book_no": 261
+  },
+  {
+   "n": 262,
+   "sub": "3.6",
+   "q": "Which STL containers are associative containers?",
+   "opts": {
+    "a": "vector and list",
+    "b": "set, multiset, map and multimap",
+    "c": "stack and queue",
+    "d": "deque and vector"
+   },
+   "ans": "b",
+   "exp": "Associative containers store elements by key and support fast retrieval.",
+   "tick": "b",
+   "practice_book_no": 262
+  },
+  {
+   "n": 263,
+   "sub": "3.6",
+   "q": "What is an iterator in the STL?",
+   "opts": {
+    "a": "A function that returns the last element",
+    "b": "A pointer-like object used to access elements of a container",
+    "c": "A container that stores pointers",
+    "d": "An algorithm for sorting"
+   },
+   "ans": "b",
+   "exp": "Iterators behave like pointers and connect algorithms with containers.",
+   "tick": "b",
+   "practice_book_no": 263
+  },
+  {
+   "n": 264,
+   "sub": "3.6",
+   "q": "What is the main difference between an STL vector and a built-in array?",
+   "opts": {
+    "a": "A vector is a dynamic array that can grow; a built-in array has a fixed size",
+    "b": "A vector can hold only primitive types",
+    "c": "A vector does not allow random access",
+    "d": "There is no difference"
+   },
+   "ans": "a",
+   "exp": "A vector manages its own storage and resizes automatically, unlike a static array.",
+   "tick": "a",
+   "practice_book_no": 264
+  },
+  {
+   "n": 265,
+   "sub": "3.6",
+   "q": "A function object (functor) in the STL is:",
+   "opts": {
+    "a": "An object that stores only data",
+    "b": "A pointer to a container",
+    "c": "An object of a class that overloads operator() so it can be called like a function",
+    "d": "A template parameter"
+   },
+   "ans": "c",
+   "exp": "Overloading the function-call operator lets the object be invoked like a function.",
+   "tick": "c",
+   "practice_book_no": 265
+  },
+  {
+   "n": 266,
+   "sub": "3.6",
+   "q": "What is an exception in a C++ program?",
+   "opts": {
+    "a": "A problem that arises during compilation",
+    "b": "A syntax error",
+    "c": "A problem (run-time anomaly) that arises during program execution",
+    "d": "A semantic error found by the linker"
+   },
+   "ans": "c",
+   "exp": "Exceptions are unusual run-time conditions such as division by zero or memory exhaustion.",
+   "tick": "c",
+   "practice_book_no": 266
+  },
+  {
+   "n": 267,
+   "sub": "3.6",
+   "q": "Which of the following is an exception rather than a compile-time error?",
+   "opts": {
+    "a": "Divide by zero",
+    "b": "Missing semicolon",
+    "c": "Undeclared variable",
+    "d": "Wrongly written expression"
+   },
+   "ans": "a",
+   "exp": "Division by zero occurs at run time; the others are detected by the compiler.",
+   "tick": "a",
+   "practice_book_no": 267
+  },
+  {
+   "n": 268,
+   "sub": "3.6",
+   "q": "By default, what does a program do when an exception is thrown and not caught?",
+   "opts": {
+    "a": "Continues running",
+    "b": "Terminates the program",
+    "c": "Ignores the exception",
+    "d": "Calls the next function"
+   },
+   "ans": "b",
+   "exp": "An uncaught exception calls terminate(), which by default calls abort().",
+   "tick": "b",
+   "practice_book_no": 268
+  },
+  {
+   "n": 269,
+   "sub": "3.6",
+   "q": "Which keyword is used to raise an exception?",
+   "opts": {
+    "a": "try",
+    "b": "throws",
+    "c": "throw",
+    "d": "except"
+   },
+   "ans": "c",
+   "exp": "throw raises the exception; try marks the guarded block and catch handles it.",
+   "tick": "c",
+   "practice_book_no": 269
+  },
+  {
+   "n": 270,
+   "sub": "3.6",
+   "q": "How is exception handling implemented in C++?",
+   "opts": {
+    "a": "Using an Exception keyword",
+    "b": "Using try-catch blocks with throw",
+    "c": "Using error codes only",
+    "d": "Using goto statements"
+   },
+   "ans": "b",
+   "exp": "Code that may fail is placed in try, exceptions are raised with throw and handled by catch.",
+   "tick": "b",
+   "practice_book_no": 270
+  },
+  {
+   "n": 271,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    try {\n        cout << \"A \";\n        throw 5;\n        cout << \"B \";\n    }\n    catch (int x) {\n        cout << \"C\" << x << \" \";\n    }\n    cout << \"D\";\n    return 0;\n}\n```",
+   "opts": {
+    "a": "A B C5 D",
+    "b": "A C5 D",
+    "c": "A C5",
+    "d": "C5 D"
+   },
+   "ans": "b",
+   "exp": "Statements after throw in the try block are skipped; the handler runs, then execution continues after it.",
+   "tick": "b",
+   "practice_book_no": 271
+  },
+  {
+   "n": 272,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nvoid test(int a, int b) {\n    try {\n        if (b < 0)  throw b;\n        if (b == 0) throw 1.1;\n        cout << a / b << \" \";\n    }\n    catch (int)    { cout << \"I \"; }\n    catch (double) { cout << \"D \"; }\n}\nint main() {\n    test(12, 3);\n    test(12, -3);\n    test(12, 0);\n    return 0;\n}\n```",
+   "opts": {
+    "a": "4 I D",
+    "b": "4 D I",
+    "c": "4 -4 D",
+    "d": "I D 4"
+   },
+   "ans": "a",
+   "exp": "12/3 prints 4; b = -3 throws an int (I); b = 0 throws a double (D).",
+   "tick": "a",
+   "practice_book_no": 272
+  },
+  {
+   "n": 273,
+   "sub": "3.6",
+   "q": "What is the syntax for catching any type of exception?",
+   "opts": {
+    "a": "catch(Exception e)",
+    "b": "catch(ALL)",
+    "c": "catch(...)",
+    "d": "catch(*)"
+   },
+   "ans": "c",
+   "exp": "The ellipsis handler catches exceptions of every type.",
+   "tick": "c",
+   "practice_book_no": 273
+  },
+  {
+   "n": 274,
+   "sub": "3.6",
+   "q": "Where must the catch(...) handler be placed among several catch blocks?",
+   "opts": {
+    "a": "First",
+    "b": "Last",
+    "c": "Anywhere",
+    "d": "It cannot be combined with other handlers"
+   },
+   "ans": "b",
+   "exp": "Placed earlier, it would catch everything and make the following handlers unreachable.",
+   "tick": "b",
+   "practice_book_no": 274
+  },
+  {
+   "n": 275,
+   "sub": "3.6",
+   "q": "What does `throw;` (with no operand) inside a catch block do?",
+   "opts": {
+    "a": "Throws an int with value 0",
+    "b": "Terminates the program immediately",
+    "c": "Rethrows the currently handled exception to an outer handler",
+    "d": "Clears the exception"
+   },
+   "ans": "c",
+   "exp": "Rethrowing passes the same exception to the next enclosing try/catch.",
+   "tick": "c",
+   "practice_book_no": 275
+  },
+  {
+   "n": 276,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nvoid calc(double a, double b) {\n    try {\n        if (b == 0) throw b;\n        cout << a / b << \" \";\n    }\n    catch (double) {\n        cout << \"inner \";\n        throw;\n    }\n}\nint main() {\n    try {\n        calc(10.5, 2.0);\n        calc(10.5, 0.0);\n    }\n    catch (double) { cout << \"outer\"; }\n    return 0;\n}\n```",
+   "opts": {
+    "a": "5.25 inner outer",
+    "b": "5.25 outer",
+    "c": "inner outer",
+    "d": "5.25 inner"
+   },
+   "ans": "a",
+   "exp": "The first call prints 5.25; the second throws, the inner handler prints and rethrows, and main's handler prints outer.",
+   "tick": "a",
+   "practice_book_no": 276
+  },
+  {
+   "n": 277,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nint main() {\n    try {\n        throw 'a';\n    }\n    catch (int x)  { cout << \"int\"; }\n    catch (...)    { cout << \"other\"; }\n    return 0;\n}\n```",
+   "opts": {
+    "a": "int",
+    "b": "other",
+    "c": "int other",
+    "d": "Compile-time error"
+   },
+   "ans": "b",
+   "exp": "No promotion from char to int is applied when matching handlers, so catch(...) handles it.",
+   "tick": "b",
+   "practice_book_no": 277
+  },
+  {
+   "n": 278,
+   "sub": "3.6",
+   "q": "Which statements about catch handlers are correct? (i) A catch must immediately follow the try block (ii) A catch can have more than one parameter (iii) There must be exactly one catch per try (iv) A try block can have multiple catch handlers",
+   "opts": {
+    "a": "i and ii",
+    "b": "i, ii and iii",
+    "c": "i and iv",
+    "d": "ii and iv"
+   },
+   "ans": "c",
+   "exp": "A handler takes one parameter, and a try block may be followed by several handlers.",
+   "tick": "c",
+   "practice_book_no": 278
+  },
+  {
+   "n": 279,
+   "sub": "3.6",
+   "q": "Which function is invoked when an exception is thrown but no matching handler is found?",
+   "opts": {
+    "a": "stop()",
+    "b": "aborted()",
+    "c": "abandon()",
+    "d": "terminate()"
+   },
+   "ans": "d",
+   "exp": "terminate() is called; its behaviour can be customized with set_terminate().",
+   "tick": "d",
+   "practice_book_no": 279
+  },
+  {
+   "n": 280,
+   "sub": "3.6",
+   "q": "What happens when a function declared `void f() throw(int)` throws a double?",
+   "opts": {
+    "a": "The double is converted to int",
+    "b": "unexpected() is called",
+    "c": "It is silently ignored",
+    "d": "It is caught by catch(int)"
+   },
+   "ans": "b",
+   "exp": "Violating a dynamic exception specification calls unexpected(), which by default calls terminate().",
+   "tick": "b",
+   "practice_book_no": 280
+  },
+  {
+   "n": 281,
+   "sub": "3.6",
+   "q": "What is the output of this code?\n```\n#include <iostream>\nusing namespace std;\nclass R {\npublic:\n    R()  { cout << \"acquire \"; }\n    ~R() { cout << \"release \"; }\n};\nint main() {\n    try {\n        R r;\n        throw 1;\n    }\n    catch (int) { cout << \"handled\"; }\n    return 0;\n}\n```",
+   "opts": {
+    "a": "acquire handled release",
+    "b": "acquire handled",
+    "c": "handled release",
+    "d": "acquire release handled"
+   },
+   "ans": "d",
+   "exp": "Stack unwinding destroys r before control enters the handler.",
+   "tick": "d",
+   "practice_book_no": 281
+  },
+  {
+   "n": 282,
+   "sub": "3.6",
+   "q": "Why is exception handling preferred over conventional error codes?",
+   "opts": {
+    "a": "It makes programs run faster in all cases",
+    "b": "It separates error-handling code from normal code and cannot be silently ignored",
+    "c": "It removes the need for testing",
+    "d": "It converts run-time errors into compile-time errors"
+   },
+   "ans": "b",
+   "exp": "Exceptions propagate to a suitable handler, improving readability and robustness.",
+   "tick": "b",
+   "practice_book_no": 282
+  }
+ ],
+ "file": "Chapter_03_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_03_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_03_MCQ_Without_Answers.pdf"
+}

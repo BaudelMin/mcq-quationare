@@ -1,0 +1,110 @@
+{% extends "quiz/base.html" %}
+{% block title %}{{ attempt.title }}{% endblock %}
+{% block content %}
+<h1>{{ attempt.title }}</h1>
+<p class="muted">{{ attempt.total }} questions · {{ attempt.mark_per_question|score }} mark each ·
+  −{{ (attempt.negative_fraction * 100)|round|int }}% per wrong answer · no penalty for leaving a question blank.
+  The exam is submitted automatically when the timer reaches zero.</p>
+
+<form method="post" id="exam">
+  {{ csrf_input }}
+  <div class="exam-bar">
+    <span class="timer" id="timer">--:--</span>
+    <span class="muted"><span id="done">0</span> / {{ attempt.total }} answered</span>
+    <button class="btn" type="submit" id="submit">Submit exam</button>
+  </div>
+  <div class="palette">
+    {% for a in answers %}<a href="#a{{ a.pk }}" id="p{{ a.pk }}">{{ a.position }}</a>{% endfor %}
+  </div>
+
+  {% for a in answers %}
+  {% set q = a.question %}
+  <div class="question" id="a{{ a.pk }}">
+    <div class="q-head">
+      <span>Question {{ a.position }}</span>
+      <span>{{ q.subchapter.chapter.title }} · {{ q.subchapter.code }}</span>
+    </div>
+    <div class="q-text">{{ q.text|rich }}</div>
+    <ul class="options">
+      {% for letter, opt in q.options %}
+      <li><label class="option">
+        <input type="radio" name="q{{ a.pk }}" value="{{ letter }}" data-p="p{{ a.pk }}">
+        <span class="letter">{{ letter }}</span><span>{{ opt|rich }}</span>
+      </label></li>
+      {% endfor %}
+    </ul>
+    <div class="small" style="margin-top:.5rem"><button type="button" class="btn-link clear" data-name="q{{ a.pk }}" data-p="p{{ a.pk }}">Clear answer</button></div>
+  </div>
+  {% endfor %}
+  <button class="btn" type="submit">Submit exam</button>
+</form>
+{% endblock %}
+{% block scripts %}
+<script>
+(function () {
+  var form = document.getElementById('exam');
+  var storeKey = 'exam-{{ attempt.pk }}';
+  var remaining = {{ remaining }};
+  var deadline = Date.now() + remaining * 1000;
+  var timer = document.getElementById('timer');
+  var submitting = false;
+
+  function save() {
+    var data = {};
+    form.querySelectorAll('input[type=radio]:checked').forEach(function (r) { data[r.name] = r.value; });
+    try { localStorage.setItem(storeKey, JSON.stringify(data)); } catch (e) {}
+  }
+  function refresh() {
+    var n = 0;
+    form.querySelectorAll('.palette a').forEach(function (a) { a.classList.remove('done'); });
+    form.querySelectorAll('input[type=radio]:checked').forEach(function (r) {
+      n++; document.getElementById(r.dataset.p).classList.add('done');
+    });
+    document.getElementById('done').textContent = n;
+  }
+  // Restore answers after an accidental reload
+  try {
+    var saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+    Object.keys(saved).forEach(function (name) {
+      var r = form.querySelector('input[name="' + name + '"][value="' + saved[name] + '"]');
+      if (r) r.checked = true;
+    });
+  } catch (e) {}
+  refresh();
+
+  form.addEventListener('change', function () { refresh(); save(); });
+  form.querySelectorAll('.clear').forEach(function (b) {
+    b.addEventListener('click', function () {
+      form.querySelectorAll('input[name="' + b.dataset.name + '"]').forEach(function (r) { r.checked = false; });
+      refresh(); save();
+    });
+  });
+  form.addEventListener('submit', function (e) {
+    if (submitting) return;
+    var unanswered = {{ attempt.total }} - Number(document.getElementById('done').textContent);
+    if (remaining > 0 && Date.now() < deadline && unanswered > 0 &&
+        !confirm(unanswered + ' question(s) unanswered. Submit anyway?')) { e.preventDefault(); return; }
+    submitting = true;
+    try { localStorage.removeItem(storeKey); } catch (err) {}
+  });
+  window.addEventListener('beforeunload', function (e) {
+    if (!submitting) { e.preventDefault(); e.returnValue = ''; }
+  });
+
+  function tick() {
+    var left = Math.max(0, Math.round((deadline - Date.now()) / 1000));
+    var m = Math.floor(left / 60), s = left % 60;
+    timer.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    timer.classList.toggle('low', left <= 300);
+    if (left <= 0) {
+      submitting = true;
+      try { localStorage.removeItem(storeKey); } catch (err) {}
+      form.submit();
+      return;
+    }
+    setTimeout(tick, 500);
+  }
+  tick();
+})();
+</script>
+{% endblock %}

@@ -1,0 +1,2957 @@
+{
+ "chapter": "02",
+ "title": "Digital Logic and Microprocessor",
+ "subchapters": {
+  "2.1": "Digital Logic",
+  "2.2": "Combinational and Arithmetic Circuits",
+  "2.3": "Sequential Logic Circuits",
+  "2.4": "Microprocessor",
+  "2.5": "Microprocessor System",
+  "2.6": "Interrupt Operations"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "2.1",
+   "q": "Which of the following is/are the universal logic gates?",
+   "opts": {
+    "a": "OR and NOR",
+    "b": "AND",
+    "c": "NAND and NOR",
+    "d": "NOT"
+   },
+   "ans": "c",
+   "exp": "Any Boolean function can be realized using only NAND gates or only NOR gates, so both are universal.",
+   "tick": "c",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "2.1",
+   "q": "The logic gate that gives a HIGH output when both inputs are the same is:",
+   "opts": {
+    "a": "NOT",
+    "b": "XNOR",
+    "c": "AND",
+    "d": "XOR"
+   },
+   "ans": "b",
+   "exp": "XNOR outputs 1 for inputs 00 and 11 (equality gate); AND is 1 only for 11.",
+   "tick": "b",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "2.1",
+   "q": "Which bit string is the negation of \"010110\"?",
+   "opts": {
+    "a": "111001",
+    "b": "001001",
+    "c": "101001",
+    "d": "111111"
+   },
+   "ans": "c",
+   "exp": "Inverting each bit of 010110 gives 101001.",
+   "tick": "c",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "2.1",
+   "q": "How many bit strings of length 4 contain exactly two 1s and two 0s?",
+   "opts": {
+    "a": "4",
+    "b": "2",
+    "c": "5",
+    "d": "6"
+   },
+   "ans": "d",
+   "exp": "Number of ways = C(4,2) = 6.",
+   "tick": "d",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "2.1",
+   "q": "How many 5-bit strings contain no more than two 1s?",
+   "opts": {
+    "a": "14",
+    "b": "12",
+    "c": "15",
+    "d": "16"
+   },
+   "ans": "d",
+   "exp": "C(5,0) + C(5,1) + C(5,2) = 1 + 5 + 10 = 16.",
+   "tick": "d",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "2.1",
+   "q": "If A = 001100 and B = 010101, then A ⊕ B is:",
+   "opts": {
+    "a": "000000",
+    "b": "111111",
+    "c": "001101",
+    "d": "011001"
+   },
+   "ans": "d",
+   "exp": "Bitwise XOR gives 1 where bits differ: 0⊕0,0⊕1,1⊕0,1⊕1,0⊕0,0⊕1 = 011001.",
+   "tick": "d",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "2.1",
+   "q": "If A = 10110110, B = 11100000 and C = 10100000, which relation is correct?",
+   "opts": {
+    "a": "C = A OR B",
+    "b": "C = NOT A",
+    "c": "C = NOT B",
+    "d": "C = A AND B"
+   },
+   "ans": "d",
+   "exp": "Bitwise AND of 10110110 and 11100000 is 10100000 = C.",
+   "tick": "d",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "2.1",
+   "q": "The XNOR of \"01010101\" with \"11111111\" is:",
+   "opts": {
+    "a": "10101010",
+    "b": "00110100",
+    "c": "01010101",
+    "d": "10101001"
+   },
+   "ans": "c",
+   "exp": "XNOR with 1 leaves each bit unchanged (A ⊙ 1 = A), so the result equals the first string.",
+   "tick": "c",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "2.1",
+   "q": "The one's complement of \"01010100\" is:",
+   "opts": {
+    "a": "10101010",
+    "b": "00110101",
+    "c": "10101011",
+    "d": "10101001"
+   },
+   "ans": "c",
+   "exp": "Inverting every bit of 01010100 gives 10101011.",
+   "tick": "c",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "2.1",
+   "q": "The two's complement of \"01010100\" is:",
+   "opts": {
+    "a": "10101010",
+    "b": "00110100",
+    "c": "10101100",
+    "d": "10101001"
+   },
+   "ans": "c",
+   "exp": "1's complement 10101011 plus 1 = 10101100.",
+   "tick": "c",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "2.1",
+   "q": "How many 4-bit strings have no two 1s adjacent?",
+   "opts": {
+    "a": "5",
+    "b": "8",
+    "c": "7",
+    "d": "6"
+   },
+   "ans": "b",
+   "exp": "They are 0000, 0001, 0010, 0100, 1000, 0101, 1010, 1001 = 8 (a Fibonacci count); the source's options omitted the correct value.",
+   "tick": "b",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "2.1",
+   "q": "Let A = 010101. If A ⊕ B is a string of all 1s, which statement about B is correct?",
+   "opts": {
+    "a": "B is the negation of A",
+    "b": "B is 101010",
+    "c": "A AND B is a string of all 0s",
+    "d": "All of the above"
+   },
+   "ans": "d",
+   "exp": "A ⊕ B = 111111 means every bit of B is the inverse of A, so B = 101010 and A·B = 000000.",
+   "tick": "d",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "2.1",
+   "q": "The hexadecimal number (1E.43)_{16} is equivalent to:",
+   "opts": {
+    "a": "(36.506)_{8}",
+    "b": "(36.206)_{8}",
+    "c": "(35.506)_{8}",
+    "d": "(35.206)_{8}"
+   },
+   "ans": "b",
+   "exp": "1E.43 = 11110.01000011; regrouping in 3s gives 011 110 . 010 000 110 = 36.206.",
+   "tick": "b",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "2.1",
+   "q": "How many bits are needed to store one BCD digit?",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "1"
+   },
+   "ans": "c",
+   "exp": "Decimal digits 0-9 need 4 bits (2^{3} = 8 is too few).",
+   "tick": "c",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "2.1",
+   "q": "The code in which successive numbers differ from the preceding number by a single bit is:",
+   "opts": {
+    "a": "Alphanumeric code",
+    "b": "BCD",
+    "c": "Excess-3",
+    "d": "Gray code"
+   },
+   "ans": "d",
+   "exp": "Gray code is a unit-distance (reflected binary) code.",
+   "tick": "d",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "2.1",
+   "q": "The degree (number of literals) of F(X,Y,Z,M) = X'Y'Z'M' is:",
+   "opts": {
+    "a": "2",
+    "b": "5",
+    "c": "4",
+    "d": "1"
+   },
+   "ans": "c",
+   "exp": "The product term contains four literals X', Y', Z' and M'.",
+   "tick": "c",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "2.1",
+   "q": "The canonical forms of a Boolean expression are:",
+   "opts": {
+    "a": "Sum of minterms and product of maxterms",
+    "b": "NOR and XNOR forms",
+    "c": "OR and XOR forms",
+    "d": "SOM and POM only"
+   },
+   "ans": "a",
+   "exp": "Canonical SOP is a sum of minterms (Σm) and canonical POS is a product of maxterms (ΠM).",
+   "tick": "a",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "2.1",
+   "q": "A maxterm is the ______ of all the variables in direct or complemented form.",
+   "opts": {
+    "a": "product",
+    "b": "sum (OR)",
+    "c": "modulus",
+    "d": "difference"
+   },
+   "ans": "b",
+   "exp": "A maxterm is an OR (sum) of all n variables; a minterm is their AND (product).",
+   "tick": "b",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "2.1",
+   "q": "The minterm corresponding to x = 0, y = 0 and z = 1 is:",
+   "opts": {
+    "a": "x'y'z",
+    "b": "x' + y' + z",
+    "c": "x + y + z'",
+    "d": "xyz'"
+   },
+   "ans": "a",
+   "exp": "In a minterm, a variable with value 0 is complemented and a 1 is uncomplemented, giving x'y'z.",
+   "tick": "a",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "2.1",
+   "q": "The expression (X + Y')(X + Z)(Z' + Y') is in which form?",
+   "opts": {
+    "a": "NOR",
+    "b": "XOR",
+    "c": "SOP",
+    "d": "POS"
+   },
+   "ans": "d",
+   "exp": "It is a product of sum terms, i.e. Product-of-Sums.",
+   "tick": "d",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "2.1",
+   "q": "Which of the following is NOT an SOP expression?",
+   "opts": {
+    "a": "x + x·y",
+    "b": "(x + y)(x + z)",
+    "c": "x",
+    "d": "x + y"
+   },
+   "ans": "b",
+   "exp": "(x + y)(x + z) is a product of sums (POS); the others are sums of product terms.",
+   "tick": "b",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "2.1",
+   "q": "The expression A + BC is the reduced form of:",
+   "opts": {
+    "a": "AB + BC",
+    "b": "(A + B)(A + C)",
+    "c": "(A + C)B",
+    "d": "(A + B)C"
+   },
+   "ans": "b",
+   "exp": "By the distributive law (A + B)(A + C) = A + BC.",
+   "tick": "b",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "2.1",
+   "q": "The Boolean expression AB + AC' + BC simplifies to:",
+   "opts": {
+    "a": "BC + AC'",
+    "b": "AB + AC' + B",
+    "c": "AB + AC'",
+    "d": "AB + BC"
+   },
+   "ans": "a",
+   "exp": "AB is the consensus of AC' and BC, so it is redundant: F = AC' + BC.",
+   "tick": "a",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "2.1",
+   "q": "How many AND and OR gates are required to realize Y = AB + BC + CD?",
+   "opts": {
+    "a": "2 AND, 3 OR",
+    "b": "2 AND, 1 OR",
+    "c": "3 AND, 1 OR",
+    "d": "2 AND, 2 OR"
+   },
+   "ans": "c",
+   "exp": "Three product terms need three AND gates, and one (3-input) OR gate sums them.",
+   "tick": "c",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "2.1",
+   "q": "The number of cells in a K-map with n variables is:",
+   "opts": {
+    "a": "2n",
+    "b": "2^{n}",
+    "c": "n^{2}",
+    "d": "n"
+   },
+   "ans": "b",
+   "exp": "Each cell is one minterm and n variables have 2^{n} minterms (16 cells for 4 variables).",
+   "tick": "b",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "2.1",
+   "q": "A prime implicant that covers at least one minterm not covered by any other prime implicant is called:",
+   "opts": {
+    "a": "Essential prime implicant",
+    "b": "Implicant",
+    "c": "Complement",
+    "d": "Prime complement"
+   },
+   "ans": "a",
+   "exp": "Such a prime implicant is essential and must appear in every minimal expression.",
+   "tick": "a",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "2.1",
+   "q": "A Karnaugh map is an abstract form of which diagram organized as a matrix of squares?",
+   "opts": {
+    "a": "Block diagram",
+    "b": "Cycle diagram",
+    "c": "Venn diagram",
+    "d": "Triangular diagram"
+   },
+   "ans": "c",
+   "exp": "Each K-map cell corresponds to a region of a Venn diagram of the variables.",
+   "tick": "c",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "2.1",
+   "q": "Product-of-Sums expressions can be implemented using:",
+   "opts": {
+    "a": "2-level OR-AND logic only",
+    "b": "2-level NOR logic only",
+    "c": "2-level XOR logic",
+    "d": "Both 2-level OR-AND and NOR-NOR logic"
+   },
+   "ans": "d",
+   "exp": "A POS form maps to OR-AND, which is equivalent to a NOR-NOR network.",
+   "tick": "d",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "2.1",
+   "q": "The minimum number of 2-input NAND gates required to implement a 2-input XOR gate is:",
+   "opts": {
+    "a": "4",
+    "b": "5",
+    "c": "6",
+    "d": "3"
+   },
+   "ans": "a",
+   "exp": "XOR = ((A·(AB)')'·(B·(AB)')')' uses four NAND gates.",
+   "tick": "a",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "2.1",
+   "q": "A ring oscillator is made of three inverters in a loop, each with 100 ns delay. Its frequency is about:",
+   "opts": {
+    "a": "1 GHz",
+    "b": "0.5 GHz",
+    "c": "3.34 MHz",
+    "d": "1.67 MHz"
+   },
+   "ans": "d",
+   "exp": "Period T = 2 × 3 × 100 ns = 600 ns, so f = 1/600 ns ≈ 1.67 MHz.",
+   "tick": "d",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "2.1",
+   "q": "The K-map grouping of the four corner cells (m0, m2, m8, m10) of a 4-variable map ABCD gives:",
+   "opts": {
+    "a": "A'C'",
+    "b": "B'D'",
+    "c": "BD",
+    "d": "A'D'"
+   },
+   "ans": "b",
+   "exp": "In all four corners B = 0 and D = 0 while A and C vary, giving B'D'.",
+   "tick": "b",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "2.1",
+   "q": "Using a K-map, F(A,B,C,D) = Σm(1, 3, 7, 11, 13) + d(0, 2, 5) simplifies to:",
+   "opts": {
+    "a": "A'D + B'CD + BC'D",
+    "b": "A'D + CD",
+    "c": "D",
+    "d": "A'B' + CD + BC'D"
+   },
+   "ans": "a",
+   "exp": "Group 1-3-5-7 → A'D, group 3-11 → B'CD, group 5-13 → BC'D; 11 and 13 cannot be grouped larger.",
+   "tick": "a",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "2.1",
+   "q": "In positive logic a gate behaves as AND; in negative logic the same gate behaves as:",
+   "opts": {
+    "a": "NAND",
+    "b": "OR",
+    "c": "NOR",
+    "d": "XNOR"
+   },
+   "ans": "b",
+   "exp": "Swapping the meaning of HIGH and LOW turns a positive-logic AND into a negative-logic OR (duality).",
+   "tick": "b",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "2.1",
+   "q": "LSI stands for:",
+   "opts": {
+    "a": "Large System Integration",
+    "b": "Large Symbolic Instruction",
+    "c": "Large Scale Integration",
+    "d": "Large Symbolic Integration"
+   },
+   "ans": "c",
+   "exp": "LSI (Large Scale Integration) chips contain roughly 100 to 9999 gates.",
+   "tick": "c",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "2.2",
+   "q": "Which of the following is correct for a multiplexer?",
+   "opts": {
+    "a": "Several inputs and a single output",
+    "b": "Single input and several outputs",
+    "c": "Single input and single output",
+    "d": "Several inputs and several outputs"
+   },
+   "ans": "a",
+   "exp": "A MUX selects one of many inputs and sends it to one output; the DEMUX is one-to-many.",
+   "tick": "a",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "2.2",
+   "q": "TDM stands for:",
+   "opts": {
+    "a": "Time direct measurement",
+    "b": "Time division multiplexing",
+    "c": "Time direct multiplexing",
+    "d": "Time division measurement"
+   },
+   "ans": "b",
+   "exp": "Time Division Multiplexing shares one channel among several signals in different time slots, using a MUX.",
+   "tick": "b",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "2.2",
+   "q": "Which of the following is analogous to a multiplexer?",
+   "opts": {
+    "a": "Data distributor",
+    "b": "Data filter",
+    "c": "Data selector",
+    "d": "Data encoder"
+   },
+   "ans": "c",
+   "exp": "A multiplexer selects one data input, so it is called a data selector; the DEMUX is a data distributor.",
+   "tick": "c",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "2.2",
+   "q": "The schematic symbol commonly used for a multiplexer is:",
+   "opts": {
+    "a": "Isosceles triangle",
+    "b": "Isosceles trapezoid",
+    "c": "Equilateral triangle",
+    "d": "Rectangle"
+   },
+   "ans": "b",
+   "exp": "MUX/DEMUX are drawn as trapezoids, with the wide side toward the multiple lines.",
+   "tick": "b",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "2.2",
+   "q": "If the number of data input lines of a multiplexer is n = 2^{m}, the number of select lines required is:",
+   "opts": {
+    "a": "2",
+    "b": "n",
+    "c": "m",
+    "d": "2^{n}"
+   },
+   "ans": "c",
+   "exp": "m select lines can address 2^{m} inputs.",
+   "tick": "c",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "2.2",
+   "q": "How many select lines are required for an 8-line-to-1-line multiplexer?",
+   "opts": {
+    "a": "2",
+    "b": "4",
+    "c": "8",
+    "d": "3"
+   },
+   "ans": "d",
+   "exp": "log_{2}8 = 3 select lines.",
+   "tick": "d",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "2.2",
+   "q": "How many NOT gates are required to construct a gate-level 4-to-1 multiplexer?",
+   "opts": {
+    "a": "3",
+    "b": "4",
+    "c": "2",
+    "d": "5"
+   },
+   "ans": "c",
+   "exp": "One inverter is needed for each of the two select lines to produce S_{1}' and S_{0}'.",
+   "tick": "c",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "2.2",
+   "q": "In a multiplexer, the selection of a particular input line is controlled by:",
+   "opts": {
+    "a": "Data controller",
+    "b": "Select lines",
+    "c": "Logic gates",
+    "d": "Output enable only"
+   },
+   "ans": "b",
+   "exp": "The binary value on the select lines decides which input is routed to the output.",
+   "tick": "b",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "2.2",
+   "q": "On subtracting (01010)_{2} from (11110)_{2} using 1's complement, we get:",
+   "opts": {
+    "a": "01001",
+    "b": "11010",
+    "c": "10101",
+    "d": "10100"
+   },
+   "ans": "d",
+   "exp": "11110 + 10101 = 1 10011; adding the end-around carry gives 10100 = 20 (30 - 10).",
+   "tick": "d",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "2.2",
+   "q": "On subtracting (001100)_{2} from (101001)_{2} using 2's complement, we get:",
+   "opts": {
+    "a": "1101100",
+    "b": "011101",
+    "c": "11010101",
+    "d": "11010111"
+   },
+   "ans": "b",
+   "exp": "101001 + 110100 = 1 011101; discard the carry → 011101 = 29 (41 - 12).",
+   "tick": "b",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "2.2",
+   "q": "On addition of +38 and -20 using 2's complement, we get:",
+   "opts": {
+    "a": "11110001",
+    "b": "100001110",
+    "c": "010010",
+    "d": "110101011"
+   },
+   "ans": "c",
+   "exp": "00100110 + 11101100 = 1 00010010; discarding the carry gives 010010 = +18.",
+   "tick": "c",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "2.2",
+   "q": "On subtracting (010110)_{2} from (1011001)_{2} using 2's complement, we get:",
+   "opts": {
+    "a": "0111001",
+    "b": "1100101",
+    "c": "0110110",
+    "d": "1000011"
+   },
+   "ans": "d",
+   "exp": "89 - 22 = 67 = 1000011; 1011001 + 1101010 = 1 1000011 with carry discarded.",
+   "tick": "d",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "2.2",
+   "q": "On addition of 28 and 18 using 2's complement, we get:",
+   "opts": {
+    "a": "00101110",
+    "b": "0101110",
+    "c": "00101111",
+    "d": "1001111"
+   },
+   "ans": "a",
+   "exp": "28 + 18 = 46 = 00101110 in 8 bits.",
+   "tick": "a",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "2.2",
+   "q": "On addition of -46 and +28 using 2's complement, we get:",
+   "opts": {
+    "a": "-10010",
+    "b": "-00101",
+    "c": "01011",
+    "d": "0100101"
+   },
+   "ans": "a",
+   "exp": "11010010 + 00011100 = 11101110, a negative number whose 2's complement is 00010010, so the result is -18 = -10010.",
+   "tick": "a",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "2.2",
+   "q": "The range of numbers representable in 8-bit 2's complement form is:",
+   "opts": {
+    "a": "-127 to +127",
+    "b": "-128 to +127",
+    "c": "-128 to +128",
+    "d": "0 to 255"
+   },
+   "ans": "b",
+   "exp": "n-bit 2's complement covers -2^{n-1} to 2^{n-1} - 1, i.e. -128 to +127.",
+   "tick": "b",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "2.2",
+   "q": "Which representation has two representations of zero?",
+   "opts": {
+    "a": "2's complement only",
+    "b": "Unsigned binary",
+    "c": "Excess-128",
+    "d": "Sign-magnitude and 1's complement"
+   },
+   "ans": "d",
+   "exp": "Both have +0 (00000000) and -0 (10000000 or 11111111); 2's complement has a single zero.",
+   "tick": "d",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "2.2",
+   "q": "A combination of one AND gate and one EX-OR gate forms a:",
+   "opts": {
+    "a": "Full adder",
+    "b": "Half adder",
+    "c": "Flip-flop",
+    "d": "Full subtractor"
+   },
+   "ans": "b",
+   "exp": "Sum = A ⊕ B (XOR) and Carry = AB (AND) form a half adder.",
+   "tick": "b",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "2.2",
+   "q": "In a half adder, the carry output is HIGH when the inputs are:",
+   "opts": {
+    "a": "0, 0",
+    "b": "0, 1",
+    "c": "1, 0",
+    "d": "1, 1"
+   },
+   "ans": "d",
+   "exp": "Carry = A·B is 1 only when both inputs are 1.",
+   "tick": "d",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "2.2",
+   "q": "If the inputs of a full adder are P, Q and R, the sum output is:",
+   "opts": {
+    "a": "P OR Q OR R",
+    "b": "P XOR Q XOR R",
+    "c": "P OR Q AND R",
+    "d": "P AND Q AND R"
+   },
+   "ans": "b",
+   "exp": "The full-adder sum is the odd-parity function P ⊕ Q ⊕ R.",
+   "tick": "b",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "2.2",
+   "q": "If A, B and C are the inputs of a full adder, the carry output is:",
+   "opts": {
+    "a": "A AND B OR (A OR B) AND C",
+    "b": "A OR B OR (A AND B) C",
+    "c": "(A AND B) OR (A AND B) C",
+    "d": "A XOR B XOR (A XOR B) AND C"
+   },
+   "ans": "a",
+   "exp": "C_{out} = AB + (A + B)C = AB + BC + AC, the majority function (AB + (A ⊕ B)C is also valid).",
+   "tick": "a",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "2.2",
+   "q": "A full adder has:",
+   "opts": {
+    "a": "Two binary inputs and two outputs",
+    "b": "Three binary digit inputs and two binary digit outputs",
+    "c": "Three binary digit inputs and three outputs",
+    "d": "Two inputs and one output"
+   },
+   "ans": "b",
+   "exp": "Inputs A, B, C_{in}; outputs Sum and C_{out}.",
+   "tick": "b",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "2.2",
+   "q": "Half adders have a major limitation in that they cannot:",
+   "opts": {
+    "a": "Accept a carry bit from a present stage",
+    "b": "Accept a carry bit from a next stage",
+    "c": "Accept a carry bit from a previous stage",
+    "d": "Produce a carry output"
+   },
+   "ans": "c",
+   "exp": "A half adder has only two inputs, so it cannot add the carry coming from a lower (previous) stage.",
+   "tick": "c",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "2.2",
+   "q": "How many 2-input NAND gates are required to realize a half adder?",
+   "opts": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "8"
+   },
+   "ans": "b",
+   "exp": "Four NANDs produce the XOR sum and a fifth NAND inverts (AB)' to give the carry AB.",
+   "tick": "b",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "2.2",
+   "q": "In a half subtractor with inputs X and Y, the Borrow M and Difference N = X - Y are:",
+   "opts": {
+    "a": "M = X ⊕ Y, N = XY",
+    "b": "M = XY, N = X ⊕ Y",
+    "c": "M = X'Y, N = X ⊕ Y",
+    "d": "M = XY', N = (X ⊕ Y)'"
+   },
+   "ans": "c",
+   "exp": "A borrow occurs only when X = 0 and Y = 1 (X'Y); the difference is X ⊕ Y.",
+   "tick": "c",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "2.2",
+   "q": "A function block is defined as: f(x, a, b) { if (x is 1) y = a; else y = b; }. Which digital block is most suitable to implement it?",
+   "opts": {
+    "a": "Full adder",
+    "b": "Priority encoder",
+    "c": "Multiplexer",
+    "d": "Flip-flop"
+   },
+   "ans": "c",
+   "exp": "A 2:1 MUX with select x, I_{1} = a and I_{0} = b implements exactly this selection.",
+   "tick": "c",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "2.2",
+   "q": "How many outputs does a 4-to-16 line decoder have, and how many input lines?",
+   "opts": {
+    "a": "16 outputs, 4 inputs",
+    "b": "4 outputs, 16 inputs",
+    "c": "8 outputs, 4 inputs",
+    "d": "16 outputs, 2 inputs"
+   },
+   "ans": "a",
+   "exp": "An n-to-2^{n} decoder with n = 4 has 16 outputs.",
+   "tick": "a",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "2.2",
+   "q": "Which circuit is called a minterm generator?",
+   "opts": {
+    "a": "Encoder",
+    "b": "Multiplexer",
+    "c": "Comparator",
+    "d": "Decoder"
+   },
+   "ans": "d",
+   "exp": "Each decoder output is 1 for exactly one input combination, i.e. it generates one minterm.",
+   "tick": "d",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "2.2",
+   "q": "In a 4-to-2 priority encoder (Y3 has highest priority), inputs Y3Y2Y1Y0 = 0110 give output A1A0 =",
+   "opts": {
+    "a": "01",
+    "b": "10",
+    "c": "11",
+    "d": "00"
+   },
+   "ans": "b",
+   "exp": "The highest active input is Y2, so the output code is 10 (V = 1).",
+   "tick": "b",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "2.2",
+   "q": "The main drawback of an ordinary (non-priority) encoder is that:",
+   "opts": {
+    "a": "It needs a clock",
+    "b": "It has more outputs than inputs",
+    "c": "The output is ambiguous when more than one input is active or when no input is active",
+    "d": "It cannot be built with OR gates"
+   },
+   "ans": "c",
+   "exp": "Multiple active inputs give a wrong code, and \"no input\" is indistinguishable from input 0 without a valid bit.",
+   "tick": "c",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "2.2",
+   "q": "For a 1-bit magnitude comparator, the output A > B is given by:",
+   "opts": {
+    "a": "AB'",
+    "b": "A'B",
+    "c": "A ⊕ B",
+    "d": "(A ⊕ B)'"
+   },
+   "ans": "a",
+   "exp": "A > B only when A = 1 and B = 0; equality is (A ⊕ B)'.",
+   "tick": "a",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "2.2",
+   "q": "Overflow in 2's complement addition of two n-bit numbers is detected when:",
+   "opts": {
+    "a": "The final carry-out is 1",
+    "b": "The carry into the sign bit differs from the carry out of the sign bit",
+    "c": "Both operands are negative",
+    "d": "The result is zero"
+   },
+   "ans": "b",
+   "exp": "V = C_{n} ⊕ C_{n-1}; a final carry alone is normal (and discarded) in 2's complement arithmetic.",
+   "tick": "b",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "2.2",
+   "q": "In a BCD adder, the correction factor added when the 4-bit sum exceeds 9 is:",
+   "opts": {
+    "a": "0011",
+    "b": "1001",
+    "c": "0110",
+    "d": "1010"
+   },
+   "ans": "c",
+   "exp": "Adding 6 (0110) skips the six invalid codes 1010-1111 and produces the correct BCD digit and carry.",
+   "tick": "c",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "2.2",
+   "q": "In which programmable logic device are both the AND array and the OR array programmable?",
+   "opts": {
+    "a": "PROM",
+    "b": "PAL",
+    "c": "PLA",
+    "d": "SRAM"
+   },
+   "ans": "c",
+   "exp": "PLA has programmable AND and OR planes; PAL has a fixed OR array and PROM a fixed AND (decoder) array.",
+   "tick": "c",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "2.3",
+   "q": "Latches constructed with NOR and NAND gates tend to remain in the latched condition due to which configuration feature?",
+   "opts": {
+    "a": "Low input voltages",
+    "b": "Synchronous operation",
+    "c": "Gate impedance",
+    "d": "Cross coupling"
+   },
+   "ans": "d",
+   "exp": "The output of each gate is fed back to the input of the other (cross-coupling), which holds the state.",
+   "tick": "d",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "2.3",
+   "q": "When both inputs of a J-K flip-flop are HIGH and it is clocked, the output will:",
+   "opts": {
+    "a": "Be invalid",
+    "b": "Change to 0",
+    "c": "Not change",
+    "d": "Toggle"
+   },
+   "ans": "d",
+   "exp": "J = K = 1 makes Q^{+} = Q', i.e. the flip-flop toggles on each active clock edge.",
+   "tick": "d",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "2.3",
+   "q": "A basic S-R flip-flop can be constructed by cross-coupling which basic logic gates?",
+   "opts": {
+    "a": "AND or OR gates",
+    "b": "XOR or XNOR gates",
+    "c": "NOR or NAND gates",
+    "d": "AND or NOR gates"
+   },
+   "ans": "c",
+   "exp": "Two cross-coupled NOR gates (active HIGH) or NAND gates (active LOW) form an SR latch.",
+   "tick": "c",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "2.3",
+   "q": "The truth table of an S-R flip-flop has how many VALID entries?",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "c",
+   "exp": "Hold, reset and set are valid; S = R = 1 is the forbidden combination.",
+   "tick": "c",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "2.3",
+   "q": "Which of the following is correct for a gated D-type latch?",
+   "opts": {
+    "a": "The Q output is either SET or RESET as soon as the D input goes HIGH or LOW (while enabled)",
+    "b": "The output complement follows the input when enabled",
+    "c": "Only one of the inputs can be HIGH at a time",
+    "d": "The output toggles if one of the inputs is held HIGH"
+   },
+   "ans": "a",
+   "exp": "When enabled, a D latch is transparent: Q immediately follows D.",
+   "tick": "a",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "2.3",
+   "q": "Logic circuits whose outputs at any instant depend not only on the present input but also on past outputs are called:",
+   "opts": {
+    "a": "Combinational circuits",
+    "b": "Sequential circuits",
+    "c": "Decoders",
+    "d": "Multiplexers"
+   },
+   "ans": "b",
+   "exp": "Sequential circuits contain memory, so their outputs depend on the stored state as well.",
+   "tick": "b",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "2.3",
+   "q": "Whose operation is faster among the following?",
+   "opts": {
+    "a": "Combinational circuits",
+    "b": "Sequential circuits",
+    "c": "Latches",
+    "d": "Flip-flops"
+   },
+   "ans": "a",
+   "exp": "Combinational circuits have no clock or storage delay; outputs follow inputs after gate delays only.",
+   "tick": "a",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "2.3",
+   "q": "In an S-R flip-flop, if Q = 0 the flip-flop is said to be in the:",
+   "opts": {
+    "a": "Set state",
+    "b": "Reset state",
+    "c": "Previous state",
+    "d": "Forbidden state"
+   },
+   "ans": "b",
+   "exp": "Q = 0 is the reset (cleared) state; Q = 1 is the set state.",
+   "tick": "b",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "2.3",
+   "q": "What is a trigger pulse?",
+   "opts": {
+    "a": "A pulse that starts a cycle of operation",
+    "b": "A pulse that reverses the cycle of operation",
+    "c": "A pulse that prevents a cycle of operation",
+    "d": "A pulse that enhances a cycle of operation"
+   },
+   "ans": "a",
+   "exp": "A trigger pulse initiates a change of state (a new cycle) in a flip-flop or sequential circuit.",
+   "tick": "a",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "2.3",
+   "q": "How many types of sequential circuits are there (by timing)?",
+   "opts": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "ans": "a",
+   "exp": "Sequential circuits are either synchronous (clocked) or asynchronous (unclocked).",
+   "tick": "a",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "2.3",
+   "q": "A flip-flop data sheet gives minimum HIGH time t_{W(H)} = 16 ns and minimum LOW time t_{W(L)} = 29 ns. The maximum operating frequency is:",
+   "opts": {
+    "a": "62.50 MHz",
+    "b": "31.25 MHz",
+    "c": "22.22 MHz",
+    "d": "11.11 MHz"
+   },
+   "ans": "c",
+   "exp": "T_{min} = 16 + 29 = 45 ns, so f_{max} = 1/45 ns ≈ 22.22 MHz.",
+   "tick": "c",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "2.3",
+   "q": "An eight-stage ripple counter uses flip-flops with propagation delay 75 ns; the strobe pulse width is 50 ns. The highest suitable input frequency among the following is:",
+   "opts": {
+    "a": "1 MHz",
+    "b": "2 MHz",
+    "c": "500 MHz",
+    "d": "4 MHz"
+   },
+   "ans": "a",
+   "exp": "T = 8 × 75 + 50 = 650 ns, so f_{max} ≈ 1.54 MHz; only 1 MHz is below this limit.",
+   "tick": "a",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "2.3",
+   "q": "A 4-bit ripple counter uses flip-flops with clock-to-Q delay of 12 ns. To recycle from 1111 to 0000 it takes:",
+   "opts": {
+    "a": "12 ns",
+    "b": "24 ns",
+    "c": "36 ns",
+    "d": "48 ns"
+   },
+   "ans": "d",
+   "exp": "The change ripples through all four stages: 4 × 12 = 48 ns.",
+   "tick": "d",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "2.3",
+   "q": "The divide-by-60 counter in a digital clock is implemented using two cascaded counters:",
+   "opts": {
+    "a": "MOD-6 and MOD-10",
+    "b": "MOD-50 and MOD-10",
+    "c": "MOD-10 and MOD-50",
+    "d": "MOD-50 and MOD-6"
+   },
+   "ans": "a",
+   "exp": "6 × 10 = 60; a decade counter followed by a MOD-6 counter gives the seconds/minutes count.",
+   "tick": "a",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "2.3",
+   "q": "In a digital waveform the period is twice the pulse width. The duty cycle is:",
+   "opts": {
+    "a": "100%",
+    "b": "50%",
+    "c": "200%",
+    "d": "25%"
+   },
+   "ans": "b",
+   "exp": "Duty cycle = t_{W}/T × 100 = 1/2 × 100 = 50%.",
+   "tick": "b",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "2.3",
+   "q": "A single flip-flop is a modulo-______ counter.",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "0",
+    "d": "4"
+   },
+   "ans": "b",
+   "exp": "One flip-flop has two states (0 and 1) and divides the clock frequency by 2.",
+   "tick": "b",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "2.3",
+   "q": "The race-around condition in digital logic circuits can be avoided by using a:",
+   "opts": {
+    "a": "Shift register",
+    "b": "Full adder",
+    "c": "Master-slave JK flip-flop",
+    "d": "Decoder"
+   },
+   "ans": "c",
+   "exp": "In a master-slave JK the output changes only once per clock cycle, so it cannot toggle repeatedly during one pulse.",
+   "tick": "c",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "2.3",
+   "q": "A flip-flop can store:",
+   "opts": {
+    "a": "Two bits of data",
+    "b": "One bit of data",
+    "c": "Three bits of data",
+    "d": "Any number of bits"
+   },
+   "ans": "b",
+   "exp": "A flip-flop is a bistable element with two states, so it stores exactly one bit.",
+   "tick": "b",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "2.3",
+   "q": "Five D flip-flops are connected in a loop with the Q output of the last fed to D of the first, and PRESET applied to one stage. The circuit is a:",
+   "opts": {
+    "a": "MOD-10 Johnson counter",
+    "b": "MOD-5 Johnson counter",
+    "c": "MOD-10 ring counter",
+    "d": "MOD-5 ring counter"
+   },
+   "ans": "d",
+   "exp": "Direct Q feedback forms a ring counter whose modulus equals the number of FFs (5).",
+   "tick": "d",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "2.3",
+   "q": "A 1 MHz signal passes through a 4-bit binary ripple counter, a 5-bit ring counter, a BCD counter and a 5-bit Johnson counter in cascade. The output frequency is:",
+   "opts": {
+    "a": "125 Hz",
+    "b": "1 MHz",
+    "c": "1 kHz",
+    "d": "125 kHz"
+   },
+   "ans": "a",
+   "exp": "Total division = 16 × 5 × 10 × 10 = 8000, so 1 MHz / 8000 = 125 Hz.",
+   "tick": "a",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "2.3",
+   "q": "A traffic light FSM stays GREEN 70 s, YELLOW 5 s and RED 75 s, clocked with a 5 s period. The minimum number of flip-flops required is:",
+   "opts": {
+    "a": "6",
+    "b": "30",
+    "c": "5",
+    "d": "3"
+   },
+   "ans": "c",
+   "exp": "One cycle = 150 s = 30 clock periods → 30 states → ⌈log_{2}30⌉ = 5 flip-flops.",
+   "tick": "c",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "2.3",
+   "q": "What is the difference between a shift-right register and a shift-left register?",
+   "opts": {
+    "a": "There is no difference",
+    "b": "The direction of the shift",
+    "c": "Propagation delay",
+    "d": "The clock input"
+   },
+   "ans": "b",
+   "exp": "Both are shift registers; they differ only in the direction in which bits move.",
+   "tick": "b",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "2.3",
+   "q": "How many states does a Johnson counter built with 4 flip-flops have?",
+   "opts": {
+    "a": "4",
+    "b": "16",
+    "c": "8",
+    "d": "15"
+   },
+   "ans": "c",
+   "exp": "A Johnson (twisted-ring) counter with n FFs has 2n states, i.e. 8.",
+   "tick": "c",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "2.3",
+   "q": "The characteristic equation of a JK flip-flop is:",
+   "opts": {
+    "a": "Q^{+} = JQ' + K'Q",
+    "b": "Q^{+} = J + K'Q",
+    "c": "Q^{+} = J ⊕ K",
+    "d": "Q^{+} = JK + Q"
+   },
+   "ans": "a",
+   "exp": "It sets when J = 1, Q = 0, holds when K = 0, Q = 1, and toggles when J = K = 1.",
+   "tick": "a",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "2.3",
+   "q": "Which statement about synchronous counters compared with ripple counters is TRUE?",
+   "opts": {
+    "a": "Synchronous counters have cumulative flip-flop delays",
+    "b": "Synchronous counters can operate at higher frequencies because all FFs are clocked together",
+    "c": "Synchronous counters need no combinational logic",
+    "d": "Only the first FF receives the clock in a synchronous counter"
+   },
+   "ans": "b",
+   "exp": "A common clock removes the ripple delay, so the maximum frequency is higher.",
+   "tick": "b",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "2.3",
+   "q": "How many clock pulses are needed to load 4 bits serially into a 4-bit SIPO shift register?",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "4",
+    "d": "8"
+   },
+   "ans": "c",
+   "exp": "One bit enters per clock, so four clocks are needed; then all bits are available in parallel.",
+   "tick": "c",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "2.3",
+   "q": "In a Moore machine, the outputs depend on:",
+   "opts": {
+    "a": "Present inputs only",
+    "b": "Present state only",
+    "c": "Present state and present inputs",
+    "d": "Clock frequency"
+   },
+   "ans": "b",
+   "exp": "Moore outputs are functions of the state alone; Mealy outputs also depend on the inputs.",
+   "tick": "b",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "2.4",
+   "q": "Which of the following is a 16-bit register in the 8085 microprocessor?",
+   "opts": {
+    "a": "Accumulator",
+    "b": "Stack pointer",
+    "c": "Register B",
+    "d": "Register C"
+   },
+   "ans": "b",
+   "exp": "SP and PC are the 16-bit registers of the 8085; A, B and C are 8-bit.",
+   "tick": "b",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "2.4",
+   "q": "When referring to instruction words, a mnemonic is:",
+   "opts": {
+    "a": "A short abbreviation for the operand address",
+    "b": "A short abbreviation for the operation to be performed",
+    "c": "A short abbreviation for the data word stored at the operand address",
+    "d": "Shorthand for machine language"
+   },
+   "ans": "b",
+   "exp": "Mnemonics such as MOV, ADD and JMP are symbolic names for the operation (opcode).",
+   "tick": "b",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "2.4",
+   "q": "The register that holds information about the nature of the results of arithmetic or logic operations is called the:",
+   "opts": {
+    "a": "Accumulator",
+    "b": "Instruction register",
+    "c": "Flag register",
+    "d": "Program counter"
+   },
+   "ans": "c",
+   "exp": "The flag (status/condition-code) register records sign, zero, carry, parity and auxiliary carry.",
+   "tick": "c",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "2.4",
+   "q": "The direction flag of the 8086 is used with:",
+   "opts": {
+    "a": "String instructions",
+    "b": "Stack instructions",
+    "c": "Arithmetic instructions",
+    "d": "Branch instructions"
+   },
+   "ans": "a",
+   "exp": "DF decides whether SI/DI auto-increment (DF = 0) or auto-decrement (DF = 1) during string operations.",
+   "tick": "a",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "2.4",
+   "q": "Which of the following is TRUE about microprocessors?",
+   "opts": {
+    "a": "It always has large internal program memory",
+    "b": "It always contains interfacing circuits on chip",
+    "c": "It contains ALU, control unit and registers",
+    "d": "It always uses Harvard architecture"
+   },
+   "ans": "c",
+   "exp": "A microprocessor is a CPU on a chip; memory and I/O are external (unlike a microcontroller).",
+   "tick": "c",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "2.4",
+   "q": "The ______ directive instructs the assembler to begin memory allocation for a segment/block/code from the stated address.",
+   "opts": {
+    "a": "GROUP",
+    "b": "OFFSET",
+    "c": "ORG",
+    "d": "LABEL"
+   },
+   "ans": "c",
+   "exp": "ORG (origin) sets the location counter to the specified address.",
+   "tick": "c",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "2.4",
+   "q": "Which is the correct sequence of operations in a microprocessor?",
+   "opts": {
+    "a": "Opcode fetch, memory read, memory write, I/O read, I/O write",
+    "b": "Opcode fetch, memory write, memory read, I/O read, I/O write",
+    "c": "I/O read, opcode fetch, memory read, memory write, I/O write",
+    "d": "I/O read, opcode fetch, memory write, memory read, I/O write"
+   },
+   "ans": "a",
+   "exp": "Every instruction starts with an opcode fetch, followed by the memory and I/O cycles it requires.",
+   "tick": "a",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "2.4",
+   "q": "Which signal is used to demultiplex the lower-order address and data bus (AD_{7}-AD_{0}) of the 8085?",
+   "opts": {
+    "a": "Priority encoder output",
+    "b": "Decoder output",
+    "c": "ALE (Address Latch Enable)",
+    "d": "READY"
+   },
+   "ans": "c",
+   "exp": "ALE is HIGH during T1 when AD_{7}-AD_{0} carry the address, so a latch can capture it.",
+   "tick": "c",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "2.4",
+   "q": "Registers A and B contain 50H and 40H respectively. After MOV A, B the contents of A and B are:",
+   "opts": {
+    "a": "40H, 40H",
+    "b": "50H, 40H",
+    "c": "50H, 50H",
+    "d": "60H, 40H"
+   },
+   "ans": "a",
+   "exp": "MOV A, B copies B into A; B is unchanged, so both hold 40H.",
+   "tick": "a",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "2.4",
+   "q": "What happens when the instruction LXI H, 2070H is executed in the 8085?",
+   "opts": {
+    "a": "70H is loaded in H and 20H in L",
+    "b": "Content of memory 2070H is loaded in H",
+    "c": "20H is loaded in H and 70H in L",
+    "d": "2070H is loaded in H only"
+   },
+   "ans": "c",
+   "exp": "LXI loads the 16-bit immediate data into the pair: high byte 20H in H, low byte 70H in L.",
+   "tick": "c",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "2.4",
+   "q": "The main purpose of the accumulator in the 8085 is:",
+   "opts": {
+    "a": "Selection of peripherals",
+    "b": "Holding an operand and the result of ALU operations",
+    "c": "Storing instructions",
+    "d": "Acting as the stack pointer"
+   },
+   "ans": "b",
+   "exp": "The accumulator is the primary working register: one operand comes from it and the ALU result returns to it.",
+   "tick": "b",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "2.4",
+   "q": "The 8085 microprocessor has:",
+   "opts": {
+    "a": "8-bit data bus and 16-bit address bus",
+    "b": "8-bit data bus and 8-bit address bus",
+    "c": "16-bit data bus and 8-bit address bus",
+    "d": "16-bit data bus and 16-bit address bus"
+   },
+   "ans": "a",
+   "exp": "The 8085 is an 8-bit processor with a 16-bit address bus (64 KB).",
+   "tick": "a",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "2.4",
+   "q": "In a microprocessor, the address of the next instruction to be executed is stored in the:",
+   "opts": {
+    "a": "Stack pointer",
+    "b": "Address latch",
+    "c": "Program counter",
+    "d": "General purpose register"
+   },
+   "ans": "c",
+   "exp": "The PC always points to the next instruction to be fetched and is incremented after each fetch.",
+   "tick": "c",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "2.4",
+   "q": "What is the maximum memory addressing capability of the Intel 8085?",
+   "opts": {
+    "a": "64 KB",
+    "b": "1 MB",
+    "c": "4 KB",
+    "d": "32 KB"
+   },
+   "ans": "a",
+   "exp": "16 address lines → 2^{16} = 65,536 bytes = 64 KB.",
+   "tick": "a",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "2.4",
+   "q": "The clock frequency of an 8085 is 5 MHz. If an instruction takes 1.4 µs to execute, the number of T-states is:",
+   "opts": {
+    "a": "4",
+    "b": "6",
+    "c": "7",
+    "d": "10"
+   },
+   "ans": "c",
+   "exp": "T = 1/5 MHz = 0.2 µs; 1.4 µs / 0.2 µs = 7 T-states.",
+   "tick": "c",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "2.4",
+   "q": "In a microprocessor, the term \"pipelining\" refers to:",
+   "opts": {
+    "a": "Address decoding",
+    "b": "Memory writes",
+    "c": "Fetching the next instruction while the current instruction is executed",
+    "d": "Virtual memory addressing"
+   },
+   "ans": "c",
+   "exp": "Overlapping fetch and execute (e.g. the 8086 BIU queue) is pipelining.",
+   "tick": "c",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "2.4",
+   "q": "What is the length of the stack pointer in the 8085?",
+   "opts": {
+    "a": "6 bits",
+    "b": "8 bits",
+    "c": "12 bits",
+    "d": "16 bits"
+   },
+   "ans": "d",
+   "exp": "SP holds a 16-bit memory address of the stack top.",
+   "tick": "d",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "2.4",
+   "q": "In the 8085, which signal is used to insert wait states?",
+   "opts": {
+    "a": "ALE",
+    "b": "READY",
+    "c": "HOLD",
+    "d": "INTR"
+   },
+   "ans": "b",
+   "exp": "When a slow device pulls READY LOW, the CPU adds wait states until READY goes HIGH.",
+   "tick": "b",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "2.4",
+   "q": "Which pin of the 8085 is used for serial input data?",
+   "opts": {
+    "a": "SOD",
+    "b": "RESET IN",
+    "c": "HOLD",
+    "d": "SID"
+   },
+   "ans": "d",
+   "exp": "SID (Serial Input Data) is read into bit D7 of A by the RIM instruction; SOD is the serial output.",
+   "tick": "d",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "2.4",
+   "q": "Which pin of the 8085 indicates whether the microprocessor is accessing memory or I/O?",
+   "opts": {
+    "a": "ALE",
+    "b": "RD'",
+    "c": "IO/M'",
+    "d": "WR'"
+   },
+   "ans": "c",
+   "exp": "IO/M' is LOW for memory operations and HIGH for I/O operations.",
+   "tick": "c",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "2.4",
+   "q": "The purpose of the HOLD pin in the 8085 is:",
+   "opts": {
+    "a": "To hold the address bus contents",
+    "b": "To request the microprocessor to release the buses (for DMA)",
+    "c": "To hold the data bus contents",
+    "d": "To halt instruction execution permanently"
+   },
+   "ans": "b",
+   "exp": "A DMA controller asserts HOLD; the CPU finishes the current machine cycle, floats the buses and answers with HLDA.",
+   "tick": "b",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "2.4",
+   "q": "How many T-states does MOV A, B take in the 8085?",
+   "opts": {
+    "a": "4",
+    "b": "6",
+    "c": "7",
+    "d": "10"
+   },
+   "ans": "a",
+   "exp": "It is a 1-byte register-to-register instruction needing only a 4-T opcode fetch.",
+   "tick": "a",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "2.4",
+   "q": "The STA 3000H instruction requires how many T-states?",
+   "opts": {
+    "a": "10",
+    "b": "13",
+    "c": "16",
+    "d": "18"
+   },
+   "ans": "b",
+   "exp": "Opcode fetch (4) + two memory reads for the address (3 + 3) + memory write (3) = 13 T.",
+   "tick": "b",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "2.4",
+   "q": "Which of the following 8085 instructions takes 7 T-states?",
+   "opts": {
+    "a": "MVI M, 20H",
+    "b": "MOV M, A",
+    "c": "RST 1",
+    "d": "ADD B"
+   },
+   "ans": "b",
+   "exp": "MOV M, A = opcode fetch (4) + memory write (3) = 7 T; MVI M takes 10, RST 12, ADD B 4.",
+   "tick": "b",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "2.4",
+   "q": "The INR M instruction requires how many T-states?",
+   "opts": {
+    "a": "10",
+    "b": "13",
+    "c": "16",
+    "d": "18"
+   },
+   "ans": "a",
+   "exp": "Opcode fetch (4) + memory read (3) + memory write (3) = 10 T.",
+   "tick": "a",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "2.4",
+   "q": "For an 8085 operating at 5 MHz, how long does IN 05H take to execute?",
+   "opts": {
+    "a": "2 µs",
+    "b": "2.6 µs",
+    "c": "1.4 µs",
+    "d": "0.8 µs"
+   },
+   "ans": "a",
+   "exp": "IN takes 10 T-states (F 4 + R 3 + I/O R 3); 10 × 0.2 µs = 2 µs.",
+   "tick": "a",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "2.4",
+   "q": "After ADD B with A = 9AH and B = 7CH in the 8085, the contents of A and the carry flag are:",
+   "opts": {
+    "a": "16H, CY = 1",
+    "b": "116H, CY = 0",
+    "c": "16H, CY = 0",
+    "d": "E6H, CY = 1"
+   },
+   "ans": "a",
+   "exp": "9AH + 7CH = 116H; the 8-bit accumulator keeps 16H and the ninth bit sets CY.",
+   "tick": "a",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "2.4",
+   "q": "Which addressing mode is used in the instruction MOV A, M of the 8085?",
+   "opts": {
+    "a": "Direct",
+    "b": "Immediate",
+    "c": "Register indirect",
+    "d": "Implied"
+   },
+   "ans": "c",
+   "exp": "M refers to the memory location whose address is in the HL pair.",
+   "tick": "c",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "2.4",
+   "q": "The instruction LDA 2050H uses which addressing mode?",
+   "opts": {
+    "a": "Register",
+    "b": "Direct",
+    "c": "Register indirect",
+    "d": "Immediate"
+   },
+   "ans": "b",
+   "exp": "The 16-bit address of the operand is given directly in the instruction.",
+   "tick": "b",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "2.4",
+   "q": "In the 8086, CS = 2000H and IP = 1234H. The physical address of the next instruction is:",
+   "opts": {
+    "a": "3234H",
+    "b": "20000H",
+    "c": "21234H",
+    "d": "12340H"
+   },
+   "ans": "c",
+   "exp": "PA = CS × 10H + IP = 20000H + 1234H = 21234H.",
+   "tick": "c",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "2.4",
+   "q": "How much memory can the 8086 address directly?",
+   "opts": {
+    "a": "64 KB",
+    "b": "1 MB",
+    "c": "16 MB",
+    "d": "4 GB"
+   },
+   "ans": "b",
+   "exp": "The 8086 has a 20-bit address bus: 2^{20} = 1 MB.",
+   "tick": "b",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "2.4",
+   "q": "The 8086 Bus Interface Unit contains an instruction queue of:",
+   "opts": {
+    "a": "4 bytes",
+    "b": "8 bytes",
+    "c": "2 bytes",
+    "d": "6 bytes"
+   },
+   "ans": "d",
+   "exp": "The BIU prefetches up to six instruction bytes into its queue (the 8088 has 4).",
+   "tick": "d",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "2.4",
+   "q": "Which 8085 flag is NOT available for testing by conditional jump instructions?",
+   "opts": {
+    "a": "Zero",
+    "b": "Auxiliary carry",
+    "c": "Carry",
+    "d": "Sign"
+   },
+   "ans": "b",
+   "exp": "AC is used internally by DAA for BCD correction; there is no jump-on-AC instruction.",
+   "tick": "b",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "2.4",
+   "q": "To overcome the problem of forward references when the assembler deals with branching code, we use a:",
+   "opts": {
+    "a": "Interpreter",
+    "b": "Debugger",
+    "c": "Op-assembler",
+    "d": "Two-pass assembler"
+   },
+   "ans": "d",
+   "exp": "The first pass collects label addresses into a symbol table; the second pass generates the code.",
+   "tick": "d",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "2.4",
+   "q": "Instructions like MOV or ADD (the operation part of an instruction) are called:",
+   "opts": {
+    "a": "Op-codes",
+    "b": "Operands",
+    "c": "Directives",
+    "d": "Labels"
+   },
+   "ans": "a",
+   "exp": "The opcode specifies the operation; the operand specifies the data or its location.",
+   "tick": "a",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "2.5",
+   "q": "What is true about a memory unit?",
+   "opts": {
+    "a": "It is a collection of storage units or devices together",
+    "b": "It stores binary information in the form of bits",
+    "c": "Both A and B",
+    "d": "None of the above"
+   },
+   "ans": "c",
+   "exp": "A memory unit is a collection of storage cells, and each cell stores information as bits.",
+   "tick": "c",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "2.5",
+   "q": "The formula for the hit ratio of a cache is:",
+   "opts": {
+    "a": "Hit / (Hit + Miss)",
+    "b": "Miss / (Hit + Miss)",
+    "c": "(Hit + Miss) / Miss",
+    "d": "(Hit + Miss) / Hit"
+   },
+   "ans": "a",
+   "exp": "Hit ratio is the fraction of accesses found in the cache.",
+   "tick": "a",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "2.5",
+   "q": "The memory inside the CPU that stores a copy of data or instructions held in larger memories is called:",
+   "opts": {
+    "a": "Level 1 cache",
+    "b": "Level 2 cache",
+    "c": "Registers",
+    "d": "TLB"
+   },
+   "ans": "a",
+   "exp": "The L1 cache is on the CPU core and holds copies of frequently used main-memory contents.",
+   "tick": "a",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "2.5",
+   "q": "A semiconductor memory chip has a capacity of 8K × 8. How many bytes can be stored in it?",
+   "opts": {
+    "a": "8,000",
+    "b": "65,536",
+    "c": "8,192",
+    "d": "64,000"
+   },
+   "ans": "c",
+   "exp": "8K = 8 × 1024 = 8192 locations, each of one byte (8 bits).",
+   "tick": "c",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "2.5",
+   "q": "What is the difference between static RAM and dynamic RAM?",
+   "opts": {
+    "a": "Static RAM must be refreshed, dynamic RAM does not",
+    "b": "There is no difference",
+    "c": "Dynamic RAM must be refreshed, static RAM does not",
+    "d": "SRAM is slower than DRAM"
+   },
+   "ans": "c",
+   "exp": "DRAM stores charge on a leaking capacitor and needs periodic refresh; SRAM uses latches.",
+   "tick": "c",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "2.5",
+   "q": "Input and output operations are respectively similar to which memory operations?",
+   "opts": {
+    "a": "read, read",
+    "b": "write, write",
+    "c": "read, write",
+    "d": "write, read"
+   },
+   "ans": "c",
+   "exp": "Input transfers data into the CPU (like a memory read); output sends it out (like a memory write).",
+   "tick": "c",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "2.5",
+   "q": "The active-low operation IOW' performs:",
+   "opts": {
+    "a": "Write operation on input data",
+    "b": "Write operation on output data",
+    "c": "Read operation on input data",
+    "d": "Read operation on output data"
+   },
+   "ans": "b",
+   "exp": "IOW' (IO/M' = 1, WR' = 0) writes data to an output device.",
+   "tick": "b",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "2.5",
+   "q": "In the memory-mapped I/O scheme, the I/O devices are viewed as:",
+   "opts": {
+    "a": "Distinct I/O devices",
+    "b": "Memory locations",
+    "c": "Only input devices",
+    "d": "Only output devices"
+   },
+   "ans": "b",
+   "exp": "Devices are assigned 16-bit memory addresses and accessed with memory instructions.",
+   "tick": "b",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "2.5",
+   "q": "When a memory location is selected, all the bits in it are accessed using a group of conductors called the:",
+   "opts": {
+    "a": "Control bus",
+    "b": "Address bus",
+    "c": "Data bus",
+    "d": "Power bus"
+   },
+   "ans": "c",
+   "exp": "The data bus carries the contents of the selected location; the address bus only selects it.",
+   "tick": "c",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "2.5",
+   "q": "To address a memory location out of N memory locations, the number of address lines required is:",
+   "opts": {
+    "a": "log_{2}N",
+    "b": "log_{10}N",
+    "c": "ln N",
+    "d": "ln 2N"
+   },
+   "ans": "a",
+   "exp": "k lines select 2^{k} locations, so k = log_{2}N.",
+   "tick": "a",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "2.5",
+   "q": "If a microprocessor has 10 address lines, the number of memory locations it can address is:",
+   "opts": {
+    "a": "512",
+    "b": "1024",
+    "c": "2048",
+    "d": "100"
+   },
+   "ans": "b",
+   "exp": "2^{10} = 1024.",
+   "tick": "b",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "2.5",
+   "q": "To obtain a 16-bit data bus width, two 4K × 8 chips of RAM are arranged in:",
+   "opts": {
+    "a": "Parallel",
+    "b": "Serial",
+    "c": "Both serial and parallel",
+    "d": "Neither serial nor parallel"
+   },
+   "ans": "a",
+   "exp": "Both chips share the same addresses; one drives D_{0}-D_{7} and the other D_{8}-D_{15}.",
+   "tick": "a",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "2.5",
+   "q": "Whenever a large memory is required in a microcomputer system, the memory subsystem is generally designed using:",
+   "opts": {
+    "a": "Static RAM",
+    "b": "Dynamic RAM",
+    "c": "ROM only",
+    "d": "Registers"
+   },
+   "ans": "b",
+   "exp": "DRAM's 1-transistor cell gives high density at low cost per bit.",
+   "tick": "b",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "2.5",
+   "q": "If a typical static RAM cell requires 6 transistors, the corresponding dynamic RAM cell requires:",
+   "opts": {
+    "a": "1 transistor along with a capacitor",
+    "b": "2 transistors along with a resistor",
+    "c": "3 transistors along with a diode",
+    "d": "4 transistors only"
+   },
+   "ans": "a",
+   "exp": "The standard DRAM cell is one access transistor plus one storage capacitor.",
+   "tick": "a",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "2.5",
+   "q": "The process of refreshing the data in RAM to reduce the possibility of data loss is known as:",
+   "opts": {
+    "a": "Data cycle",
+    "b": "Regain cycle",
+    "c": "Retain cycle",
+    "d": "Refresh cycle"
+   },
+   "ans": "d",
+   "exp": "Periodic rewriting of DRAM rows is the refresh cycle.",
+   "tick": "d",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "2.5",
+   "q": "If n rows must be refreshed within a refresh interval t_{d}, the refresh time per row t_{r} is:",
+   "opts": {
+    "a": "n × t_{d}",
+    "b": "t_{d} / n",
+    "c": "n / t_{d}",
+    "d": "t_{d} n"
+   },
+   "ans": "b",
+   "exp": "The interval t_{d} is shared equally among n rows.",
+   "tick": "b",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "2.5",
+   "q": "Port C of the 8255 can function independently as:",
+   "opts": {
+    "a": "Input port only",
+    "b": "Output port only",
+    "c": "Either input or output ports (two 4-bit halves or individual bits)",
+    "d": "An address bus"
+   },
+   "ans": "c",
+   "exp": "Port C can be split into upper and lower nibbles that are separately programmed as input or output, or used in BSR mode.",
+   "tick": "c",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "2.5",
+   "q": "All the functions of the ports of the 8255 are achieved by programming the bits of an internal register called the:",
+   "opts": {
+    "a": "Data bus control",
+    "b": "Read logic control",
+    "c": "Control word register",
+    "d": "Status register"
+   },
+   "ans": "c",
+   "exp": "The control word written to the CWR (A1A0 = 11) sets the mode and direction of each port.",
+   "tick": "c",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "2.5",
+   "q": "The data bus buffer of the 8255 is controlled by the:",
+   "opts": {
+    "a": "Control word register",
+    "b": "Read/write control logic",
+    "c": "Data bus",
+    "d": "Port C"
+   },
+   "ans": "b",
+   "exp": "The R/W control logic (RD', WR', A1, A0, CS', RESET) manages data transfer through the buffer.",
+   "tick": "b",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "2.5",
+   "q": "The device in the 8255 that receives or transmits data upon execution of input or output instructions by the microprocessor is the:",
+   "opts": {
+    "a": "Control word register",
+    "b": "Read/write control logic",
+    "c": "3-state bidirectional data bus buffer",
+    "d": "Group B control"
+   },
+   "ans": "c",
+   "exp": "The data bus buffer interfaces the 8255 with the system data bus in both directions.",
+   "tick": "c",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "2.5",
+   "q": "In the 8255, if A1 = 0 and A0 = 1 (with CS' = 0 and RD' = 0), the input read cycle transfers:",
+   "opts": {
+    "a": "Port A to data bus",
+    "b": "Port B to data bus",
+    "c": "Port C to data bus",
+    "d": "CWR to data bus"
+   },
+   "ans": "b",
+   "exp": "A1A0 = 00 Port A, 01 Port B, 10 Port C, 11 control register.",
+   "tick": "b",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "2.5",
+   "q": "The 8255 control word to make Port A input and Ports B and C output, all in mode 0, is:",
+   "opts": {
+    "a": "80H",
+    "b": "9BH",
+    "c": "90H",
+    "d": "82H"
+   },
+   "ans": "c",
+   "exp": "1001 0000: D7 = 1 (I/O mode), D4 = 1 (Port A in), all other direction bits 0 (output).",
+   "tick": "c",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "2.5",
+   "q": "In which mode of the 8255 is Port A used as a bidirectional handshake port?",
+   "opts": {
+    "a": "Mode 0",
+    "b": "Mode 1",
+    "c": "BSR mode",
+    "d": "Mode 2"
+   },
+   "ans": "d",
+   "exp": "Mode 2 provides bidirectional strobed I/O and is available only for Port A.",
+   "tick": "d",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "2.5",
+   "q": "Serial transmission without start bits, stop bits or gaps between characters is called:",
+   "opts": {
+    "a": "Parallel transmission",
+    "b": "Synchronous transmission",
+    "c": "Asynchronous transmission",
+    "d": "Virtual transmission"
+   },
+   "ans": "b",
+   "exp": "Synchronous transmission sends continuous blocks framed by SYNC characters using a common clock.",
+   "tick": "b",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "2.5",
+   "q": "In parallel transmission at 80 kbps on each line (8 lines), the number of characters sent per second is:",
+   "opts": {
+    "a": "80,000",
+    "b": "10,000",
+    "c": "40,000",
+    "d": "640,000"
+   },
+   "ans": "a",
+   "exp": "All 8 bits of a character travel simultaneously, so one character goes per bit time: 80,000 characters/s.",
+   "tick": "a",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "2.5",
+   "q": "An asynchronous link runs at 1200 baud with 1 start bit, 8 data bits and 1 stop bit. The maximum character rate is:",
+   "opts": {
+    "a": "150 characters/s",
+    "b": "133 characters/s",
+    "c": "1200 characters/s",
+    "d": "120 characters/s"
+   },
+   "ans": "d",
+   "exp": "Each character occupies 10 bit times, so 1200 / 10 = 120 characters per second.",
+   "tick": "d",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "2.5",
+   "q": "Which of the following is most suitable for long-distance serial communication among the given options?",
+   "opts": {
+    "a": "I2C",
+    "b": "Parallel port",
+    "c": "SPI",
+    "d": "RS-232"
+   },
+   "ans": "d",
+   "exp": "I2C and SPI are on-board buses and the parallel port is short range; RS-232 is designed for longer cable links.",
+   "tick": "d",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "2.5",
+   "q": "RS-232 is now known as:",
+   "opts": {
+    "a": "OSI-232",
+    "b": "EIA-232",
+    "c": "ITU-232",
+    "d": "IEEE-232"
+   },
+   "ans": "b",
+   "exp": "The Electronic Industries Alliance standard RS-232 was renamed EIA-232 (TIA/EIA-232).",
+   "tick": "b",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "2.5",
+   "q": "The ______ interface standard specifies a transmission distance of about 4000 feet using differential signalling.",
+   "opts": {
+    "a": "EIA-232",
+    "b": "RS-422",
+    "c": "RS-232C",
+    "d": "Centronics"
+   },
+   "ans": "b",
+   "exp": "RS-422 uses balanced lines and reaches about 1200 m (4000 ft); RS-232 is limited to about 15 m.",
+   "tick": "b",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "2.5",
+   "q": "The voltage levels and signal type are ______ specifications of the EIA-232 interface standard.",
+   "opts": {
+    "a": "Mechanical",
+    "b": "Electrical",
+    "c": "Functional",
+    "d": "Procedural"
+   },
+   "ans": "b",
+   "exp": "Electrical specifications define voltage levels (±3 to ±15 V) and signalling; mechanical specs define connectors.",
+   "tick": "b",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "2.5",
+   "q": "Which of the following can provide hardware handshaking?",
+   "opts": {
+    "a": "RS-232",
+    "b": "A simple counter",
+    "c": "A timer",
+    "d": "A decoder"
+   },
+   "ans": "a",
+   "exp": "RS-232 includes control lines such as RTS/CTS and DTR/DSR for hardware handshaking.",
+   "tick": "a",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "2.5",
+   "q": "Baud rate is defined as:",
+   "opts": {
+    "a": "Number of bytes transmitted per second",
+    "b": "Number of signal changes (symbols) per second",
+    "c": "Number of characters per minute",
+    "d": "Number of bits per symbol"
+   },
+   "ans": "b",
+   "exp": "Baud counts signal-state changes; bit rate = baud × bits per symbol.",
+   "tick": "b",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "2.5",
+   "q": "DMA transfers are performed by a control circuit called the:",
+   "opts": {
+    "a": "Device interface",
+    "b": "DMA controller",
+    "c": "Data controller",
+    "d": "Overlooker"
+   },
+   "ans": "b",
+   "exp": "The DMA controller (e.g. 8237/8257) generates addresses and control signals for the transfer.",
+   "tick": "b",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "2.5",
+   "q": "Which of the following provides the most efficient method for transferring a block of data from a peripheral to memory?",
+   "opts": {
+    "a": "DMA controller",
+    "b": "Serial port",
+    "c": "Parallel port",
+    "d": "Programmed I/O polling"
+   },
+   "ans": "a",
+   "exp": "DMA moves data directly between device and memory without CPU instruction overhead per byte.",
+   "tick": "a",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "2.5",
+   "q": "For a transfer of data, a device informs the DMA controller through the:",
+   "opts": {
+    "a": "Bus request signal",
+    "b": "DRQ (DMA request)",
+    "c": "HLDA",
+    "d": "DACK"
+   },
+   "ans": "b",
+   "exp": "The peripheral raises DRQ; the DMAC then raises HOLD to the CPU and later returns DACK to the device.",
+   "tick": "b",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "2.5",
+   "q": "In DMA transfers, the required signals and addresses are given by the:",
+   "opts": {
+    "a": "Processor",
+    "b": "Device drivers",
+    "c": "DMA controller",
+    "d": "Program itself"
+   },
+   "ans": "c",
+   "exp": "Once the CPU releases the bus, the DMAC drives the address bus and read/write control lines.",
+   "tick": "c",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "2.5",
+   "q": "After the completion of a DMA transfer, the processor is commonly notified by:",
+   "opts": {
+    "a": "Acknowledge signal",
+    "b": "Interrupt signal",
+    "c": "WMFC signal",
+    "d": "None of the mentioned"
+   },
+   "ans": "b",
+   "exp": "At terminal count the DMAC (or device) interrupts the CPU so it can process the transferred block.",
+   "tick": "b",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "2.5",
+   "q": "In an 8085 system, the CPU acknowledges a DMA request on HOLD by activating:",
+   "opts": {
+    "a": "INTA'",
+    "b": "ALE",
+    "c": "HLDA",
+    "d": "READY"
+   },
+   "ans": "c",
+   "exp": "HLDA tells the DMAC that the CPU has tri-stated its buses.",
+   "tick": "c",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "2.5",
+   "q": "Which DMA mode transfers one byte per bus grant, interleaving with CPU bus cycles?",
+   "opts": {
+    "a": "Burst mode",
+    "b": "Block mode",
+    "c": "Cycle stealing mode",
+    "d": "Demand-free mode"
+   },
+   "ans": "c",
+   "exp": "Cycle stealing takes single bus cycles from the CPU; burst/block mode holds the bus for the whole block.",
+   "tick": "c",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "2.5",
+   "q": "In I/O-mapped I/O of the 8085, the maximum number of input ports that can be addressed is:",
+   "opts": {
+    "a": "256",
+    "b": "64K",
+    "c": "128",
+    "d": "1024"
+   },
+   "ans": "a",
+   "exp": "Port addresses are 8 bits wide, giving 2^{8} = 256 input (and 256 output) ports.",
+   "tick": "a",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "2.5",
+   "q": "Which memory is erased by exposing the chip to ultraviolet light through a quartz window?",
+   "opts": {
+    "a": "EEPROM",
+    "b": "Flash",
+    "c": "Masked ROM",
+    "d": "UV-EPROM"
+   },
+   "ans": "d",
+   "exp": "UV-EPROMs are erased by UV light (about 10-30 minutes); EEPROM and flash are erased electrically.",
+   "tick": "d",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "2.6",
+   "q": "Which of the following interrupts is non-vectored in the 8085?",
+   "opts": {
+    "a": "RST 5.5",
+    "b": "TRAP",
+    "c": "INTR",
+    "d": "RST 7.5"
+   },
+   "ans": "c",
+   "exp": "INTR has no fixed vector; the device must supply an RST n or CALL instruction during INTA'.",
+   "tick": "c",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "2.6",
+   "q": "What kind of interrupts are RST 0 to RST 7 in the 8085?",
+   "opts": {
+    "a": "Logical interrupts",
+    "b": "Hardware interrupts",
+    "c": "Conditional interrupts",
+    "d": "Software interrupts"
+   },
+   "ans": "d",
+   "exp": "RST 0-RST 7 are 1-byte instructions placed in a program, hence software interrupts (RST 5.5/6.5/7.5 are hardware pins).",
+   "tick": "d",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "2.6",
+   "q": "Which flag of the 8086 is used to mask the INTR interrupt?",
+   "opts": {
+    "a": "Zero flag",
+    "b": "Auxiliary carry flag",
+    "c": "Interrupt flag",
+    "d": "Sign flag"
+   },
+   "ans": "c",
+   "exp": "IF = 0 (CLI) disables INTR; IF = 1 (STI) enables it. NMI is unaffected.",
+   "tick": "c",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "2.6",
+   "q": "Which of the following is NOT a property of the TRAP interrupt in the 8085?",
+   "opts": {
+    "a": "It is non-maskable",
+    "b": "It has the highest priority",
+    "c": "It is both edge and level sensitive",
+    "d": "It is non-vectored"
+   },
+   "ans": "d",
+   "exp": "TRAP is vectored to 0024H; INTR is the non-vectored interrupt.",
+   "tick": "d",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "2.6",
+   "q": "What is the function of the INTR pin in the 8085?",
+   "opts": {
+    "a": "Interrupt request",
+    "b": "Input request",
+    "c": "Instruction request",
+    "d": "Internal request"
+   },
+   "ans": "a",
+   "exp": "INTR is the general-purpose interrupt request input.",
+   "tick": "a",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "2.6",
+   "q": "Which pin of the 8085 is used to acknowledge an INTR interrupt request?",
+   "opts": {
+    "a": "INTR",
+    "b": "INTA'",
+    "c": "RST 5.5",
+    "d": "SID"
+   },
+   "ans": "b",
+   "exp": "INTA' (active LOW) tells the device to place an RST/CALL instruction on the data bus.",
+   "tick": "b",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "2.6",
+   "q": "The purpose of the RST 6.5 pin in the 8085 is:",
+   "opts": {
+    "a": "To reset the microprocessor",
+    "b": "To request a (maskable, vectored) interrupt",
+    "c": "To enable the address bus",
+    "d": "To enable the data bus"
+   },
+   "ans": "b",
+   "exp": "Despite its name, RST 6.5 is an interrupt input vectored to 0034H, not a reset.",
+   "tick": "b",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "2.6",
+   "q": "The function of the TRAP pin in the 8085 is:",
+   "opts": {
+    "a": "Non-maskable interrupt",
+    "b": "Maskable interrupt",
+    "c": "Serial input",
+    "d": "Serial output"
+   },
+   "ans": "a",
+   "exp": "TRAP cannot be disabled by DI or SIM; it is used for emergencies such as power failure.",
+   "tick": "a",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "2.6",
+   "q": "The vector address of RST 7.5 in the 8085 is:",
+   "opts": {
+    "a": "0024H",
+    "b": "002CH",
+    "c": "0034H",
+    "d": "003CH"
+   },
+   "ans": "d",
+   "exp": "7.5 × 8 = 60 = 3CH; TRAP 0024H, RST 5.5 002CH, RST 6.5 0034H.",
+   "tick": "d",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "2.6",
+   "q": "The correct priority order of 8085 hardware interrupts (highest first) is:",
+   "opts": {
+    "a": "TRAP, RST 7.5, RST 6.5, RST 5.5, INTR",
+    "b": "INTR, RST 5.5, RST 6.5, RST 7.5, TRAP",
+    "c": "RST 7.5, TRAP, RST 6.5, RST 5.5, INTR",
+    "d": "TRAP, INTR, RST 7.5, RST 6.5, RST 5.5"
+   },
+   "ans": "a",
+   "exp": "TRAP is highest and INTR lowest; the RST inputs follow numerical order downward.",
+   "tick": "a",
+   "practice_book_no": 180
+  },
+  {
+   "n": 181,
+   "sub": "2.6",
+   "q": "Which 8085 interrupt is triggered by a rising (positive) edge and latched internally?",
+   "opts": {
+    "a": "RST 5.5",
+    "b": "RST 7.5",
+    "c": "RST 6.5",
+    "d": "INTR"
+   },
+   "ans": "b",
+   "exp": "RST 7.5 has an internal flip-flop that latches a rising edge; RST 6.5, 5.5 and INTR are level triggered.",
+   "tick": "b",
+   "practice_book_no": 181
+  },
+  {
+   "n": 182,
+   "sub": "2.6",
+   "q": "The vector address of the software interrupt RST 5 is:",
+   "opts": {
+    "a": "0005H",
+    "b": "002CH",
+    "c": "0028H",
+    "d": "0050H"
+   },
+   "ans": "c",
+   "exp": "RST n vector = n × 8 = 5 × 8 = 40 = 0028H (do not confuse with RST 5.5 at 002CH).",
+   "tick": "c",
+   "practice_book_no": 182
+  },
+  {
+   "n": 183,
+   "sub": "2.6",
+   "q": "What does the 8085 automatically save on the stack when it accepts an interrupt?",
+   "opts": {
+    "a": "The accumulator",
+    "b": "The flag register",
+    "c": "The program counter (return address)",
+    "d": "All general-purpose registers"
+   },
+   "ans": "c",
+   "exp": "Only the PC is pushed; the ISR must save other registers itself with PUSH.",
+   "tick": "c",
+   "practice_book_no": 183
+  },
+  {
+   "n": 184,
+   "sub": "2.6",
+   "q": "Which instruction is used to mask or unmask RST 7.5, RST 6.5 and RST 5.5 individually?",
+   "opts": {
+    "a": "SIM",
+    "b": "RIM",
+    "c": "EI",
+    "d": "DI"
+   },
+   "ans": "a",
+   "exp": "SIM uses accumulator bits D3 (MSE) and D2-D0 to set the individual masks; EI/DI act on all maskable interrupts together.",
+   "tick": "a",
+   "practice_book_no": 184
+  },
+  {
+   "n": 185,
+   "sub": "2.6",
+   "q": "To enable only RST 7.5 (masking RST 6.5 and 5.5) using SIM, the accumulator should contain:",
+   "opts": {
+    "a": "08H",
+    "b": "0BH",
+    "c": "0EH",
+    "d": "1FH"
+   },
+   "ans": "b",
+   "exp": "MSE = 1 (D3), M7.5 = 0, M6.5 = 1, M5.5 = 1 → 0000 1011 = 0BH.",
+   "tick": "b",
+   "practice_book_no": 185
+  },
+  {
+   "n": 186,
+   "sub": "2.6",
+   "q": "After the 8085 accepts a maskable interrupt, further maskable interrupts remain disabled until:",
+   "opts": {
+    "a": "The next RET instruction",
+    "b": "An EI instruction is executed",
+    "c": "A HLT instruction is executed",
+    "d": "The TRAP pin goes HIGH"
+   },
+   "ans": "b",
+   "exp": "Accepting an interrupt resets the IE flip-flop; only EI sets it again.",
+   "tick": "b",
+   "practice_book_no": 186
+  },
+  {
+   "n": 187,
+   "sub": "2.6",
+   "q": "The RIM instruction of the 8085 loads the accumulator with:",
+   "opts": {
+    "a": "Only the serial output data",
+    "b": "Interrupt masks, pending interrupts, IE status and the SID bit",
+    "c": "The vector address of the last interrupt",
+    "d": "The stack pointer contents"
+   },
+   "ans": "b",
+   "exp": "RIM returns SID (D7), pending I7.5/I6.5/I5.5, IE flag and the three mask bits.",
+   "tick": "b",
+   "practice_book_no": 187
+  },
+  {
+   "n": 188,
+   "sub": "2.6",
+   "q": "Which statement about interrupt-driven I/O compared with polling is TRUE?",
+   "opts": {
+    "a": "Interrupt-driven I/O wastes CPU time in wait loops",
+    "b": "Polling needs no software",
+    "c": "Interrupt-driven I/O lets the CPU do other work until a device requests service",
+    "d": "Polling responds faster to many slow devices"
+   },
+   "ans": "c",
+   "exp": "With interrupts the device signals readiness, so the CPU does not keep checking status.",
+   "tick": "c",
+   "practice_book_no": 188
+  },
+  {
+   "n": 189,
+   "sub": "2.6",
+   "q": "The 8085 checks for a pending interrupt request:",
+   "opts": {
+    "a": "At the end of each instruction",
+    "b": "Only at the start of the program",
+    "c": "After every T-state of every machine cycle",
+    "d": "Only after a HLT instruction"
+   },
+   "ans": "a",
+   "exp": "Interrupts are sampled during the last T-state of each instruction, so the current instruction always completes first.",
+   "tick": "a",
+   "practice_book_no": 189
+  },
+  {
+   "n": 190,
+   "sub": "2.6",
+   "q": "How many interrupt requests can be handled by a single 8259A PIC, and by a master with full cascading?",
+   "opts": {
+    "a": "4 and 32",
+    "b": "16 and 128",
+    "c": "8 and 64",
+    "d": "8 and 16"
+   },
+   "ans": "c",
+   "exp": "One 8259A has IR0-IR7; a master with 8 slaves provides 8 × 8 = 64 inputs.",
+   "tick": "c",
+   "practice_book_no": 190
+  },
+  {
+   "n": 191,
+   "sub": "2.6",
+   "q": "In the 8086, the interrupt vector for INT 21H is stored at physical address:",
+   "opts": {
+    "a": "00021H",
+    "b": "00084H",
+    "c": "00042H",
+    "d": "00210H"
+   },
+   "ans": "b",
+   "exp": "Each vector occupies 4 bytes, so type 21H is at 21H × 4 = 84H.",
+   "tick": "b",
+   "practice_book_no": 191
+  },
+  {
+   "n": 192,
+   "sub": "2.6",
+   "q": "Which 8086 interrupt type is assigned to the NMI pin?",
+   "opts": {
+    "a": "Type 0",
+    "b": "Type 1",
+    "c": "Type 2",
+    "d": "Type 3"
+   },
+   "ans": "c",
+   "exp": "Type 0 is divide error, 1 single step, 2 NMI, 3 breakpoint, 4 overflow.",
+   "tick": "c",
+   "practice_book_no": 192
+  },
+  {
+   "n": 193,
+   "sub": "2.6",
+   "q": "The size of the 8086 interrupt vector table is:",
+   "opts": {
+    "a": "256 bytes",
+    "b": "512 bytes",
+    "c": "64 KB",
+    "d": "1 KB"
+   },
+   "ans": "d",
+   "exp": "256 types × 4 bytes (IP and CS) = 1024 bytes at 00000H-003FFH.",
+   "tick": "d",
+   "practice_book_no": 193
+  },
+  {
+   "n": 194,
+   "sub": "2.6",
+   "q": "The instruction used to return from an interrupt service routine in the 8086 is:",
+   "opts": {
+    "a": "RET",
+    "b": "IRET",
+    "c": "RETI",
+    "d": "HLT"
+   },
+   "ans": "b",
+   "exp": "IRET pops IP, CS and the flag register; a plain RET would not restore the flags.",
+   "tick": "b",
+   "practice_book_no": 194
+  },
+  {
+   "n": 195,
+   "sub": "2.6",
+   "q": "An interrupt that can be disabled by software is called:",
+   "opts": {
+    "a": "Non-maskable interrupt",
+    "b": "Vectored interrupt",
+    "c": "Maskable interrupt",
+    "d": "Software interrupt"
+   },
+   "ans": "c",
+   "exp": "Maskable interrupts can be enabled or disabled by instructions such as EI/DI, SIM or STI/CLI.",
+   "tick": "c",
+   "practice_book_no": 195
+  },
+  {
+   "n": 196,
+   "sub": "2.6",
+   "q": "Which instruction in the 8085 disables all maskable interrupts but not TRAP?",
+   "opts": {
+    "a": "DI",
+    "b": "SIM",
+    "c": "HLT",
+    "d": "RIM"
+   },
+   "ans": "a",
+   "exp": "DI resets the interrupt-enable flip-flop; TRAP is non-maskable and remains active.",
+   "tick": "a",
+   "practice_book_no": 196
+  }
+ ],
+ "file": "Chapter_02_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_02_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_02_MCQ_Without_Answers.pdf"
+}

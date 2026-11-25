@@ -1,0 +1,4547 @@
+{
+ "chapter": "01",
+ "title": "Concept of Basic Electrical and Electronics Engineering",
+ "subchapters": {
+  "1.1": "Basic Concept",
+  "1.2": "Network Theorems",
+  "1.3": "Alternating Current Fundamentals",
+  "1.4": "Semiconductor Devices",
+  "1.5": "Signal Generator",
+  "1.6": "Amplifiers"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "sub": "1.1",
+   "q": "An electric current of 10 A is the same as",
+   "opts": {
+    "a": "10 J/C",
+    "b": "10 V/C",
+    "c": "10 C/s",
+    "d": "10 W/s"
+   },
+   "ans": "c",
+   "exp": "Current is the rate of flow of charge, so 1 A = 1 C/s and 10 A = 10 C/s.",
+   "tick": "c",
+   "practice_book_no": 1
+  },
+  {
+   "n": 2,
+   "sub": "1.1",
+   "q": "A charge of 6 C flows through a conductor in 2 s. The current is",
+   "opts": {
+    "a": "2 A",
+    "b": "3 A",
+    "c": "3 V",
+    "d": "12 A"
+   },
+   "ans": "b",
+   "exp": "I = q/t = 6/2 = 3 A.",
+   "tick": "b",
+   "practice_book_no": 2
+  },
+  {
+   "n": 3,
+   "sub": "1.1",
+   "q": "An EMF of 8 V drives a current of 2 A through a purely resistive lamp, with ideal wires. The lamp's resistance is",
+   "opts": {
+    "a": "2 Ω",
+    "b": "16 Ω",
+    "c": "8 Ω",
+    "d": "4 Ω"
+   },
+   "ans": "d",
+   "exp": "R = V/I = 8/2 = 4 Ω.",
+   "tick": "d",
+   "practice_book_no": 3
+  },
+  {
+   "n": 4,
+   "sub": "1.1",
+   "q": "A bulb draws 0.25 A from a 24 V battery. Its resistance is",
+   "opts": {
+    "a": "50 Ω",
+    "b": "96 Ω",
+    "c": "95 Ω",
+    "d": "72 Ω"
+   },
+   "ans": "b",
+   "exp": "R = V/I = 24/0.25 = 96 Ω.",
+   "tick": "b",
+   "practice_book_no": 4
+  },
+  {
+   "n": 5,
+   "sub": "1.1",
+   "q": "Ohm's law is NOT applicable to",
+   "opts": {
+    "a": "semiconductors",
+    "b": "dc circuits",
+    "c": "small resistors",
+    "d": "high currents through a metal at constant temperature"
+   },
+   "ans": "a",
+   "exp": "Semiconductor devices have non-linear V–I characteristics, so V/I is not constant.",
+   "tick": "a",
+   "practice_book_no": 5
+  },
+  {
+   "n": 6,
+   "sub": "1.1",
+   "q": "Which type of circuit cannot be analysed using Ohm's law?",
+   "opts": {
+    "a": "Bilateral",
+    "b": "Linear",
+    "c": "Unilateral",
+    "d": "Purely resistive"
+   },
+   "ans": "c",
+   "exp": "Unilateral elements such as diodes behave differently for each current direction and have non-linear characteristics.",
+   "tick": "c",
+   "practice_book_no": 6
+  },
+  {
+   "n": 7,
+   "sub": "1.1",
+   "q": "Which of the following elements cannot be analysed using Ohm's law?",
+   "opts": {
+    "a": "Resistor",
+    "b": "Transistor",
+    "c": "Copper wire at constant temperature",
+    "d": "Carbon-film resistor"
+   },
+   "ans": "b",
+   "exp": "A transistor is a non-linear active device, so its voltage-current ratio is not constant.",
+   "tick": "b",
+   "practice_book_no": 7
+  },
+  {
+   "n": 8,
+   "sub": "1.1",
+   "q": "In the V–I graph of a linear resistor with V on the y-axis and I on the x-axis, the slope represents",
+   "opts": {
+    "a": "conductance",
+    "b": "resistivity",
+    "c": "resistance",
+    "d": "power"
+   },
+   "ans": "c",
+   "exp": "V = RI, so the slope ΔV/ΔI is R. With I on the y-axis the slope would be the conductance.",
+   "tick": "c",
+   "practice_book_no": 8
+  },
+  {
+   "n": 9,
+   "sub": "1.1",
+   "q": "The resistance of a conductor depends on",
+   "opts": {
+    "a": "length only",
+    "b": "cross-sectional area only",
+    "c": "the type of material only",
+    "d": "length, area, material and temperature"
+   },
+   "ans": "d",
+   "exp": "R = ρL/A, and ρ itself depends on the material and the temperature.",
+   "tick": "d",
+   "practice_book_no": 9
+  },
+  {
+   "n": 10,
+   "sub": "1.1",
+   "q": "The resistivity of a conductor depends on",
+   "opts": {
+    "a": "its length",
+    "b": "its cross-sectional area",
+    "c": "the type of material (and temperature)",
+    "d": "all of the above"
+   },
+   "ans": "c",
+   "exp": "Resistivity is a property of the material at a given temperature and does not depend on dimensions.",
+   "tick": "c",
+   "practice_book_no": 10
+  },
+  {
+   "n": 11,
+   "sub": "1.1",
+   "q": "A conductor of resistance R has its diameter doubled, with length and material unchanged. The new resistance is",
+   "opts": {
+    "a": "2R",
+    "b": "R/2",
+    "c": "4R",
+    "d": "R/4"
+   },
+   "ans": "d",
+   "exp": "Area ∝ d^{2}, so the area becomes 4 times and R becomes R/4.",
+   "tick": "d",
+   "practice_book_no": 11
+  },
+  {
+   "n": 12,
+   "sub": "1.1",
+   "q": "A wire of resistance 10 Ω is stretched to twice its original length, keeping its volume constant. Its new resistance is",
+   "opts": {
+    "a": "40 Ω",
+    "b": "20 Ω",
+    "c": "5 Ω",
+    "d": "10 Ω"
+   },
+   "ans": "a",
+   "exp": "L doubles and A halves, so R = ρL/A becomes 4 times: 40 Ω.",
+   "tick": "a",
+   "practice_book_no": 12
+  },
+  {
+   "n": 13,
+   "sub": "1.1",
+   "q": "Conductance is expressed in",
+   "opts": {
+    "a": "ohm/m",
+    "b": "mho",
+    "c": "mho/m",
+    "d": "m/ohm"
+   },
+   "ans": "b",
+   "exp": "Conductance G = 1/R is measured in mho (siemens). Mho/m is the unit of conductivity.",
+   "tick": "b",
+   "practice_book_no": 13
+  },
+  {
+   "n": 14,
+   "sub": "1.1",
+   "q": "One commercial unit of electrical energy equals",
+   "opts": {
+    "a": "3.6 × 10^{6} J",
+    "b": "36000 J",
+    "c": "3600 J",
+    "d": "3.6 J"
+   },
+   "ans": "a",
+   "exp": "1 kWh = 1000 W × 3600 s = 3.6 × 10^{6} J.",
+   "tick": "a",
+   "practice_book_no": 14
+  },
+  {
+   "n": 15,
+   "sub": "1.1",
+   "q": "A kilowatt-hour (kWh) is a unit of",
+   "opts": {
+    "a": "power",
+    "b": "conductance",
+    "c": "energy",
+    "d": "charge"
+   },
+   "ans": "c",
+   "exp": "Power (kW) multiplied by time (h) gives energy.",
+   "tick": "c",
+   "practice_book_no": 15
+  },
+  {
+   "n": 16,
+   "sub": "1.1",
+   "q": "A 10 V source is connected across a 5 Ω resistor. The current and the power consumed are",
+   "opts": {
+    "a": "2 A and 20 W",
+    "b": "2 A and 10 W",
+    "c": "50 A and 100 W",
+    "d": "0.5 A and 5 W"
+   },
+   "ans": "a",
+   "exp": "I = 10/5 = 2 A and P = VI = 20 W.",
+   "tick": "a",
+   "practice_book_no": 16
+  },
+  {
+   "n": 17,
+   "sub": "1.1",
+   "q": "Which of the following bulbs has the highest resistance?",
+   "opts": {
+    "a": "220 V, 100 W",
+    "b": "115 V, 60 W",
+    "c": "220 V, 60 W",
+    "d": "115 V, 100 W"
+   },
+   "ans": "c",
+   "exp": "R = V^{2}/P gives 806.7 Ω for 220 V/60 W, against 484 Ω, 220.4 Ω and 132.3 Ω for the others.",
+   "tick": "c",
+   "practice_book_no": 17
+  },
+  {
+   "n": 18,
+   "sub": "1.1",
+   "q": "Two resistors R_{1} > R_{2} are connected in series across a supply. Which statement about power is correct?",
+   "opts": {
+    "a": "R_{2} consumes more power",
+    "b": "R_{1} consumes more power",
+    "c": "Both consume equal power",
+    "d": "The relation cannot be established"
+   },
+   "ans": "b",
+   "exp": "The current is common in series, so P = I^{2}R is larger for the larger resistor.",
+   "tick": "b",
+   "practice_book_no": 18
+  },
+  {
+   "n": 19,
+   "sub": "1.1",
+   "q": "Two unequal resistances are connected in parallel. Then",
+   "opts": {
+    "a": "the larger current flows in the larger resistor",
+    "b": "the current is the same in both",
+    "c": "the potential difference across each is the same",
+    "d": "the smaller resistance has the smaller conductance"
+   },
+   "ans": "c",
+   "exp": "Parallel branches share the same two nodes and therefore the same voltage.",
+   "tick": "c",
+   "practice_book_no": 19
+  },
+  {
+   "n": 20,
+   "sub": "1.1",
+   "q": "Resistors of 2 Ω, 3 Ω and 5 Ω are in series across a 10 V dc source. The current, the individual drops and the total power are respectively",
+   "opts": {
+    "a": "2 A, 4 V, 6 V, 10 V and 20 W",
+    "b": "1 A, 2 V, 3 V, 5 V and 100 W",
+    "c": "2 A, 4 V, 6 V, 10 V and 200 W",
+    "d": "1 A, 2 V, 3 V, 5 V and 10 W"
+   },
+   "ans": "d",
+   "exp": "R_{eq} = 10 Ω, so I = 1 A, the drops are IR = 2, 3 and 5 V, and P = 10 × 1 = 10 W.",
+   "tick": "d",
+   "practice_book_no": 20
+  },
+  {
+   "n": 21,
+   "sub": "1.1",
+   "q": "In a ______ circuit, the total resistance is smaller than the smallest individual resistance.",
+   "opts": {
+    "a": "series",
+    "b": "parallel",
+    "c": "either series or parallel",
+    "d": "neither series nor parallel"
+   },
+   "ans": "b",
+   "exp": "1/R_{eq} = Σ1/R_{i} is larger than any single 1/R_{i}, so R_{eq} is smaller than the smallest R. In series it is larger than the largest.",
+   "tick": "b",
+   "practice_book_no": 21
+  },
+  {
+   "n": 22,
+   "sub": "1.1",
+   "q": "Household bulbs are preferably connected in",
+   "opts": {
+    "a": "series",
+    "b": "parallel",
+    "c": "both series and parallel",
+    "d": "neither series nor parallel"
+   },
+   "ans": "b",
+   "exp": "In parallel each bulb gets the full rated voltage and keeps working even if another bulb fails.",
+   "tick": "b",
+   "practice_book_no": 22
+  },
+  {
+   "n": 23,
+   "sub": "1.1",
+   "q": "A 1 Ω resistor in parallel with a 2 Ω resistor is connected in series with 4 Ω and 3 Ω. The total resistance is",
+   "opts": {
+    "a": "7 Ω",
+    "b": "9 Ω",
+    "c": "7.67 Ω",
+    "d": "8 Ω"
+   },
+   "ans": "c",
+   "exp": "1 ∥ 2 = 2/3 Ω, and 4 + 2/3 + 3 = 23/3 ≈ 7.67 Ω.",
+   "tick": "c",
+   "practice_book_no": 23
+  },
+  {
+   "n": 24,
+   "sub": "1.1",
+   "q": "A 5 Ω and a 15 Ω resistor in series are connected in parallel with a series combination of 10 Ω and 20 Ω. The equivalent resistance is",
+   "opts": {
+    "a": "60 Ω",
+    "b": "15 Ω",
+    "c": "48 Ω",
+    "d": "12 Ω"
+   },
+   "ans": "d",
+   "exp": "20 Ω ∥ 30 Ω = 600/50 = 12 Ω.",
+   "tick": "d",
+   "practice_book_no": 24
+  },
+  {
+   "n": 25,
+   "sub": "1.1",
+   "q": "Two resistors in parallel have a total resistance of 1403 Ω. One of them is 2 kΩ. The other is",
+   "opts": {
+    "a": "4.7 kΩ",
+    "b": "1.403 kΩ",
+    "c": "3.403 kΩ",
+    "d": "597 Ω"
+   },
+   "ans": "a",
+   "exp": "R_{x} = (1403 × 2000)/(2000 − 1403) ≈ 4700 Ω.",
+   "tick": "a",
+   "practice_book_no": 25
+  },
+  {
+   "n": 26,
+   "sub": "1.1",
+   "q": "A voltage divider of two 100 kΩ resistors is connected across 12 V. A 1 MΩ load is connected across the lower resistor. The output voltage is about",
+   "opts": {
+    "a": "6 V",
+    "b": "0.57 V",
+    "c": "5.7 V",
+    "d": "12 V"
+   },
+   "ans": "c",
+   "exp": "100 kΩ ∥ 1 MΩ = 90.9 kΩ, so V_{out} = 12 × 90.9/190.9 ≈ 5.71 V, slightly below the unloaded 6 V.",
+   "tick": "c",
+   "practice_book_no": 26
+  },
+  {
+   "n": 27,
+   "sub": "1.1",
+   "q": "Two 3.3 kΩ resistors in series are connected in parallel with a 4.7 kΩ resistor. If the voltage across one 3.3 kΩ resistor is 12 V, the voltage across the 4.7 kΩ resistor is",
+   "opts": {
+    "a": "12 V",
+    "b": "24 V",
+    "c": "6 V",
+    "d": "0 V"
+   },
+   "ans": "b",
+   "exp": "The equal series resistors share the branch voltage equally, so the branch carries 24 V, and the parallel 4.7 kΩ resistor has the same 24 V.",
+   "tick": "b",
+   "practice_book_no": 27
+  },
+  {
+   "n": 28,
+   "sub": "1.1",
+   "q": "For two resistors R_{1} and R_{2} in parallel carrying a total current I, the current through R_{1} is",
+   "opts": {
+    "a": "I·R_{1}/(R_{1}+R_{2})",
+    "b": "I·R_{2}/(R_{1}+R_{2})",
+    "c": "I·R_{1}R_{2}",
+    "d": "I(R_{1}+R_{2})/R_{2}"
+   },
+   "ans": "b",
+   "exp": "Current divider: each branch current is I times the opposite resistance divided by the sum.",
+   "tick": "b",
+   "practice_book_no": 28
+  },
+  {
+   "n": 29,
+   "sub": "1.1",
+   "q": "The resistance of an open circuit is",
+   "opts": {
+    "a": "zero",
+    "b": "low",
+    "c": "infinitely high",
+    "d": "equal to the load resistance"
+   },
+   "ans": "c",
+   "exp": "An open circuit allows no current for any finite voltage, so R → ∞. A short circuit has zero resistance.",
+   "tick": "c",
+   "practice_book_no": 29
+  },
+  {
+   "n": 30,
+   "sub": "1.1",
+   "q": "Delta connection is also known as",
+   "opts": {
+    "a": "Y-connection",
+    "b": "T-connection",
+    "c": "star connection",
+    "d": "mesh connection"
+   },
+   "ans": "d",
+   "exp": "A delta forms a closed loop (mesh) of three elements. Star is also called Y or T.",
+   "tick": "d",
+   "practice_book_no": 30
+  },
+  {
+   "n": 31,
+   "sub": "1.1",
+   "q": "In a star network, R_{a}, R_{b} and R_{c} are connected to terminals A, B and C. After conversion to delta, the resistance between B and C is",
+   "opts": {
+    "a": "R_{b} + R_{c} + R_{b}R_{c}/R_{a}",
+    "b": "R_{b} + R_{c} + R_{a}R_{b}/R_{c}",
+    "c": "R_{a} + R_{b} + R_{a}R_{c}/R_{b}",
+    "d": "R_{b}R_{c}/(R_{a}+R_{b}+R_{c})"
+   },
+   "ans": "a",
+   "exp": "Each delta resistor is the sum of the two star arms it joins plus their product divided by the third arm. Option D is the delta-to-star form.",
+   "tick": "a",
+   "practice_book_no": 31
+  },
+  {
+   "n": 32,
+   "sub": "1.1",
+   "q": "Star resistors of 1 Ω, 2 Ω and 32/3 Ω (at A, B and C) are converted to delta. The delta resistances R_{AB}, R_{CA} and R_{BC} are",
+   "opts": {
+    "a": "3.19 Ω, 18.67 Ω, 34 Ω",
+    "b": "3.19 Ω, 17 Ω, 34 Ω",
+    "c": "3 Ω, 17 Ω, 33 Ω",
+    "d": "4.19 Ω, 19.67 Ω, 34 Ω"
+   },
+   "ans": "b",
+   "exp": "R_{AB} = 3 + 2/(32/3) = 3.19 Ω; R_{CA} = 1 + 10.67 + 10.67/2 = 17 Ω; R_{BC} = 2 + 10.67 + 21.33 = 34 Ω.",
+   "tick": "b",
+   "practice_book_no": 32
+  },
+  {
+   "n": 33,
+   "sub": "1.1",
+   "q": "Star resistors of 8/9 Ω, 4/3 Ω and 2/3 Ω are converted to delta. The delta resistances are",
+   "opts": {
+    "a": "4 Ω, 3 Ω, 2 Ω",
+    "b": "1 Ω, 3 Ω, 2 Ω",
+    "c": "4 Ω, 1 Ω, 2 Ω",
+    "d": "4 Ω, 3 Ω, 1 Ω"
+   },
+   "ans": "a",
+   "exp": "The sum of products is 72/27 = 8/3. Dividing by each opposite arm (2/3, 8/9, 4/3) gives 4, 3 and 2 Ω.",
+   "tick": "a",
+   "practice_book_no": 33
+  },
+  {
+   "n": 34,
+   "sub": "1.1",
+   "q": "Three equal resistors of 9 Ω are connected in delta. The resistance of each arm of the equivalent star is",
+   "opts": {
+    "a": "27 Ω",
+    "b": "9 Ω",
+    "c": "3 Ω",
+    "d": "4.5 Ω"
+   },
+   "ans": "c",
+   "exp": "For a balanced network, R_{Y} = R_{Δ}/3 = 3 Ω.",
+   "tick": "c",
+   "practice_book_no": 34
+  },
+  {
+   "n": 35,
+   "sub": "1.1",
+   "q": "Delta resistances R_{AB} = 10 Ω, R_{BC} = 20 Ω and R_{CA} = 30 Ω are converted to star. The star resistance at terminal A is",
+   "opts": {
+    "a": "10 Ω",
+    "b": "5 Ω",
+    "c": "3.33 Ω",
+    "d": "6.67 Ω"
+   },
+   "ans": "b",
+   "exp": "R_{A} = R_{AB}R_{CA}/ΣR = (10 × 30)/60 = 5 Ω.",
+   "tick": "b",
+   "practice_book_no": 35
+  },
+  {
+   "n": 36,
+   "sub": "1.1",
+   "q": "Kirchhoff's current law is based on",
+   "opts": {
+    "a": "conservation of energy",
+    "b": "conservation of momentum",
+    "c": "conservation of charge",
+    "d": "Ohm's law"
+   },
+   "ans": "c",
+   "exp": "Charge cannot accumulate at a node, so the current entering equals the current leaving. KVL is based on conservation of energy.",
+   "tick": "c",
+   "practice_book_no": 36
+  },
+  {
+   "n": 37,
+   "sub": "1.1",
+   "q": "KCL holds because",
+   "opts": {
+    "a": "a node can store energy",
+    "b": "there can be no accumulation of charge at a node",
+    "c": "charge accumulation is possible at a node",
+    "d": "charge accumulation may or may not be possible"
+   },
+   "ans": "b",
+   "exp": "A node is an ideal junction, not a circuit element, so it cannot store charge.",
+   "tick": "b",
+   "practice_book_no": 37
+  },
+  {
+   "n": 38,
+   "sub": "1.1",
+   "q": "The algebraic sum of voltages around any closed path in a network is",
+   "opts": {
+    "a": "infinity",
+    "b": "1",
+    "c": "equal to the supply voltage",
+    "d": "zero"
+   },
+   "ans": "d",
+   "exp": "KVL states that ΣV = 0 around any closed loop.",
+   "tick": "d",
+   "practice_book_no": 38
+  },
+  {
+   "n": 39,
+   "sub": "1.1",
+   "q": "At a node, currents i_{1} and i_{5} enter while i_{2}, i_{3} and i_{4} leave. KCL gives",
+   "opts": {
+    "a": "i_{1} + i_{5} = i_{2} + i_{3} + i_{4}",
+    "b": "i_{1} + i_{4} + i_{3} = i_{5} + i_{2}",
+    "c": "i_{1} = i_{2} = i_{3} = i_{4} = i_{5}",
+    "d": "i_{1} − i_{5} = i_{2} − i_{3} − i_{4}"
+   },
+   "ans": "a",
+   "exp": "The sum of entering currents equals the sum of leaving currents.",
+   "tick": "a",
+   "practice_book_no": 39
+  },
+  {
+   "n": 40,
+   "sub": "1.1",
+   "q": "A single loop has net aiding EMF of 10 + 5 − 20 V and resistors of 5 Ω, 2 Ω and 3 Ω. The loop current is",
+   "opts": {
+    "a": "0.5 A",
+    "b": "−0.5 A",
+    "c": "3.5 A",
+    "d": "−0.2 A"
+   },
+   "ans": "b",
+   "exp": "I = ΣE/ΣR = −5/10 = −0.5 A. The current flows opposite to the assumed direction.",
+   "tick": "b",
+   "practice_book_no": 40
+  },
+  {
+   "n": 41,
+   "sub": "1.1",
+   "q": "All ______ are loops but all ______ are not meshes.",
+   "opts": {
+    "a": "loops, meshes",
+    "b": "branches, loops",
+    "c": "meshes, loops",
+    "d": "nodes, branches"
+   },
+   "ans": "c",
+   "exp": "A mesh is a loop that contains no other loop, so every mesh is a loop but not every loop is a mesh.",
+   "tick": "c",
+   "practice_book_no": 41
+  },
+  {
+   "n": 42,
+   "sub": "1.1",
+   "q": "A junction where two or more network elements meet is called a",
+   "opts": {
+    "a": "branch",
+    "b": "node",
+    "c": "loop",
+    "d": "mesh"
+   },
+   "ans": "b",
+   "exp": "This is the definition of a node.",
+   "tick": "b",
+   "practice_book_no": 42
+  },
+  {
+   "n": 43,
+   "sub": "1.1",
+   "q": "A circuit whose parameters change with voltage or current is called",
+   "opts": {
+    "a": "a non-linear circuit",
+    "b": "a bilateral circuit",
+    "c": "a linear circuit",
+    "d": "a passive circuit"
+   },
+   "ans": "a",
+   "exp": "Non-linear circuits have parameters that vary with the applied voltage, current or temperature, and they do not obey superposition.",
+   "tick": "a",
+   "practice_book_no": 43
+  },
+  {
+   "n": 44,
+   "sub": "1.1",
+   "q": "A circuit containing a diode is a typical example of a",
+   "opts": {
+    "a": "bilateral circuit",
+    "b": "linear circuit",
+    "c": "unilateral circuit",
+    "d": "passive linear circuit"
+   },
+   "ans": "c",
+   "exp": "A diode conducts in one direction only, so the circuit's behaviour depends on the direction of current.",
+   "tick": "c",
+   "practice_book_no": 44
+  },
+  {
+   "n": 45,
+   "sub": "1.1",
+   "q": "A tungsten filament lamp has a resistance that is",
+   "opts": {
+    "a": "linear",
+    "b": "fixed",
+    "c": "zero when hot",
+    "d": "non-linear"
+   },
+   "ans": "d",
+   "exp": "The filament's resistance rises greatly with temperature, so its V–I graph is curved.",
+   "tick": "d",
+   "practice_book_no": 45
+  },
+  {
+   "n": 46,
+   "sub": "1.1",
+   "q": "Electric potential is a",
+   "opts": {
+    "a": "vector quantity",
+    "b": "tensor quantity",
+    "c": "scalar quantity",
+    "d": "dimensionless quantity"
+   },
+   "ans": "c",
+   "exp": "Potential is work per unit charge and has magnitude only.",
+   "tick": "c",
+   "practice_book_no": 46
+  },
+  {
+   "n": 47,
+   "sub": "1.1",
+   "q": "A network that contains at least one energy source is called",
+   "opts": {
+    "a": "passive",
+    "b": "active",
+    "c": "unilateral",
+    "d": "lumped"
+   },
+   "ans": "b",
+   "exp": "An active network contains a voltage or current source. A passive network contains only R, L and C.",
+   "tick": "b",
+   "practice_book_no": 47
+  },
+  {
+   "n": 48,
+   "sub": "1.1",
+   "q": "Which material is the best conductor of electricity?",
+   "opts": {
+    "a": "Copper",
+    "b": "Aluminium",
+    "c": "Gold",
+    "d": "Silver"
+   },
+   "ans": "d",
+   "exp": "Silver has the lowest resistivity. Copper is used more widely because it is cheaper.",
+   "tick": "d",
+   "practice_book_no": 48
+  },
+  {
+   "n": 49,
+   "sub": "1.1",
+   "q": "The resistance of a semiconductor or insulator, when its temperature increases,",
+   "opts": {
+    "a": "increases",
+    "b": "decreases",
+    "c": "remains constant",
+    "d": "first decreases then becomes infinite"
+   },
+   "ans": "b",
+   "exp": "These materials have a negative temperature coefficient, because heat frees more charge carriers.",
+   "tick": "b",
+   "practice_book_no": 49
+  },
+  {
+   "n": 50,
+   "sub": "1.2",
+   "q": "In the superposition theorem, when the effect of one voltage source is considered, all the other voltage sources are",
+   "opts": {
+    "a": "opened",
+    "b": "shorted",
+    "c": "removed",
+    "d": "left undisturbed"
+   },
+   "ans": "b",
+   "exp": "An ideal voltage source has zero internal resistance, so it is replaced by a short circuit.",
+   "tick": "b",
+   "practice_book_no": 50
+  },
+  {
+   "n": 51,
+   "sub": "1.2",
+   "q": "In the superposition theorem, when the effect of one voltage source is considered, all the current sources are",
+   "opts": {
+    "a": "shorted",
+    "b": "left undisturbed",
+    "c": "opened",
+    "d": "replaced by voltage sources"
+   },
+   "ans": "c",
+   "exp": "An ideal current source has infinite internal resistance, so it is replaced by an open circuit.",
+   "tick": "c",
+   "practice_book_no": 51
+  },
+  {
+   "n": 52,
+   "sub": "1.2",
+   "q": "The superposition theorem is valid for",
+   "opts": {
+    "a": "linear systems",
+    "b": "non-linear systems",
+    "c": "both linear and non-linear systems",
+    "d": "neither linear nor non-linear systems"
+   },
+   "ans": "a",
+   "exp": "Superposition relies on linearity (additivity and homogeneity).",
+   "tick": "a",
+   "practice_book_no": 52
+  },
+  {
+   "n": 53,
+   "sub": "1.2",
+   "q": "The superposition theorem cannot be used directly to calculate",
+   "opts": {
+    "a": "current",
+    "b": "voltage",
+    "c": "power",
+    "d": "none of the above"
+   },
+   "ans": "c",
+   "exp": "Power is proportional to I^{2} or V^{2}, which is non-linear, so individual source powers cannot simply be added.",
+   "tick": "c",
+   "practice_book_no": 53
+  },
+  {
+   "n": 54,
+   "sub": "1.2",
+   "q": "In a circuit, a 16 V source acting alone produces V_{x} across a 20 Ω resistor in series with an 80 Ω resistor. The contribution of the 16 V source to V_{x} is",
+   "opts": {
+    "a": "12.8 V",
+    "b": "3.2 V",
+    "c": "16 V",
+    "d": "4 V"
+   },
+   "ans": "b",
+   "exp": "Voltage divider: V_{x} = 16 × 20/(20 + 80) = 3.2 V.",
+   "tick": "b",
+   "practice_book_no": 54
+  },
+  {
+   "n": 55,
+   "sub": "1.2",
+   "q": "A 20 V source contributes 0.4 A and a 4 A current source contributes 1.6 A, in the same direction, to the current in a 20 Ω resistor. The total current is",
+   "opts": {
+    "a": "1.2 A",
+    "b": "2 A",
+    "c": "0.4 A",
+    "d": "4.4 A"
+   },
+   "ans": "b",
+   "exp": "By superposition the currents add algebraically: 0.4 + 1.6 = 2 A.",
+   "tick": "b",
+   "practice_book_no": 55
+  },
+  {
+   "n": 56,
+   "sub": "1.2",
+   "q": "The Thevenin voltage is the",
+   "opts": {
+    "a": "open-circuit voltage across the load terminals",
+    "b": "short-circuit voltage",
+    "c": "voltage across the load when it is connected",
+    "d": "source EMF"
+   },
+   "ans": "a",
+   "exp": "V_{th} is measured across the load terminals with the load removed (open circuit).",
+   "tick": "a",
+   "practice_book_no": 56
+  },
+  {
+   "n": 57,
+   "sub": "1.2",
+   "q": "Thevenin resistance is found by",
+   "opts": {
+    "a": "shorting all voltage sources only",
+    "b": "opening all current sources only",
+    "c": "shorting all voltage sources and opening all current sources",
+    "d": "opening all voltage sources and shorting all current sources"
+   },
+   "ans": "c",
+   "exp": "Every independent source is replaced by its internal resistance before calculating R_{th}.",
+   "tick": "c",
+   "practice_book_no": 57
+  },
+  {
+   "n": 58,
+   "sub": "1.2",
+   "q": "A 10 V source with 1 Ω internal resistance feeds a 2 Ω shunt resistor followed by a 3 Ω series resistor to terminals A–B. R_{th} across A–B is",
+   "opts": {
+    "a": "4.34 Ω",
+    "b": "3.67 Ω",
+    "c": "3.43 Ω",
+    "d": "2.32 Ω"
+   },
+   "ans": "b",
+   "exp": "Shorting the source gives R_{th} = (1 ∥ 2) + 3 = 0.667 + 3 = 3.67 Ω.",
+   "tick": "b",
+   "practice_book_no": 58
+  },
+  {
+   "n": 59,
+   "sub": "1.2",
+   "q": "In the circuit of the previous question, the Thevenin voltage across A–B is",
+   "opts": {
+    "a": "5.54 V",
+    "b": "3.33 V",
+    "c": "3.67 V",
+    "d": "6.67 V"
+   },
+   "ans": "d",
+   "exp": "No current flows in the 3 Ω, so V_{th} = 10 × 2/(1 + 2) = 6.67 V.",
+   "tick": "d",
+   "practice_book_no": 59
+  },
+  {
+   "n": 60,
+   "sub": "1.2",
+   "q": "A circuit has V_{th} = 12 V and R_{th} = 11 kΩ. The current in a 5 kΩ load is",
+   "opts": {
+    "a": "1.09 mA",
+    "b": "2.4 mA",
+    "c": "0.75 mA",
+    "d": "0.5 mA"
+   },
+   "ans": "c",
+   "exp": "I_{L} = V_{th}/(R_{th} + R_{L}) = 12/16k = 0.75 mA.",
+   "tick": "c",
+   "practice_book_no": 60
+  },
+  {
+   "n": 61,
+   "sub": "1.2",
+   "q": "Which theorem is known as the dual of Thevenin's theorem?",
+   "opts": {
+    "a": "Superposition theorem",
+    "b": "Norton's theorem",
+    "c": "Maximum power transfer theorem",
+    "d": "Millman's theorem"
+   },
+   "ans": "b",
+   "exp": "Norton uses a current source in parallel with a resistance, the dual of Thevenin's voltage source in series with a resistance.",
+   "tick": "b",
+   "practice_book_no": 61
+  },
+  {
+   "n": 62,
+   "sub": "1.2",
+   "q": "Thevenin's theorem cannot be applied directly to a circuit containing a BJT operating over large signals, because",
+   "opts": {
+    "a": "the BJT is a non-linear device",
+    "b": "the BJT has three terminals",
+    "c": "the BJT needs a dc supply",
+    "d": "the BJT is bilateral"
+   },
+   "ans": "a",
+   "exp": "Thevenin's theorem needs a linear network. A BJT is non-linear unless it is replaced by a linear small-signal model.",
+   "tick": "a",
+   "practice_book_no": 62
+  },
+  {
+   "n": 63,
+   "sub": "1.2",
+   "q": "The Norton current is the",
+   "opts": {
+    "a": "open-circuit current",
+    "b": "short-circuit current through the load terminals",
+    "c": "load current",
+    "d": "current through R_{N}"
+   },
+   "ans": "b",
+   "exp": "I_{N} is the current that flows when the load terminals are shorted together.",
+   "tick": "b",
+   "practice_book_no": 63
+  },
+  {
+   "n": 64,
+   "sub": "1.2",
+   "q": "Norton's theorem is true for",
+   "opts": {
+    "a": "linear networks",
+    "b": "non-linear networks",
+    "c": "both linear and non-linear networks",
+    "d": "neither"
+   },
+   "ans": "a",
+   "exp": "Like Thevenin's theorem, it needs linear (and bilateral) elements.",
+   "tick": "a",
+   "practice_book_no": 64
+  },
+  {
+   "n": 65,
+   "sub": "1.2",
+   "q": "If V_{th} = 3 V and R_{th} = 7 Ω, the Norton current and resistance are",
+   "opts": {
+    "a": "7/3 A, 21 Ω",
+    "b": "21 A, 7/3 Ω",
+    "c": "3/7 A, 7 Ω",
+    "d": "21 A, 7 Ω"
+   },
+   "ans": "c",
+   "exp": "I_{N} = V_{th}/R_{th} = 3/7 A and R_{N} = R_{th} = 7 Ω.",
+   "tick": "c",
+   "practice_book_no": 65
+  },
+  {
+   "n": 66,
+   "sub": "1.2",
+   "q": "A network seen from the load has a 3 Ω and 6 Ω in parallel, in series with 10 Ω, after its sources are deactivated. Its Norton resistance is",
+   "opts": {
+    "a": "10 Ω",
+    "b": "11 Ω",
+    "c": "12 Ω",
+    "d": "19 Ω"
+   },
+   "ans": "c",
+   "exp": "R_{N} = (3 ∥ 6) + 10 = 2 + 10 = 12 Ω.",
+   "tick": "c",
+   "practice_book_no": 66
+  },
+  {
+   "n": 67,
+   "sub": "1.2",
+   "q": "A Norton equivalent of I_{N} = 0.72 A and R_{N} = 12 Ω feeds a 5 Ω load. The load current is about",
+   "opts": {
+    "a": "0.5 A",
+    "b": "0.72 A",
+    "c": "0.25 A",
+    "d": "1 A"
+   },
+   "ans": "a",
+   "exp": "Current divider: I_{L} = 0.72 × 12/(12 + 5) = 0.508 ≈ 0.5 A.",
+   "tick": "a",
+   "practice_book_no": 67
+  },
+  {
+   "n": 68,
+   "sub": "1.2",
+   "q": "Maximum power is delivered from a source to a load when the load resistance is ______ the source resistance.",
+   "opts": {
+    "a": "greater than",
+    "b": "less than",
+    "c": "equal to",
+    "d": "less than or equal to"
+   },
+   "ans": "c",
+   "exp": "Setting dP/dR_{L} = 0 gives R_{L} = R_{th}.",
+   "tick": "c",
+   "practice_book_no": 68
+  },
+  {
+   "n": 69,
+   "sub": "1.2",
+   "q": "The maximum power that can be drawn from a source depends on",
+   "opts": {
+    "a": "the value of the source resistance (and the source voltage)",
+    "b": "the value of the load resistance only",
+    "c": "neither source nor load resistance",
+    "d": "the load current only"
+   },
+   "ans": "a",
+   "exp": "P_{max} = V_{th} 2/(4R_{th}), which is fixed entirely by the source parameters.",
+   "tick": "a",
+   "practice_book_no": 69
+  },
+  {
+   "n": 70,
+   "sub": "1.2",
+   "q": "Under the condition of maximum power transfer, the efficiency is",
+   "opts": {
+    "a": "100%",
+    "b": "0%",
+    "c": "75%",
+    "d": "50%"
+   },
+   "ans": "d",
+   "exp": "Equal resistances carry the same current, so half the total power is lost in the source.",
+   "tick": "d",
+   "practice_book_no": 70
+  },
+  {
+   "n": 71,
+   "sub": "1.2",
+   "q": "Does maximum power transfer imply maximum efficiency?",
+   "opts": {
+    "a": "Yes, always",
+    "b": "No",
+    "c": "Only for ac circuits",
+    "d": "Only for dc circuits"
+   },
+   "ans": "b",
+   "exp": "Efficiency is only 50% at maximum power. It approaches 100% only when R_{L} is much greater than R_{th}.",
+   "tick": "b",
+   "practice_book_no": 71
+  },
+  {
+   "n": 72,
+   "sub": "1.2",
+   "q": "In which applications is maximum power transfer preferred over maximum efficiency?",
+   "opts": {
+    "a": "Power transmission lines",
+    "b": "Distribution transformers",
+    "c": "Amplifiers and communication circuits",
+    "d": "Electric heaters"
+   },
+   "ans": "c",
+   "exp": "Signal circuits handle small power and need to deliver the most signal power to the load, so they use impedance matching.",
+   "tick": "c",
+   "practice_book_no": 72
+  },
+  {
+   "n": 73,
+   "sub": "1.2",
+   "q": "______ theorem is particularly useful for analysing communication networks.",
+   "opts": {
+    "a": "Millman's",
+    "b": "Maximum power transfer",
+    "c": "Superposition",
+    "d": "Reciprocity"
+   },
+   "ans": "b",
+   "exp": "Communication networks are designed for impedance matching so that the maximum signal power reaches the load.",
+   "tick": "b",
+   "practice_book_no": 73
+  },
+  {
+   "n": 74,
+   "sub": "1.2",
+   "q": "A network has V_{th} = 4.57 V and R_{th} = 2.91 Ω. The maximum power it can deliver is",
+   "opts": {
+    "a": "1.79 W",
+    "b": "4.55 W",
+    "c": "7.18 W",
+    "d": "3.78 W"
+   },
+   "ans": "a",
+   "exp": "P_{max} = V_{th} 2/(4R_{th}) = 20.88/11.64 = 1.79 W.",
+   "tick": "a",
+   "practice_book_no": 74
+  },
+  {
+   "n": 75,
+   "sub": "1.2",
+   "q": "For maximum power transfer in an ac circuit with source impedance Z_{s} = R + jX, the load impedance should be",
+   "opts": {
+    "a": "R + jX",
+    "b": "R − jX",
+    "c": "R only",
+    "d": "jX only"
+   },
+   "ans": "b",
+   "exp": "The load must be the complex conjugate of the source impedance so that the reactances cancel.",
+   "tick": "b",
+   "practice_book_no": 75
+  },
+  {
+   "n": 76,
+   "sub": "1.2",
+   "q": "The time constant of a series R-C circuit is",
+   "opts": {
+    "a": "R/C",
+    "b": "C/R",
+    "c": "RC",
+    "d": "1/(RC)"
+   },
+   "ans": "c",
+   "exp": "τ = RC. For an R-L circuit, τ = L/R.",
+   "tick": "c",
+   "practice_book_no": 76
+  },
+  {
+   "n": 77,
+   "sub": "1.2",
+   "q": "The time constant of a circuit is the time taken for the response to reach approximately ______ of its final value.",
+   "opts": {
+    "a": "50%",
+    "b": "63.2%",
+    "c": "36.8%",
+    "d": "99%"
+   },
+   "ans": "b",
+   "exp": "At t = τ, 1 − e^{-1} = 0.632. A decaying quantity falls to 36.8% in one τ.",
+   "tick": "b",
+   "practice_book_no": 77
+  },
+  {
+   "n": 78,
+   "sub": "1.2",
+   "q": "A 2 H inductor in series with a 10 Ω resistor has a time constant of",
+   "opts": {
+    "a": "20 s",
+    "b": "5 s",
+    "c": "0.2 s",
+    "d": "0.05 s"
+   },
+   "ans": "c",
+   "exp": "τ = L/R = 2/10 = 0.2 s.",
+   "tick": "c",
+   "practice_book_no": 78
+  },
+  {
+   "n": 79,
+   "sub": "1.2",
+   "q": "Under dc steady-state conditions, an inductor and a capacitor behave respectively as",
+   "opts": {
+    "a": "open circuit, short circuit",
+    "b": "short circuit, short circuit",
+    "c": "open circuit, open circuit",
+    "d": "short circuit, open circuit"
+   },
+   "ans": "d",
+   "exp": "X_{L} = 0 and X_{C} = ∞ at f = 0.",
+   "tick": "d",
+   "practice_book_no": 79
+  },
+  {
+   "n": 80,
+   "sub": "1.2",
+   "q": "R = 6 Ω, X_{L} = 10 Ω and X_{C} = 12 Ω are in series. The total impedance is",
+   "opts": {
+    "a": "6.32 Ω ∠−18.43°",
+    "b": "8 Ω ∠36.87°",
+    "c": "16 Ω ∠0°",
+    "d": "28 Ω ∠0°"
+   },
+   "ans": "a",
+   "exp": "Z = 6 + j(10 − 12) = 6 − j2, so |Z| = 6.32 Ω at −18.43°. The circuit is capacitive.",
+   "tick": "a",
+   "practice_book_no": 80
+  },
+  {
+   "n": 81,
+   "sub": "1.2",
+   "q": "A 90 Ω resistor, a coil of 30 Ω reactance and a capacitor of 50 Ω reactance are in series across a 12 V ac source. The current is about",
+   "opts": {
+    "a": "9 mA",
+    "b": "90 mA",
+    "c": "13 mA",
+    "d": "130 mA"
+   },
+   "ans": "d",
+   "exp": "|Z| = √(90^{2} + 20^{2}) = 92.2 Ω, so I = 12/92.2 ≈ 0.130 A.",
+   "tick": "d",
+   "practice_book_no": 81
+  },
+  {
+   "n": 82,
+   "sub": "1.2",
+   "q": "In a series R-L-C circuit, the phase difference between the current in the capacitor and the current in the resistor is",
+   "opts": {
+    "a": "0°",
+    "b": "90°",
+    "c": "180°",
+    "d": "360°"
+   },
+   "ans": "a",
+   "exp": "The same current flows through every element of a series circuit.",
+   "tick": "a",
+   "practice_book_no": 82
+  },
+  {
+   "n": 83,
+   "sub": "1.2",
+   "q": "In a series R-L-C circuit, the voltage across the inductor and the voltage across the capacitor differ in phase by",
+   "opts": {
+    "a": "0°",
+    "b": "90°",
+    "c": "180°",
+    "d": "45°"
+   },
+   "ans": "c",
+   "exp": "V_{L} leads I by 90° and V_{C} lags I by 90°, so they are 180° apart.",
+   "tick": "c",
+   "practice_book_no": 83
+  },
+  {
+   "n": 84,
+   "sub": "1.2",
+   "q": "A coil with R = 30 Ω and X_{L} = 40 Ω is connected across 200 V ac. The active power consumed is",
+   "opts": {
+    "a": "800 W",
+    "b": "640 W",
+    "c": "480 W",
+    "d": "1333 W"
+   },
+   "ans": "c",
+   "exp": "Z = 50 Ω, so I = 4 A and P = I^{2}R = 16 × 30 = 480 W. The 640 figure is Q in VAR and 800 is S in VA.",
+   "tick": "c",
+   "practice_book_no": 84
+  },
+  {
+   "n": 85,
+   "sub": "1.2",
+   "q": "Active power and apparent power are measured respectively in",
+   "opts": {
+    "a": "kW and kVAR",
+    "b": "kVAR and kVA",
+    "c": "kVA and kVAR",
+    "d": "kW and kVA"
+   },
+   "ans": "d",
+   "exp": "P is in watts, S in volt-amperes and Q in volt-amperes reactive.",
+   "tick": "d",
+   "practice_book_no": 85
+  },
+  {
+   "n": 86,
+   "sub": "1.2",
+   "q": "Which expression for power factor is correct?",
+   "opts": {
+    "a": "sin φ = true power/apparent power",
+    "b": "cos φ = true power/apparent power",
+    "c": "sin φ = apparent power/true power",
+    "d": "cos φ = apparent power/true power"
+   },
+   "ans": "b",
+   "exp": "pf = cos φ = P/S = R/Z.",
+   "tick": "b",
+   "practice_book_no": 86
+  },
+  {
+   "n": 87,
+   "sub": "1.2",
+   "q": "In a highly capacitive circuit",
+   "opts": {
+    "a": "apparent power equals active power",
+    "b": "reactive power is more than apparent power",
+    "c": "reactive power is more than active power",
+    "d": "active power is more than reactive power"
+   },
+   "ans": "c",
+   "exp": "φ is close to 90°, so sin φ is much greater than cos φ and Q is much greater than P. Q can never exceed S.",
+   "tick": "c",
+   "practice_book_no": 87
+  },
+  {
+   "n": 88,
+   "sub": "1.2",
+   "q": "A poor power factor",
+   "opts": {
+    "a": "reduces the load-handling capability of the system",
+    "b": "results in more power losses",
+    "c": "causes larger voltage drop in lines",
+    "d": "all of the above"
+   },
+   "ans": "d",
+   "exp": "Low pf means more current for the same power, which raises I^{2}R losses, voltage drop and the equipment rating needed.",
+   "tick": "d",
+   "practice_book_no": 88
+  },
+  {
+   "n": 89,
+   "sub": "1.2",
+   "q": "At resonance, the resonant frequency of a series R-L-C circuit is given by",
+   "opts": {
+    "a": "1/(2πLC)",
+    "b": "2π√(LC)",
+    "c": "1/(2π√(LC))",
+    "d": "√(LC)/2π"
+   },
+   "ans": "c",
+   "exp": "X_{L} = X_{C} gives ω^{2} = 1/(LC), so f_{r} = 1/(2π√(LC)).",
+   "tick": "c",
+   "practice_book_no": 89
+  },
+  {
+   "n": 90,
+   "sub": "1.2",
+   "q": "A series R-L-C circuit resonates at f Hz. If all component values are doubled, the new resonant frequency is",
+   "opts": {
+    "a": "2f",
+    "b": "unchanged",
+    "c": "f/4",
+    "d": "f/2"
+   },
+   "ans": "d",
+   "exp": "√(2L × 2C) = 2√(LC), so f_{r} halves. R has no effect on f_{r}.",
+   "tick": "d",
+   "practice_book_no": 90
+  },
+  {
+   "n": 91,
+   "sub": "1.2",
+   "q": "A series R-L-C circuit is resonant at 100 Hz. If the capacitance is made four times larger, the resonant frequency becomes",
+   "opts": {
+    "a": "50 Hz",
+    "b": "100 Hz",
+    "c": "200 Hz",
+    "d": "400 Hz"
+   },
+   "ans": "a",
+   "exp": "f_{r} ∝ 1/√C, so 4C gives f_{r}/2 = 50 Hz.",
+   "tick": "a",
+   "practice_book_no": 91
+  },
+  {
+   "n": 92,
+   "sub": "1.2",
+   "q": "In a series R-L-C circuit, the resonant frequency can be changed by changing",
+   "opts": {
+    "a": "R only",
+    "b": "R, L or C",
+    "c": "R and L only",
+    "d": "L or C"
+   },
+   "ans": "d",
+   "exp": "f_{r} = 1/(2π√LC) does not contain R.",
+   "tick": "d",
+   "practice_book_no": 92
+  },
+  {
+   "n": 93,
+   "sub": "1.2",
+   "q": "At resonance, the impedance of a series R-L-C circuit is",
+   "opts": {
+    "a": "zero",
+    "b": "minimum and equal to R",
+    "c": "maximum",
+    "d": "infinite"
+   },
+   "ans": "b",
+   "exp": "X_{L} − X_{C} = 0, so Z = R, which is the minimum value.",
+   "tick": "b",
+   "practice_book_no": 93
+  },
+  {
+   "n": 94,
+   "sub": "1.2",
+   "q": "The current at resonance is ______ in a series circuit and ______ in a parallel circuit.",
+   "opts": {
+    "a": "minimum, maximum",
+    "b": "maximum, minimum",
+    "c": "maximum, maximum",
+    "d": "minimum, minimum"
+   },
+   "ans": "b",
+   "exp": "Series resonance gives minimum Z (maximum I). Parallel resonance gives maximum Z (minimum line current).",
+   "tick": "b",
+   "practice_book_no": 94
+  },
+  {
+   "n": 95,
+   "sub": "1.2",
+   "q": "The magnitude of current at resonance in a series R-L-C circuit depends on",
+   "opts": {
+    "a": "R only",
+    "b": "L only",
+    "c": "C only",
+    "d": "R, L and C"
+   },
+   "ans": "a",
+   "exp": "At resonance I = V/R, because the reactances cancel.",
+   "tick": "a",
+   "practice_book_no": 95
+  },
+  {
+   "n": 96,
+   "sub": "1.2",
+   "q": "The power factor of series and parallel R-L-C circuits at resonance is respectively",
+   "opts": {
+    "a": "leading, lagging",
+    "b": "lagging, leading",
+    "c": "unity, unity",
+    "d": "zero, unity"
+   },
+   "ans": "c",
+   "exp": "Voltage and current are in phase at resonance in both cases.",
+   "tick": "c",
+   "practice_book_no": 96
+  },
+  {
+   "n": 97,
+   "sub": "1.2",
+   "q": "At a frequency below the resonant frequency",
+   "opts": {
+    "a": "a series circuit is capacitive and a parallel circuit is inductive",
+    "b": "a series circuit is inductive and a parallel circuit is capacitive",
+    "c": "both circuits are inductive",
+    "d": "both circuits are capacitive"
+   },
+   "ans": "a",
+   "exp": "Below f_{r}, X_{C} > X_{L}. In series the larger reactance dominates (capacitive), while in parallel the smaller reactance carries more current (inductive).",
+   "tick": "a",
+   "practice_book_no": 97
+  },
+  {
+   "n": 98,
+   "sub": "1.2",
+   "q": "Series resonance is also called voltage resonance because at resonance",
+   "opts": {
+    "a": "the supply voltage becomes zero",
+    "b": "the voltages across L and C may be many times the supply voltage",
+    "c": "the voltage across R is zero",
+    "d": "the current is minimum"
+   },
+   "ans": "b",
+   "exp": "V_{L} = V_{C} = Q × V, which is voltage magnification.",
+   "tick": "b",
+   "practice_book_no": 98
+  },
+  {
+   "n": 99,
+   "sub": "1.2",
+   "q": "The purpose of parallel-circuit resonance is to magnify",
+   "opts": {
+    "a": "current",
+    "b": "voltage",
+    "c": "power",
+    "d": "frequency"
+   },
+   "ans": "a",
+   "exp": "In parallel resonance, the circulating current in L and C is Q times the line current.",
+   "tick": "a",
+   "practice_book_no": 99
+  },
+  {
+   "n": 100,
+   "sub": "1.2",
+   "q": "The Q-factor of a series resonant circuit is",
+   "opts": {
+    "a": "L/R",
+    "b": "ωL/R",
+    "c": "ωR/L",
+    "d": "ω/(LR)"
+   },
+   "ans": "b",
+   "exp": "Q = X_{L}/R = ω_{r}L/R at resonance.",
+   "tick": "b",
+   "practice_book_no": 100
+  },
+  {
+   "n": 101,
+   "sub": "1.2",
+   "q": "A series circuit has R = 30 Ω, L = 20 mH and C = 2 μF. Its quality factor is about",
+   "opts": {
+    "a": "0.33",
+    "b": "33.3",
+    "c": "10",
+    "d": "3.33"
+   },
+   "ans": "d",
+   "exp": "Q = (1/R)√(L/C) = (1/30)√(0.02/2×10^{-6}) = 100/30 = 3.33.",
+   "tick": "d",
+   "practice_book_no": 101
+  },
+  {
+   "n": 102,
+   "sub": "1.2",
+   "q": "A choke coil of resistance R and inductance L is shunted by a capacitor C. The dynamic impedance at resonance is",
+   "opts": {
+    "a": "R/(LC)",
+    "b": "C/(RL)",
+    "c": "L/(RC)",
+    "d": "1/(RLC)"
+   },
+   "ans": "c",
+   "exp": "Z_{D} = L/(CR), which is very large when R is small.",
+   "tick": "c",
+   "practice_book_no": 102
+  },
+  {
+   "n": 103,
+   "sub": "1.2",
+   "q": "The phenomenon of resonance is most widely used in",
+   "opts": {
+    "a": "radio tuning circuits",
+    "b": "capacitors",
+    "c": "transformers",
+    "d": "dc motors"
+   },
+   "ans": "a",
+   "exp": "Tuned L-C circuits select the desired station frequency in radio receivers.",
+   "tick": "a",
+   "practice_book_no": 103
+  },
+  {
+   "n": 104,
+   "sub": "1.3",
+   "q": "Which is the correct expression for the alternating EMF generated in a conductor?",
+   "opts": {
+    "a": "e = 2Blv sin θ",
+    "b": "e = B^{2}lv sin θ",
+    "c": "e = Blv sin θ",
+    "d": "e = 4Blv sin θ"
+   },
+   "ans": "c",
+   "exp": "e = Blv sin θ, where θ is the angle between the direction of motion and the magnetic field.",
+   "tick": "c",
+   "practice_book_no": 104
+  },
+  {
+   "n": 105,
+   "sub": "1.3",
+   "q": "Find the maximum EMF when the velocity is 10 m/s, the length is 3 m and the magnetic flux density is 5 T.",
+   "opts": {
+    "a": "150 V",
+    "b": "100 V",
+    "c": "300 V",
+    "d": "0 V"
+   },
+   "ans": "a",
+   "exp": "e_{max} = Blv = 5 × 3 × 10 = 150 V.",
+   "tick": "a",
+   "practice_book_no": 105
+  },
+  {
+   "n": 106,
+   "sub": "1.3",
+   "q": "For maximum EMF in a sinusoidal generator, the angle θ between conductor motion and field should be",
+   "opts": {
+    "a": "0°",
+    "b": "45°",
+    "c": "90°",
+    "d": "180°"
+   },
+   "ans": "c",
+   "exp": "sin θ is maximum (equal to 1) at θ = 90°.",
+   "tick": "c",
+   "practice_book_no": 106
+  },
+  {
+   "n": 107,
+   "sub": "1.3",
+   "q": "In an ac generator, increasing the number of turns in the coil",
+   "opts": {
+    "a": "decreases the EMF",
+    "b": "increases the EMF",
+    "c": "makes the EMF zero",
+    "d": "keeps the EMF constant"
+   },
+   "ans": "b",
+   "exp": "E_{m} = NBAω is directly proportional to N.",
+   "tick": "b",
+   "practice_book_no": 107
+  },
+  {
+   "n": 108,
+   "sub": "1.3",
+   "q": "The direction of the EMF induced in a generator conductor is given by",
+   "opts": {
+    "a": "Fleming's left-hand rule",
+    "b": "Fleming's right-hand rule",
+    "c": "Lenz's law alone",
+    "d": "Coulomb's law"
+   },
+   "ans": "b",
+   "exp": "The right-hand rule is used for generators and the left-hand rule for motors.",
+   "tick": "b",
+   "practice_book_no": 108
+  },
+  {
+   "n": 109,
+   "sub": "1.3",
+   "q": "The negative sign in e = −N dΦ/dt is a consequence of",
+   "opts": {
+    "a": "Faraday's first law",
+    "b": "Ohm's law",
+    "c": "Lenz's law",
+    "d": "Ampere's law"
+   },
+   "ans": "c",
+   "exp": "Lenz's law states that the induced EMF opposes the change in flux producing it.",
+   "tick": "c",
+   "practice_book_no": 109
+  },
+  {
+   "n": 110,
+   "sub": "1.3",
+   "q": "A sine wave has a frequency of 50 Hz. Its angular frequency is",
+   "opts": {
+    "a": "100π rad/s",
+    "b": "50π rad/s",
+    "c": "25π rad/s",
+    "d": "5π rad/s"
+   },
+   "ans": "a",
+   "exp": "ω = 2πf = 2π × 50 = 100π ≈ 314 rad/s.",
+   "tick": "a",
+   "practice_book_no": 110
+  },
+  {
+   "n": 111,
+   "sub": "1.3",
+   "q": "The period of a sine wave is 1/50 s. Its frequency is",
+   "opts": {
+    "a": "20 Hz",
+    "b": "30 Hz",
+    "c": "40 Hz",
+    "d": "50 Hz"
+   },
+   "ans": "d",
+   "exp": "f = 1/T = 50 Hz.",
+   "tick": "d",
+   "practice_book_no": 111
+  },
+  {
+   "n": 112,
+   "sub": "1.3",
+   "q": "The period of a wave is",
+   "opts": {
+    "a": "the same as its frequency",
+    "b": "the time required to complete one cycle",
+    "c": "expressed in amperes",
+    "d": "the maximum value of the wave"
+   },
+   "ans": "b",
+   "exp": "T is the duration of one complete cycle, and T = 1/f.",
+   "tick": "b",
+   "practice_book_no": 112
+  },
+  {
+   "n": 113,
+   "sub": "1.3",
+   "q": "A 60 Hz current has a maximum value of 12 A. Its value 1/360 s after passing through zero (increasing) is",
+   "opts": {
+    "a": "6 A",
+    "b": "8.49 A",
+    "c": "12 A",
+    "d": "10.39 A"
+   },
+   "ans": "d",
+   "exp": "ωt = 2π × 60/360 = 60°, so i = 12 sin 60° = 10.39 A.",
+   "tick": "d",
+   "practice_book_no": 113
+  },
+  {
+   "n": 114,
+   "sub": "1.3",
+   "q": "The form factor is the ratio of",
+   "opts": {
+    "a": "peak value to RMS value",
+    "b": "RMS value to average value",
+    "c": "average value to RMS value",
+    "d": "peak value to average value"
+   },
+   "ans": "b",
+   "exp": "K_{f} = RMS/average, which is 1.11 for a sine wave. Peak/RMS is the peak factor.",
+   "tick": "b",
+   "practice_book_no": 114
+  },
+  {
+   "n": 115,
+   "sub": "1.3",
+   "q": "The form factor of a sinusoidal wave is",
+   "opts": {
+    "a": "1.414",
+    "b": "1.11",
+    "c": "0.707",
+    "d": "1.0"
+   },
+   "ans": "b",
+   "exp": "0.707V_{m}/0.637V_{m} = 1.11.",
+   "tick": "b",
+   "practice_book_no": 115
+  },
+  {
+   "n": 116,
+   "sub": "1.3",
+   "q": "The peak factor of a sine wave is",
+   "opts": {
+    "a": "1.11",
+    "b": "1.732",
+    "c": "1.414",
+    "d": "2"
+   },
+   "ans": "c",
+   "exp": "Peak/RMS = V_{m}/(V_{m}/√2) = √2.",
+   "tick": "c",
+   "practice_book_no": 116
+  },
+  {
+   "n": 117,
+   "sub": "1.3",
+   "q": "The RMS value of a sine wave is 100 A. Its peak value is",
+   "opts": {
+    "a": "70.7 A",
+    "b": "141.4 A",
+    "c": "150 A",
+    "d": "282.8 A"
+   },
+   "ans": "b",
+   "exp": "I_{m} = √2 × I_{rms} = 141.4 A.",
+   "tick": "b",
+   "practice_book_no": 117
+  },
+  {
+   "n": 118,
+   "sub": "1.3",
+   "q": "The peak value of a sine wave is 200 V. Its average value is",
+   "opts": {
+    "a": "127.4 V",
+    "b": "141.4 V",
+    "c": "282.8 V",
+    "d": "200 V"
+   },
+   "ans": "a",
+   "exp": "V_{avg} = 0.637 × 200 = 127.4 V (over a half-cycle).",
+   "tick": "a",
+   "practice_book_no": 118
+  },
+  {
+   "n": 119,
+   "sub": "1.3",
+   "q": "A heater is rated 230 V, 10 kW, ac. The value 230 V refers to the",
+   "opts": {
+    "a": "average voltage",
+    "b": "peak voltage",
+    "c": "RMS voltage",
+    "d": "peak-to-peak voltage"
+   },
+   "ans": "c",
+   "exp": "AC ratings and meter readings are always RMS values unless stated otherwise.",
+   "tick": "c",
+   "practice_book_no": 119
+  },
+  {
+   "n": 120,
+   "sub": "1.3",
+   "q": "The voltage of a domestic supply is quoted as 220 V. This figure represents the",
+   "opts": {
+    "a": "mean value",
+    "b": "peak value",
+    "c": "average value",
+    "d": "RMS value"
+   },
+   "ans": "d",
+   "exp": "The source key says \"mean value\", but domestic voltage is always quoted as RMS. The peak is about 311 V.",
+   "tick": "d",
+   "practice_book_no": 120
+  },
+  {
+   "n": 121,
+   "sub": "1.3",
+   "q": "The RMS value of a sinusoidal ac current equals its instantaneous value at an angle of",
+   "opts": {
+    "a": "90°",
+    "b": "60°",
+    "c": "45°",
+    "d": "30°"
+   },
+   "ans": "c",
+   "exp": "I_{m} sin 45° = 0.707 I_{m} = I_{rms}.",
+   "tick": "c",
+   "practice_book_no": 121
+  },
+  {
+   "n": 122,
+   "sub": "1.3",
+   "q": "The RMS value and the mean value are the same for a",
+   "opts": {
+    "a": "triangular wave",
+    "b": "sine wave",
+    "c": "square wave",
+    "d": "half-wave rectified sine wave"
+   },
+   "ans": "c",
+   "exp": "A square wave has a constant magnitude, so its RMS and mean are both V_{m} (form factor 1).",
+   "tick": "c",
+   "practice_book_no": 122
+  },
+  {
+   "n": 123,
+   "sub": "1.3",
+   "q": "For the same peak value, which waveform has the highest RMS value?",
+   "opts": {
+    "a": "Square wave",
+    "b": "Half-wave rectified sine wave",
+    "c": "Triangular wave",
+    "d": "Sine wave"
+   },
+   "ans": "a",
+   "exp": "Square wave RMS = V_{m}, compared with 0.707, 0.577 and 0.5 V_{m} for the others.",
+   "tick": "a",
+   "practice_book_no": 123
+  },
+  {
+   "n": 124,
+   "sub": "1.3",
+   "q": "For the same peak value, which waveform has the least mean value?",
+   "opts": {
+    "a": "Triangular wave",
+    "b": "Sine wave",
+    "c": "Square wave",
+    "d": "Half-wave rectified sine wave"
+   },
+   "ans": "d",
+   "exp": "The half-wave rectified sine has a mean of V_{m}/π = 0.318 V_{m}, the lowest of the four.",
+   "tick": "d",
+   "practice_book_no": 124
+  },
+  {
+   "n": 125,
+   "sub": "1.3",
+   "q": "The average value of a symmetrical alternating quantity taken over one complete cycle is",
+   "opts": {
+    "a": "0.637 of the peak",
+    "b": "zero",
+    "c": "0.707 of the peak",
+    "d": "equal to the peak"
+   },
+   "ans": "b",
+   "exp": "The positive and negative halves cancel, which is why the average is defined over a half-cycle.",
+   "tick": "b",
+   "practice_book_no": 125
+  },
+  {
+   "n": 126,
+   "sub": "1.3",
+   "q": "Ammeters and voltmeters used in ac circuits normally indicate",
+   "opts": {
+    "a": "RMS values",
+    "b": "peak values",
+    "c": "average values",
+    "d": "peak-to-peak values"
+   },
+   "ans": "a",
+   "exp": "Ac meters are calibrated to read effective (RMS) values.",
+   "tick": "a",
+   "practice_book_no": 126
+  },
+  {
+   "n": 127,
+   "sub": "1.3",
+   "q": "Insulation breakdown in an ac system depends mainly on the",
+   "opts": {
+    "a": "RMS value",
+    "b": "average value",
+    "c": "peak value",
+    "d": "form factor"
+   },
+   "ans": "c",
+   "exp": "Dielectric breakdown happens when the instantaneous field exceeds the dielectric strength, which occurs at the peak voltage.",
+   "tick": "c",
+   "practice_book_no": 127
+  },
+  {
+   "n": 128,
+   "sub": "1.3",
+   "q": "If two sinusoids of the same frequency but different amplitudes and phase angles are subtracted, the result is",
+   "opts": {
+    "a": "a sinusoid of the same frequency",
+    "b": "a sinusoid of half the original frequency",
+    "c": "a sinusoid of double the frequency",
+    "d": "not a sinusoid"
+   },
+   "ans": "a",
+   "exp": "Linear combinations of same-frequency sinusoids give a sinusoid of that frequency with a new amplitude and phase.",
+   "tick": "a",
+   "practice_book_no": 128
+  },
+  {
+   "n": 129,
+   "sub": "1.3",
+   "q": "If two sine waves of the same frequency have a phase difference of π radians, then",
+   "opts": {
+    "a": "both reach their minimum values at the same instant",
+    "b": "both reach their maximum values at the same instant",
+    "c": "when one is at its maximum, the other is at its minimum",
+    "d": "they are in phase"
+   },
+   "ans": "c",
+   "exp": "A 180° phase difference is phase opposition.",
+   "tick": "c",
+   "practice_book_no": 129
+  },
+  {
+   "n": 130,
+   "sub": "1.3",
+   "q": "For a phase difference of 30° between the voltage and current waves of an element to be meaningful, the essential condition is that",
+   "opts": {
+    "a": "both waves have the same frequency",
+    "b": "both waves have identical peak values",
+    "c": "both waves are zero at the same time",
+    "d": "both waves are square waves"
+   },
+   "ans": "a",
+   "exp": "Phase difference is defined only between waves of the same frequency.",
+   "tick": "a",
+   "practice_book_no": 130
+  },
+  {
+   "n": 131,
+   "sub": "1.3",
+   "q": "A phasor is",
+   "opts": {
+    "a": "a line representing the magnitude and phase of an alternating quantity",
+    "b": "a line representing the magnitude and direction of a static force",
+    "c": "a coloured tag that distinguishes the phases of a 3-phase supply",
+    "d": "an instrument for measuring phase"
+   },
+   "ans": "a",
+   "exp": "A phasor's length gives the magnitude (usually RMS) and its angle gives the phase.",
+   "tick": "a",
+   "practice_book_no": 131
+  },
+  {
+   "n": 132,
+   "sub": "1.3",
+   "q": "The complex number 3 + j4 expressed in polar form is",
+   "opts": {
+    "a": "7∠53.13°",
+    "b": "5∠36.87°",
+    "c": "5∠53.13°",
+    "d": "25∠53.13°"
+   },
+   "ans": "c",
+   "exp": "The magnitude is √(9 + 16) = 5 and the angle is tan^{-1}(4/3) = 53.13°.",
+   "tick": "c",
+   "practice_book_no": 132
+  },
+  {
+   "n": 133,
+   "sub": "1.3",
+   "q": "In a pure resistive ac circuit",
+   "opts": {
+    "a": "the current lags the voltage by 90°",
+    "b": "the current leads the voltage by 90°",
+    "c": "the current can lead or lag by 90°",
+    "d": "the current is in phase with the voltage"
+   },
+   "ans": "d",
+   "exp": "v = iR at every instant, so there is no phase shift.",
+   "tick": "d",
+   "practice_book_no": 133
+  },
+  {
+   "n": 134,
+   "sub": "1.3",
+   "q": "In a pure inductive circuit",
+   "opts": {
+    "a": "the current is in phase with the voltage",
+    "b": "the current lags the voltage by 90°",
+    "c": "the current leads the voltage by 90°",
+    "d": "the current can lead or lag by 90°"
+   },
+   "ans": "b",
+   "exp": "v = L di/dt, so the current waveform is 90° behind the voltage.",
+   "tick": "b",
+   "practice_book_no": 134
+  },
+  {
+   "n": 135,
+   "sub": "1.3",
+   "q": "The power factor of a pure inductive or pure capacitive circuit is",
+   "opts": {
+    "a": "−1",
+    "b": "0",
+    "c": "1",
+    "d": "infinity"
+   },
+   "ans": "b",
+   "exp": "φ = 90° and cos 90° = 0, so the average power is zero.",
+   "tick": "b",
+   "practice_book_no": 135
+  },
+  {
+   "n": 136,
+   "sub": "1.3",
+   "q": "The reactance of a capacitor is 20 Ω at 50 Hz. If the frequency is increased to 100 Hz, the reactance becomes",
+   "opts": {
+    "a": "2.5 Ω",
+    "b": "5 Ω",
+    "c": "10 Ω",
+    "d": "40 Ω"
+   },
+   "ans": "c",
+   "exp": "X_{C} ∝ 1/f, so doubling f halves X_{C} to 10 Ω.",
+   "tick": "c",
+   "practice_book_no": 136
+  },
+  {
+   "n": 137,
+   "sub": "1.3",
+   "q": "Capacitive reactance is greater when",
+   "opts": {
+    "a": "capacitance is less and frequency is less",
+    "b": "capacitance is less and frequency is more",
+    "c": "capacitance is more and frequency is less",
+    "d": "capacitance is more and frequency is more"
+   },
+   "ans": "a",
+   "exp": "X_{C} = 1/(2πfC) increases as both f and C decrease.",
+   "tick": "a",
+   "practice_book_no": 137
+  },
+  {
+   "n": 138,
+   "sub": "1.3",
+   "q": "The inductance of a coil, as the supply frequency increases,",
+   "opts": {
+    "a": "is unaffected",
+    "b": "decreases",
+    "c": "increases",
+    "d": "becomes zero"
+   },
+   "ans": "a",
+   "exp": "Inductance is a physical property of the coil. The source key says \"increases\", but it is the reactance X_{L} = 2πfL, not L itself, that rises with frequency.",
+   "tick": "a",
+   "practice_book_no": 138
+  },
+  {
+   "n": 139,
+   "sub": "1.3",
+   "q": "Which circuit component opposes a change in the circuit voltage?",
+   "opts": {
+    "a": "Inductance",
+    "b": "Capacitance",
+    "c": "Conductance",
+    "d": "Resistance"
+   },
+   "ans": "b",
+   "exp": "A capacitor's voltage cannot change instantaneously. An inductor opposes a change in current.",
+   "tick": "b",
+   "practice_book_no": 139
+  },
+  {
+   "n": 140,
+   "sub": "1.3",
+   "q": "In an ac circuit, real power is dissipated in",
+   "opts": {
+    "a": "resistance only",
+    "b": "inductance only",
+    "c": "capacitance only",
+    "d": "all of R, L and C"
+   },
+   "ans": "a",
+   "exp": "Ideal L and C only store and return energy, so their average power is zero.",
+   "tick": "a",
+   "practice_book_no": 140
+  },
+  {
+   "n": 141,
+   "sub": "1.3",
+   "q": "In a balanced three-phase system, the sum of the three generated phase voltages at any instant is",
+   "opts": {
+    "a": "infinite",
+    "b": "zero",
+    "c": "one",
+    "d": "three times the phase voltage"
+   },
+   "ans": "b",
+   "exp": "Three equal sinusoids displaced by 120° add to zero at every instant.",
+   "tick": "b",
+   "practice_book_no": 141
+  },
+  {
+   "n": 142,
+   "sub": "1.3",
+   "q": "The phase difference between the voltages of a three-phase supply is",
+   "opts": {
+    "a": "90°",
+    "b": "180°",
+    "c": "60°",
+    "d": "120°"
+   },
+   "ans": "d",
+   "exp": "The three windings are placed 120 electrical degrees apart.",
+   "tick": "d",
+   "practice_book_no": 142
+  },
+  {
+   "n": 143,
+   "sub": "1.3",
+   "q": "For a star-connected three-phase system",
+   "opts": {
+    "a": "phase voltage equals line voltage, and phase current is three times line current",
+    "b": "phase voltage is √3 times less than line voltage, and phase current equals line current",
+    "c": "phase voltage equals line voltage, and line current equals phase current",
+    "d": "none of the above"
+   },
+   "ans": "b",
+   "exp": "In star, V_{L} = √3V_{ph} and I_{L} = I_{ph}.",
+   "tick": "b",
+   "practice_book_no": 143
+  },
+  {
+   "n": 144,
+   "sub": "1.3",
+   "q": "In a three-phase delta connection",
+   "opts": {
+    "a": "line current equals phase current",
+    "b": "line voltage equals phase voltage",
+    "c": "line voltage is √3 times phase voltage",
+    "d": "line voltage and line current are zero"
+   },
+   "ans": "b",
+   "exp": "In delta each phase is connected directly between two lines, so V_{L} = V_{ph} and I_{L} = √3 I_{ph}.",
+   "tick": "b",
+   "practice_book_no": 144
+  },
+  {
+   "n": 145,
+   "sub": "1.3",
+   "q": "The electric power in a balanced three-phase circuit is",
+   "opts": {
+    "a": "P = 3V_{ph}I_{ph} cos φ",
+    "b": "P = √3V_{L}I_{L} cos φ",
+    "c": "both A and B",
+    "d": "P = 3V_{L}I_{L} cos φ"
+   },
+   "ans": "c",
+   "exp": "Both expressions are equivalent for star and delta connections.",
+   "tick": "c",
+   "practice_book_no": 145
+  },
+  {
+   "n": 146,
+   "sub": "1.3",
+   "q": "A balanced star load draws 10 A from a 400 V (line) supply at 0.8 power factor. The total power is about",
+   "opts": {
+    "a": "3.2 kW",
+    "b": "5.54 kW",
+    "c": "9.6 kW",
+    "d": "6.93 kW"
+   },
+   "ans": "b",
+   "exp": "P = √3 × 400 × 10 × 0.8 = 5543 W.",
+   "tick": "b",
+   "practice_book_no": 146
+  },
+  {
+   "n": 147,
+   "sub": "1.3",
+   "q": "The line voltage of a star-connected supply is 400 V. The phase voltage is approximately",
+   "opts": {
+    "a": "231 V",
+    "b": "400 V",
+    "c": "693 V",
+    "d": "133 V"
+   },
+   "ans": "a",
+   "exp": "V_{ph} = V_{L}/√3 = 400/1.732 = 231 V.",
+   "tick": "a",
+   "practice_book_no": 147
+  },
+  {
+   "n": 148,
+   "sub": "1.3",
+   "q": "Which is NOT an advantage of ac over dc for power systems?",
+   "opts": {
+    "a": "Voltage can be changed easily by transformers",
+    "b": "Transmission losses are reduced at high voltage",
+    "c": "AC motors are simple and robust",
+    "d": "AC can be stored directly in batteries"
+   },
+   "ans": "d",
+   "exp": "Batteries store dc energy. AC must be rectified first.",
+   "tick": "d",
+   "practice_book_no": 148
+  },
+  {
+   "n": 149,
+   "sub": "1.4",
+   "q": "Which one of the following statements is FALSE?",
+   "opts": {
+    "a": "Pure Si doped with trivalent impurities gives a p-type semiconductor",
+    "b": "Majority carriers in an n-type semiconductor are holes",
+    "c": "Minority carriers in a p-type semiconductor are electrons",
+    "d": "The resistance of an intrinsic semiconductor decreases as temperature increases"
+   },
+   "ans": "b",
+   "exp": "Electrons are the majority carriers in n-type material. (The source key marks A, which is actually a true statement.)",
+   "tick": "b",
+   "practice_book_no": 149
+  },
+  {
+   "n": 150,
+   "sub": "1.4",
+   "q": "In a pure semiconductor crystal, if current flows due to the breaking of covalent bonds, the semiconductor is called",
+   "opts": {
+    "a": "acceptor",
+    "b": "donor",
+    "c": "intrinsic semiconductor",
+    "d": "extrinsic semiconductor"
+   },
+   "ans": "c",
+   "exp": "In an intrinsic semiconductor, carriers come only from thermally broken bonds (electron-hole pairs).",
+   "tick": "c",
+   "practice_book_no": 150
+  },
+  {
+   "n": 151,
+   "sub": "1.4",
+   "q": "Which impurity, added to silicon, produces an n-type semiconductor?",
+   "opts": {
+    "a": "Aluminium",
+    "b": "Phosphorus",
+    "c": "Magnesium",
+    "d": "Boron"
+   },
+   "ans": "b",
+   "exp": "Phosphorus is pentavalent, so it donates a free electron.",
+   "tick": "b",
+   "practice_book_no": 151
+  },
+  {
+   "n": 152,
+   "sub": "1.4",
+   "q": "In n-type semiconductors, the minority charge carriers are",
+   "opts": {
+    "a": "holes",
+    "b": "protons",
+    "c": "neutrons",
+    "d": "electrons"
+   },
+   "ans": "a",
+   "exp": "Electrons are the majority carriers in n-type material and holes are the minority carriers.",
+   "tick": "a",
+   "practice_book_no": 152
+  },
+  {
+   "n": 153,
+   "sub": "1.4",
+   "q": "To make p-type germanium, the impurity added is a",
+   "opts": {
+    "a": "bivalent substance",
+    "b": "trivalent substance",
+    "c": "pentavalent substance",
+    "d": "monovalent substance"
+   },
+   "ans": "b",
+   "exp": "Trivalent acceptors such as gallium, boron or indium create holes.",
+   "tick": "b",
+   "practice_book_no": 153
+  },
+  {
+   "n": 154,
+   "sub": "1.4",
+   "q": "The dominant contribution to current comes from holes in",
+   "opts": {
+    "a": "metals",
+    "b": "intrinsic semiconductors",
+    "c": "n-type extrinsic semiconductors",
+    "d": "p-type extrinsic semiconductors"
+   },
+   "ans": "d",
+   "exp": "Holes are the majority carriers in p-type material.",
+   "tick": "d",
+   "practice_book_no": 154
+  },
+  {
+   "n": 155,
+   "sub": "1.4",
+   "q": "The net charge on a p-type semiconductor is",
+   "opts": {
+    "a": "positive",
+    "b": "negative",
+    "c": "neutral",
+    "d": "either positive or negative"
+   },
+   "ans": "c",
+   "exp": "Each acceptor atom is itself neutral, so the doped crystal stays electrically neutral.",
+   "tick": "c",
+   "practice_book_no": 155
+  },
+  {
+   "n": 156,
+   "sub": "1.4",
+   "q": "The energy gap of silicon at room temperature is approximately",
+   "opts": {
+    "a": "0.3 eV",
+    "b": "1.1 eV",
+    "c": "5 eV",
+    "d": "15 eV"
+   },
+   "ans": "b",
+   "exp": "Si has E_{g} ≈ 1.1 eV, Ge about 0.7 eV, and insulators more than 5 eV.",
+   "tick": "b",
+   "practice_book_no": 156
+  },
+  {
+   "n": 157,
+   "sub": "1.4",
+   "q": "The potential barrier at a PN junction is due to charges on either side of the junction. These charges are",
+   "opts": {
+    "a": "fixed (immobile) ions",
+    "b": "majority carriers",
+    "c": "both majority and minority carriers",
+    "d": "minority carriers"
+   },
+   "ans": "a",
+   "exp": "Diffusion and recombination leave uncovered donor and acceptor ions that set up the barrier field.",
+   "tick": "a",
+   "practice_book_no": 157
+  },
+  {
+   "n": 158,
+   "sub": "1.4",
+   "q": "The barrier (cut-in) voltage of a germanium diode is about",
+   "opts": {
+    "a": "0.1 V",
+    "b": "0.3 V",
+    "c": "0.5 V",
+    "d": "0.7 V"
+   },
+   "ans": "b",
+   "exp": "Ge ≈ 0.3 V and Si ≈ 0.7 V.",
+   "tick": "b",
+   "practice_book_no": 158
+  },
+  {
+   "n": 159,
+   "sub": "1.4",
+   "q": "When a reverse bias is applied to a diode, it",
+   "opts": {
+    "a": "raises the potential barrier",
+    "b": "lowers the potential barrier",
+    "c": "greatly increases the majority-carrier current",
+    "d": "makes the depletion layer narrower"
+   },
+   "ans": "a",
+   "exp": "Reverse bias adds to the barrier and widens the depletion region.",
+   "tick": "a",
+   "practice_book_no": 159
+  },
+  {
+   "n": 160,
+   "sub": "1.4",
+   "q": "The reverse saturation current of a diode approximately ______ for every 10 °C rise in temperature.",
+   "opts": {
+    "a": "doubles",
+    "b": "halves",
+    "c": "remains the same",
+    "d": "triples"
+   },
+   "ans": "a",
+   "exp": "More thermally generated minority carriers raise I_{s}, roughly doubling it every 10 °C.",
+   "tick": "a",
+   "practice_book_no": 160
+  },
+  {
+   "n": 161,
+   "sub": "1.4",
+   "q": "Forward and reverse currents in a typical diode are measured respectively in",
+   "opts": {
+    "a": "μA, μA",
+    "b": "μA, mA",
+    "c": "mA, μA",
+    "d": "mA, mA"
+   },
+   "ans": "c",
+   "exp": "Forward current is of the order of mA. Reverse leakage is of the order of μA (Ge) or nA (Si).",
+   "tick": "c",
+   "practice_book_no": 161
+  },
+  {
+   "n": 162,
+   "sub": "1.4",
+   "q": "An ideal diode, when forward biased, behaves as a",
+   "opts": {
+    "a": "perfect insulator",
+    "b": "short circuit (perfect conductor)",
+    "c": "resistor",
+    "d": "open circuit"
+   },
+   "ans": "b",
+   "exp": "An ideal diode has zero forward resistance. In reverse bias it is an open circuit.",
+   "tick": "b",
+   "practice_book_no": 162
+  },
+  {
+   "n": 163,
+   "sub": "1.4",
+   "q": "The point on the diode characteristic where the barrier potential is overcome and current rises sharply is called the",
+   "opts": {
+    "a": "knee of the curve",
+    "b": "base of the curve",
+    "c": "core of the curve",
+    "d": "saturation of the curve"
+   },
+   "ans": "a",
+   "exp": "The knee voltage is also called the cut-in or threshold voltage.",
+   "tick": "a",
+   "practice_book_no": 163
+  },
+  {
+   "n": 164,
+   "sub": "1.4",
+   "q": "The multiplication of conduction electrons in the reverse breakdown condition is called",
+   "opts": {
+    "a": "avalanche",
+    "b": "burning",
+    "c": "break-over",
+    "d": "knee"
+   },
+   "ans": "a",
+   "exp": "Carriers accelerated by a high field knock out more carriers by collision, which multiplies the current.",
+   "tick": "a",
+   "practice_book_no": 164
+  },
+  {
+   "n": 165,
+   "sub": "1.4",
+   "q": "If a PN junction is heavily doped, its breakdown voltage",
+   "opts": {
+    "a": "increases",
+    "b": "decreases",
+    "c": "remains the same",
+    "d": "becomes infinite"
+   },
+   "ans": "b",
+   "exp": "Heavy doping gives a thin depletion layer and a strong field, so breakdown (Zener) occurs at a lower voltage.",
+   "tick": "b",
+   "practice_book_no": 165
+  },
+  {
+   "n": 166,
+   "sub": "1.4",
+   "q": "The thermal voltage V_{T} at 25 °C is approximately",
+   "opts": {
+    "a": "0 V",
+    "b": "0.02 V",
+    "c": "0.026 V",
+    "d": "0.25 V"
+   },
+   "ans": "c",
+   "exp": "V_{T} = kT/q = 298/11600 ≈ 0.0257 V.",
+   "tick": "c",
+   "practice_book_no": 166
+  },
+  {
+   "n": 167,
+   "sub": "1.4",
+   "q": "A Si diode has I_{s} = 1.17 × 10^{-9} A, η = 1 and V_{T} = 25.2 mV. The forward current at 0.4 V is about",
+   "opts": {
+    "a": "9.16 mA",
+    "b": "8.23 mA",
+    "c": "1.26 mA",
+    "d": "5.69 mA"
+   },
+   "ans": "a",
+   "exp": "I = 1.17 × 10^{-9} × e^{15.87} ≈ 1.17 × 10^{-9} × 7.83 × 10^{6} ≈ 9.16 mA.",
+   "tick": "a",
+   "practice_book_no": 167
+  },
+  {
+   "n": 168,
+   "sub": "1.4",
+   "q": "A 6 V source, a 200 Ω resistor and a diode modelled as 1.7 V in series with 8 Ω are in series. The current is about",
+   "opts": {
+    "a": "30 mA",
+    "b": "40 mA",
+    "c": "36 mA",
+    "d": "21 mA"
+   },
+   "ans": "d",
+   "exp": "i = (6 − 1.7)/(200 + 8) = 20.7 mA.",
+   "tick": "d",
+   "practice_book_no": 168
+  },
+  {
+   "n": 169,
+   "sub": "1.4",
+   "q": "A forward voltage of 10 V is applied to a Si diode in series with 1 kΩ. The current is",
+   "opts": {
+    "a": "10 mA",
+    "b": "9.3 mA",
+    "c": "0.7 mA",
+    "d": "0 mA"
+   },
+   "ans": "b",
+   "exp": "I = (10 − 0.7)/1000 = 9.3 mA.",
+   "tick": "b",
+   "practice_book_no": 169
+  },
+  {
+   "n": 170,
+   "sub": "1.4",
+   "q": "A Zener diode is mainly used as a",
+   "opts": {
+    "a": "half-wave rectifier",
+    "b": "voltage regulator",
+    "c": "amplifier",
+    "d": "oscillator"
+   },
+   "ans": "b",
+   "exp": "In reverse breakdown it holds an almost constant voltage V_{Z} over a wide range of current.",
+   "tick": "b",
+   "practice_book_no": 170
+  },
+  {
+   "n": 171,
+   "sub": "1.4",
+   "q": "The best description of a Zener diode is that it is",
+   "opts": {
+    "a": "a constant-current device",
+    "b": "a device that works only in forward bias",
+    "c": "a constant-voltage device",
+    "d": "a light-emitting device"
+   },
+   "ans": "c",
+   "exp": "It operates in reverse breakdown and keeps the voltage across it nearly constant.",
+   "tick": "c",
+   "practice_book_no": 171
+  },
+  {
+   "n": 172,
+   "sub": "1.4",
+   "q": "An LED is usually made of",
+   "opts": {
+    "a": "GeSi",
+    "b": "C and Si",
+    "c": "GaAs (or GaAsP)",
+    "d": "pure germanium"
+   },
+   "ans": "c",
+   "exp": "Direct-band-gap compound semiconductors such as GaAs emit light when electrons and holes recombine. Si and Ge do not emit useful light.",
+   "tick": "c",
+   "practice_book_no": 172
+  },
+  {
+   "n": 173,
+   "sub": "1.4",
+   "q": "The diode used in a seven-segment display is a",
+   "opts": {
+    "a": "Zener diode",
+    "b": "photodiode",
+    "c": "LED",
+    "d": "varactor diode"
+   },
+   "ans": "c",
+   "exp": "Each segment is a light-emitting diode.",
+   "tick": "c",
+   "practice_book_no": 173
+  },
+  {
+   "n": 174,
+   "sub": "1.4",
+   "q": "A transistor has",
+   "opts": {
+    "a": "one PN junction",
+    "b": "two PN junctions",
+    "c": "three PN junctions",
+    "d": "four PN junctions"
+   },
+   "ans": "b",
+   "exp": "The two junctions are emitter–base and collector–base, so there are also two depletion layers.",
+   "tick": "b",
+   "practice_book_no": 174
+  },
+  {
+   "n": 175,
+   "sub": "1.4",
+   "q": "The base of a transistor is",
+   "opts": {
+    "a": "heavily doped",
+    "b": "moderately doped",
+    "c": "lightly doped and thin",
+    "d": "undoped"
+   },
+   "ans": "c",
+   "exp": "A light, thin base keeps recombination small, so most carriers reach the collector.",
+   "tick": "c",
+   "practice_book_no": 175
+  },
+  {
+   "n": 176,
+   "sub": "1.4",
+   "q": "In a transistor, the region that is physically the largest is the",
+   "opts": {
+    "a": "emitter",
+    "b": "base",
+    "c": "collector",
+    "d": "collector–base junction"
+   },
+   "ans": "c",
+   "exp": "The collector must dissipate the most heat, so it is the largest region.",
+   "tick": "c",
+   "practice_book_no": 176
+  },
+  {
+   "n": 177,
+   "sub": "1.4",
+   "q": "The emitter of a transistor is",
+   "opts": {
+    "a": "lightly doped",
+    "b": "heavily doped",
+    "c": "moderately doped",
+    "d": "undoped"
+   },
+   "ans": "b",
+   "exp": "The emitter must inject a large number of carriers into the base.",
+   "tick": "b",
+   "practice_book_no": 177
+  },
+  {
+   "n": 178,
+   "sub": "1.4",
+   "q": "In a PNP transistor, the main current carriers are",
+   "opts": {
+    "a": "acceptor ions",
+    "b": "donor ions",
+    "c": "free electrons",
+    "d": "holes"
+   },
+   "ans": "d",
+   "exp": "The emitter is p-type, so holes are the majority carriers injected.",
+   "tick": "d",
+   "practice_book_no": 178
+  },
+  {
+   "n": 179,
+   "sub": "1.4",
+   "q": "Which relation among transistor currents is correct?",
+   "opts": {
+    "a": "I_{C} = I_{E} + I_{B}",
+    "b": "I_{B} = I_{C} + I_{E}",
+    "c": "I_{E} = I_{C} − I_{B}",
+    "d": "I_{E} = I_{C} + I_{B}"
+   },
+   "ans": "d",
+   "exp": "By KCL, the emitter current is the sum of the base and collector currents.",
+   "tick": "d",
+   "practice_book_no": 179
+  },
+  {
+   "n": 180,
+   "sub": "1.4",
+   "q": "The relation between β and α is",
+   "opts": {
+    "a": "β = 1/(1 − α)",
+    "b": "β = (1 − α)/α",
+    "c": "β = α/(1 − α)",
+    "d": "β = α/(1 + α)"
+   },
+   "ans": "c",
+   "exp": "β = I_{C}/I_{B} = αI_{E}/((1 − α)I_{E}).",
+   "tick": "c",
+   "practice_book_no": 180
+  },
+  {
+   "n": 181,
+   "sub": "1.4",
+   "q": "If α of a transistor is 0.9, β is",
+   "opts": {
+    "a": "9",
+    "b": "0.9",
+    "c": "900",
+    "d": "90"
+   },
+   "ans": "a",
+   "exp": "β = 0.9/(1 − 0.9) = 9. (The source key gives 90, which corresponds to α ≈ 0.989.)",
+   "tick": "a",
+   "practice_book_no": 181
+  },
+  {
+   "n": 182,
+   "sub": "1.4",
+   "q": "In a transistor, I_{C} = 100 mA and I_{E} = 100.2 mA. The value of β is",
+   "opts": {
+    "a": "100",
+    "b": "50",
+    "c": "500",
+    "d": "200"
+   },
+   "ans": "c",
+   "exp": "I_{B} = 0.2 mA, so β = 100/0.2 = 500. (The source key gives 200, which is wrong.)",
+   "tick": "c",
+   "practice_book_no": 182
+  },
+  {
+   "n": 183,
+   "sub": "1.4",
+   "q": "In a transistor with β = 100 and collector current 10 mA, the emitter current is",
+   "opts": {
+    "a": "100 mA",
+    "b": "100.1 mA",
+    "c": "10.1 mA",
+    "d": "9.9 mA"
+   },
+   "ans": "c",
+   "exp": "I_{B} = 10/100 = 0.1 mA, so I_{E} = 10 + 0.1 = 10.1 mA. (The source key gives 100.1 mA, which is wrong.)",
+   "tick": "c",
+   "practice_book_no": 183
+  },
+  {
+   "n": 184,
+   "sub": "1.4",
+   "q": "A transistor has β = 250 and I_{B} = 20 μA. The collector current is",
+   "opts": {
+    "a": "500 μA",
+    "b": "5 mA",
+    "c": "50 mA",
+    "d": "5 A"
+   },
+   "ans": "b",
+   "exp": "I_{C} = βI_{B} = 250 × 20 μA = 5 mA.",
+   "tick": "b",
+   "practice_book_no": 184
+  },
+  {
+   "n": 185,
+   "sub": "1.4",
+   "q": "The current gain of a common-base stage with I_{E} = 4.2 mA and I_{C} = 4.0 mA is",
+   "opts": {
+    "a": "16.8",
+    "b": "1.05",
+    "c": "0.2",
+    "d": "0.95"
+   },
+   "ans": "d",
+   "exp": "α = I_{C}/I_{E} = 4.0/4.2 = 0.952.",
+   "tick": "d",
+   "practice_book_no": 185
+  },
+  {
+   "n": 186,
+   "sub": "1.4",
+   "q": "The most commonly used transistor configuration is",
+   "opts": {
+    "a": "common emitter",
+    "b": "common base",
+    "c": "common collector",
+    "d": "emitter follower"
+   },
+   "ans": "a",
+   "exp": "CE gives high current, voltage and power gain at moderate impedances.",
+   "tick": "a",
+   "practice_book_no": 186
+  },
+  {
+   "n": 187,
+   "sub": "1.4",
+   "q": "The input impedance of a transistor is highest in the ______ configuration.",
+   "opts": {
+    "a": "common emitter",
+    "b": "common collector",
+    "c": "common base",
+    "d": "all equal"
+   },
+   "ans": "b",
+   "exp": "The emitter follower's input impedance is about βR_{E}, which is very high.",
+   "tick": "b",
+   "practice_book_no": 187
+  },
+  {
+   "n": 188,
+   "sub": "1.4",
+   "q": "The output impedance of a transistor is highest in the ______ configuration.",
+   "opts": {
+    "a": "common emitter",
+    "b": "common collector",
+    "c": "common base",
+    "d": "all equal"
+   },
+   "ans": "c",
+   "exp": "CB has the lowest input impedance and the highest output impedance.",
+   "tick": "c",
+   "practice_book_no": 188
+  },
+  {
+   "n": 189,
+   "sub": "1.4",
+   "q": "The phase difference between the input and output voltages of a common-emitter amplifier is",
+   "opts": {
+    "a": "0°",
+    "b": "90°",
+    "c": "180°",
+    "d": "270°"
+   },
+   "ans": "c",
+   "exp": "A rising base voltage increases I_{C}, which lowers V_{C}, so the output is inverted. CB and CC have a 0° shift.",
+   "tick": "c",
+   "practice_book_no": 189
+  },
+  {
+   "n": 190,
+   "sub": "1.4",
+   "q": "The voltage gain of a common-collector (emitter follower) amplifier is",
+   "opts": {
+    "a": "slightly less than 1",
+    "b": "more than 10",
+    "c": "more than 100",
+    "d": "exactly 0"
+   },
+   "ans": "a",
+   "exp": "The emitter follows the base minus about 0.7 V, so A_{v} ≈ 1 with no inversion.",
+   "tick": "a",
+   "practice_book_no": 190
+  },
+  {
+   "n": 191,
+   "sub": "1.4",
+   "q": "The highest power gain is provided by the ______ configuration.",
+   "opts": {
+    "a": "common base",
+    "b": "common emitter",
+    "c": "common collector",
+    "d": "all equal"
+   },
+   "ans": "b",
+   "exp": "CE combines high current gain and high voltage gain, so it has the highest power gain.",
+   "tick": "b",
+   "practice_book_no": 191
+  },
+  {
+   "n": 192,
+   "sub": "1.4",
+   "q": "For a transistor to operate as an amplifier, the base–emitter junction must be forward biased and reverse bias must be applied to the",
+   "opts": {
+    "a": "collector–emitter",
+    "b": "base–emitter",
+    "c": "emitter–substrate",
+    "d": "collector–base junction"
+   },
+   "ans": "d",
+   "exp": "Active region: EBJ forward biased and CBJ reverse biased. The same holds for the CC configuration, whose forward-biased junction is the base–emitter.",
+   "tick": "d",
+   "practice_book_no": 192
+  },
+  {
+   "n": 193,
+   "sub": "1.4",
+   "q": "When transistors are used in digital circuits, they usually operate in the",
+   "opts": {
+    "a": "active region",
+    "b": "breakdown region",
+    "c": "saturation and cut-off regions",
+    "d": "linear region only"
+   },
+   "ans": "c",
+   "exp": "A switch is either fully ON (saturation) or fully OFF (cut-off).",
+   "tick": "c",
+   "practice_book_no": 193
+  },
+  {
+   "n": 194,
+   "sub": "1.4",
+   "q": "The ends of a dc load line drawn on a family of collector curves determine",
+   "opts": {
+    "a": "saturation and cut-off",
+    "b": "the operating point",
+    "c": "the power curve",
+    "d": "the amplification factor"
+   },
+   "ans": "a",
+   "exp": "The end points are I_{C(sat)} = V_{CC}/R_{C} at V_{CE} = 0 and V_{CE(cut-off)} = V_{CC} at I_{C} = 0.",
+   "tick": "a",
+   "practice_book_no": 194
+  },
+  {
+   "n": 195,
+   "sub": "1.4",
+   "q": "Voltage-divider bias provides",
+   "opts": {
+    "a": "an unstable Q-point",
+    "b": "a stable Q-point",
+    "c": "a Q-point that varies easily with β",
+    "d": "zero collector current"
+   },
+   "ans": "b",
+   "exp": "The base voltage is set by the divider and R_{E} feedback, so the Q-point is nearly independent of β.",
+   "tick": "b",
+   "practice_book_no": 195
+  },
+  {
+   "n": 196,
+   "sub": "1.4",
+   "q": "In a fixed-bias circuit with V_{CC} = 10 V, R_{B} = 220 kΩ, R_{C} = 1.2 kΩ, β = 50 and V_{BE} = 0.7 V, V_{CE} is about",
+   "opts": {
+    "a": "2.5 V",
+    "b": "7.46 V",
+    "c": "9.3 V",
+    "d": "5.0 V"
+   },
+   "ans": "b",
+   "exp": "I_{B} = 9.3/220k = 42.3 μA, I_{C} = 2.11 mA, so V_{CE} = 10 − 2.11 × 1.2 = 7.46 V.",
+   "tick": "b",
+   "practice_book_no": 196
+  },
+  {
+   "n": 197,
+   "sub": "1.4",
+   "q": "If a transistor operates at the middle of the dc load line, a decrease in current gain (with I_{B} fixed) moves the Q-point",
+   "opts": {
+    "a": "off the load line",
+    "b": "nowhere",
+    "c": "up",
+    "d": "down"
+   },
+   "ans": "d",
+   "exp": "I_{C} = βI_{B} falls, so the Q-point slides down toward cut-off.",
+   "tick": "d",
+   "practice_book_no": 197
+  },
+  {
+   "n": 198,
+   "sub": "1.4",
+   "q": "In the hybrid-π small-signal model, the transconductance g_{m} of a BJT biased at I_{C} = 1 mA (V_{T} = 25 mV) is",
+   "opts": {
+    "a": "4 mA/V",
+    "b": "25 mA/V",
+    "c": "40 mA/V",
+    "d": "1 mA/V"
+   },
+   "ans": "c",
+   "exp": "g_{m} = I_{C}/V_{T} = 1 mA/25 mV = 40 mA/V.",
+   "tick": "c",
+   "practice_book_no": 198
+  },
+  {
+   "n": 199,
+   "sub": "1.4",
+   "q": "In the large-signal model of a BJT in the active region, the base–emitter junction is represented by",
+   "opts": {
+    "a": "a forward-biased diode (about 0.7 V)",
+    "b": "a resistance r_{π}",
+    "c": "an open circuit",
+    "d": "a capacitor"
+   },
+   "ans": "a",
+   "exp": "The large-signal (DC) model uses a diode drop and I_{C} = βI_{B}. r_{π} belongs to the small-signal model.",
+   "tick": "a",
+   "practice_book_no": 199
+  },
+  {
+   "n": 200,
+   "sub": "1.4",
+   "q": "Choose the correct statement.",
+   "opts": {
+    "a": "MOSFET is a unipolar, voltage-controlled, two-terminal device",
+    "b": "MOSFET is a bipolar, current-controlled, three-terminal device",
+    "c": "MOSFET is a unipolar, voltage-controlled, three-terminal device",
+    "d": "MOSFET is a bipolar, current-controlled, two-terminal device"
+   },
+   "ans": "c",
+   "exp": "It has a gate, drain and source, is controlled by V_{GS}, and conducts with one type of carrier.",
+   "tick": "c",
+   "practice_book_no": 200
+  },
+  {
+   "n": 201,
+   "sub": "1.4",
+   "q": "Which terminal does NOT belong to a MOSFET?",
+   "opts": {
+    "a": "Drain",
+    "b": "Gate",
+    "c": "Source",
+    "d": "Base"
+   },
+   "ans": "d",
+   "exp": "Base is a BJT terminal. (The body or substrate is a MOSFET terminal.)",
+   "tick": "d",
+   "practice_book_no": 201
+  },
+  {
+   "n": 202,
+   "sub": "1.4",
+   "q": "The controlling parameter in a MOSFET is",
+   "opts": {
+    "a": "V_{DS}",
+    "b": "I_{G}",
+    "c": "V_{GS}",
+    "d": "I_{S}"
+   },
+   "ans": "c",
+   "exp": "The gate-to-source voltage creates or modulates the channel.",
+   "tick": "c",
+   "practice_book_no": 202
+  },
+  {
+   "n": 203,
+   "sub": "1.4",
+   "q": "The main current-carrying terminals of a MOSFET are",
+   "opts": {
+    "a": "source only",
+    "b": "drain only",
+    "c": "gate",
+    "d": "source and drain"
+   },
+   "ans": "d",
+   "exp": "Drain current flows through the channel between drain and source. The gate draws practically no current.",
+   "tick": "d",
+   "practice_book_no": 203
+  },
+  {
+   "n": 204,
+   "sub": "1.4",
+   "q": "An n-channel enhancement MOSFET conducts significantly only when",
+   "opts": {
+    "a": "V_{GS} > V_{t}",
+    "b": "V_{GS} < V_{t}",
+    "c": "V_{GS} = 0",
+    "d": "V_{DS} = 0"
+   },
+   "ans": "a",
+   "exp": "An inversion layer (channel) forms only when the gate voltage exceeds the threshold, and the device then acts as a transconductance device.",
+   "tick": "a",
+   "practice_book_no": 204
+  },
+  {
+   "n": 205,
+   "sub": "1.4",
+   "q": "An enhancement-type MOSFET at V_{GS} = 0 is",
+   "opts": {
+    "a": "fully ON",
+    "b": "normally OFF",
+    "c": "in saturation",
+    "d": "in breakdown"
+   },
+   "ans": "b",
+   "exp": "No channel exists until V_{GS} exceeds V_{t}. A depletion MOSFET is normally ON.",
+   "tick": "b",
+   "practice_book_no": 205
+  },
+  {
+   "n": 206,
+   "sub": "1.4",
+   "q": "A depletion-type MOSFET can operate in",
+   "opts": {
+    "a": "depletion mode only",
+    "b": "enhancement mode only",
+    "c": "both depletion and enhancement modes",
+    "d": "neither mode"
+   },
+   "ans": "c",
+   "exp": "Negative V_{GS} depletes and positive V_{GS} enhances the built-in n-channel.",
+   "tick": "c",
+   "practice_book_no": 206
+  },
+  {
+   "n": 207,
+   "sub": "1.4",
+   "q": "The SiO_{2} layer in a MOSFET",
+   "opts": {
+    "a": "conducts the drain current",
+    "b": "insulates the gate from the channel, giving very high input impedance",
+    "c": "forms the source region",
+    "d": "acts as the body terminal"
+   },
+   "ans": "b",
+   "exp": "The oxide is an insulator, so the gate forms a capacitor and draws almost no current.",
+   "tick": "b",
+   "practice_book_no": 207
+  },
+  {
+   "n": 208,
+   "sub": "1.4",
+   "q": "MOSFETs switch faster than BJTs mainly because",
+   "opts": {
+    "a": "they have no minority-carrier storage or recombination delay",
+    "b": "they have lower input impedance",
+    "c": "they are bipolar devices",
+    "d": "they need a larger gate current"
+   },
+   "ans": "a",
+   "exp": "A MOSFET is a majority-carrier (unipolar) device, so there is no stored charge to remove.",
+   "tick": "a",
+   "practice_book_no": 208
+  },
+  {
+   "n": 209,
+   "sub": "1.4",
+   "q": "The most suitable power device for high-frequency (above 100 kHz) switching is the",
+   "opts": {
+    "a": "BJT",
+    "b": "power MOSFET",
+    "c": "SCR",
+    "d": "power diode"
+   },
+   "ans": "b",
+   "exp": "A power MOSFET has fast switching and a simple voltage drive.",
+   "tick": "b",
+   "practice_book_no": 209
+  },
+  {
+   "n": 210,
+   "sub": "1.4",
+   "q": "In CMOS technology,",
+   "opts": {
+    "a": "only n-channel MOSFETs are used",
+    "b": "only BJTs are used",
+    "c": "p-channel and n-channel enhancement MOSFETs are fabricated on the same substrate",
+    "d": "depletion MOSFETs are used as loads"
+   },
+   "ans": "c",
+   "exp": "Complementary MOS pairs a PMOS (in an n-well) with an NMOS on one chip.",
+   "tick": "c",
+   "practice_book_no": 210
+  },
+  {
+   "n": 211,
+   "sub": "1.4",
+   "q": "The main advantage of CMOS logic is",
+   "opts": {
+    "a": "very low static power consumption",
+    "b": "highest switching current",
+    "c": "no need for a power supply",
+    "d": "immunity to static electricity"
+   },
+   "ans": "a",
+   "exp": "One transistor of the pair is always OFF, so no steady current flows from V_{DD} to ground. CMOS is actually sensitive to static.",
+   "tick": "a",
+   "practice_book_no": 211
+  },
+  {
+   "n": 212,
+   "sub": "1.4",
+   "q": "In a CMOS inverter with the input at logic HIGH,",
+   "opts": {
+    "a": "PMOS is ON and NMOS is OFF",
+    "b": "both are ON",
+    "c": "both are OFF",
+    "d": "NMOS is ON and PMOS is OFF, so the output is LOW"
+   },
+   "ans": "d",
+   "exp": "A high gate turns on the NMOS, which pulls the output to ground, while the PMOS is cut off.",
+   "tick": "d",
+   "practice_book_no": 212
+  },
+  {
+   "n": 213,
+   "sub": "1.5",
+   "q": "An oscillator converts",
+   "opts": {
+    "a": "dc power into dc power",
+    "b": "dc power into ac power",
+    "c": "mechanical power into ac power",
+    "d": "ac power into dc power"
+   },
+   "ans": "b",
+   "exp": "An oscillator draws energy from the dc supply and delivers a periodic ac output.",
+   "tick": "b",
+   "practice_book_no": 213
+  },
+  {
+   "n": 214,
+   "sub": "1.5",
+   "q": "An oscillator differs from an amplifier because it",
+   "opts": {
+    "a": "has more gain",
+    "b": "requires no input signal",
+    "c": "requires no dc supply",
+    "d": "always has the same input"
+   },
+   "ans": "b",
+   "exp": "An oscillator generates its own output using positive feedback, but it still needs a dc supply.",
+   "tick": "b",
+   "practice_book_no": 214
+  },
+  {
+   "n": 215,
+   "sub": "1.5",
+   "q": "An oscillator produces ______ oscillations.",
+   "opts": {
+    "a": "damped",
+    "b": "undamped",
+    "c": "modulated",
+    "d": "decaying"
+   },
+   "ans": "b",
+   "exp": "The amplifier replaces losses each cycle, so the amplitude stays constant.",
+   "tick": "b",
+   "practice_book_no": 215
+  },
+  {
+   "n": 216,
+   "sub": "1.5",
+   "q": "An oscillator employs ______ feedback.",
+   "opts": {
+    "a": "positive",
+    "b": "negative",
+    "c": "neither positive nor negative",
+    "d": "only current"
+   },
+   "ans": "a",
+   "exp": "The feedback must be in phase with the input (regenerative) to sustain oscillation.",
+   "tick": "a",
+   "practice_book_no": 216
+  },
+  {
+   "n": 217,
+   "sub": "1.5",
+   "q": "One condition for oscillation (Barkhausen) is",
+   "opts": {
+    "a": "a phase shift round the loop of 180°",
+    "b": "a loop gain of one-third",
+    "c": "a phase shift round the loop of 0° (or 360°)",
+    "d": "a loop gain of less than 1"
+   },
+   "ans": "c",
+   "exp": "The total loop phase shift must be 0° or a multiple of 360° so that the feedback is positive.",
+   "tick": "c",
+   "practice_book_no": 217
+  },
+  {
+   "n": 218,
+   "sub": "1.5",
+   "q": "A second condition for sustained oscillation is",
+   "opts": {
+    "a": "a gain of 1 around the feedback loop",
+    "b": "no gain around the feedback loop",
+    "c": "the feedback circuit must be capacitive",
+    "d": "a loop gain of zero"
+   },
+   "ans": "a",
+   "exp": "|Aβ| = 1 keeps the amplitude constant.",
+   "tick": "a",
+   "practice_book_no": 218
+  },
+  {
+   "n": 219,
+   "sub": "1.5",
+   "q": "For an oscillator to start properly, the loop gain must initially be",
+   "opts": {
+    "a": "exactly 1",
+    "b": "greater than 1",
+    "c": "less than 1",
+    "d": "zero"
+   },
+   "ans": "b",
+   "exp": "A loop gain slightly above 1 lets the oscillation build up from noise. Amplifier non-linearity then limits it to 1.",
+   "tick": "b",
+   "practice_book_no": 219
+  },
+  {
+   "n": 220,
+   "sub": "1.5",
+   "q": "In a certain oscillator, A_{v} = 50. The attenuation (feedback fraction β) of the feedback circuit must be",
+   "opts": {
+    "a": "1",
+    "b": "0.1",
+    "c": "0.2",
+    "d": "0.02"
+   },
+   "ans": "d",
+   "exp": "Aβ = 1, so β = 1/50 = 0.02. (The source key gives 0.2, which is wrong.)",
+   "tick": "d",
+   "practice_book_no": 220
+  },
+  {
+   "n": 221,
+   "sub": "1.5",
+   "q": "Which acts as the initiator of oscillation in the absence of an input signal?",
+   "opts": {
+    "a": "Noise voltage (and switch-on transients)",
+    "b": "The load resistance",
+    "c": "The feedback capacitor's dc charge only",
+    "d": "An external trigger pulse"
+   },
+   "ans": "a",
+   "exp": "Random noise contains all frequencies, and the selective network builds up the one that satisfies the Barkhausen criterion.",
+   "tick": "a",
+   "practice_book_no": 221
+  },
+  {
+   "n": 222,
+   "sub": "1.5",
+   "q": "In an LC transistor oscillator, the active device is the",
+   "opts": {
+    "a": "LC tank circuit",
+    "b": "biasing circuit",
+    "c": "transistor",
+    "d": "RFC"
+   },
+   "ans": "c",
+   "exp": "The transistor supplies the gain that makes up for tank losses. The tank sets the frequency.",
+   "tick": "c",
+   "practice_book_no": 222
+  },
+  {
+   "n": 223,
+   "sub": "1.5",
+   "q": "RC phase-shift oscillators contain a minimum of ______ phase-shift sections.",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "ans": "c",
+   "exp": "Each practical RC section gives less than 90°, so at least three are needed for 180°.",
+   "tick": "c",
+   "practice_book_no": 223
+  },
+  {
+   "n": 224,
+   "sub": "1.5",
+   "q": "The minimum amplifier gain for an RC phase-shift oscillator, from the Barkhausen criterion, is",
+   "opts": {
+    "a": "43",
+    "b": "3",
+    "c": "10",
+    "d": "29"
+   },
+   "ans": "d",
+   "exp": "The three-section network attenuates by 1/29 at f_{0}, so |A| ≥ 29.",
+   "tick": "d",
+   "practice_book_no": 224
+  },
+  {
+   "n": 225,
+   "sub": "1.5",
+   "q": "The feedback factor of an RC phase-shift oscillator is",
+   "opts": {
+    "a": "1/18",
+    "b": "1/29",
+    "c": "1/11",
+    "d": "1/33"
+   },
+   "ans": "b",
+   "exp": "β = 1/29. (The source key gives 1/33, which is wrong.)",
+   "tick": "b",
+   "practice_book_no": 225
+  },
+  {
+   "n": 226,
+   "sub": "1.5",
+   "q": "How many inductors does one section of an RC phase-shift network contain?",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "0"
+   },
+   "ans": "d",
+   "exp": "The network uses only resistors and capacitors.",
+   "tick": "d",
+   "practice_book_no": 226
+  },
+  {
+   "n": 227,
+   "sub": "1.5",
+   "q": "The RC phase-shift network produces exactly 180° phase shift at",
+   "opts": {
+    "a": "three different frequencies",
+    "b": "one frequency",
+    "c": "two frequencies",
+    "d": "infinitely many frequencies"
+   },
+   "ans": "b",
+   "exp": "Exactly 180° occurs only at f_{0} = 1/(2πRC√6), and the circuit oscillates there.",
+   "tick": "b",
+   "practice_book_no": 227
+  },
+  {
+   "n": 228,
+   "sub": "1.5",
+   "q": "The frequency of oscillation of a three-section RC phase-shift oscillator is",
+   "opts": {
+    "a": "1/(π√6 RC)",
+    "b": "2/(π√6 RC)",
+    "c": "1/(2π√6 RC)",
+    "d": "1/(2√6 RC)"
+   },
+   "ans": "c",
+   "exp": "f = 1/(2πRC√(2N)) with N = 3.",
+   "tick": "c",
+   "practice_book_no": 228
+  },
+  {
+   "n": 229,
+   "sub": "1.5",
+   "q": "A 3-stage RC phase-shift oscillator uses C = 7 nF and R = 10 kΩ in each stage. The oscillation frequency is about",
+   "opts": {
+    "a": "928 Hz",
+    "b": "1 kHz",
+    "c": "1.2 kHz",
+    "d": "895 Hz"
+   },
+   "ans": "a",
+   "exp": "f = 1/(2π × 10^{4} × 7×10^{-9} × √6) ≈ 928 Hz.",
+   "tick": "a",
+   "practice_book_no": 229
+  },
+  {
+   "n": 230,
+   "sub": "1.5",
+   "q": "In a phase-shift oscillator, the frequency-determining elements are",
+   "opts": {
+    "a": "L and C",
+    "b": "R, L and C",
+    "c": "R and C",
+    "d": "only R"
+   },
+   "ans": "c",
+   "exp": "Both the phase shift and the frequency depend only on R and C.",
+   "tick": "c",
+   "practice_book_no": 230
+  },
+  {
+   "n": 231,
+   "sub": "1.5",
+   "q": "The amplifier in an RC phase-shift oscillator provides a phase shift of",
+   "opts": {
+    "a": "0°",
+    "b": "90°",
+    "c": "180°",
+    "d": "360°"
+   },
+   "ans": "c",
+   "exp": "An inverting amplifier gives 180°, and the RC network gives the other 180°.",
+   "tick": "c",
+   "practice_book_no": 231
+  },
+  {
+   "n": 232,
+   "sub": "1.5",
+   "q": "A Wien-bridge oscillator uses ______ feedback.",
+   "opts": {
+    "a": "only positive",
+    "b": "only negative",
+    "c": "both positive and negative",
+    "d": "no"
+   },
+   "ans": "c",
+   "exp": "Positive feedback through the lead-lag network sets the frequency. Negative feedback through R_{1}–R_{2} sets the gain.",
+   "tick": "c",
+   "practice_book_no": 232
+  },
+  {
+   "n": 233,
+   "sub": "1.5",
+   "q": "The feedback fraction of a Wien-bridge oscillator at the frequency of oscillation is",
+   "opts": {
+    "a": "1/29",
+    "b": "1/3",
+    "c": "1",
+    "d": "3"
+   },
+   "ans": "b",
+   "exp": "The lead-lag network passes one-third of the output at f_{0}, with 0° phase.",
+   "tick": "b",
+   "practice_book_no": 233
+  },
+  {
+   "n": 234,
+   "sub": "1.5",
+   "q": "The phase shift provided by the feedback network of a Wien-bridge oscillator at f_{0} is",
+   "opts": {
+    "a": "0°",
+    "b": "90°",
+    "c": "180°",
+    "d": "270°"
+   },
+   "ans": "a",
+   "exp": "The amplifier is non-inverting (0°), so the network must also give 0°.",
+   "tick": "a",
+   "practice_book_no": 234
+  },
+  {
+   "n": 235,
+   "sub": "1.5",
+   "q": "The minimum voltage gain of the amplifier in a Wien-bridge oscillator is",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "29"
+   },
+   "ans": "c",
+   "exp": "Aβ = 1 with β = 1/3 gives A = 3, that is, 1 + R_{2}/R_{1} = 3.",
+   "tick": "c",
+   "practice_book_no": 235
+  },
+  {
+   "n": 236,
+   "sub": "1.5",
+   "q": "The ratio of the feedback resistor to the input resistor (R_{2}/R_{1}) in a Wien-bridge oscillator amplifier should be at least",
+   "opts": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "29"
+   },
+   "ans": "b",
+   "exp": "A = 1 + R_{2}/R_{1} ≥ 3, so R_{2}/R_{1} ≥ 2.",
+   "tick": "b",
+   "practice_book_no": 236
+  },
+  {
+   "n": 237,
+   "sub": "1.5",
+   "q": "The oscillator generally used in laboratory audio signal generators is the",
+   "opts": {
+    "a": "Wien-bridge",
+    "b": "Hartley",
+    "c": "crystal",
+    "d": "Colpitts"
+   },
+   "ans": "a",
+   "exp": "It gives a low-distortion sine wave and is easily tuned over the audio range.",
+   "tick": "a",
+   "practice_book_no": 237
+  },
+  {
+   "n": 238,
+   "sub": "1.5",
+   "q": "Find the true statement.",
+   "opts": {
+    "a": "A resistor connected to an inductor gives LC oscillations",
+    "b": "A resistor connected to a capacitor gives LC oscillations",
+    "c": "When a charged capacitor is connected to an inductor, the current and charge undergo LC oscillations",
+    "d": "LC oscillations need no inductor"
+   },
+   "ans": "c",
+   "exp": "Energy swings between the capacitor's electric field and the inductor's magnetic field.",
+   "tick": "c",
+   "practice_book_no": 238
+  },
+  {
+   "n": 239,
+   "sub": "1.5",
+   "q": "In an LC oscillator, the frequency of oscillation is ______ L or C.",
+   "opts": {
+    "a": "proportional to the square of",
+    "b": "directly proportional to",
+    "c": "independent of",
+    "d": "inversely proportional to the square root of"
+   },
+   "ans": "d",
+   "exp": "f = 1/(2π√(LC)).",
+   "tick": "d",
+   "practice_book_no": 239
+  },
+  {
+   "n": 240,
+   "sub": "1.5",
+   "q": "In an LC oscillator, if L is increased four times, the frequency",
+   "opts": {
+    "a": "increases 2 times",
+    "b": "decreases 4 times",
+    "c": "increases 4 times",
+    "d": "decreases 2 times"
+   },
+   "ans": "d",
+   "exp": "f ∝ 1/√L, so 4L gives f/2.",
+   "tick": "d",
+   "practice_book_no": 240
+  },
+  {
+   "n": 241,
+   "sub": "1.5",
+   "q": "An LC oscillator cannot conveniently be used to produce ______ frequencies.",
+   "opts": {
+    "a": "high",
+    "b": "radio",
+    "c": "very low",
+    "d": "very high"
+   },
+   "ans": "c",
+   "exp": "Very low frequencies would need impractically large L and C, so RC oscillators are used instead.",
+   "tick": "c",
+   "practice_book_no": 241
+  },
+  {
+   "n": 242,
+   "sub": "1.5",
+   "q": "In a Colpitts oscillator, feedback is obtained",
+   "opts": {
+    "a": "by magnetic induction",
+    "b": "from the centre of split inductors",
+    "c": "from the centre of split capacitors",
+    "d": "from a crystal"
+   },
+   "ans": "c",
+   "exp": "The Colpitts tank uses a capacitive divider (C_{1}, C_{2}). Hartley uses an inductive divider.",
+   "tick": "c",
+   "practice_book_no": 242
+  },
+  {
+   "n": 243,
+   "sub": "1.5",
+   "q": "A Colpitts oscillator has L = 10 μH and C_{1} = C_{2} = 0.02 μF. Its frequency is about",
+   "opts": {
+    "a": "356 kHz",
+    "b": "503 kHz",
+    "c": "1.59 MHz",
+    "d": "251 kHz"
+   },
+   "ans": "b",
+   "exp": "C_{eq} = 0.01 μF, so f = 1/(2π√(10^{-5} × 10^{-8})) ≈ 503 kHz.",
+   "tick": "b",
+   "practice_book_no": 243
+  },
+  {
+   "n": 244,
+   "sub": "1.5",
+   "q": "The frequency of a Hartley oscillator (no mutual inductance) is",
+   "opts": {
+    "a": "1/(2π√((L_{1} + L_{2})C))",
+    "b": "1/(2π√(L_{1}L_{2}C))",
+    "c": "1/(2πRC)",
+    "d": "1/(2π√(L C_{1}C_{2}/(C_{1} + C_{2})))"
+   },
+   "ans": "a",
+   "exp": "The tapped inductors add in series to give L_{eq} = L_{1} + L_{2} (+2M if coupled). Option D is the Colpitts formula.",
+   "tick": "a",
+   "practice_book_no": 244
+  },
+  {
+   "n": 245,
+   "sub": "1.5",
+   "q": "The Hartley oscillator is commonly used in",
+   "opts": {
+    "a": "radio receivers",
+    "b": "audio signal generators",
+    "c": "digital watches",
+    "d": "power supplies"
+   },
+   "ans": "a",
+   "exp": "It is a tunable RF oscillator, typically the local oscillator of a receiver.",
+   "tick": "a",
+   "practice_book_no": 245
+  },
+  {
+   "n": 246,
+   "sub": "1.5",
+   "q": "The piezoelectric effect in a crystal is",
+   "opts": {
+    "a": "a voltage developed because of mechanical stress",
+    "b": "a change in resistance because of temperature",
+    "c": "a change in frequency because of temperature",
+    "d": "emission of light when current flows"
+   },
+   "ans": "a",
+   "exp": "Mechanical stress produces a voltage, and conversely an ac voltage produces mechanical vibration.",
+   "tick": "a",
+   "practice_book_no": 246
+  },
+  {
+   "n": 247,
+   "sub": "1.5",
+   "q": "The frequency of a crystal oscillator is very stable because of the crystal's",
+   "opts": {
+    "a": "rigidity",
+    "b": "vibrations",
+    "c": "low Q",
+    "d": "high Q"
+   },
+   "ans": "d",
+   "exp": "Q above 10^{4} gives a very sharp resonance, so the frequency hardly drifts.",
+   "tick": "d",
+   "practice_book_no": 247
+  },
+  {
+   "n": 248,
+   "sub": "1.5",
+   "q": "The Q of a quartz crystal is of the order of",
+   "opts": {
+    "a": "100",
+    "b": "1000",
+    "c": "50",
+    "d": "more than 10,000"
+   },
+   "ans": "d",
+   "exp": "Crystal Q typically ranges from 10^{4} to 10^{6}.",
+   "tick": "d",
+   "practice_book_no": 248
+  },
+  {
+   "n": 249,
+   "sub": "1.5",
+   "q": "Quartz is most commonly used in crystal oscillators because",
+   "opts": {
+    "a": "it has superior electrical (and mechanical) properties",
+    "b": "it is easily available",
+    "c": "it is inexpensive",
+    "d": "it conducts electricity well"
+   },
+   "ans": "a",
+   "exp": "Quartz combines a strong piezoelectric effect with high Q, stability and a low temperature coefficient.",
+   "tick": "a",
+   "practice_book_no": 249
+  },
+  {
+   "n": 250,
+   "sub": "1.5",
+   "q": "At its stable series-resonant frequency, a quartz crystal behaves like a series",
+   "opts": {
+    "a": "RC circuit",
+    "b": "RLC circuit",
+    "c": "LC circuit with no resistance",
+    "d": "RL circuit"
+   },
+   "ans": "b",
+   "exp": "The motional arm is a series R-L-C. At f_{s}, X_{L} = X_{C} and the impedance is just R.",
+   "tick": "b",
+   "practice_book_no": 250
+  },
+  {
+   "n": 251,
+   "sub": "1.5",
+   "q": "A quartz crystal has L_{s} = 2.546 mH and C_{s} = 0.09972 pF. Its series resonant frequency is about",
+   "opts": {
+    "a": "1 MHz",
+    "b": "10 MHz",
+    "c": "100 kHz",
+    "d": "31.6 MHz"
+   },
+   "ans": "b",
+   "exp": "f = 1/(2π√(2.546×10^{-3} × 0.09972×10^{-12})) = 1/(2π × 1.593×10^{-8}) ≈ 10 MHz.",
+   "tick": "b",
+   "practice_book_no": 251
+  },
+  {
+   "n": 252,
+   "sub": "1.5",
+   "q": "Regarding the two resonant frequencies of a crystal,",
+   "opts": {
+    "a": "the series resonant frequency is higher than the parallel one",
+    "b": "the parallel resonant frequency is slightly higher than the series one",
+    "c": "both are exactly equal",
+    "d": "the parallel resonant frequency is half the series one"
+   },
+   "ans": "b",
+   "exp": "f_{p} involves the series combination of C and C_{M} (smaller than C), so f_{p} is slightly above f_{s}.",
+   "tick": "b",
+   "practice_book_no": 252
+  },
+  {
+   "n": 253,
+   "sub": "1.5",
+   "q": "A thinner quartz crystal vibrates at a",
+   "opts": {
+    "a": "lower frequency",
+    "b": "higher frequency",
+    "c": "the same frequency",
+    "d": "zero frequency"
+   },
+   "ans": "b",
+   "exp": "The natural frequency is inversely proportional to the thickness of the crystal.",
+   "tick": "b",
+   "practice_book_no": 253
+  },
+  {
+   "n": 254,
+   "sub": "1.5",
+   "q": "An important limitation of a crystal oscillator is its",
+   "opts": {
+    "a": "low output power",
+    "b": "high Q",
+    "c": "the limited availability of quartz",
+    "d": "high output"
+   },
+   "ans": "a",
+   "exp": "The crystal can tolerate only small drive power. It also cannot be tuned over a wide range.",
+   "tick": "a",
+   "practice_book_no": 254
+  },
+  {
+   "n": 255,
+   "sub": "1.5",
+   "q": "Where would one most likely find a crystal oscillator?",
+   "opts": {
+    "a": "Radio transmitter",
+    "b": "AF sweep generator",
+    "c": "Audio amplifier",
+    "d": "Rectifier"
+   },
+   "ans": "a",
+   "exp": "A transmitter's carrier frequency must be very stable, which is a crystal oscillator's strength.",
+   "tick": "a",
+   "practice_book_no": 255
+  },
+  {
+   "n": 256,
+   "sub": "1.5",
+   "q": "How is the square-wave output generated in an op-amp square-wave generator?",
+   "opts": {
+    "a": "The op-amp is forced to operate only in positive saturation",
+    "b": "The op-amp is forced to operate only in negative saturation",
+    "c": "The op-amp is forced to swing between positive and negative saturation",
+    "d": "The op-amp operates in its linear region"
+   },
+   "ans": "c",
+   "exp": "The output switches repeatedly between +V_{sat} and −V_{sat} as the capacitor voltage crosses the thresholds.",
+   "tick": "c",
+   "practice_book_no": 256
+  },
+  {
+   "n": 257,
+   "sub": "1.5",
+   "q": "In an op-amp square-wave generator with feedback factor β = R_{3}/(R_{2} + R_{3}), the period is",
+   "opts": {
+    "a": "T = RC ln[(1 + β)/(1 − β)]",
+    "b": "T = 2RC ln[(1 + β)/(1 − β)]",
+    "c": "T = 2RC",
+    "d": "T = 2RC ln(1 + β)"
+   },
+   "ans": "b",
+   "exp": "Each half-cycle the capacitor moves from −βV_{sat} to +βV_{sat} through R, giving T = 2RC ln[(1+β)/(1−β)].",
+   "tick": "b",
+   "practice_book_no": 257
+  },
+  {
+   "n": 258,
+   "sub": "1.5",
+   "q": "An op-amp square-wave generator has R = 33 kΩ, C = 0.33 μF and (2R_{3} + R_{2})/R_{2} = 3.2. Its output frequency is about",
+   "opts": {
+    "a": "28.8 Hz",
+    "b": "32.0 Hz",
+    "c": "35.5 Hz",
+    "d": "39.5 Hz"
+   },
+   "ans": "d",
+   "exp": "T = 2RC ln 3.2 = 0.02178 × 1.163 = 0.0253 s, so f ≈ 39.5 Hz.",
+   "tick": "d",
+   "practice_book_no": 258
+  },
+  {
+   "n": 259,
+   "sub": "1.5",
+   "q": "A triangular-wave generator is commonly formed by",
+   "opts": {
+    "a": "a square-wave generator followed by an integrator",
+    "b": "a differentiator followed by a rectifier",
+    "c": "two cascaded inverting amplifiers",
+    "d": "a Wien-bridge oscillator followed by a clipper"
+   },
+   "ans": "a",
+   "exp": "Integrating a constant (square) level gives a linear ramp, which alternates up and down to form a triangle.",
+   "tick": "a",
+   "practice_book_no": 259
+  },
+  {
+   "n": 260,
+   "sub": "1.6",
+   "q": "An amplifier that operates in the linear (active) region at all times is",
+   "opts": {
+    "a": "Class A",
+    "b": "Class AB",
+    "c": "Class B",
+    "d": "Class C"
+   },
+   "ans": "a",
+   "exp": "A class A transistor conducts for the full 360° with its Q-point at the centre of the load line.",
+   "tick": "a",
+   "practice_book_no": 260
+  },
+  {
+   "n": 261,
+   "sub": "1.6",
+   "q": "A class A power amplifier delivers 5 W to a load with an input signal power of 100 mW. Its power gain is",
+   "opts": {
+    "a": "100",
+    "b": "50",
+    "c": "250",
+    "d": "5"
+   },
+   "ans": "b",
+   "exp": "A_{p} = 5/0.1 = 50.",
+   "tick": "b",
+   "practice_book_no": 261
+  },
+  {
+   "n": 262,
+   "sub": "1.6",
+   "q": "If a 2 mV signal produces a 2 V output, the voltage gain is",
+   "opts": {
+    "a": "0.001",
+    "b": "0.004",
+    "c": "100",
+    "d": "1000"
+   },
+   "ans": "d",
+   "exp": "A_{v} = 2/0.002 = 1000.",
+   "tick": "d",
+   "practice_book_no": 262
+  },
+  {
+   "n": 263,
+   "sub": "1.6",
+   "q": "The efficiency of a power amplifier is the ratio of the power delivered to the load to the",
+   "opts": {
+    "a": "input signal power",
+    "b": "power dissipated in the last stage",
+    "c": "power drawn from the dc supply",
+    "d": "power lost in the transistor"
+   },
+   "ans": "c",
+   "exp": "η = P_{ac(load)}/P_{dc(supply)}.",
+   "tick": "c",
+   "practice_book_no": 263
+  },
+  {
+   "n": 264,
+   "sub": "1.6",
+   "q": "The maximum efficiency of a class A power amplifier with a resistive (series-fed) load is",
+   "opts": {
+    "a": "25%",
+    "b": "50%",
+    "c": "78.5%",
+    "d": "98%"
+   },
+   "ans": "a",
+   "exp": "It is 25% for a series-fed resistive load. Transformer coupling raises it to 50%.",
+   "tick": "a",
+   "practice_book_no": 264
+  },
+  {
+   "n": 265,
+   "sub": "1.6",
+   "q": "The maximum efficiency of a transformer-coupled class A amplifier is",
+   "opts": {
+    "a": "25%",
+    "b": "78.5%",
+    "c": "50%",
+    "d": "95%"
+   },
+   "ans": "c",
+   "exp": "Transformer coupling removes the dc power loss in the load resistor, which doubles the efficiency to 50%.",
+   "tick": "c",
+   "practice_book_no": 265
+  },
+  {
+   "n": 266,
+   "sub": "1.6",
+   "q": "The transistors in a class B amplifier are biased",
+   "opts": {
+    "a": "into saturation",
+    "b": "at the midpoint of the load line",
+    "c": "slightly above cut-off",
+    "d": "right at cut-off"
+   },
+   "ans": "d",
+   "exp": "Class B has I_{CQ} = 0, with the Q-point at cut-off. Slightly above cut-off is class AB.",
+   "tick": "d",
+   "practice_book_no": 266
+  },
+  {
+   "n": 267,
+   "sub": "1.6",
+   "q": "The conduction angle of each transistor in a class B push-pull amplifier is",
+   "opts": {
+    "a": "90°",
+    "b": "180°",
+    "c": "270°",
+    "d": "360°"
+   },
+   "ans": "b",
+   "exp": "Each device amplifies only one half-cycle of the input.",
+   "tick": "b",
+   "practice_book_no": 267
+  },
+  {
+   "n": 268,
+   "sub": "1.6",
+   "q": "The maximum efficiency of a class B push-pull amplifier is",
+   "opts": {
+    "a": "25%",
+    "b": "50%",
+    "c": "78.5%",
+    "d": "98%"
+   },
+   "ans": "c",
+   "exp": "η_{max} = π/4 ≈ 78.5%.",
+   "tick": "c",
+   "practice_book_no": 268
+  },
+  {
+   "n": 269,
+   "sub": "1.6",
+   "q": "Crossover distortion is a problem in",
+   "opts": {
+    "a": "class A amplifiers",
+    "b": "class AB amplifiers",
+    "c": "class B amplifiers",
+    "d": "all amplifiers"
+   },
+   "ans": "c",
+   "exp": "Unbiased class B transistors do not conduct until v_{in} exceeds about 0.7 V. Class AB bias cures this. (The source key gives AB, which is wrong.)",
+   "tick": "c",
+   "practice_book_no": 269
+  },
+  {
+   "n": 270,
+   "sub": "1.6",
+   "q": "The maximum efficiency of a class AB amplifier is",
+   "opts": {
+    "a": "higher than class B",
+    "b": "the same as class B",
+    "c": "about the same as class A",
+    "d": "slightly less than class B"
+   },
+   "ans": "d",
+   "exp": "The small quiescent current in class AB wastes some power, so efficiency is a little below 78.5%. (The source key says \"same as class B\".)",
+   "tick": "d",
+   "practice_book_no": 270
+  },
+  {
+   "n": 271,
+   "sub": "1.6",
+   "q": "The efficiency of a class C amplifier is",
+   "opts": {
+    "a": "less than class A",
+    "b": "less than class B",
+    "c": "less than class AB",
+    "d": "greater than classes A, B and AB"
+   },
+   "ans": "d",
+   "exp": "Class C conducts for less than 180°, which gives the highest efficiency (theoretically up to about 95%).",
+   "tick": "d",
+   "practice_book_no": 271
+  },
+  {
+   "n": 272,
+   "sub": "1.6",
+   "q": "The transistor in a class C amplifier conducts for",
+   "opts": {
+    "a": "more than half of the input cycle",
+    "b": "exactly one-half of the input cycle",
+    "c": "a very small percentage of the input cycle",
+    "d": "the entire input cycle"
+   },
+   "ans": "c",
+   "exp": "The conduction angle is less than 180°. The output tank circuit restores the sine wave.",
+   "tick": "c",
+   "practice_book_no": 272
+  },
+  {
+   "n": 273,
+   "sub": "1.6",
+   "q": "Class C amplifiers are mainly used as",
+   "opts": {
+    "a": "audio power amplifiers",
+    "b": "RF tuned amplifiers",
+    "c": "pre-amplifiers",
+    "d": "dc amplifiers"
+   },
+   "ans": "b",
+   "exp": "Their heavy distortion is acceptable only with a resonant tank load at a single radio frequency.",
+   "tick": "b",
+   "practice_book_no": 273
+  },
+  {
+   "n": 274,
+   "sub": "1.6",
+   "q": "The Q-point of a class AB amplifier lies",
+   "opts": {
+    "a": "at the centre of the load line",
+    "b": "slightly above cut-off",
+    "c": "below cut-off",
+    "d": "in saturation"
+   },
+   "ans": "b",
+   "exp": "A small forward bias keeps both transistors just conducting at zero signal.",
+   "tick": "b",
+   "practice_book_no": 274
+  },
+  {
+   "n": 275,
+   "sub": "1.6",
+   "q": "Arrange the amplifier classes in decreasing order of maximum efficiency.",
+   "opts": {
+    "a": "A > AB > B > C",
+    "b": "B > A > C > AB",
+    "c": "C > B > AB > A",
+    "d": "AB > B > C > A"
+   },
+   "ans": "c",
+   "exp": "Efficiency rises as the conduction angle falls: C (<180°), B (180°), AB (180°–360°), A (360°).",
+   "tick": "c",
+   "practice_book_no": 275
+  },
+  {
+   "n": 276,
+   "sub": "1.6",
+   "q": "A class B push-pull stage runs on V_{CC} = 12 V into an 8 Ω load. The maximum output power is",
+   "opts": {
+    "a": "18 W",
+    "b": "4.5 W",
+    "c": "11.46 W",
+    "d": "9 W"
+   },
+   "ans": "d",
+   "exp": "P_{o(max)} = V_{CC} 2/(2R_{L}) = 144/16 = 9 W. 11.46 W is the dc input power.",
+   "tick": "d",
+   "practice_book_no": 276
+  },
+  {
+   "n": 277,
+   "sub": "1.6",
+   "q": "A push-pull amplifier",
+   "opts": {
+    "a": "reduces odd harmonics in the output",
+    "b": "is always the first stage of an audio amplifier",
+    "c": "reduces (cancels) even harmonics in the output",
+    "d": "uses a single transistor"
+   },
+   "ans": "c",
+   "exp": "The symmetrical halves cancel even-order harmonic distortion.",
+   "tick": "c",
+   "practice_book_no": 277
+  },
+  {
+   "n": 278,
+   "sub": "1.6",
+   "q": "A common method of biasing a class AB push-pull stage to remove crossover distortion is",
+   "opts": {
+    "a": "two diodes (or a V_{BE} multiplier) between the bases",
+    "b": "a large series base resistor only",
+    "c": "reverse-biasing both bases",
+    "d": "removing the emitter resistors"
+   },
+   "ans": "a",
+   "exp": "The diode drops (about 2 × 0.7 V) put each transistor at the edge of conduction and also track temperature.",
+   "tick": "a",
+   "practice_book_no": 278
+  },
+  {
+   "n": 279,
+   "sub": "1.6",
+   "q": "In a transformer-coupled push-pull stage, the main advantage of the centre-tapped output transformer is that",
+   "opts": {
+    "a": "it increases distortion",
+    "b": "it provides impedance matching and avoids core saturation, since the dc currents cancel",
+    "c": "it removes the need for a dc supply",
+    "d": "it converts dc to ac"
+   },
+   "ans": "b",
+   "exp": "Opposing dc currents in the two halves of the primary cancel the dc flux, and the turns ratio matches the load.",
+   "tick": "b",
+   "practice_book_no": 279
+  },
+  {
+   "n": 280,
+   "sub": "1.6",
+   "q": "An 8 Ω speaker is connected through a 5:1 step-down output transformer. The resistance reflected into the primary is",
+   "opts": {
+    "a": "40 Ω",
+    "b": "1.6 Ω",
+    "c": "200 Ω",
+    "d": "0.32 Ω"
+   },
+   "ans": "c",
+   "exp": "R' = n^{2}R_{L} = 25 × 8 = 200 Ω.",
+   "tick": "c",
+   "practice_book_no": 280
+  },
+  {
+   "n": 281,
+   "sub": "1.6",
+   "q": "A power transistor is a",
+   "opts": {
+    "a": "three-layer, three-junction device",
+    "b": "three-layer, two-junction device",
+    "c": "two-layer, one-junction device",
+    "d": "four-layer, three-junction device"
+   },
+   "ans": "b",
+   "exp": "Like any BJT, it has n-p-n or p-n-p layers forming two junctions. (A thyristor is the four-layer device.)",
+   "tick": "b",
+   "practice_book_no": 281
+  },
+  {
+   "n": 282,
+   "sub": "1.6",
+   "q": "Which is the most suitable power device for high-frequency (above 100 kHz) switching?",
+   "opts": {
+    "a": "Power BJT",
+    "b": "Power MOSFET",
+    "c": "SCR",
+    "d": "Power diode"
+   },
+   "ans": "b",
+   "exp": "A MOSFET is a majority-carrier device with no storage delay, so it switches fastest.",
+   "tick": "b",
+   "practice_book_no": 282
+  },
+  {
+   "n": 283,
+   "sub": "1.6",
+   "q": "For a power transistor with V_{CE} held constant, if the base current is increased, then",
+   "opts": {
+    "a": "I_{C} increases",
+    "b": "I_{C} decreases",
+    "c": "I_{C} remains constant",
+    "d": "I_{C} varies sinusoidally"
+   },
+   "ans": "a",
+   "exp": "In the active region I_{C} ≈ βI_{B}, so it rises almost linearly with I_{B}.",
+   "tick": "a",
+   "practice_book_no": 283
+  },
+  {
+   "n": 284,
+   "sub": "1.6",
+   "q": "Which type of amplifier selects certain frequencies and rejects others?",
+   "opts": {
+    "a": "Current amplifier",
+    "b": "Voltage amplifier",
+    "c": "Tuned amplifier",
+    "d": "Direct-coupled amplifier"
+   },
+   "ans": "c",
+   "exp": "Its LC tank load gives maximum gain only near the resonant frequency. (The source key is \"e\", which is not one of the options.)",
+   "tick": "c",
+   "practice_book_no": 284
+  },
+  {
+   "n": 285,
+   "sub": "1.6",
+   "q": "The load of a tuned amplifier is a combination of",
+   "opts": {
+    "a": "R and L",
+    "b": "L and C",
+    "c": "R and C",
+    "d": "only R"
+   },
+   "ans": "b",
+   "exp": "A parallel LC (tank) circuit selects the frequency f_{r} = 1/(2π√LC).",
+   "tick": "b",
+   "practice_book_no": 285
+  },
+  {
+   "n": 286,
+   "sub": "1.6",
+   "q": "Tuned amplifiers are mainly used to amplify",
+   "opts": {
+    "a": "dc signals",
+    "b": "audio frequencies only",
+    "c": "radio frequencies",
+    "d": "square waves"
+   },
+   "ans": "c",
+   "exp": "They select one RF channel, for example in the RF and IF stages of receivers.",
+   "tick": "c",
+   "practice_book_no": 286
+  },
+  {
+   "n": 287,
+   "sub": "1.6",
+   "q": "The resonant (dynamic) impedance of the tank circuit used in a tuned amplifier is",
+   "opts": {
+    "a": "L/(CR)",
+    "b": "RLC",
+    "c": "R/(LC)",
+    "d": "1/(RLC)"
+   },
+   "ans": "a",
+   "exp": "Z_{D} = L/(CR), which is maximum at resonance and gives the peak gain.",
+   "tick": "a",
+   "practice_book_no": 287
+  },
+  {
+   "n": 288,
+   "sub": "1.6",
+   "q": "A tuned amplifier has L = 100 μH and C = 253 pF with Q = 100. Its bandwidth is about",
+   "opts": {
+    "a": "1 kHz",
+    "b": "10 kHz",
+    "c": "100 kHz",
+    "d": "1 MHz"
+   },
+   "ans": "b",
+   "exp": "f_{r} = 1/(2π√(LC)) ≈ 1 MHz, so BW = f_{r}/Q ≈ 10 kHz.",
+   "tick": "b",
+   "practice_book_no": 288
+  },
+  {
+   "n": 289,
+   "sub": "1.6",
+   "q": "Which electrical characteristic is NOT exhibited by an ideal op-amp?",
+   "opts": {
+    "a": "Infinite voltage gain",
+    "b": "Infinite bandwidth",
+    "c": "Infinite output resistance",
+    "d": "Infinite slew rate"
+   },
+   "ans": "c",
+   "exp": "An ideal op-amp has zero output resistance, so it can drive any load.",
+   "tick": "c",
+   "practice_book_no": 289
+  },
+  {
+   "n": 290,
+   "sub": "1.6",
+   "q": "Which is NOT an ideal characteristic of an op-amp?",
+   "opts": {
+    "a": "Input resistance → 0",
+    "b": "Output impedance → 0",
+    "c": "Bandwidth → ∞",
+    "d": "Open-loop voltage gain → ∞"
+   },
+   "ans": "a",
+   "exp": "The ideal input resistance is infinite, so the op-amp does not load the source.",
+   "tick": "a",
+   "practice_book_no": 290
+  },
+  {
+   "n": 291,
+   "sub": "1.6",
+   "q": "An ideal op-amp requires infinite bandwidth because",
+   "opts": {
+    "a": "signals of any frequency can then be amplified without attenuation",
+    "b": "the output common-mode noise is then zero",
+    "c": "the output then changes at the same instant as the input",
+    "d": "the output can then drive an infinite number of devices"
+   },
+   "ans": "a",
+   "exp": "Infinite bandwidth means equal gain from 0 Hz to ∞.",
+   "tick": "a",
+   "practice_book_no": 291
+  },
+  {
+   "n": 292,
+   "sub": "1.6",
+   "q": "The output voltage of an op-amp with open-loop gain A and inputs V_{1} (non-inverting) and V_{2} (inverting) is",
+   "opts": {
+    "a": "V_{1} − V_{2}",
+    "b": "A(V_{1} − V_{2})",
+    "c": "A(V_{1} + V_{2})",
+    "d": "V_{1} × V_{2}"
+   },
+   "ans": "b",
+   "exp": "An op-amp is a differential amplifier, so the output is the gain times the input difference.",
+   "tick": "b",
+   "practice_book_no": 292
+  },
+  {
+   "n": 293,
+   "sub": "1.6",
+   "q": "The concept of \"virtual ground\" in an inverting amplifier means that",
+   "opts": {
+    "a": "the inverting input is physically connected to ground",
+    "b": "the inverting input is at ground potential but draws no current to ground",
+    "c": "the output is grounded",
+    "d": "the supply is grounded"
+   },
+   "ans": "b",
+   "exp": "With infinite gain, V_{−} = V_{+} = 0. Because the input resistance is infinite, no current flows into that node.",
+   "tick": "b",
+   "practice_book_no": 293
+  },
+  {
+   "n": 294,
+   "sub": "1.6",
+   "q": "An inverting amplifier has R_{f} = 100 kΩ and R_{1} = 10 kΩ. For V_{i} = 0.5 V, the output is",
+   "opts": {
+    "a": "+5 V",
+    "b": "−5.5 V",
+    "c": "−5 V",
+    "d": "+5.5 V"
+   },
+   "ans": "c",
+   "exp": "V_{o} = −(R_{f}/R_{1})V_{i} = −10 × 0.5 = −5 V.",
+   "tick": "c",
+   "practice_book_no": 294
+  },
+  {
+   "n": 295,
+   "sub": "1.6",
+   "q": "A non-inverting amplifier has R_{f} = 100 kΩ and R_{1} = 10 kΩ. For V_{i} = 0.5 V, the output is",
+   "opts": {
+    "a": "5.5 V",
+    "b": "5 V",
+    "c": "−5 V",
+    "d": "0.55 V"
+   },
+   "ans": "a",
+   "exp": "V_{o} = (1 + R_{f}/R_{1})V_{i} = 11 × 0.5 = 5.5 V.",
+   "tick": "a",
+   "practice_book_no": 295
+  },
+  {
+   "n": 296,
+   "sub": "1.6",
+   "q": "The voltage gain of an op-amp voltage follower is",
+   "opts": {
+    "a": "0",
+    "b": "∞",
+    "c": "1",
+    "d": "R_{f}/R_{1}"
+   },
+   "ans": "c",
+   "exp": "The output is tied to the inverting input, so V_{o} = V_{i}. It is used as a buffer or impedance transformer.",
+   "tick": "c",
+   "practice_book_no": 296
+  },
+  {
+   "n": 297,
+   "sub": "1.6",
+   "q": "An inverting summer with all resistors equal receives inputs of 1 V, 2 V and 3 V. The output is",
+   "opts": {
+    "a": "+6 V",
+    "b": "−2 V",
+    "c": "−6 V",
+    "d": "+2 V"
+   },
+   "ans": "c",
+   "exp": "V_{o} = −(V_{1} + V_{2} + V_{3}) when R_{f} = R_{1} = R_{2} = R_{3}.",
+   "tick": "c",
+   "practice_book_no": 297
+  },
+  {
+   "n": 298,
+   "sub": "1.6",
+   "q": "In an op-amp integrator, the capacitor is connected",
+   "opts": {
+    "a": "in series with the input",
+    "b": "in the feedback path",
+    "c": "from the output to ground",
+    "d": "from the non-inverting input to ground"
+   },
+   "ans": "b",
+   "exp": "R at the input and C in feedback give V_{o} = −(1/RC)∫V_{i} dt. The differentiator swaps R and C.",
+   "tick": "b",
+   "practice_book_no": 298
+  },
+  {
+   "n": 299,
+   "sub": "1.6",
+   "q": "When a square wave is applied to an op-amp integrator, the output is a",
+   "opts": {
+    "a": "sine wave",
+    "b": "square wave",
+    "c": "triangular wave",
+    "d": "series of spikes"
+   },
+   "ans": "c",
+   "exp": "Integrating a constant level gives a linear ramp, which reverses direction each half-cycle.",
+   "tick": "c",
+   "practice_book_no": 299
+  },
+  {
+   "n": 300,
+   "sub": "1.6",
+   "q": "The output of an inverting amplifier is",
+   "opts": {
+    "a": "in phase with the input",
+    "b": "90° out of phase with the input",
+    "c": "180° out of phase with the input",
+    "d": "270° out of phase with the input"
+   },
+   "ans": "c",
+   "exp": "The negative sign in −R_{f}/R_{1} means phase inversion.",
+   "tick": "c",
+   "practice_book_no": 300
+  },
+  {
+   "n": 301,
+   "sub": "1.6",
+   "q": "A 741 op-amp (slew rate 0.5 V/μs) must deliver an undistorted 10 V peak sine wave. The maximum frequency is about",
+   "opts": {
+    "a": "50 kHz",
+    "b": "7.96 kHz",
+    "c": "79.6 kHz",
+    "d": "796 Hz"
+   },
+   "ans": "b",
+   "exp": "f_{max} = SR/(2πV_{m}) = 0.5×10^{6}/(62.8) ≈ 7.96 kHz.",
+   "tick": "b",
+   "practice_book_no": 301
+  },
+  {
+   "n": 302,
+   "sub": "1.6",
+   "q": "CMRR of an op-amp is defined as",
+   "opts": {
+    "a": "A_{cm}/A_{d}",
+    "b": "A_{d}/A_{cm}",
+    "c": "A_{d} × A_{cm}",
+    "d": "A_{d} + A_{cm}"
+   },
+   "ans": "b",
+   "exp": "CMRR is the differential gain divided by the common-mode gain, and it is ideally infinite.",
+   "tick": "b",
+   "practice_book_no": 302
+  }
+ ],
+ "file": "Chapter_01_MCQ_With_Answers.pdf",
+ "answer_file": "Chapter_01_MCQ_With_Answers.pdf",
+ "practice_file": "Chapter_01_MCQ_Without_Answers.pdf"
+}

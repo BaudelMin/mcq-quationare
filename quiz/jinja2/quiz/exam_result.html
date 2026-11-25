@@ -1,0 +1,70 @@
+{% extends "quiz/base.html" %}
+{% block title %}Result – {{ attempt.title }}{% endblock %}
+{% block content %}
+<p class="small"><a href="{{ url('history') }}">← History</a></p>
+<h1>{{ attempt.title }}</h1>
+<p class="muted">Submitted {{ attempt.submitted_at|localtime }} · took {{ duration }} of {{ attempt.time_limit_minutes }} minutes</p>
+
+<div class="stats">
+  <div class="stat"><div class="num">{{ attempt.score|score }} <span class="muted small">/ {{ attempt.max_score|score }}</span></div><div class="lbl">Score ({{ attempt.percent }}%)</div></div>
+  <div class="stat"><div class="num" style="color:var(--good)">{{ attempt.correct }}</div><div class="lbl">Correct (+{{ (attempt.correct * attempt.mark_per_question)|score }})</div></div>
+  <div class="stat"><div class="num" style="color:var(--bad)">{{ attempt.wrong }}</div><div class="lbl">Wrong (−{{ (attempt.wrong * attempt.mark_per_question * attempt.negative_fraction)|score }})</div></div>
+  <div class="stat"><div class="num">{{ attempt.skipped }}</div><div class="lbl">Unanswered (0)</div></div>
+</div>
+
+<div class="card">
+  <table>
+    <tr><th>Chapter</th><th class="num">Questions</th><th class="num">Correct</th><th class="num">Wrong</th><th style="width:30%">Accuracy</th></tr>
+    {% for row in by_chapter %}
+    <tr>
+      <td>{{ row.title }}</td>
+      <td class="num">{{ row.total }}</td>
+      <td class="num">{{ row.right }}</td>
+      <td class="num">{{ row.wrong }}</td>
+      <td>{{ (100 * row.right / row.total)|round|int }}%<div class="bar"><span style="width: {{ (100 * row.right / row.total)|round|int }}%"></span></div></td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="actions">
+  <a class="btn" href="{{ url('exam_new') }}">Take another exam</a>
+</div>
+
+<h2>Review</h2>
+{% if attempt.details_pruned %}
+<p class="muted">Question-by-question answers are kept only for your latest {{ keep }} exams.
+  This older exam keeps its result above.</p>
+{% else %}
+<div class="filters">
+  <a href="?show=all" class="{{ 'on' if show == 'all' }}">All</a>
+  <a href="?show=wrong" class="{{ 'on' if show == 'wrong' }}">Wrong ({{ attempt.wrong }})</a>
+  <a href="?show=skipped" class="{{ 'on' if show == 'skipped' }}">Unanswered ({{ attempt.skipped }})</a>
+</div>
+
+{% for a in answers %}
+{% set q = a.question %}
+<div class="question locked">
+  <div class="q-head">
+    <span>Question {{ a.position }} ·
+      {% if a.is_correct %}<span class="verdict good">Correct</span>
+      {% elif a.chosen %}<span class="verdict bad">Wrong (you chose {{ a.chosen }})</span>
+      {% else %}<span class="muted">Not answered</span>{% endif %}
+    </span>
+    <span><a href="{{ url('practice', q.subchapter_id) }}">{{ q.subchapter.chapter.title }} · {{ q.subchapter.code }}</a></span>
+  </div>
+  <div class="q-text">{{ q.text|rich }}</div>
+  <ul class="options">
+    {% for letter, opt in q.options %}
+    <li class="option {{ 'correct' if letter == q.answer else ('wrong' if letter == a.chosen else '') }}">
+      <span class="letter">{{ letter }}</span><span>{{ opt|rich }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if q.explanation %}<div class="explain"><strong>Answer: {{ q.answer }}</strong> — {{ q.explanation|rich }}</div>{% endif %}
+</div>
+{% else %}
+<p class="muted">Nothing to show here.</p>
+{% endfor %}
+{% endif %}
+{% endblock %}
