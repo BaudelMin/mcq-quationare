@@ -1,0 +1,2191 @@
+{
+ "code": "12",
+ "title": "Mathematics & Statistics – Topic Practice Sets",
+ "source": "NTC Level 7 maths notes PDFs: Average, Percentage, Profit & Loss, Ratio & Proportion, Time & Work, Data Interpretation, plus handwritten Straight Line and Integration notes",
+ "questions": [
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 13 results is 60. The average of the first 7 is 57 and that of the last 7 is 62. The 7th result is:",
+   "opts": {
+    "a": "53",
+    "b": "55",
+    "c": "57",
+    "d": "51"
+   },
+   "ans": "a",
+   "exp": "First 7 sum = 399, last 7 sum = 434, all 13 = 780. The 7th is counted twice: 399 + 434 − 780 = 53."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "A batsman scores 80 runs in his 17th innings and thereby raises his average by 3. His average after the 17th innings is:",
+   "opts": {
+    "a": "29",
+    "b": "35",
+    "c": "26",
+    "d": "32"
+   },
+   "ans": "d",
+   "exp": "Let the new average be x. Then 16(x − 3) + 80 = 17x ⇒ x = 32. Shortcut: x = 80 − 16 × 3 = 32."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average salary of 8 workers and a supervisor is Rs. 9,300. When the supervisor leaves, the average of the rest is Rs. 8,700. The supervisor’s salary is:",
+   "opts": {
+    "a": "Rs. 15,300",
+    "b": "Rs. 14,100",
+    "c": "Rs. 16,200",
+    "d": "Rs. 17,400"
+   },
+   "ans": "b",
+   "exp": "9 × 9300 − 8 × 8700 = 83700 − 69600 = Rs. 14,100."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 5 consecutive odd numbers is 61. The largest of them is:",
+   "opts": {
+    "a": "63",
+    "b": "65",
+    "c": "67",
+    "d": "69"
+   },
+   "ans": "b",
+   "exp": "The average of an odd count of equally spaced numbers is the middle one: 57, 59, 61, 63, 65."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 20 numbers is 0. At most how many of them can be greater than 0?",
+   "opts": {
+    "a": "0",
+    "b": "1",
+    "c": "10",
+    "d": "19"
+   },
+   "ans": "d",
+   "exp": "The sum must be 0. Nineteen numbers can be positive if the twentieth is negative enough to balance them."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average age of 30 students is 14 years 4 months. When the teacher is included, the average becomes 14 years 8 months. The teacher’s age is:",
+   "opts": {
+    "a": "26 years 8 months",
+    "b": "28 years 8 months",
+    "c": "22 years 8 months",
+    "d": "24 years 8 months"
+   },
+   "ans": "d",
+   "exp": "In months: 31 × 176 − 30 × 172 = 5456 − 5160 = 296 months = 24 years 8 months. Shortcut: 176 + 30 × 4 = 296."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average mark of 18 students was found to be 71. Later it was found that marks 56 and 34 had been misread as 65 and 43. The correct average is:",
+   "opts": {
+    "a": "69",
+    "b": "70",
+    "c": "71",
+    "d": "72"
+   },
+   "ans": "b",
+   "exp": "Change = 90 − 108 = −18; correction = (−18)/18 = −1. Correct average = 70."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average weight of A, B and C is 45 kg. The average of A and B is 40 kg and that of B and C is 43 kg. The weight of B is:",
+   "opts": {
+    "a": "17 kg",
+    "b": "31 kg",
+    "c": "20 kg",
+    "d": "26 kg"
+   },
+   "ans": "b",
+   "exp": "A + B = 80, B + C = 86, A + B + C = 135. B = 80 + 86 − 135 = 31 kg."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 6 numbers is 30. The average of the first four is 25 and that of the last three is 35. The 4th number is:",
+   "opts": {
+    "a": "30",
+    "b": "25",
+    "c": "35",
+    "d": "40"
+   },
+   "ans": "b",
+   "exp": "100 + 105 − 180 = 25 (the 4th number is counted in both groups)."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "A library has an average of 510 visitors on Sundays and 240 on other days. The average number of visitors per day in a 30-day month that begins on a Sunday is:",
+   "opts": {
+    "a": "276",
+    "b": "285",
+    "c": "280",
+    "d": "290"
+   },
+   "ans": "b",
+   "exp": "5 Sundays and 25 other days: (2550+6000)/30 = 285."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 50 numbers is 38. If 45 and 55 are removed, the average of the remaining numbers is:",
+   "opts": {
+    "a": "36.5",
+    "b": "37",
+    "c": "38",
+    "d": "37.5"
+   },
+   "ans": "d",
+   "exp": "(1900−100)/48 = 1800/48 = 37.5."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average salary of 75 employees is Rs. 5,680. The average of 25 officers is Rs. 9,720 and the rest are clerks. The average salary of a clerk is:",
+   "opts": {
+    "a": "Rs. 3,640",
+    "b": "Rs. 3,800",
+    "c": "Rs. 3,660",
+    "d": "Rs. 4,160"
+   },
+   "ans": "c",
+   "exp": "(426000−243000)/50 = 183000/50 = Rs. 3,660."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of the first 50 natural numbers is:",
+   "opts": {
+    "a": "24.5",
+    "b": "25",
+    "c": "26",
+    "d": "25.5"
+   },
+   "ans": "d",
+   "exp": "(n+1)/2 = 51/2 = 25.5."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "Three sections have 25, 40 and 35 students with average marks 70, 65 and 60. The overall average is:",
+   "opts": {
+    "a": "63.5",
+    "b": "65",
+    "c": "65.5",
+    "d": "64.5"
+   },
+   "ans": "d",
+   "exp": "(1750+2600+2100)/100 = 64.5."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average age of 36 students is 14 years. When the teacher is included, the average becomes 15 years. The teacher’s age is:",
+   "opts": {
+    "a": "49 years",
+    "b": "46 years",
+    "c": "51 years",
+    "d": "44 years"
+   },
+   "ans": "c",
+   "exp": "37 × 15 − 36 × 14 = 555 − 504 = 51. Shortcut: 15 + 36 × 1 = 51."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of the first 20 even numbers is:",
+   "opts": {
+    "a": "20",
+    "b": "22",
+    "c": "10.5",
+    "d": "21"
+   },
+   "ans": "d",
+   "exp": "Average of the first n even numbers = n + 1 = 21."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of the first 15 odd numbers is:",
+   "opts": {
+    "a": "15",
+    "b": "16",
+    "c": "14",
+    "d": "7.5"
+   },
+   "ans": "a",
+   "exp": "Average of the first n odd numbers = n = 15."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of all multiples of 7 between 1 and 100 is:",
+   "opts": {
+    "a": "49",
+    "b": "56",
+    "c": "50.5",
+    "d": "52.5"
+   },
+   "ans": "d",
+   "exp": "Multiples run from 7 to 98, equally spaced: (7 + 98)/2 = 52.5."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "A car goes from Kathmandu to Pokhara at 50 km/h and returns at 75 km/h. Its average speed for the round trip is:",
+   "opts": {
+    "a": "60 km/h",
+    "b": "62.5 km/h",
+    "c": "65 km/h",
+    "d": "57.5 km/h"
+   },
+   "ans": "a",
+   "exp": "Equal distances: 2xy/(x + y) = (2 × 50 × 75)/125 = 60 km/h (not the simple mean 62.5)."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 5 numbers is 27. If one number is removed, the average becomes 25. The removed number is:",
+   "opts": {
+    "a": "30",
+    "b": "35",
+    "c": "32",
+    "d": "37"
+   },
+   "ans": "b",
+   "exp": "5 × 27 − 4 × 25 = 135 − 100 = 35."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average weight of 8 persons increases by 2.5 kg when a person weighing 65 kg is replaced by a new person. The new person weighs:",
+   "opts": {
+    "a": "75 kg",
+    "b": "80 kg",
+    "c": "85 kg",
+    "d": "90 kg"
+   },
+   "ans": "c",
+   "exp": "Increase in total = 8 × 2.5 = 20 kg, so the new person weighs 65 + 20 = 85 kg."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 10 numbers is 7. If each number is multiplied by 12, the new average is:",
+   "opts": {
+    "a": "19",
+    "b": "7",
+    "c": "84",
+    "d": "96"
+   },
+   "ans": "c",
+   "exp": "Multiplying every value by 12 multiplies the average by 12: 84."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average age of a husband and wife was 23 years when they married 5 years ago. The average age of the husband, the wife and their child is now 20 years. The child’s age is:",
+   "opts": {
+    "a": "3 years",
+    "b": "2 years",
+    "c": "4 years",
+    "d": "5 years"
+   },
+   "ans": "c",
+   "exp": "Now husband + wife = 46 + 10 = 56. Family total = 60, so the child is 4 years old."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of three numbers is 28. The first is twice the second and the second is twice the third. The largest number is:",
+   "opts": {
+    "a": "48",
+    "b": "36",
+    "c": "24",
+    "d": "42"
+   },
+   "ans": "a",
+   "exp": "Let the third be x: 4x + 2x + x = 84 ⇒ x = 12. Largest = 4x = 48."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "A student’s average in 4 subjects is 75. How many marks does he need in the 5th subject to make his average 80?",
+   "opts": {
+    "a": "100",
+    "b": "90",
+    "c": "95",
+    "d": "85"
+   },
+   "ans": "a",
+   "exp": "5 × 80 − 4 × 75 = 400 − 300 = 100. Shortcut: 80 + 4 × 5 = 100."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average monthly income of P and Q is Rs. 5,050, of Q and R is Rs. 6,250, and of P and R is Rs. 5,200. The income of P is:",
+   "opts": {
+    "a": "Rs. 3,500",
+    "b": "Rs. 4,050",
+    "c": "Rs. 4,000",
+    "d": "Rs. 3,000"
+   },
+   "ans": "c",
+   "exp": "P + Q = 10100, Q + R = 12500, P + R = 10400. Total = 33000/2 = 16500; P = 16500 − 12500 = Rs. 4,000."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 7 consecutive numbers is 20. The largest of them is:",
+   "opts": {
+    "a": "26",
+    "b": "22",
+    "c": "23",
+    "d": "24"
+   },
+   "ans": "c",
+   "exp": "The middle (4th) number is 20, so the numbers are 17 to 23."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average temperature from Monday to Thursday is 48° and from Tuesday to Friday is 52°. Monday was 42°. Friday was:",
+   "opts": {
+    "a": "58°",
+    "b": "56°",
+    "c": "54°",
+    "d": "60°"
+   },
+   "ans": "a",
+   "exp": "Tue + Wed + Thu = 192 − 42 = 150. Friday = 208 − 150 = 58°. Shortcut: Fri = Mon +4 × (52 − 48) = 42 + 16."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 25 results is 18. The average of the first 12 is 14 and that of the last 12 is 17. The 13th result is:",
+   "opts": {
+    "a": "78",
+    "b": "72",
+    "c": "76",
+    "d": "80"
+   },
+   "ans": "a",
+   "exp": "450 − 168 − 204 = 78."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average age of a family of 5 is 24 years. The youngest member is 4 years old. The average age of the family at the birth of the youngest member was:",
+   "opts": {
+    "a": "20 years",
+    "b": "24 years",
+    "c": "25 years",
+    "d": "22 years"
+   },
+   "ans": "c",
+   "exp": "Total now = 120; others = 116. Four years ago they totalled 116 − 16 = 100, and there were 4 of them: average 25."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of the first 10 multiples of 9 is:",
+   "opts": {
+    "a": "49.5",
+    "b": "45",
+    "c": "54",
+    "d": "50"
+   },
+   "ans": "a",
+   "exp": "9 × (1+10)/2 = 9 × 5.5 = 49.5."
+  },
+  {
+   "sub": "12.1 Average",
+   "q": "The average of 11 numbers is 36. If each number is increased by 4 and then the whole set is divided by 2, the new average is:",
+   "opts": {
+    "a": "18",
+    "b": "20",
+    "c": "22",
+    "d": "40"
+   },
+   "ans": "b",
+   "exp": "Adding 4 gives 40; dividing by 2 gives 20."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "15% of 240 is:",
+   "opts": {
+    "a": "36",
+    "b": "30",
+    "c": "32",
+    "d": "40"
+   },
+   "ans": "a",
+   "exp": "10% = 24, 5% = 12; 24 + 12 = 36."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A salary of Rs. 25,000 is increased by 12%. The new salary is:",
+   "opts": {
+    "a": "Rs. 27,500",
+    "b": "Rs. 28,500",
+    "c": "Rs. 27,000",
+    "d": "Rs. 28,000"
+   },
+   "ans": "d",
+   "exp": "12% = 2500 + 500 = 3000; new salary Rs. 28,000."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A price rises from Rs. 400 to Rs. 500. The percentage increase is:",
+   "opts": {
+    "a": "20%",
+    "b": "30%",
+    "c": "25%",
+    "d": "15%"
+   },
+   "ans": "c",
+   "exp": "100/400 × 100 = 25% (divide by the old value)."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "After a 20% discount a mobile costs Rs. 16,000. The original price was:",
+   "opts": {
+    "a": "Rs. 20,000",
+    "b": "Rs. 18,000",
+    "c": "Rs. 19,200",
+    "d": "Rs. 22,000"
+   },
+   "ans": "a",
+   "exp": "80% of price = 16000, so price = 16000/0.8 = Rs. 20,000."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A is 25% more than B. By what percentage is B less than A?",
+   "opts": {
+    "a": "20%",
+    "b": "25%",
+    "c": "22%",
+    "d": "15%"
+   },
+   "ans": "a",
+   "exp": "25/125 × 100 = 20%; the base is now A."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "Two successive discounts of 10% and 20% are equal to a single discount of:",
+   "opts": {
+    "a": "30%",
+    "b": "25%",
+    "c": "32%",
+    "d": "28%"
+   },
+   "ans": "d",
+   "exp": "10 + 20 − (10×20)/100 = 28%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "If 40% of a number is 120, then 60% of the number is:",
+   "opts": {
+    "a": "160",
+    "b": "200",
+    "c": "240",
+    "d": "180"
+   },
+   "ans": "d",
+   "exp": "60% is 1.5 times 40%: 1.5 × 120 = 180."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A town of 1,00,000 people grows by 10% in one year and falls by 10% the next. The final population is:",
+   "opts": {
+    "a": "1,00,000",
+    "b": "99,100",
+    "c": "1,01,000",
+    "d": "99,000"
+   },
+   "ans": "d",
+   "exp": "Net change = 10 − 10 − (10 × 10)/100 = −1%, so 99,000."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "65% of the candidates passed an examination and 420 failed. The number who appeared was:",
+   "opts": {
+    "a": "1,100",
+    "b": "1,200",
+    "c": "1,050",
+    "d": "1,300"
+   },
+   "ans": "b",
+   "exp": "35% failed: 420/0.35 = 1200."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "If x% of y equals y% of z, then z equals:",
+   "opts": {
+    "a": "x",
+    "b": "y",
+    "c": "x + y",
+    "d": "x/y"
+   },
+   "ans": "a",
+   "exp": "xy/100 = yz/100 ⇒ z = x."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A tower handles 3000 calls a day at 60% capacity. At 80% capacity it handles:",
+   "opts": {
+    "a": "3800",
+    "b": "4200",
+    "c": "3500",
+    "d": "4000"
+   },
+   "ans": "d",
+   "exp": "Full capacity = 3000/0.6 = 5000; 80% of 5000 = 4000. Shortcut: 3000 × 80/60."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "An employee spends 75% of an income of Rs. 40,000. Her savings are:",
+   "opts": {
+    "a": "Rs. 8,000",
+    "b": "Rs. 12,000",
+    "c": "Rs. 10,000",
+    "d": "Rs. 9,000"
+   },
+   "ans": "c",
+   "exp": "Savings = 25% of 40,000 = Rs. 10,000."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "The latency of a link rises from 40 ms to 46 ms. The percentage increase is:",
+   "opts": {
+    "a": "6%",
+    "b": "15%",
+    "c": "12%",
+    "d": "18%"
+   },
+   "ans": "b",
+   "exp": "6/40 × 100 = 15%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "Call rates are cut by 20% and call volume rises by 30%. The change in revenue is:",
+   "opts": {
+    "a": "10% increase",
+    "b": "4% decrease",
+    "c": "6% increase",
+    "d": "4% increase"
+   },
+   "ans": "d",
+   "exp": "Revenue = rate × volume: −20 + 30 − (20 × 30)/100 = +4%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "The price of sugar rises by 25%. By what percentage must a family reduce consumption to keep its expenditure the same?",
+   "opts": {
+    "a": "25%",
+    "b": "15%",
+    "c": "20%",
+    "d": "22.5%"
+   },
+   "ans": "c",
+   "exp": "25/125 × 100 = 20%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "What percentage of 1.5 kg is 300 g?",
+   "opts": {
+    "a": "15%",
+    "b": "20%",
+    "c": "25%",
+    "d": "30%"
+   },
+   "ans": "b",
+   "exp": "Same units: 300/1500 × 100 = 20%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A server has 99.5% uptime over a year of 8760 hours. Its downtime is about:",
+   "opts": {
+    "a": "43.8 hours",
+    "b": "4.38 hours",
+    "c": "8.76 hours",
+    "d": "87.6 hours"
+   },
+   "ans": "a",
+   "exp": "0.5% of 8760 = 43.8 hours."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "Traffic of 200 Gbps grows by 20% a year. After 2 years it is:",
+   "opts": {
+    "a": "280 Gbps",
+    "b": "240 Gbps",
+    "c": "300 Gbps",
+    "d": "288 Gbps"
+   },
+   "ans": "d",
+   "exp": "200 × 1.2 × 1.2 = 288 Gbps (growth compounds; not 280)."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "ARPU falls by 10% while subscribers increase by 25%. The change in revenue is:",
+   "opts": {
+    "a": "15% increase",
+    "b": "12.5% increase",
+    "c": "12.5% decrease",
+    "d": "10% increase"
+   },
+   "ans": "b",
+   "exp": "−10 + 25 − (10 × 25)/100 = +12.5%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A 1 Gbps link is running at 70% utilisation. The spare capacity is:",
+   "opts": {
+    "a": "700 Mbps",
+    "b": "300 Mbps",
+    "c": "30 Mbps",
+    "d": "370 Mbps"
+   },
+   "ans": "b",
+   "exp": "Spare = 30% of 1000 Mbps = 300 Mbps."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A’s salary is 20% less than B’s. By what percentage is B’s salary more than A’s?",
+   "opts": {
+    "a": "20%",
+    "b": "22.5%",
+    "c": "25%",
+    "d": "30%"
+   },
+   "ans": "c",
+   "exp": "20/(100−20) × 100 = 25%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "30% of 40% of a number is 60. The number is:",
+   "opts": {
+    "a": "600",
+    "b": "500",
+    "c": "450",
+    "d": "400"
+   },
+   "ans": "b",
+   "exp": "0.3 × 0.4 = 0.12; 60/0.12 = 500."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "In an election between two candidates, the winner gets 58% of the valid votes and wins by 4800 votes. The number of valid votes is:",
+   "opts": {
+    "a": "28,000",
+    "b": "32,000",
+    "c": "30,000",
+    "d": "24,000"
+   },
+   "ans": "c",
+   "exp": "Margin = 58 − 42 = 16% of the votes: 4800/0.16 = 30000."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A person earns Rs. 20,000 and spends Rs. 15,000. His income rises by 10% and his spending by 5%. His savings increase by:",
+   "opts": {
+    "a": "5%",
+    "b": "15%",
+    "c": "20%",
+    "d": "25%"
+   },
+   "ans": "d",
+   "exp": "New savings = 22000 − 15750 = 6250; old = 5000; increase = 1250/5000 = 25%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A number is increased by 25% and the result is then decreased by 25%. The net effect is:",
+   "opts": {
+    "a": "no change",
+    "b": "6.25% increase",
+    "c": "6.25% decrease",
+    "d": "5% decrease"
+   },
+   "ans": "c",
+   "exp": "25 − 25 − (25 × 25)/100 = −6.25%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A candidate needs 40% marks to pass. He gets 178 marks and fails by 22 marks. The maximum marks are:",
+   "opts": {
+    "a": "450",
+    "b": "500",
+    "c": "400",
+    "d": "550"
+   },
+   "ans": "b",
+   "exp": "Pass mark = 200 = 40% of maximum, so maximum = 500."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "5/8 expressed as a percentage is:",
+   "opts": {
+    "a": "58.5%",
+    "b": "65%",
+    "c": "62.5%",
+    "d": "60.5%"
+   },
+   "ans": "c",
+   "exp": "1/8 = 12.5%, so 5/8 = 62.5%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "12.5% of 640 is:",
+   "opts": {
+    "a": "80",
+    "b": "72",
+    "c": "64",
+    "d": "85"
+   },
+   "ans": "a",
+   "exp": "12.5% = 1/8; 640/8 = 80."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A population of 50,000 grows by 10% each year. After 2 years it will be:",
+   "opts": {
+    "a": "60,000",
+    "b": "61,000",
+    "c": "60,500",
+    "d": "55,000"
+   },
+   "ans": "c",
+   "exp": "50000 × 1.1^{2} = 50000 × 1.21 = 60500."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "The price of a phone rises by 10% and then by another 10%. The total rise is:",
+   "opts": {
+    "a": "21%",
+    "b": "20%",
+    "c": "22%",
+    "d": "19%"
+   },
+   "ans": "a",
+   "exp": "10 + 10 + (10 × 10)/100 = 21%."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "0.5% of 2400 is:",
+   "opts": {
+    "a": "12",
+    "b": "120",
+    "c": "1.2",
+    "d": "24"
+   },
+   "ans": "a",
+   "exp": "1% of 2400 = 24, so 0.5% = 12."
+  },
+  {
+   "sub": "12.2 Percentage",
+   "q": "A service promises 99.95% availability. The maximum downtime in a year of 525,600 minutes is about:",
+   "opts": {
+    "a": "26.3 minutes",
+    "b": "263 minutes",
+    "c": "52.6 minutes",
+    "d": "526 minutes"
+   },
+   "ans": "b",
+   "exp": "0.05% of 525,600 = 262.8 ≈ 263 minutes (about 4.4 hours)."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A shopkeeper buys a watch for Rs. 250 and sells it for Rs. 325. Find his gain per cent.",
+   "opts": {
+    "a": "25%",
+    "b": "28%",
+    "c": "30%",
+    "d": "32%"
+   },
+   "ans": "c",
+   "exp": "Profit = 325 − 250 = 75; 75/250 × 100 = 30%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "By selling 33 metres of cloth, a shopkeeper gains the cost price of 11 metres. Find his gain per cent.",
+   "opts": {
+    "a": "25%",
+    "b": "33 1/3 %",
+    "c": "20%",
+    "d": "50%"
+   },
+   "ans": "b",
+   "exp": "Gain is the cost of 11 m on an outlay of the cost of 33 m: 11/33 × 100 = 33 1/3%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "An item is sold for Rs. 1,080 at a loss of 10%. At what price should it be sold to gain 10%?",
+   "opts": {
+    "a": "Rs. 1,200",
+    "b": "Rs. 1,320",
+    "c": "Rs. 1,440",
+    "d": "Rs. 1,260"
+   },
+   "ans": "b",
+   "exp": "CP = 1080 × 100/90 = Rs. 1,200; SP for 10% gain = 1200 × 1.10 = Rs. 1,320."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A man sells two fans for Rs. 1,140 each. On one he gains 14% and on the other he loses 14%. His overall result is:",
+   "opts": {
+    "a": "1.96% gain",
+    "b": "1.96% loss",
+    "c": "2% gain",
+    "d": "no profit, no loss"
+   },
+   "ans": "b",
+   "exp": "Same SP and the same rate of gain and loss always give a net loss of (14)^{2}/100 = 1.96%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A trader marks his goods 20% above cost price and allows a discount of 10%. His gain per cent is:",
+   "opts": {
+    "a": "8%",
+    "b": "9%",
+    "c": "10%",
+    "d": "12%"
+   },
+   "ans": "a",
+   "exp": "20 − 10 − (20×10)/100 = 8% profit."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "If the cost price of 15 items equals the selling price of 12 items, the profit per cent is:",
+   "opts": {
+    "a": "20%",
+    "b": "22%",
+    "c": "25%",
+    "d": "28%"
+   },
+   "ans": "c",
+   "exp": "SP of 12 = CP of 15, so SP : CP = 15 : 12 = 5 : 4; profit = 25%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A TV bought for Rs. 16,000 is sold at a loss of 15%. The selling price is:",
+   "opts": {
+    "a": "Rs. 12,800",
+    "b": "Rs. 13,200",
+    "c": "Rs. 13,600",
+    "d": "Rs. 14,400"
+   },
+   "ans": "c",
+   "exp": "SP = 16000 × 0.85 = Rs. 13,600."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "By selling a laptop for Rs. 36,000 a person loses 10%. To gain 10%, the selling price should be:",
+   "opts": {
+    "a": "Rs. 40,000",
+    "b": "Rs. 42,000",
+    "c": "Rs. 44,000",
+    "d": "Rs. 45,000"
+   },
+   "ans": "c",
+   "exp": "CP = 36000 × 100/90 = Rs. 40,000; SP = 40000 × 1.10 = Rs. 44,000."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A shopkeeper buys 300 pens at Rs. 1 each and 500 pens at Rs. 1.50 each. He sells all of them at Rs. 1.65 each. His profit per cent is about:",
+   "opts": {
+    "a": "20%",
+    "b": "22.5%",
+    "c": "25.71%",
+    "d": "28%"
+   },
+   "ans": "c",
+   "exp": "CP = 300 × 1 + 500 × 1.50 = Rs. 1,050; SP = 800 × 1.65 = Rs. 1,320; profit = Rs. 270; 270/1050 × 100 = 25.71%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A trader allows a trade discount of 20% and then a cash discount of 6.25% on a marked price of Rs. 1,000. The net price is:",
+   "opts": {
+    "a": "Rs. 750",
+    "b": "Rs. 700",
+    "c": "Rs. 725",
+    "d": "Rs. 712.50"
+   },
+   "ans": "a",
+   "exp": "After the trade discount: 1000 × 0.80 = 800. After the cash discount: 800 × 0.9375 = Rs. 750."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A man buys oranges at 11 for Rs. 10 and sells them at 10 for Rs. 11. His gain per cent is:",
+   "opts": {
+    "a": "10%",
+    "b": "21%",
+    "c": "11%",
+    "d": "20%"
+   },
+   "ans": "b",
+   "exp": "Take 110 oranges (LCM of 11 and 10). CP = 10×10 = Rs. 100, SP = 11×11 = Rs. 121; gain = 21%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "The cost price of an article is Rs. 800. After a discount of 10% on the marked price, the shopkeeper still makes a profit of 8%. The marked price is:",
+   "opts": {
+    "a": "Rs. 950",
+    "b": "Rs. 960",
+    "c": "Rs. 970",
+    "d": "Rs. 980"
+   },
+   "ans": "b",
+   "exp": "SP = 800 × 1.08 = Rs. 864; MP = 864 × 100/90 = Rs. 960."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "If the selling price of an article is doubled, the profit becomes three times as much. The original profit per cent is:",
+   "opts": {
+    "a": "100%",
+    "b": "200%",
+    "c": "50%",
+    "d": "150%"
+   },
+   "ans": "a",
+   "exp": "Let CP = c and SP = s. Then 2s − c = 3(s − c), giving s = 2c. Profit = c, i.e. 100%."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A wholesaler sells to a retailer at 20% profit, and the retailer sells to a customer at 25% profit. If the customer pays Rs. 1,500, the wholesaler’s cost price was:",
+   "opts": {
+    "a": "Rs. 900",
+    "b": "Rs. 950",
+    "c": "Rs. 1,000",
+    "d": "Rs. 1,100"
+   },
+   "ans": "c",
+   "exp": "Retailer’s CP = 1500/1.25 = Rs. 1,200; wholesaler’s CP = 1200/1.20 = Rs. 1,000."
+  },
+  {
+   "sub": "12.3 Profit and Loss",
+   "q": "A dishonest shopkeeper claims to sell at cost price but uses a 900 g weight for 1 kg. His actual gain per cent is:",
+   "opts": {
+    "a": "10%",
+    "b": "11.11%",
+    "c": "12.5%",
+    "d": "9%"
+   },
+   "ans": "b",
+   "exp": "(1000 − 900)/900 × 100 = 11.11%."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Two numbers are in the ratio 4 : 7. If 6 is added to each, the ratio becomes 2 : 3. The numbers are:",
+   "opts": {
+    "a": "16 and 28",
+    "b": "8 and 14",
+    "c": "20 and 35",
+    "d": "12 and 21"
+   },
+   "ans": "d",
+   "exp": "Let them be 4k, 7k: 3(4k + 6) = 2(7k + 6) ⇒ k = 3. Numbers 12 and 21."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Rs. 12,800 is divided among A, B and C so that A gets Rs. 800 more than B, and B gets Rs. 600 more than C. A’s share is:",
+   "opts": {
+    "a": "Rs. 4,200",
+    "b": "Rs. 5,000",
+    "c": "Rs. 3,600",
+    "d": "Rs. 5,400"
+   },
+   "ans": "b",
+   "exp": "Let C = x: x + (x + 600)+(x + 1400) = 12800 ⇒ x = 3600. A = Rs. 5,000."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "If A : B = 2 : 3, B : C = 4 : 5 and C : D = 6 : 7, then A : D is:",
+   "opts": {
+    "a": "16 : 35",
+    "b": "8 : 35",
+    "c": "48 : 35",
+    "d": "12 : 35"
+   },
+   "ans": "a",
+   "exp": "A/D = 2/3 · 4/5 · 6/7 = 48/105 = 16/35."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "In what ratio must water be mixed with milk costing Rs. 12 per litre to get a mixture worth Rs. 8 per litre?",
+   "opts": {
+    "a": "2 : 1",
+    "b": "1 : 2",
+    "c": "1 : 3",
+    "d": "3 : 1"
+   },
+   "ans": "b",
+   "exp": "Alligation: water : milk = (12 − 8) : (8 − 0) = 4 : 8 = 1 : 2."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Two numbers are in the ratio 5 : 6 and their LCM is 120. Their HCF is:",
+   "opts": {
+    "a": "2",
+    "b": "5",
+    "c": "4",
+    "d": "6"
+   },
+   "ans": "c",
+   "exp": "Numbers 5k, 6k; HCF = k, LCM = 30k = 120, so k = 4."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "If x/y = 4/5, then (3x+4y)/(5x−2y) equals:",
+   "opts": {
+    "a": "16/5",
+    "b": "32/5",
+    "c": "8/5",
+    "d": "4/5"
+   },
+   "ans": "a",
+   "exp": "Put x = 4, y = 5: (12 + 20)/(20 − 10) = 32/10 = 16/5."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Rs. 120 is shared among A, B and C so that A gets Rs. 20 more than B and Rs. 30 more than C. The ratio A : B : C is:",
+   "opts": {
+    "a": "5 : 4 : 3",
+    "b": "6 : 5 : 4",
+    "c": "15 : 10 : 9",
+    "d": "17 : 11 : 8"
+   },
+   "ans": "d",
+   "exp": "Let A = a: a + (a − 20)+(a − 30) = 120 ⇒ a = 170/3. Shares 170/3, 110/3, 80/3, i.e. 17 : 11 : 8."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "A mixture has milk and water in the ratio 5 : 3. When 16 litres of water are added the ratio becomes 1 : 1. The quantity of milk is:",
+   "opts": {
+    "a": "40 litres",
+    "b": "20 litres",
+    "c": "25 litres",
+    "d": "30 litres"
+   },
+   "ans": "a",
+   "exp": "5k = 3k + 16 ⇒ k = 8; milk = 40 litres."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "If a : b = 3 : 4 and b : c = 8 : 9, then a : b : c is:",
+   "opts": {
+    "a": "3 : 4 : 9",
+    "b": "6 : 8 : 9",
+    "c": "3 : 8 : 9",
+    "d": "6 : 4 : 9"
+   },
+   "ans": "b",
+   "exp": "Make b equal to 8: a : b = 6 : 8, so a : b : c = 6 : 8 : 9."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The fourth proportional to 3, 7 and 9 is:",
+   "opts": {
+    "a": "19",
+    "b": "23",
+    "c": "27",
+    "d": "21"
+   },
+   "ans": "d",
+   "exp": "x = (7×9)/3 = 21."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Two vessels contain milk and water in the ratios 3 : 1 and 4 : 3. They are mixed in the ratio 1 : 3. The ratio of milk to water in the result is:",
+   "opts": {
+    "a": "31 : 29",
+    "b": "69 : 43",
+    "c": "43 : 69",
+    "d": "7 : 4"
+   },
+   "ans": "b",
+   "exp": "Milk = 3/4 + 3 · 4/7 = 69/28; water = 1/4 + 3 · 3/7 = 43/28. Ratio 69 : 43."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The mean proportional between 9 and 25 is:",
+   "opts": {
+    "a": "17",
+    "b": "15",
+    "c": "12",
+    "d": "34"
+   },
+   "ans": "b",
+   "exp": "√(9 × 25) = √225 = 15."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The third proportional to 8 and 12 is:",
+   "opts": {
+    "a": "16",
+    "b": "20",
+    "c": "24",
+    "d": "18"
+   },
+   "ans": "d",
+   "exp": "12^{2}/8 = 144/8 = 18."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The duplicate ratio of 3 : 4 is:",
+   "opts": {
+    "a": "6 : 8",
+    "b": "9 : 16",
+    "c": "27 : 64",
+    "d": "3 : 2"
+   },
+   "ans": "b",
+   "exp": "Duplicate ratio = a^{2} : b^{2} = 9 : 16."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The compounded ratio of 2 : 3, 6 : 11 and 11 : 2 is:",
+   "opts": {
+    "a": "1 : 2",
+    "b": "2 : 1",
+    "c": "4 : 11",
+    "d": "11 : 4"
+   },
+   "ans": "b",
+   "exp": "(2×6×11)/(3×11×2) = 132/66 = 2 : 1."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Rs. 7,800 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. A’s share is:",
+   "opts": {
+    "a": "Rs. 2,400",
+    "b": "Rs. 1,800",
+    "c": "Rs. 3,600",
+    "d": "Rs. 3,900"
+   },
+   "ans": "c",
+   "exp": "Multiply by 12: 6 : 4 : 3, total 13. A = 6/13 × 7800 = Rs. 3,600."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "A bag has Re 1, 50-paisa and 25-paisa coins in the ratio 2 : 3 : 4, worth Rs. 90 in all. The number of 50-paisa coins is:",
+   "opts": {
+    "a": "60",
+    "b": "40",
+    "c": "80",
+    "d": "30"
+   },
+   "ans": "a",
+   "exp": "Value ratio 2 : 1.5 : 1, total 4.5 parts = 90, so k = 20. 50-paisa coins = 3 × 20 = 60."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The incomes of A and B are in the ratio 3 : 2 and their expenditures in the ratio 5 : 3. Each saves Rs. 1,000. A’s income is:",
+   "opts": {
+    "a": "Rs. 6,000",
+    "b": "Rs. 4,000",
+    "c": "Rs. 5,000",
+    "d": "Rs. 9,000"
+   },
+   "ans": "a",
+   "exp": "3x − 5y = 1000, 2x − 3y = 1000 give x = 2000, y = 1000. A’s income = 3x = Rs. 6,000."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Rice at Rs. 40/kg is mixed with rice at Rs. 55/kg to give a mixture worth Rs. 50/kg. The ratio of cheaper to dearer rice is:",
+   "opts": {
+    "a": "1 : 2",
+    "b": "2 : 1",
+    "c": "1 : 3",
+    "d": "2 : 3"
+   },
+   "ans": "a",
+   "exp": "(55 − 50) : (50 − 40) = 5 : 10 = 1 : 2."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "60 litres of a mixture contain milk and water in the ratio 2 : 1. How much water must be added to make the ratio 1 : 2?",
+   "opts": {
+    "a": "40 litres",
+    "b": "20 litres",
+    "c": "60 litres",
+    "d": "30 litres"
+   },
+   "ans": "c",
+   "exp": "Milk 40, water 20. For 1 : 2 water must be 80, so add 60 litres."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "A vessel holds 80 litres of milk. 8 litres are taken out and replaced with water; this is done once more. The milk now left is:",
+   "opts": {
+    "a": "64 litres",
+    "b": "72 litres",
+    "c": "63.2 litres",
+    "d": "64.8 litres"
+   },
+   "ans": "d",
+   "exp": "Milk left = 80 × (1 − 8/80)^{2} = 80 × 0.81 = 64.8 litres."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "A invests Rs. 20,000 for 12 months and B invests Rs. 30,000 for 8 months. Out of a profit of Rs. 12,000, A’s share is:",
+   "opts": {
+    "a": "Rs. 6,000",
+    "b": "Rs. 4,800",
+    "c": "Rs. 7,200",
+    "d": "Rs. 5,000"
+   },
+   "ans": "a",
+   "exp": "Capital × time: 240000 : 240000 = 1 : 1, so A gets Rs. 6,000."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "15 workers earn Rs. 9,000 in 6 days. At the same rate, 10 workers earn in 9 days:",
+   "opts": {
+    "a": "Rs. 6,000",
+    "b": "Rs. 10,000",
+    "c": "Rs. 13,500",
+    "d": "Rs. 9,000"
+   },
+   "ans": "d",
+   "exp": "Pay per worker-day = 9000/90 = 100; 10 × 9 × 100 = Rs. 9,000."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "12 workers finish a job in 10 days. How many days will 15 workers take?",
+   "opts": {
+    "a": "12.5",
+    "b": "8",
+    "c": "9",
+    "d": "6"
+   },
+   "ans": "b",
+   "exp": "Inverse proportion: 12 × 10 = 15 × d ⇒ d = 8."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "If (a + b) : (a − b) = 7 : 3, then a : b is:",
+   "opts": {
+    "a": "2 : 5",
+    "b": "7 : 3",
+    "c": "5 : 2",
+    "d": "10 : 3"
+   },
+   "ans": "c",
+   "exp": "Componendo–dividendo: a/b = (7 + 3)/(7 − 3) = 10/4 = 5/2."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "If a : b = 2 : 3, then (2a + 3b) : (3a + 2b) is:",
+   "opts": {
+    "a": "12 : 13",
+    "b": "5 : 6",
+    "c": "6 : 5",
+    "d": "13 : 12"
+   },
+   "ans": "d",
+   "exp": "Put a = 2, b = 3: (4 + 9) : (6 + 6) = 13 : 12."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Two numbers are in the ratio 3 : 4 and the sum of their squares is 400. The larger number is:",
+   "opts": {
+    "a": "12",
+    "b": "20",
+    "c": "16",
+    "d": "24"
+   },
+   "ans": "c",
+   "exp": "9k^{2} + 16k^{2} = 25k^{2} = 400 ⇒ k = 4; larger = 16."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Salaries of A, B and C are in the ratio 2 : 3 : 5. They get increments of 15%, 10% and 20%. The new ratio is:",
+   "opts": {
+    "a": "2 : 3 : 5",
+    "b": "22 : 33 : 60",
+    "c": "23 : 33 : 60",
+    "d": "23 : 30 : 60"
+   },
+   "ans": "c",
+   "exp": "2(1.15) : 3(1.10) : 5(1.20) = 2.3 : 3.3 : 6 = 23 : 33 : 60."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "Rs. 1,210 is shared among A, B and C so that A : B = 5 : 4 and B : C = 9 : 10. C’s share is:",
+   "opts": {
+    "a": "Rs. 450",
+    "b": "Rs. 360",
+    "c": "Rs. 480",
+    "d": "Rs. 400"
+   },
+   "ans": "d",
+   "exp": "A : B : C = 45 : 36 : 40, total 121. C = 40/121 × 1210 = Rs. 400."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "If 3A = 4B = 6C, then A : B : C is:",
+   "opts": {
+    "a": "3 : 4 : 6",
+    "b": "2 : 3 : 4",
+    "c": "4 : 3 : 2",
+    "d": "6 : 4 : 3"
+   },
+   "ans": "c",
+   "exp": "Let each equal 12: A = 4, B = 3, C = 2."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "What number must be added to each of 7, 16, 43 and 79 so that they are in proportion?",
+   "opts": {
+    "a": "4",
+    "b": "6",
+    "c": "5",
+    "d": "7"
+   },
+   "ans": "c",
+   "exp": "(7 + x)(79 + x) = (16 + x)(43 + x) ⇒ 553 + 86x = 688 + 59x ⇒ x = 5."
+  },
+  {
+   "sub": "12.4 Ratio and Proportion",
+   "q": "The speeds of two trains are in the ratio 3 : 4. The ratio of the times they take to cover the same distance is:",
+   "opts": {
+    "a": "4 : 3",
+    "b": "3 : 4",
+    "c": "9 : 16",
+    "d": "16 : 9"
+   },
+   "ans": "a",
+   "exp": "Time is inversely proportional to speed: 4 : 3."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A can do a job in 15 days and B in 20 days. How many days will they take together?",
+   "opts": {
+    "a": "6 days",
+    "b": "60/7 days",
+    "c": "8 days",
+    "d": "7 days"
+   },
+   "ans": "b",
+   "exp": "LCM = 60; A = 4, B = 3 units/day; time = 60/7 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "6 workers can build a wall in 12 days. How many days will 9 workers take?",
+   "opts": {
+    "a": "18 days",
+    "b": "6 days",
+    "c": "8 days",
+    "d": "10 days"
+   },
+   "ans": "c",
+   "exp": "6 × 12 = 9 × D ⇒ D = 8 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A alone finishes a job in 18 days and B alone in 9 days. Together they finish it in:",
+   "opts": {
+    "a": "6 days",
+    "b": "4 days",
+    "c": "5 days",
+    "d": "3 days"
+   },
+   "ans": "a",
+   "exp": "LCM = 18; A = 1, B = 2 units/day; time = 18/3 = 6 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A is twice as efficient as B. A finishes a job in 14 days. How long does B take?",
+   "opts": {
+    "a": "7 days",
+    "b": "21 days",
+    "c": "42 days",
+    "d": "28 days"
+   },
+   "ans": "d",
+   "exp": "B is half as efficient, so B takes twice as long: 2 × 14 = 28 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A, B and C can do a job in 4, 6 and 12 days. All three together finish it in:",
+   "opts": {
+    "a": "3 days",
+    "b": "2 days",
+    "c": "4 days",
+    "d": "1.5 days"
+   },
+   "ans": "b",
+   "exp": "LCM = 12; rates 3, 2, 1; together 6 units/day; time = 2 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A can complete 1/4 of a job in 5 days. The whole job takes him:",
+   "opts": {
+    "a": "10 days",
+    "b": "15 days",
+    "c": "20 days",
+    "d": "25 days"
+   },
+   "ans": "c",
+   "exp": "1/4 in 5 days, so the whole job in 4 × 5 = 20 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A and B together finish a job in 8 days. B alone takes 12 days. A alone takes:",
+   "opts": {
+    "a": "20 days",
+    "b": "24 days",
+    "c": "28 days",
+    "d": "30 days"
+   },
+   "ans": "b",
+   "exp": "1/8 − 1/12 = 1/24, so A takes 24 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A does 40% of a job in 8 days. Then B joins him and together they finish the rest in 6 days. How long would B take to do the whole job alone?",
+   "opts": {
+    "a": "30 days",
+    "b": "35 days",
+    "c": "40 days",
+    "d": "20 days"
+   },
+   "ans": "d",
+   "exp": "A does 5% per day. The remaining 60% takes 6 days, so A+B do 10% per day and B does 5% per day. B alone: 100/5 = 20 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A and B together finish a job in 12 days, B and C in 16 days, and C and A in 24 days. A alone takes:",
+   "opts": {
+    "a": "16 days",
+    "b": "24 days",
+    "c": "48 days",
+    "d": "32 days"
+   },
+   "ans": "d",
+   "exp": "2(A + B + C) = 1/12 + 1/16 + 1/24 = 9/48, so A + B + C = 3/32. A = 3/32 − 1/16 = 1/32 : 32 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "16 men can complete a job in 24 days. After 8 days, 16 more men join. How many more days will the job take?",
+   "opts": {
+    "a": "8 days",
+    "b": "10 days",
+    "c": "12 days",
+    "d": "16 days"
+   },
+   "ans": "a",
+   "exp": "Total = 16 × 24 = 384 man-days; done = 16 × 8 = 128; left = 256. With 32 men: 256/32 = 8 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A can do a job in 20 days and B in 30 days. They work together for 6 days. What fraction of the job is left?",
+   "opts": {
+    "a": "1/5",
+    "b": "2/5",
+    "c": "1/2",
+    "d": "1/3"
+   },
+   "ans": "c",
+   "exp": "Done in 6 days = 6 × (1/20 + 1/30) = 1/2, so 1/2 is left."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "4 men or 6 women can finish a job in 15 days. In how many days will 6 men and 9 women finish it?",
+   "opts": {
+    "a": "4 days",
+    "b": "5 days",
+    "c": "6 days",
+    "d": "7 days"
+   },
+   "ans": "b",
+   "exp": "4 men = 6 women, so 1 man = 1.5 women. Work = 6 × 15 = 90 woman-days. 6 men + 9 women = 9 + 9 = 18 women: 90/18 = 5 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "10 men working 9 hours a day finish a job in 12 days. In how many days will 15 men working 8 hours a day finish it?",
+   "opts": {
+    "a": "8 days",
+    "b": "9 days",
+    "c": "10 days",
+    "d": "12 days"
+   },
+   "ans": "b",
+   "exp": "10 × 12 × 9 = 15 × D × 8 ⇒ 1080 = 120D ⇒ D = 9 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A and B can finish a job in 15 days, B and C in 20 days, and C and A in 30 days. All three together finish it in:",
+   "opts": {
+    "a": "10 days",
+    "b": "12 days",
+    "c": "40/3 days",
+    "d": "15 days"
+   },
+   "ans": "c",
+   "exp": "2(A + B + C) = 1/15 + 1/20 + 1/30 = 9/60, so A + B + C = 3/40 : 40/3 = 13 1/3 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "12 men can do a job in 8 days. After 4 days, 4 men leave. In how many more days will the remaining men finish it?",
+   "opts": {
+    "a": "6 days",
+    "b": "5 days",
+    "c": "4 days",
+    "d": "8 days"
+   },
+   "ans": "a",
+   "exp": "Total = 96 man-days; done in 4 days = 48; left 48 for 8 men: 6 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A pipe fills a tank in 10 hours and a leak empties it in 40 hours. With both acting, the tank fills in:",
+   "opts": {
+    "a": "10 h",
+    "b": "12.5 h",
+    "c": "40/3 h",
+    "d": "15 h"
+   },
+   "ans": "c",
+   "exp": "Net = 1/10 − 1/40 = 3/40, so 40/3 hours."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "Pipe A fills a tank in 12 minutes and pipe B in 15 minutes. Both are opened; after 4 minutes A is closed. The total time to fill the tank is:",
+   "opts": {
+    "a": "8 min",
+    "b": "9 min",
+    "c": "11 min",
+    "d": "10 min"
+   },
+   "ans": "d",
+   "exp": "LCM = 60; A = 5, B = 4 units/min. In 4 min: 36 units. Left 24 units for B: 6 min. Total 10 min."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A pipe fills a cistern in 6 hours. When it is half full, 3 more identical pipes are opened. The total time to fill the cistern is:",
+   "opts": {
+    "a": "3 h 30 min",
+    "b": "3 h 45 min",
+    "c": "4 h",
+    "d": "3 h 15 min"
+   },
+   "ans": "b",
+   "exp": "First half: 3 h. Second half with 4 pipes: 1/2 ÷ 4/6 = 3/4 h = 45 min. Total 3 h 45 min."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A cistern is normally filled in 9 hours, but because of a hole it takes 10 hours. The hole alone would empty the full cistern in:",
+   "opts": {
+    "a": "80 h",
+    "b": "85 h",
+    "c": "95 h",
+    "d": "90 h"
+   },
+   "ans": "d",
+   "exp": "Hole = 1/9 − 1/10 = 1/90 : 90 hours."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "Two pipes fill a tank in 20 and 24 minutes. A drain removes 3 litres per minute. With all three open, the tank fills in 15 minutes. The capacity of the tank is:",
+   "opts": {
+    "a": "100 L",
+    "b": "120 L",
+    "c": "180 L",
+    "d": "240 L"
+   },
+   "ans": "b",
+   "exp": "The pipes fill 1/20 + 1/24 = 11/120 per minute, but the net rate is 1/15 = 8/120, so the drain removes 3/120 of the tank per minute. That is 3 L, so the tank holds 120 L."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A can do a job in n days and B in n + 5 days. Together they finish it in 6 days. Find n.",
+   "opts": {
+    "a": "4",
+    "b": "5",
+    "c": "7",
+    "d": "10"
+   },
+   "ans": "d",
+   "exp": "1/n + 1/(n + 5) = 1/6 ⇒ n^{2} − 7n − 30 = 0 ⇒ (n − 10)(n + 3) = 0, so n = 10."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A contractor employs 120 men to finish a job in 30 days. After 20 days only 3/5 of the work is done. How many extra men are needed to finish on time?",
+   "opts": {
+    "a": "40",
+    "b": "50",
+    "c": "60",
+    "d": "80"
+   },
+   "ans": "a",
+   "exp": "120 × 20 = 2400 man-days did 3/5, so the job is 4000 man-days. Left: 1600 man-days in 10 days needs 160 men. Extra = 40."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A is 3 times as efficient as B. A alone takes 8 days. B alone takes:",
+   "opts": {
+    "a": "16 days",
+    "b": "20 days",
+    "c": "32 days",
+    "d": "24 days"
+   },
+   "ans": "d",
+   "exp": "B takes 3 times as long: 3 × 8 = 24 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A and B together do a job in 10 days. A works for 6 days, and B then finishes the rest in 14 days. A alone would take:",
+   "opts": {
+    "a": "20 days",
+    "b": "25 days",
+    "c": "30 days",
+    "d": "40 days"
+   },
+   "ans": "a",
+   "exp": "Let A’s rate be u and B’s v: u + v = 1/10 and 6u + 14v = 1. Then 6u + 6v = 0.6, so 8v = 0.4, v = 1/20 and u = 1/20. A takes 20 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "40 men working 10 hours a day finish a job in 30 days. How many men are needed to finish it in 25 days working 12 hours a day?",
+   "opts": {
+    "a": "30",
+    "b": "33",
+    "c": "35",
+    "d": "40"
+   },
+   "ans": "d",
+   "exp": "40 × 30 × 10 = M × 25 × 12 ⇒ 12000 = 300M ⇒ M = 40."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A and B together take 12 days, and B and C together take 15 days. A alone takes 20 days. C alone takes:",
+   "opts": {
+    "a": "20 days",
+    "b": "25 days",
+    "c": "30 days",
+    "d": "60 days"
+   },
+   "ans": "c",
+   "exp": "B = 1/12 − 1/20 = 1/30; C = 1/15 − 1/30 = 1/30. C takes 30 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "5 men and 3 women finish a job in 6 days. A man alone would take 50 days. A woman alone would take:",
+   "opts": {
+    "a": "24 days",
+    "b": "36 days",
+    "c": "45 days",
+    "d": "54 days"
+   },
+   "ans": "c",
+   "exp": "5/50 + 3/w = 1/6 ⇒ 3/w = 1/15 ⇒ w = 45 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A and B can do a job in 8 and 12 days. They start together, but A leaves 2 days before the job is finished. The total time taken is:",
+   "opts": {
+    "a": "5 days",
+    "b": "5.5 days",
+    "c": "6 days",
+    "d": "6.5 days"
+   },
+   "ans": "c",
+   "exp": "LCM = 24; A = 3, B = 2. If the job takes T days, 3(T − 2) + 2T = 24 ⇒ T = 6 days."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "Pipe A fills a tank in 6 hours and pipe B in 8 hours. Both are opened at 6:00 AM. At about what time is the tank full?",
+   "opts": {
+    "a": "8:34 AM",
+    "b": "9:26 AM",
+    "c": "8:51 AM",
+    "d": "9:00 AM"
+   },
+   "ans": "b",
+   "exp": "Together 1/6 + 1/8 = 7/24 per hour, so 24/7 h ≈ 3 h 26 min. Full at about 9:26 AM."
+  },
+  {
+   "sub": "12.5 Time and Work",
+   "q": "A does 1/3 of a job in 5 days and B does 2/5 of it in 8 days. Working together, they will finish the whole job in:",
+   "opts": {
+    "a": "60/7 days",
+    "b": "8 days",
+    "c": "9 days",
+    "d": "7 days"
+   },
+   "ans": "a",
+   "exp": "A alone takes 15 days and B alone 20 days. Together (15×20)/35 = 60/7 = 8 4/7 days."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nWhat is Samsung's % share of total sales in 2023?",
+   "opts": {
+    "a": "38.8%",
+    "b": "39.5%",
+    "c": "40.2%",
+    "d": "37.6%"
+   },
+   "ans": "a",
+   "exp": "Samsung 2023 = 640, total = 1650; (640/1650) × 100 = 38.8%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nBy what % did Apple's sales increase from 2019 to 2023?",
+   "opts": {
+    "a": "100%",
+    "b": "115%",
+    "c": "120%",
+    "d": "125%"
+   },
+   "ans": "d",
+   "exp": "Increase = 270 − 120 = 150; (150/120) × 100 = 125%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nWhat is the average total sales per year (2019–2023)?",
+   "opts": {
+    "a": "1278 thousand",
+    "b": "1285 thousand",
+    "c": "1298 thousand",
+    "d": "1310 thousand"
+   },
+   "ans": "c",
+   "exp": "Sum = 1000 + 1120 + 1270 + 1450 + 1650 = 6490; average = 6490/5 = 1298 thousand."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nIn which year did Xiaomi show the highest % growth over the previous year?",
+   "opts": {
+    "a": "2020",
+    "b": "2021",
+    "c": "2022",
+    "d": "2023"
+   },
+   "ans": "b",
+   "exp": "Growth: 2020: 30/310 = 9.7%, 2021: 50/340 = 14.7%, 2022: 40/390 = 10.3%, 2023: 50/430 = 11.6%. Highest is 2021."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nWhat is the ratio of Samsung to Apple sales in 2022?",
+   "opts": {
+    "a": "5:2",
+    "b": "29:11",
+    "c": "3:1",
+    "d": "8:3"
+   },
+   "ans": "b",
+   "exp": "Samsung 580, Apple 220; 580:220 = 29:11 (divide both by 20)."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nHow much did 'Others' sales grow (%) from 2019 to 2023?",
+   "opts": {
+    "a": "73.3%",
+    "b": "75%",
+    "c": "80%",
+    "d": "83.3%"
+   },
+   "ans": "a",
+   "exp": "Increase = 260 − 150 = 110; (110/150) × 100 = 73.3%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nWhat fraction of 2021 total sales does Xiaomi represent?",
+   "opts": {
+    "a": "29/95",
+    "b": "31/97",
+    "c": "39/127",
+    "d": "3/10"
+   },
+   "ans": "c",
+   "exp": "Xiaomi 2021 = 390, total 2021 = 1270; 390/1270 = 39/127."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nVERIFY: Total sales across all 5 years = 6490 thousand. Correct?",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 6380",
+    "c": "Incorrect — 6510",
+    "d": "Incorrect — 6450"
+   },
+   "ans": "a",
+   "exp": "1000 + 1120 + 1270 + 1450 + 1650 = 6490, so the statement is correct."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nWhat is the angle of the 'Video Streaming' slice?",
+   "opts": {
+    "a": "108°",
+    "b": "120°",
+    "c": "126°",
+    "d": "132°"
+   },
+   "ans": "c",
+   "exp": "Angle = (35/100) × 360° = 126°."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nHow many Gbps more does Video Streaming use than Enterprise?",
+   "opts": {
+    "a": "21 Gbps",
+    "b": "23 Gbps",
+    "c": "25 Gbps",
+    "d": "27 Gbps"
+   },
+   "ans": "b",
+   "exp": "35 − 12 = 23 Gbps."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nWhat % of bandwidth do non-video categories use?",
+   "opts": {
+    "a": "55%",
+    "b": "60%",
+    "c": "65%",
+    "d": "70%"
+   },
+   "ans": "c",
+   "exp": "Non-video = 100% − 35% = 65%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nIf total bandwidth doubles to 200 Gbps (same shares), how much goes to Data Services?",
+   "opts": {
+    "a": "40 Gbps",
+    "b": "45 Gbps",
+    "c": "50 Gbps",
+    "d": "55 Gbps"
+   },
+   "ans": "c",
+   "exp": "25% of 200 = 50 Gbps."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nWhat is the ratio of Voice/VoIP to Data Services?",
+   "opts": {
+    "a": "4:5",
+    "b": "3:4",
+    "c": "4:3",
+    "d": "5:4"
+   },
+   "ans": "a",
+   "exp": "20:25 = 4:5."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nVERIFY: Enterprise + Others = 21% of total. Correct?",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 19%",
+    "c": "Incorrect — 20%",
+    "d": "Incorrect — 22%"
+   },
+   "ans": "c",
+   "exp": "12% + 8% = 20%, so the stated 21% is incorrect."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: telecom towers installed (hundreds)\n```\nYear    2018  2019  2020  2021  2022  2023\nTowers   120   145   168   200   240   280\n```\nWhat is the % increase in towers from 2018 to 2023?",
+   "opts": {
+    "a": "120%",
+    "b": "127%",
+    "c": "133.3%",
+    "d": "140%"
+   },
+   "ans": "c",
+   "exp": "Increase = 280 − 120 = 160; (160/120) × 100 = 133.3%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: telecom towers installed (hundreds)\n```\nYear    2018  2019  2020  2021  2022  2023\nTowers   120   145   168   200   240   280\n```\nIn which year was the absolute growth in towers (over the previous year) the highest?",
+   "opts": {
+    "a": "2021",
+    "b": "2022",
+    "c": "2023",
+    "d": "2022 and 2023 (tied)"
+   },
+   "ans": "d",
+   "exp": "Annual growth: 2019: 25, 2020: 23, 2021: 32, 2022: 40, 2023: 40. The highest growth (40 hundred) occurs in both 2022 and 2023."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: telecom towers installed (hundreds)\n```\nYear    2018  2019  2020  2021  2022  2023\nTowers   120   145   168   200   240   280\n```\nWhat is the average towers installed per year (2018–2023)?",
+   "opts": {
+    "a": "185.5 hundred",
+    "b": "192.2 hundred",
+    "c": "195.5 hundred",
+    "d": "198.0 hundred"
+   },
+   "ans": "b",
+   "exp": "Sum = 120 + 145 + 168 + 200 + 240 + 280 = 1153; 1153/6 = 192.2 hundred."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: telecom towers installed (hundreds)\n```\nYear    2018  2019  2020  2021  2022  2023\nTowers   120   145   168   200   240   280\n```\nWhat is the ratio of towers in 2019 to towers in 2022?",
+   "opts": {
+    "a": "29:48",
+    "b": "5:8",
+    "c": "7:12",
+    "d": "3:5"
+   },
+   "ans": "a",
+   "exp": "145:240; dividing both by the GCD 5 gives 29:48."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: telecom towers installed (hundreds)\n```\nYear    2018  2019  2020  2021  2022  2023\nTowers   120   145   168   200   240   280\n```\nBy what % did towers grow from 2020 to 2022?",
+   "opts": {
+    "a": "40%",
+    "b": "42.9%",
+    "c": "44.5%",
+    "d": "38.1%"
+   },
+   "ans": "b",
+   "exp": "Increase = 240 − 168 = 72; (72/168) × 100 = 42.9%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: telecom towers installed (hundreds)\n```\nYear    2018  2019  2020  2021  2022  2023\nTowers   120   145   168   200   240   280\n```\nVERIFY: Growth from 2021 to 2023 = 45%. Correct?",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 40%",
+    "c": "Incorrect — 44%",
+    "d": "Incorrect — 35%"
+   },
+   "ans": "b",
+   "exp": "(280 − 200)/200 × 100 = 40%, so the stated 45% is incorrect."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual revenue by telecom company (Rs. crores)\n```\nYear   NTC   Ncell  UTL  Total\n2019   2400  1800   400  4600\n2020   2600  2000   380  4980\n2021   2900  2200   420  5520\n2022   3200  2400   440  6040\n2023   3600  2700   460  6760\n```\nWhat is NTC's % share of total revenue in 2023?",
+   "opts": {
+    "a": "50.1%",
+    "b": "51.4%",
+    "c": "53.25%",
+    "d": "55.0%"
+   },
+   "ans": "c",
+   "exp": "(3600/6760) × 100 = 53.25%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual revenue by telecom company (Rs. crores)\n```\nYear   NTC   Ncell  UTL  Total\n2019   2400  1800   400  4600\n2020   2600  2000   380  4980\n2021   2900  2200   420  5520\n2022   3200  2400   440  6040\n2023   3600  2700   460  6760\n```\nWhat is the % increase in Ncell revenue from 2019 to 2023?",
+   "opts": {
+    "a": "40%",
+    "b": "45%",
+    "c": "50%",
+    "d": "55%"
+   },
+   "ans": "c",
+   "exp": "(2700 − 1800)/1800 × 100 = 900/1800 × 100 = 50%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual revenue by telecom company (Rs. crores)\n```\nYear   NTC   Ncell  UTL  Total\n2019   2400  1800   400  4600\n2020   2600  2000   380  4980\n2021   2900  2200   420  5520\n2022   3200  2400   440  6040\n2023   3600  2700   460  6760\n```\nWhat is the average total revenue per year (2019–2023)?",
+   "opts": {
+    "a": "Rs. 5500 cr",
+    "b": "Rs. 5580 cr",
+    "c": "Rs. 5620 cr",
+    "d": "Rs. 5660 cr"
+   },
+   "ans": "b",
+   "exp": "Sum = 4600 + 4980 + 5520 + 6040 + 6760 = 27900; 27900/5 = Rs. 5580 cr."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual revenue by telecom company (Rs. crores)\n```\nYear   NTC   Ncell  UTL  Total\n2019   2400  1800   400  4600\n2020   2600  2000   380  4980\n2021   2900  2200   420  5520\n2022   3200  2400   440  6040\n2023   3600  2700   460  6760\n```\nWhich company showed the highest % revenue growth from 2019 to 2023?",
+   "opts": {
+    "a": "NTC only",
+    "b": "Ncell only",
+    "c": "UTL",
+    "d": "NTC and Ncell (tied)"
+   },
+   "ans": "d",
+   "exp": "NTC: 1200/2400 = 50%; Ncell: 900/1800 = 50%; UTL: 60/400 = 15%. NTC and Ncell tie at 50%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual revenue by telecom company (Rs. crores)\n```\nYear   NTC   Ncell  UTL  Total\n2019   2400  1800   400  4600\n2020   2600  2000   380  4980\n2021   2900  2200   420  5520\n2022   3200  2400   440  6040\n2023   3600  2700   460  6760\n```\nVERIFY: Total revenue in 2021 = Rs. 5520 cr. Correct?",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 5480 cr",
+    "c": "Incorrect — 5600 cr",
+    "d": "Incorrect — 5440 cr"
+   },
+   "ans": "a",
+   "exp": "2900 + 2200 + 420 = 5520, so the statement is correct."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "A company reports Q1 = 240, Q2 = 310, Q3 = 280, Q4 = 350 (Rs. cr) and a total of 1190. Verify the total.",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 1180 cr",
+    "c": "Incorrect — 1170 cr",
+    "d": "Incorrect — 1200 cr"
+   },
+   "ans": "b",
+   "exp": "240 + 310 + 280 + 350 = 1180, so the stated 1190 is incorrect."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Scores: 65, 72, 80, 58, 75. A report claims the average = 72. Verify.",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — average = 70",
+    "c": "Incorrect — 68",
+    "d": "Incorrect — 66"
+   },
+   "ans": "b",
+   "exp": "Sum = 350; 350/5 = 70, so the claim of 72 is incorrect."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Revenue rose from Rs. 4000 cr to Rs. 5200 cr. A report claims a 35% increase. Verify.",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 25%",
+    "c": "Incorrect — 30%",
+    "d": "Incorrect — 40%"
+   },
+   "ans": "c",
+   "exp": "(5200 − 4000)/4000 × 100 = 30%, so 35% is incorrect."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: annual mobile phone sales by brand (thousand units)\n```\nBrand    2019  2020  2021  2022  2023\nSamsung   420   460   510   580   640\nApple     120   150   180   220   270\nXiaomi    310   340   390   430   480\nOthers    150   170   190   220   260\nTotal    1000  1120  1270  1450  1650\n```\nWhat is the combined Samsung + Xiaomi % of total 2021 sales?",
+   "opts": {
+    "a": "69.3%",
+    "b": "70.9%",
+    "c": "72.1%",
+    "d": "73.5%"
+   },
+   "ans": "b",
+   "exp": "510 + 390 = 900; (900/1270) × 100 = 70.9%."
+  },
+  {
+   "sub": "12.6 Data Interpretation",
+   "q": "Data set: internet bandwidth allocation (pie chart, total 100 Gbps)\n```\nCategory         Share   Gbps\nVideo Streaming   35%     35\nData Services     25%     25\nVoice / VoIP      20%     20\nEnterprise        12%     12\nOthers             8%      8\nTotal            100%    100\n```\nVERIFY: The angle of the 'Data Services' slice = 90°. Correct?",
+   "opts": {
+    "a": "Correct",
+    "b": "Incorrect — 80°",
+    "c": "Incorrect — 85°",
+    "d": "Incorrect — 100°"
+   },
+   "ans": "a",
+   "exp": "(25/100) × 360° = 90°, so the statement is correct."
+  },
+  {
+   "sub": "12.7 Straight Lines and Conic Basics",
+   "q": "The equation of the line passing through the point (2, 5) and perpendicular to the line 2y = 4x + 3 is:",
+   "opts": {
+    "a": "−x + 2y = 12",
+    "b": "x + 2y = 12",
+    "c": "2x + y = 5",
+    "d": "2y − x = 10"
+   },
+   "ans": "b",
+   "exp": "The given line has slope 2, so the perpendicular has slope −1/2: y − 5 = −(1/2)(x − 2), i.e. x + 2y = 12. Check: 2 + 10 = 12."
+  },
+  {
+   "sub": "12.7 Straight Lines and Conic Basics",
+   "q": "The equations of the lines which cut off an intercept −1 on the y-axis and are equally inclined to the axes are:",
+   "opts": {
+    "a": "x − y + 1 = 0, x + y + 1 = 0",
+    "b": "x − y − 1 = 0, x + y − 1 = 0",
+    "c": "x − y − 1 = 0, x + y + 1 = 0",
+    "d": "None of these"
+   },
+   "ans": "c",
+   "exp": "Lines equally inclined to the axes have slope tan45° = 1 or tan135° = −1. With c = −1: y = x − 1 and y = −x − 1, i.e. x − y − 1 = 0 and x + y + 1 = 0."
+  },
+  {
+   "sub": "12.7 Straight Lines and Conic Basics",
+   "q": "A line passes through the point (2, 3) such that the sum of its intercepts on the axes is 12. Which of the following are equations of such lines? (A) 3x + y = 9 (B) x + 3y = 9 (C) x + 2y = 8 (D) 5x + 7y = 35",
+   "opts": {
+    "a": "A only",
+    "b": "A and B only",
+    "c": "A and C only",
+    "d": "B, C and D"
+   },
+   "ans": "c",
+   "exp": "x/a + y/b = 1 with a + b = 12 through (2, 3) gives 2/a + 3/(12 − a) = 1, so a² − 11a + 24 = 0, a = 8 or 3. The lines are x/8 + y/4 = 1 (x + 2y = 8) and x/3 + y/9 = 1 (3x + y = 9)."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫ dx / [(1 + x^{2}) tan^{-1}x] = ?",
+   "opts": {
+    "a": "(tan^{-1}x)^{2}/2 + C",
+    "b": "log(tan^{-1}x) + C",
+    "c": "log(1 + x^{2}) + C",
+    "d": "None of these"
+   },
+   "ans": "b",
+   "exp": "The numerator 1/(1 + x^{2}) is the derivative of tan^{-1}x, so the integral has the form ∫ f′(x)/f(x) dx = log f(x) + C = log(tan^{-1}x) + C."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫ dx / [x(1 + log x)] = ?",
+   "opts": {
+    "a": "log x + C",
+    "b": "1 + log x + C",
+    "c": "1/(1 + log x) + C",
+    "d": "log(1 + log x) + C"
+   },
+   "ans": "d",
+   "exp": "The numerator 1/x is the derivative of 1 + log x, so the integral is log(1 + log x) + C."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫ [sin(log x) + cos(log x)] dx = ?",
+   "opts": {
+    "a": "x cos(log x) + C",
+    "b": "sin(log x) + cos(log x) + C",
+    "c": "x sin(log x) + C",
+    "d": "x tan(log x) + C"
+   },
+   "ans": "c",
+   "exp": "Differentiate the options: d/dx [x sin(log x)] = sin(log x) + x·cos(log x)·(1/x) = sin(log x) + cos(log x)."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫_{0}^{π} sin4x cos10x dx = ?",
+   "opts": {
+    "a": "0",
+    "b": "π/4",
+    "c": "π/10",
+    "d": "4/5"
+   },
+   "ans": "a",
+   "exp": "For ∫_{0}^{π} sin ax cos bx dx, the value is 0 when a − b is even. Here a − b = −6 is even, so the integral is 0. Equivalently, ½∫_{0}^{π}(sin14x − sin6x) dx = 0."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫_{0}^{π} sin2x cos3x dx = ?",
+   "opts": {
+    "a": "0",
+    "b": "−4/5",
+    "c": "4/5",
+    "d": "−6/5"
+   },
+   "ans": "b",
+   "exp": "a − b = −1 is odd, so I = 2a/(a^{2} − b^{2}) = 4/(4 − 9) = −4/5. Directly: ½∫_{0}^{π}(sin5x − sin x) dx = ½(2/5 − 2) = −4/5."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫_{0}^{π/2} sin^{3}x cos^{5}x dx = ?",
+   "opts": {
+    "a": "π/3",
+    "b": "1/24",
+    "c": "π/24",
+    "d": "1/3"
+   },
+   "ans": "b",
+   "exp": "Using ∫_{0}^{π/2} sin^{m}x cos^{n}x dx = Γ((m+1)/2)Γ((n+1)/2) / [2Γ((m+n+2)/2)]: Γ(2)Γ(3)/(2Γ(5)) = (1·2)/(2·24) = 1/24."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "∫_{0}^{π/2} sin^{4}x dx = ?",
+   "opts": {
+    "a": "π/16",
+    "b": "3π/16",
+    "c": "1/16",
+    "d": "3/16"
+   },
+   "ans": "b",
+   "exp": "With m = 4, n = 0: Γ(5/2)Γ(1/2)/(2Γ(3)) = ((3/4)√π·√π)/(2·2) = 3π/16."
+  },
+  {
+   "sub": "12.8 Integration and Calculus",
+   "q": "Consider the function f(x) = x^{4} − 4x^{3} + 4x^{2} + 1. Which of the following statements about its stationary points is correct?",
+   "opts": {
+    "a": "The function has two stationary points, both of which are local minima",
+    "b": "The function has three stationary points, consisting of two local minima and one local maximum",
+    "c": "The function has three stationary points, all of which are local minima",
+    "d": "The function has three stationary points, consisting of one local minimum and two local maxima"
+   },
+   "ans": "b",
+   "exp": "f′(x) = 4x^{3} − 12x^{2} + 8x = 4x(x − 1)(x − 2) = 0 gives x = 0, 1, 2. f″(x) = 12x^{2} − 24x + 8 gives f″(0) = 8 > 0 (min), f″(1) = −4 < 0 (max), f″(2) = 8 > 0 (min)."
+  }
+ ]
+}

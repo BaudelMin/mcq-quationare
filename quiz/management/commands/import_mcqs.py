@@ -1,7 +1,7 @@
 """Import MCQs into the database.
 
   python manage.py import_mcqs --from-pdf   # re-parse the PDFs in settings.NOTES_DIR into data/parsed/
-  python manage.py import_mcqs              # load data/parsed/*.json + data/generated/*.json into the DB
+  python manage.py import_mcqs              # load data/parsed, data/generated and data/collected JSON into the DB
 
 For every chapter, questions in MCQ_Without_Answers are matched to MCQ_With_Answers
 by question text, so each practice-book question gets its answer and explanation.
@@ -94,31 +94,47 @@ class Command(BaseCommand):
             self.stdout.write(f"Loaded chapter {chapter.code}: {len(d['questions'])} questions")
 
         for order, path in enumerate(sorted((data_dir / "generated").glob("*.json")), start=1):
-            d = json.loads(path.read_text(encoding="utf-8"))
-            chapter, _ = Chapter.objects.update_or_create(
-                code=d["code"],
-                defaults={
-                    "title": d["title"],
-                    "order": int(d["code"]) if d["code"].isdigit() else 100 + order,
-                    "source": d.get("source", path.name),
-                    "is_generated": True,
-                },
-            )
-            subs, numbers = {}, {}
-            for q in d["questions"]:
-                if q["sub"] not in subs:
-                    m = re.match(r"^(\S+?)\.?\s+(.*)$", q["sub"])
-                    code, title = (m.group(1), m.group(2)) if m else (str(len(subs) + 1), q["sub"])
-                    subs[q["sub"]], _ = SubChapter.objects.update_or_create(
-                        chapter=chapter, code=code, defaults={"title": title, "order": len(subs)}
-                    )
-                sub = subs[q["sub"]]
-                numbers[sub.pk] = numbers.get(sub.pk, 0) + 1
-                self.upsert(sub, numbers[sub.pk], q, "generated", f"generated ({path.name})")
-            total += len(d["questions"])
-            self.stdout.write(f"Loaded {path.name}: {len(d['questions'])} new questions")
+            n = self.load_flat(path, 100 + order, is_generated=True, origin="generated",
+                               answer_source=f"generated ({path.name})")
+            total += n
+            self.stdout.write(f"Loaded {path.name}: {n} new questions")
+
+        # Questions collected from PDFs (past papers, notes practice sets): real questions, not newly written.
+        for order, path in enumerate(sorted((data_dir / "collected").glob("*.json")), start=1):
+            n = self.load_flat(path, 200 + order, is_generated=False, origin="original",
+                               answer_source=f"worked out ({path.name})")
+            total += n
+            self.stdout.write(f"Loaded {path.name}: {n} collected questions")
 
         self.stdout.write(self.style.SUCCESS(f"Done. {total} questions loaded; {Question.objects.count()} in DB."))
+
+    def load_flat(self, path, default_order, *, is_generated, origin, answer_source):
+        """Load a {code, title, source, questions:[{sub, q, opts, ans, exp}]} file; returns the question count.
+
+        `sub` is "<code>. <title>" (e.g. "B1. Signals ..."); questions are numbered within each sub-chapter.
+        """
+        d = json.loads(path.read_text(encoding="utf-8"))
+        chapter, _ = Chapter.objects.update_or_create(
+            code=d["code"],
+            defaults={
+                "title": d["title"],
+                "order": int(d["code"]) if d["code"].isdigit() else default_order,
+                "source": d.get("source", path.name),
+                "is_generated": is_generated,
+            },
+        )
+        subs, numbers = {}, {}
+        for q in d["questions"]:
+            if q["sub"] not in subs:
+                m = re.match(r"^(\S+?)\.?\s+(.*)$", q["sub"])
+                code, title = (m.group(1), m.group(2)) if m else (str(len(subs) + 1), q["sub"])
+                subs[q["sub"]], _ = SubChapter.objects.update_or_create(
+                    chapter=chapter, code=code, defaults={"title": title, "order": len(subs)}
+                )
+            sub = subs[q["sub"]]
+            numbers[sub.pk] = numbers.get(sub.pk, 0) + 1
+            self.upsert(sub, numbers[sub.pk], q, origin, answer_source)
+        return len(d["questions"])
 
     def upsert(self, sub, number, q, origin, answer_source):
         Question.objects.update_or_create(

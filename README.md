@@ -24,7 +24,7 @@ run.bat                       (or: .venv\Scripts\python manage.py runserver)
 - **History**, accuracy per sub-chapter, and **search** across all questions.
 - The **Admin** panel can edit, deactivate or add questions and inspect every attempt.
 
-## Question bank (2,418 questions)
+## Question bank (3,239 questions)
 
 | Source | Questions |
 |---|---|
@@ -32,10 +32,17 @@ run.bat                       (or: .venv\Scripts\python manage.py runserver)
 | New: Chapter 11 Mathematics & Statistics (written from the Chapter 11 notes and supplement B12) | 80 |
 | New: NTC Gap Supplement B1–B5 (DSP, communication, telecom, architecture/VLSI, distributed & cloud) | 80 |
 | New: NTC Gap Supplement B6–B13 (OS/SE/files, CGI/Java/client-server, cryptography, electronics, EM, control, management) | 88 |
+| Past & Model Exam Papers: 30 papers and sections from `MCQ Questions - Collection.pdf` (Nepal Telecom and Lok Sewa, 2065–2082) | 639 |
+| Chapter 12 Maths & Statistics practice sets from the NTC notes PDFs (Average, Percentage, Profit & Loss, Ratio & Proportion, Time & Work, Data Interpretation, handwritten Straight Line and Integration notes) | 182 |
 
 Every question in `MCQ_Without_Answers` was matched by its text to its answer and explanation in
 `MCQ_With_Answers`, and all 2,170 matched. Any question that fails to match on a future import
 is listed in `data/unanswered.json`.
+
+The past papers were transcribed from scans and have no official answer key, so each answer was worked out
+and explained. Where an answer is uncertain, its explanation says so. Questions that need a figure, have no
+options, or have no single correct option were left out. The data is in `data/collected/mcq_collection.json`. The chapter 12 practice sets keep the notes' own answer
+keys, which were all rechecked; the data is in `data/collected/ntc_math_practice.json`.
 
 ## Re-importing
 
@@ -45,4 +52,5 @@ is listed in `data/unanswered.json`.
 ```
 
 The import updates questions in place, so exam history is kept. To add new questions, put a JSON
-file in `data/generated/` that uses the same shape as the existing files.
+file in `data/generated/` (new questions) or `data/collected/` (questions taken from PDFs) that uses the same
+shape as the existing files.
